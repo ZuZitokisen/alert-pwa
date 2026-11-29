@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-29-batten-greatest-ever-show-third",
-  "generatedAt": "2026-11-29T03:13:48Z",
+  "version": "2026-11-29-omiya-sendai-details",
+  "generatedAt": "2026-11-29T11:12:10Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -10374,32 +10374,55 @@
       "id": "straightangeli-1214-live",
       "source": "curated-calendar",
       "artistId": "straightangeli",
-      "title": "メジャーデビュー記念！全国ごあいさつフリーライブツアー 仙台",
-      "start": "2026-12-12",
+      "title": "メジャーデビュー記念！全国ごあいさつフリーライブツアー 仙台（ミニライブ・特典会）",
+      "start": "2026-12-12T12:00:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
-      "category": "EVENT",
-      "location": "仙台駅前イービーンズ 10階屋上ステージ",
-      "note": "時刻・特典会等の詳細は後日発表。",
-      "evidence": "本人公式サイトの掲載を確認。時刻の意味や未発表事項は注記に記載。",
-      "sourceUrl": "https://straight-angeli.com/schedule/item-1214/",
+      "category": "BENEFIT",
+      "location": "仙台駅前イービーンズ 10階屋上特設ステージ",
+      "note": "10:00販売。第1部12:00、第2部16:00開演。各部ライブ後に特典会（開始時刻未発表）。対象商品1000円につき特典券1枚。第1部はお見送り・2ショット・集合撮影・動画お見送り、第2部はお見送り・マフラー姿2ショット・東北弁ソロ動画・集合撮影。",
+      "evidence": "本人公式の11月29日告知で開演時刻・特典会を確認。",
+      "sourceUrl": "https://straight-angeli.com/news/item-1376/",
       "sources": [
         {
           "url": "https://straight-angeli.com/schedule/item-1214/",
           "type": "artist_official_site",
           "checkedAt": "2026-11-12T13:10:22+09:00"
+        },
+        {
+          "url": "https://straight-angeli.com/news/item-1376/",
+          "type": "artist_official_site",
+          "checkedAt": "2026-11-29T11:12:10Z"
         }
       ],
-      "checkedAt": "2026-11-12T13:10:22+09:00",
+      "checkedAt": "2026-11-29T11:12:10Z",
       "timings": [
         {
+          "kind": "sales_start",
+          "label": "対象商品販売",
+          "at": "2026-12-12T10:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
           "kind": "event_start",
-          "label": "開演",
+          "label": "第1部開演",
+          "at": "2026-12-12T12:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "event_start",
+          "label": "第2部開演",
+          "at": "2026-12-12T16:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "benefit_start",
+          "label": "各部特典会",
           "at": null,
           "date": "2026-12-12",
           "status": "confirmed",
-          "note": "時刻未発表。"
+          "note": "各公演後、時刻未発表。"
         }
       ],
       "deadline": null,
