@@ -1,0 +1,9 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const source=fs.readFileSync(new URL('./presentation.js',import.meta.url),'utf8'),context={};vm.createContext(context);vm.runInContext(source,context);
+const P=context.FurinPresentation,html=fs.readFileSync(new URL('./presentation-v3.html',import.meta.url),'utf8');
+test('HTML only adjusts known design properties, default stack and settings order',()=>{assert.equal(P.validatedHTML(html).agendaStyle,'stack');assert.equal(P.validatedHTML(html.replace('notificationFirst','updateFirst')).settingsOrder,'updateFirst');assert.equal(P.validatedHTML(html.replace('balanced','airier')).spacing,'airier');});
+test('unknown, duplicate, executable or oversized markup is rejected before application',()=>{for(const x of [html+'<script/>',html.replace('balanced','unknown'),html.replace('spacing','notificationSet'),html.replace('balanced','onclick="bad"'),html.replace('</furin-presentation>','<setting key="spacing" value="airier"/>\n</furin-presentation>'),html+' '.repeat(3000),html.replace('stack','../foo')])assert.equal(P.validatedHTML(x),null);});
+test('web push, native capabilities, and remote presentation stay separate',()=>{const page=fs.readFileSync(new URL('./index.html',import.meta.url),'utf8'),bridge=fs.readFileSync(new URL('./native-bridge.js',import.meta.url),'utf8'),push=fs.readFileSync(new URL('./push-client.js',import.meta.url),'utf8');assert.match(page,/<fieldset id="native-notification-targets" disabled>/);assert.match(bridge,/location.protocol!=='file:'/);assert.match(push,/nativeNotifications===true&&v\?\.notificationFilter===true/);assert.ok(!source.includes('innerHTML'));assert.ok(!source.includes('eval('));for(const k of ['news','daily','personal'])assert.match(page,new RegExp('data-notification-kind="'+k+'"'));});

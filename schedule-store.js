@@ -136,7 +136,7 @@
       outboxCount: 0, pushConfigured: false, automaticMonitoring: false, demo: false, mode: 'curated-snapshot',
       baselineReady: false, storageAvailable: true, storageError: null, cacheError: null, nextChangeId: 1 };
   }
-  let state = initial(), latestBatch = null, requestGeneration = 0;
+  let state = initial(), latestBatch = null, requestGeneration = 0, latestChangeTargets=[];
 
   function restore() {
     let raw;
@@ -234,6 +234,7 @@
     }
     require(previous.size <= MAX_EVENTS * 2);
     const newChanges = changes.length;
+    latestChangeTargets=[...new Set(changes.flatMap(c=>[c.before,c.after].filter(Boolean).map(e=>e.artistId+':'+(e.category==='BENEFIT'?'EVENT':e.category))))];
     state = { ...state, version: good.version, generatedAt: good.generatedAt, coverage: good.coverage, notes: good.notes,
       events: [...previous.values()], changes: [...changes, ...state.changes].slice(0, MAX_HISTORY),
       nextChangeId, outboxCount: nextChangeId - 1, baselineReady: true, cacheError: null,
@@ -259,7 +260,7 @@
     if (action !== 'state') return { ok: false, json: async () => ({ error: '不明な操作です。' }) };
     const generation = ++requestGeneration;
     try {
-      const response = await globalThis.fetch(DATA_URL, { cache: 'no-cache', mode: 'same-origin', credentials: 'same-origin', redirect: 'error', signal: globalThis.AbortSignal?.timeout?.(10000) });
+      const response = globalThis.FurinNative ? await globalThis.FurinNative.fetchJSON(DATA_URL.slice(2)) : await globalThis.fetch(DATA_URL, { cache: 'no-cache', mode: 'same-origin', credentials: 'same-origin', redirect: 'error', signal: globalThis.AbortSignal?.timeout?.(10000) });
       if (!response.ok || response.redirected) throw new Error('fetch-failed');
       const type = response.headers?.get('content-type');
       if (type && !/^application\/(?:[\w.+-]+\+)?json(?:\s*;|$)/i.test(type)) throw new Error('invalid-data');
@@ -268,7 +269,13 @@
       const good = batch(await response.json());
       // A newer request owns the result even if an older fetch completes later.
       if (generation !== requestGeneration) return result(state.baselineReady && !state.sources[0].error, 0, true);
-      return result(true, apply(good, stamp()));
+      const changes=apply(good,stamp());
+      if(globalThis.FurinNative){
+        const targets=latestChangeTargets;
+        await globalThis.FurinNative.acceptSchedule(good.generatedAt,response.status===206?0:changes,response.status===206?[]:targets);
+      }
+      if(response.status===206){failed('fetch-failed');return result(false,changes);}
+      return result(true, changes);
     } catch (error) {
       if (generation !== requestGeneration) return result(state.baselineReady && !state.sources[0].error, 0, true);
       failed(error?.message);

@@ -19,7 +19,7 @@
   if(selected.length===1)return links(selected[0]);
   if(selected.some(id=>id.startsWith('batten-')))return {separate:selected.map(id=>({label:PRESETS.find(p=>p.id===id).label,...links(id)}))};
   const origin=globalThis.ALERT_PUSH_CONFIG?.backendUrl;
-  if(!origin||!globalThis.ALERT_PUSH_CONFIG.allowedOrigins?.includes(origin))throw new TypeError('Calendar connection unavailable.');
+  if(!origin||!globalThis.ALERT_PUSH_CONFIG.allowedOrigins?.includes(origin)){if(globalThis.FurinNative)return {separate:selected.map(id=>({label:PRESETS.find(p=>p.id===id).label,...links(id)}))};throw new TypeError('Calendar connection unavailable.');}
   const token=PRESETS.filter(p=>selected.includes(p.id)).map(p=>p.id).join(',');
   const https=new URL('/v1/calendar/'+token+'.ics',origin).href;
   return {https,webcal:https.replace(/^https:/,'webcal:')};
@@ -32,7 +32,7 @@
  async function loadManifest(fetcher=globalThis.fetch,base=globalThis.document?.baseURI,timeoutMs=10000,{alerts=false}={}){
   if(alerts&&version<5)throw new TypeError('Alert feeds are not supported.');
   const url=new URL('./calendar-feeds/manifest'+(alerts?'-alerts':'')+'-v'+version+'.json',base),controller=new AbortController();let timer;
-  try{return await Promise.race([(async()=>{const response=await fetcher(url.href,{cache:'no-store',credentials:'omit',redirect:'error',signal:controller.signal});if(!response.ok)throw new Error('Calendar feed unavailable.');const body=await response.text();if(body.length>100000)throw new Error('Calendar manifest too large.');return validateManifest(JSON.parse(body),{alerts});})(),new Promise((_,reject)=>{timer=setTimeout(()=>{controller.abort();reject(new Error('Calendar connection timed out.'));},timeoutMs);})]);}finally{clearTimeout(timer);}
+  try{return await Promise.race([(async()=>{const response=globalThis.FurinNative?await globalThis.FurinNative.fetchJSON("calendar-feeds/manifest-v6.json"):await fetcher(url.href,{cache:'no-store',credentials:'omit',redirect:'error',signal:controller.signal});if(!response.ok)throw new Error('Calendar feed unavailable.');const body=await response.text();if(body.length>100000)throw new Error('Calendar manifest too large.');return validateManifest(JSON.parse(body),{alerts});})(),new Promise((_,reject)=>{timer=setTimeout(()=>{controller.abort();reject(new Error('Calendar connection timed out.'));},timeoutMs);})]);}finally{clearTimeout(timer);}
  }
  return Object.freeze({ARTISTS,PRESETS,planSelection,links,registrationLinks,validateManifest,loadManifest});
 });

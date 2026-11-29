@@ -7,7 +7,7 @@ const kindNames={new:'新着',updated:'更新',unavailable:'掲載消失',restor
 const colors={BENEFIT:'#eaa75d',LIVE:'#e65091',EVENT:'#eaa75d',STREAM:'#8a6cdb',TV:'#6886d3',RADIO:'#4da79f',REMIND:'#cf8958',MEMO:'#8693a7'};
 const icons={BENEFIT:'◇',LIVE:'♬',EVENT:'◇',STREAM:'▷',TV:'▣',RADIO:'◉',REMIND:'◷',MEMO:'▤'};
 const artists=globalThis.ALERT_ARTISTS;
-const APP_RELEASE='0.7.47';
+const APP_RELEASE='0.7.48';
 const MONTH_NAMES=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const WEEKDAY_NAMES=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const artistOrder=['ebichu','batten','tokisen','tohokusan','oneloveoneheart','straightangeli','re-ge'];
@@ -203,6 +203,9 @@ function openEvent(e,origin){
  area.replaceChildren(statusBadge(e),heading,el('p',getArtist(e.artistId)?.name||'サンプル','detail-meta'),el('p',timing(e)),el('p',e.location||'場所未定'),el('p',e.note));
  if(e.deadline)area.append(el('p','正式締切 '+prettyDate(e.deadline)));
  if(e.present===false)area.append(el('p','元ページから掲載がなくなりました。中止とは確定していません。'));
+ if(globalThis.FurinNative&&e.present!==false&&e.status==='confirmed'&&e.start?.length>10&&e.end?.length>10){
+   const add=el('button','カレンダーに追加');add.type='button';add.onclick=async()=>{try{const r=await globalThis.FurinNative.addCalendarEvent(e.id);if(!r.ok)toast('日時を確認できませんでした。');}catch{toast('本体カレンダーを開けませんでした。');}};area.append(add);
+ }
  appendSourcesAndTimes(area,e);
  openDialog(origin);globalThis.AlertPush?.mountPersonalBell?.(bell,e);}
 let subscriptionChoices=new Set();
@@ -354,9 +357,18 @@ function agendaEntries(){const bounds=agendaBounds(),days=[];for(let key=bounds.
 function renderAgenda(){
  const bounds=agendaBounds(),label=key=>new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',month:'long',day:'numeric',weekday:'short'}).format(dayDate(key));
  $('#agenda-title').textContent=agendaRange==='month'?bounds.start.slice(0,7).replaceAll('-','.'):agendaRange==='week'?`${label(bounds.start)} 〜 ${label(addDays(bounds.end,-1))}`:selectedDate.replaceAll('-','.');
- const entries=agendaEntries(), agenda=$('#agenda');
- agenda.classList.remove('time-rail');
- agenda.replaceChildren(...(entries.length?entries.map(e=>card(e)):[el('p','該当する予定はありません。','empty')]));
+ const entries=agendaEntries(), agenda=$('#agenda'), rail=document.documentElement.dataset.furinAgenda==='timeRail'&&agendaRange==='day'&&$('#agenda-sort').value==='date';
+ agenda.classList.toggle('time-rail',rail&&entries.length>0);
+ agenda.replaceChildren(...(entries.length?entries.map(e=>{
+   const node=card(e);if(!rail)return node;
+   const row=el('div','','time-rail-row'), time=el('time',e.allDay?'終日':timeOnly(e.start),'rail-time');
+   if(e.start)time.dateTime=e.start;
+   // A multi-day plan may start earlier; label the unambiguous current-day state, not a guessed start.
+   if(e.start&&F.dateKey(e.start)<selectedDate)time.textContent='継続';
+   if(e.start&&e.start.length>10&&!e.allDay&&F.dateKey(e.start)===selectedDate&&!e.end)node.querySelector('.card-time').classList.add('rail-duplicate-time');
+   row.append(time,node);return row;
+ }):[el('p','該当する予定はありません。','empty')]));
+
  const undated=agendaCandidates().filter(e=>!e.start);$('#undated-section').hidden=!undated.length;$('#undated-count').textContent=`${undated.length}件`;$('#undated').replaceChildren(...undated.map(e=>card(e)));
 }
 function renderCalendar(){
@@ -369,7 +381,7 @@ function renderCalendar(){
   if(i%7===0){const button=el('button','›','week-select');button.type='button';button.dataset.weekStart=key;button.setAttribute('aria-label',`${prettyDate(key)}〜${prettyDate(addDays(key,6))}の週を選択`);button.setAttribute('aria-pressed',String(agendaRange==='week'&&selectedWeekStart===key));button.onclick=()=>{selectWeek(key);$('#calendar').querySelector('[data-week-start="'+key+'"]')?.focus({preventScroll:true});};grid.append(button);}
   const inRange=key>=bounds.start&&key<bounds.end,day=el('div','',`day-cell ${key.slice(0,7)!==period.slice(0,7)?'outside':''} ${inRange?'range-selected':''} ${agendaRange==='day'&&key===selectedDate?'selected':''} ${key===today?'today':''}`);day.dataset.date=key;
   const b=el('button',String(Number(key.slice(-2))),'date-button');b.type='button';b.setAttribute('aria-label',`${key}の予定`);b.setAttribute('aria-pressed',String(inRange));if(key===today)b.setAttribute('aria-current','date');b.onclick=event=>activateCalendarDate(key,event);day.append(b);
-  const entries=getEvents(key),dots=el('div','','event-dots');dots.setAttribute('aria-hidden','true');for(const e of entries.slice(0,4)){const dot=el('i','',e.status);dot.style.setProperty('--event-color',colorFor(e));dots.append(dot);}day.append(dots,...entries.slice(0,3).map(e=>calendarEvent(e,key)));if(entries.length>3)day.append(el('span',`＋${entries.length-3}件`,'hint'));grid.append(day);
+  const entries=getEvents(key);day.dataset.density=String(Math.min(4,entries.length));const dots=el('div','','event-dots');dots.setAttribute('aria-hidden','true');for(const e of entries.slice(0,4)){const dot=el('i','',e.status);dot.style.setProperty('--event-color',colorFor(e));dots.append(dot);}day.append(dots,...entries.slice(0,3).map(e=>calendarEvent(e,key)));if(entries.length>3)day.append(el('span',`＋${entries.length-3}件`,'hint'));grid.append(day);
  }
  $('#calendar-count').textContent=`${events.filter(e=>e.start&&F.dateKey(e.start).startsWith(period.slice(0,7))).length}件の予定`;
  renderAgenda();
@@ -434,6 +446,7 @@ function showAvailableAppRelease(){
  return true;
 }
 async function checkAppRelease(){
+ if(globalThis.FurinNative)return;
  if(document.hidden||releaseChecking||document.documentElement?.dataset.furinLaunch||!globalThis.AlertAppReleases)return;
  releaseChecking=true;
  try{
@@ -448,6 +461,7 @@ async function checkAppRelease(){
 }
 
 async function refreshApp(){
+ if(globalThis.FurinNative){await refresh({notice:true});return;}
  if(appUpdating)return;
  appUpdating=true;
  const button=$('#refresh');button.disabled=true;button.setAttribute('aria-busy','true');
@@ -515,11 +529,11 @@ if(location.hash==='#notification-changes'){selectedArtists.clear();artist='all'
 const hash=location.hash.slice(1),previousView=view;
 if(hash==='settings'||hash==='about')$('#news-other-tab')?.click();
 view=['calendar','favorites','changes'].includes(hash)?hash:['find','cards','watch'].includes(hash)?'search':['about','settings'].includes(hash)?'changes':'calendar';
-const names={calendar:'Schedule',search:'Search',favorites:'Favorite',changes:'News & Setting'};
+const names={calendar:'Schedule',search:'Search',favorites:'Favorite',changes:globalThis.FurinPresentation?.current.newsLabel||'News & Setting'};
 $('#view-title').textContent=names[view];
 const menuIcon=$(`nav [data-view="${view}"] > span:first-child`);
 if(menuIcon){const icon=menuIcon.cloneNode(true);icon.className='view-title-icon';icon.setAttribute('aria-hidden','true');$('#view-title').prepend(icon);}
-const back=$('#back-to-view'),leavingLegacySearch=view==='search'&&hash==='find'&&!back.hidden;back.hidden=!['cards','watch'].includes(hash);back.href='#changes';back.setAttribute('aria-label','News & Settingに戻る');
+const back=$('#back-to-view'),leavingLegacySearch=view==='search'&&hash==='find'&&!back.hidden;back.hidden=!['cards','watch'].includes(hash);back.href='#changes';back.setAttribute('aria-label',(globalThis.FurinPresentation?.current.newsLabel||'News & Setting')+'に戻る');
 document.querySelectorAll('.view').forEach(e=>e.hidden=e.id!==`${view==='search'?'cards':view}-view`);
 const nav=$('.sidebar nav');
 if(nav&&view!==previousView){
@@ -566,4 +580,4 @@ function movePeriod(direction){const d=dayDate(period);d.setUTCMonth(d.getUTCMon
 $('#prev-period').onclick=()=>movePeriod(-1);$('#next-period').onclick=()=>movePeriod(1);$('#today').onclick=selectToday;$('#read-all').onclick=()=>{readThrough=Math.max(readThrough,...state.changes.map(c=>c.id));save(readKey,readThrough);render();toast('確認済みにしました。履歴は残ります。');};$('#select-visible').onchange=()=>{for(const e of visibleCards().filter(e=>F.exportEligibility(e).eligible)){const key=F.stableEventKey(e);$('#select-visible').checked?selected.add(key):selected.delete(key);}save('alert-pwa-selected-v1',[...selected]);renderCards();};$('#export-selected').onclick=()=>openExport(state.events.filter(e=>selected.has(F.stableEventKey(e))));
 setupNewsTabs();$('#available-app-update').onclick=showAvailableAppRelease;
 document.querySelectorAll('[data-view]').forEach(link=>link.addEventListener('click',preventActiveTabNavigation));
-$('#source-list').replaceChildren(...artists.map(a=>{const row=el('div','','source-item'),link=el('a','公式サイト ↗');link.href=a.officialUrl;link.target='_blank';link.rel='noopener noreferrer';row.append(el('strong',a.name),link);return row;}));window.addEventListener('click',resetCalendarDateTap,true);window.addEventListener('hashchange',route);document.addEventListener('visibilitychange',()=>{if(!document.hidden){refresh();checkAppRelease();}});if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>toast('オフライン用の準備ができませんでした。'));renderArtists();route();initScheduleScroll();refresh({notice:takeAppReloadNotice(),bootstrap:true});window.addEventListener('furin-launch-closed',checkAppRelease,{once:true});checkAppRelease();setInterval(()=>{if(!document.hidden)checkAppRelease();},300000);
+$('#source-list').replaceChildren(...artists.map(a=>{const row=el('div','','source-item'),link=el('a','公式サイト ↗');link.href=a.officialUrl;link.target='_blank';link.rel='noopener noreferrer';row.append(el('strong',a.name),link);return row;}));window.addEventListener('click',resetCalendarDateTap,true);window.addEventListener('hashchange',route);document.addEventListener('visibilitychange',()=>{if(!document.hidden){refresh();checkAppRelease();}});if(!globalThis.FurinNative&&'serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>toast('オフライン用の準備ができませんでした。'));renderArtists();route();initScheduleScroll();refresh({notice:takeAppReloadNotice(),bootstrap:true});window.addEventListener('furin-presentation-changed',()=>{renderAgenda();if(view==='changes'){const title=$('#view-title'),icon=title.querySelector('.view-title-icon');title.replaceChildren(...(icon?[icon]:[]),document.createTextNode(globalThis.FurinPresentation.current.newsLabel));}});window.addEventListener('furin-launch-closed',checkAppRelease,{once:true});checkAppRelease();setInterval(()=>{if(!document.hidden)checkAppRelease();},300000);
