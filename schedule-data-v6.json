@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-29-hiyori-koresawa-locks",
-  "generatedAt": "2026-11-28T19:15:32Z",
+  "version": "2026-11-29-batten-greatest-ever-show-third",
+  "generatedAt": "2026-11-29T03:13:48Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -21196,6 +21196,68 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-hiyori-koresawa-locks-20261209"
+    },
+    {
+      "id": "batten-greatest-ever-show-presale3-open",
+      "artistId": "batten",
+      "title": "GREATEST EVER SHOW プレリザーブ3次先行（抽選）受付開始",
+      "source": "curated-calendar",
+      "start": "2026-11-29T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "アップグレード対象外。",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/1088910",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1088910",
+          "type": "artist_official",
+          "checkedAt": "2026-11-29T03:13:48Z"
+        },
+        {
+          "url": "https://battengirls.com/contents/654889",
+          "type": "artist_official",
+          "checkedAt": "2026-11-29T03:13:48Z"
+        }
+      ],
+      "checkedAt": "2026-11-29T03:13:48Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-greatest-ever-show-presale3-close",
+      "artistId": "batten",
+      "title": "GREATEST EVER SHOW プレリザーブ3次先行（抽選）受付締切",
+      "source": "curated-calendar",
+      "start": "2026-12-13T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "アップグレード対象外。",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/1088910",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1088910",
+          "type": "artist_official",
+          "checkedAt": "2026-11-29T03:13:48Z"
+        },
+        {
+          "url": "https://battengirls.com/contents/654889",
+          "type": "artist_official",
+          "checkedAt": "2026-11-29T03:13:48Z"
+        }
+      ],
+      "checkedAt": "2026-11-29T03:13:48Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [
