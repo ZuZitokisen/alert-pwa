@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-29-omiya-sendai-details",
-  "dataGeneratedAt": "2026-11-29T11:12:10Z",
+  "dataVersion": "2026-11-30-ebichu-media",
+  "dataGeneratedAt": "2026-11-29T15:20:14Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "55be8f7e497bad6de07560227ea7b672ae9f8e4c6f20f1f78ca0a8fa53e3f50b",
+  "inputSha256": "19f4092287d081f21f8825e8e835da29a41d7e078cc99d8455eb913db6e4ea6c",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all.ics",
-      "count": 106,
+      "count": 108,
       "omittedUnknownDate": 0,
-      "sha256": "c6930c9e62073627f0a60924932896d682b854930fe2ca96b038a3fc1bf88d9a"
+      "sha256": "41142f82282328f12993218b79e6e870888ea218fdc068a04de8af399010a684"
     },
     {
       "id": "ebichu-live",
@@ -296,9 +296,9 @@
       "category": "media",
       "label": "私立恵比寿中学 / メディア",
       "path": "calendar-feeds/ebichu-media.ics",
-      "count": 49,
+      "count": 51,
       "omittedUnknownDate": 0,
-      "sha256": "6a9be256a9eb6a42103ef521fa7bd44e25a28a2576f76bbea9f4d11d01b5e73e"
+      "sha256": "351223a92ca71c7340c414a4a165188c845996df0d255020ec0ba884757f1003"
     },
     {
       "id": "ebichu-other",

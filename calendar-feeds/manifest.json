@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-29-omiya-sendai-details",
-  "dataGeneratedAt": "2026-11-29T11:12:10Z",
+  "dataVersion": "2026-11-30-ebichu-media",
+  "dataGeneratedAt": "2026-11-29T15:20:14Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "25e21eb683171a2aa529290dc747c791bc304ebd020110b22e6a0c655aefa14f",
+  "inputSha256": "9695551130ec940ffd7eeebdc5c7f064046fe706e95046f33dd2f63af604827a",
   "feeds": [
     {
       "id": "tokisen-all",
