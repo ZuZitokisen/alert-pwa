@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-29-hiyori-koresawa-locks",
-  "dataGeneratedAt": "2026-11-28T19:15:32Z",
+  "dataVersion": "2026-11-29-batten-greatest-ever-show-third",
+  "dataGeneratedAt": "2026-11-29T03:13:48Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "364e30eb4adf0ba877dd20b271c5dae284b2d0d0e20dd8f351b1f6f95f7f4b51",
+  "inputSha256": "1f6ea5b26a6852d2dab207f2175edea94eb2b58e255499ccbe367a4220efc961",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all-alerts.ics",
-      "count": 56,
+      "count": 58,
       "omittedUnknownDate": 0,
-      "sha256": "6ef9bdd71019698b9faa8367da1490ef1876f6ed490ce20d3285ba4f879c26ac"
+      "sha256": "fa20d040a75c52b1eeb0ebd53c8355962f742e1622b8a61b3cfdca9594ee9212"
     },
     {
       "id": "batten-live",
@@ -336,9 +336,9 @@
       "category": "benefit",
       "label": "ばってん少女隊 / 特典会・応募",
       "path": "calendar-feeds/batten-benefit-alerts.ics",
-      "count": 23,
+      "count": 25,
       "omittedUnknownDate": 0,
-      "sha256": "63da685eacaab41fb5f284e944b19c7b455f6649db3d84c2dd6510c18ebfb6ea"
+      "sha256": "78b82c8f02a918b29c345bbfa580991de4839190b5789207747e0f55be36fc7c"
     },
     {
       "id": "batten-media",

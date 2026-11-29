@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-29-hiyori-koresawa-locks",
-  "dataGeneratedAt": "2026-11-28T19:15:32Z",
+  "dataVersion": "2026-11-29-batten-greatest-ever-show-third",
+  "dataGeneratedAt": "2026-11-29T03:13:48Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "3dbc405966dac1bcd57d11cdd2241fd07d2b58973f3f8957102fcfefc176437f",
+  "inputSha256": "a3dfdb515abb11585595d7080d44b458f73501a850ade267a1323361228c6ce9",
   "feeds": [
     {
       "id": "tokisen-all",
