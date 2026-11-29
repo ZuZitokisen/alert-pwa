@@ -6,19 +6,22 @@ X-WR-CALNAME:Straight Angeli / 全予定
 BEGIN:VEVENT
 UID:public-v1-6f2aac1c91567974539fe080824c3764fab22bfa1494ef2c402edc41f7943
  607@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261112T042817Z
+DTSTAMP:20261129T111210Z
 CREATED:20261112T042817Z
-LAST-MODIFIED:20261112T042817Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261212
+LAST-MODIFIED:20261129T111210Z
+SEQUENCE:1
+DTSTART:20261212T030000Z
 SUMMARY:メジャーデビュー記念！全国ごあいさつフリーラ
- イブツアー 仙台（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n時刻・特典会等の詳細は後日発表。\n本人公式サイ
- トの掲載を確認。時刻の意味や未発表事項は注記に記
- 載。\nhttps://straight-angeli.com/schedule/item-1214/
-LOCATION:仙台駅前イービーンズ 10階屋上ステージ
-URL:https://straight-angeli.com/schedule/item-1214/
+ イブツアー 仙台（ミニライブ・特典会）
+DESCRIPTION:10:00販売。第1部12:00、第2部16:00開演。各部ライ
+ ブ後に特典会（開始時刻未発表）。対象商品1000円につ
+ き特典券1枚。第1部はお見送り・2ショット・集合撮影
+ ・動画お見送り、第2部はお見送り・マフラー姿2ショッ
+ ト・東北弁ソロ動画・集合撮影。\n本人公式の11月29日
+ 告知で開演時刻・特典会を確認。\nhttps://straight-angeli.com
+ /news/item-1376/\nhttps://straight-angeli.com/schedule/item-1214/
+LOCATION:仙台駅前イービーンズ 10階屋上特設ステージ
+URL:https://straight-angeli.com/news/item-1376/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

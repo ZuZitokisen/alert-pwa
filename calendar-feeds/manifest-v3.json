@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-29-batten-greatest-ever-show-third",
-  "dataGeneratedAt": "2026-11-29T03:13:48Z",
+  "dataVersion": "2026-11-29-omiya-sendai-details",
+  "dataGeneratedAt": "2026-11-29T11:12:10Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "a3dfdb515abb11585595d7080d44b458f73501a850ade267a1323361228c6ce9",
+  "inputSha256": "c641cc398b3ffbe1b5022f24ef34e106bde0e5d1c4f5c8c6ba115789c91836e2",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -118,7 +118,7 @@
       "path": "calendar-feeds/straightangeli-all.ics",
       "count": 42,
       "omittedUnknownDate": 0,
-      "sha256": "898cefe5b294d1411badb36bd7805bceeac7f548f8e6deb053009b252352f43c"
+      "sha256": "4b978637e4bea3f5c51712a78beff4e5820a86778f5281bb0dbcdc07aca8f449"
     },
     {
       "id": "straightangeli-live",
@@ -128,7 +128,7 @@
       "path": "calendar-feeds/straightangeli-live.ics",
       "count": 6,
       "omittedUnknownDate": 0,
-      "sha256": "403b018d24de7af47ef3563a9a48a1561b73ac28bd1edc5896b59ce077f48284"
+      "sha256": "08e112ba3139b243f7d3c4701e4da9f1f779c4015f741973c2aa438514c954eb"
     },
     {
       "id": "straightangeli-benefit",
@@ -136,9 +136,9 @@
       "category": "benefit",
       "label": "Straight Angeli / 特典会・応募",
       "path": "calendar-feeds/straightangeli-benefit.ics",
-      "count": 10,
+      "count": 11,
       "omittedUnknownDate": 0,
-      "sha256": "445f022267a6cb6039f4024ebd7c3d96261da6d5631dd5b56aff2bdb14bc1290"
+      "sha256": "3749e2223972f068e7f056c8e65025b85fd93d455fc863600505917155f660a8"
     },
     {
       "id": "straightangeli-media",

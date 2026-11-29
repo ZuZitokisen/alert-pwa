@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-29-batten-greatest-ever-show-third",
-  "dataGeneratedAt": "2026-11-29T03:13:48Z",
-  "inputSha256": "1f6ea5b26a6852d2dab207f2175edea94eb2b58e255499ccbe367a4220efc961",
+  "dataVersion": "2026-11-29-omiya-sendai-details",
+  "dataGeneratedAt": "2026-11-29T11:12:10Z",
+  "inputSha256": "55be8f7e497bad6de07560227ea7b672ae9f8e4c6f20f1f78ca0a8fa53e3f50b",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -9081,28 +9081,30 @@
         "artistId": "straightangeli",
         "source": "curated-calendar",
         "id": "straightangeli-1214-live",
-        "category": "live",
-        "title": "メジャーデビュー記念！全国ごあいさつフリーライブツアー 仙台",
-        "start": "2026-12-12",
+        "category": "benefit",
+        "title": "メジャーデビュー記念！全国ごあいさつフリーライブツアー 仙台（ミニライブ・特典会）",
+        "start": "2026-12-12T12:00:00+09:00",
         "end": null,
         "allDay": false,
-        "location": "仙台駅前イービーンズ 10階屋上ステージ",
-        "publicNote": "時刻・特典会等の詳細は後日発表。\n本人公式サイトの掲載を確認。時刻の意味や未発表事項は注記に記載。",
+        "location": "仙台駅前イービーンズ 10階屋上特設ステージ",
+        "publicNote": "10:00販売。第1部12:00、第2部16:00開演。各部ライブ後に特典会（開始時刻未発表）。対象商品1000円につき特典券1枚。第1部はお見送り・2ショット・集合撮影・動画お見送り、第2部はお見送り・マフラー姿2ショット・東北弁ソロ動画・集合撮影。\n本人公式の11月29日告知で開演時刻・特典会を確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://straight-angeli.com/news/item-1376/",
           "https://straight-angeli.com/schedule/item-1214/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-12T04:28:17Z",
-      "modified": "2026-11-12T04:28:17Z",
+      "modified": "2026-11-29T11:12:10Z",
       "lastTiming": {
-        "start": "2026-12-12",
+        "start": "2026-12-12T12:00:00+09:00",
         "end": null,
         "allDay": false
       },
       "memberships": [
         "straightangeli-all",
+        "straightangeli-benefit",
         "straightangeli-live"
       ]
     },
@@ -11552,22 +11554,22 @@
         "source": "curated-calendar",
         "id": "tohokusan-omiya-free-live-20261205",
         "category": "live",
-        "title": "「大宮は仙台のとなりフリーライブ」",
-        "start": "2026-12-05",
+        "title": "大宮は仙台のとなりフリーライブfromステラタウン大宮",
+        "start": "2026-12-05T12:30:00+09:00",
         "end": null,
         "allDay": false,
-        "location": "埼玉・大宮",
-        "publicNote": "同日に2回公演。会場名・開演時刻などの詳細は後日発表。\nいぎなり東北産公式の個別スケジュールで開催日・開催エリア・公演数を確認。",
+        "location": "埼玉・ステラタウン大宮",
+        "publicNote": "2部制。10:00物販、1部12:30ライブ・13:05特典会、2部15:30ライブ・16:05特典会。1部は初心者向け無料挨拶会、両部は生写真3セット購入で動画撮影可能なお見送り会。\n本人公式の個別スケジュールで会場・時刻・特典会を確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://madeintohoku.com/contents/1130236"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-23T17:17:41Z",
-      "modified": "2026-11-23T17:17:41Z",
+      "modified": "2026-11-29T11:12:10Z",
       "lastTiming": {
-        "start": "2026-12-05",
+        "start": "2026-12-05T12:30:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -19156,5 +19158,5 @@
       ]
     }
   ],
-  "integritySha256": "644a8b1bed389427affd58b2db460a607ca05ac2f3266bfe9dfebce3e2a9d1c2"
+  "integritySha256": "839543c2528e0cfa673698b48c8df29f7512bc28e20906eb639656d304bb5aa7"
 }

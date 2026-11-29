@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-29-batten-greatest-ever-show-third",
-  "dataGeneratedAt": "2026-11-29T03:13:48Z",
+  "dataVersion": "2026-11-29-omiya-sendai-details",
+  "dataGeneratedAt": "2026-11-29T11:12:10Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "1f6ea5b26a6852d2dab207f2175edea94eb2b58e255499ccbe367a4220efc961",
+  "inputSha256": "55be8f7e497bad6de07560227ea7b672ae9f8e4c6f20f1f78ca0a8fa53e3f50b",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -118,7 +118,7 @@
       "path": "calendar-feeds/straightangeli-all-alerts.ics",
       "count": 42,
       "omittedUnknownDate": 0,
-      "sha256": "d02675ff5a09c81f584ef07bf7da765e216e293e58cd07e5dfd483d9ab6c0560"
+      "sha256": "44b1c5ff592183d82c34573caab9001d8eaf06eb4ec71e1ebffa521f86490d78"
     },
     {
       "id": "straightangeli-live",
@@ -128,7 +128,7 @@
       "path": "calendar-feeds/straightangeli-live-alerts.ics",
       "count": 6,
       "omittedUnknownDate": 0,
-      "sha256": "6a676d77de7d41adc0a84672b681c1c60d19bac1f981e008011c20cc05033e70"
+      "sha256": "4ba21943980ba3adb0d2a9039dc89158d243a642a472b9acf3f2935c68a209ef"
     },
     {
       "id": "straightangeli-benefit",
@@ -136,9 +136,9 @@
       "category": "benefit",
       "label": "Straight Angeli / 特典会・応募",
       "path": "calendar-feeds/straightangeli-benefit-alerts.ics",
-      "count": 10,
+      "count": 11,
       "omittedUnknownDate": 0,
-      "sha256": "c69737fc5c63f9c55776ab4178e1f140e6d63304707b13ae1b0dfd20f138c2b1"
+      "sha256": "d3d1c025862dcd9645beed34d52fe33574d81063d031423347cec069965c0dd1"
     },
     {
       "id": "straightangeli-media",
@@ -218,7 +218,7 @@
       "path": "calendar-feeds/tohokusan-all-alerts.ics",
       "count": 46,
       "omittedUnknownDate": 0,
-      "sha256": "a69a3718113a5e7fa462e9d66d5e706efa8a8328b04429733b14003148a8d36c"
+      "sha256": "f06bc1d92d573e03c1e8c95310b232fd0634d4f888b6b32d8c8ac98140384c29"
     },
     {
       "id": "tohokusan-live",
@@ -228,7 +228,7 @@
       "path": "calendar-feeds/tohokusan-live-alerts.ics",
       "count": 20,
       "omittedUnknownDate": 0,
-      "sha256": "e6cfed8e2d1d4f5ede53520c7e72ea2c5dd24974dcbdb44f94b56715482cffd0"
+      "sha256": "ce2695c1b6385e6733df5f07915eb496b591e7371f755b383ebe3a6eb64d20d7"
     },
     {
       "id": "tohokusan-benefit",

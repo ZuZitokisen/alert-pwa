@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-29-batten-greatest-ever-show-third",
-  "dataGeneratedAt": "2026-11-29T03:13:48Z",
+  "dataVersion": "2026-11-29-omiya-sendai-details",
+  "dataGeneratedAt": "2026-11-29T11:12:10Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "8ee780423cd144502d95d99813768e81e066839cafb1ea7008c0bdd23d73af11",
+  "inputSha256": "25e21eb683171a2aa529290dc747c791bc304ebd020110b22e6a0c655aefa14f",
   "feeds": [
     {
       "id": "tokisen-all",
