@@ -1,0 +1,50 @@
+/* Next generation proposal: date overview + chronological action rail.
+   Existing interactions, artists, certainty, and detail remain unchanged. */
+:root{--furin-rail-width:56px;--furin-row-gap:9px;--furin-date-scale:1}
+:root[data-furin-spacing=airier]{--furin-row-gap:15px}
+:root[data-furin-density=roomy]{--furin-date-scale:1.12}
+:root[data-furin-accent=blue]{--accent:#3559a8}
+:root[data-furin-accent=teal]{--accent:#207c73}
+:root[data-theme=dark][data-furin-accent=blue]{--accent:#9cb8ff}
+:root[data-theme=dark][data-furin-accent=teal]{--accent:#80d7c3}
+html[data-furin-agenda=timeRail] #agenda.time-rail{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--furin-row-gap);position:relative}
+.time-rail-row{display:grid;grid-template-columns:var(--furin-rail-width) minmax(0,1fr);gap:7px;position:relative;align-items:start}
+.time-rail-row::before{content:'';position:absolute;width:1px;left:calc(var(--furin-rail-width) - 4px);top:24px;bottom:calc(-1 * var(--furin-row-gap) - 24px);background:var(--line)}
+.time-rail-row:last-child::before{display:none}
+.rail-time{font-size:12px;font-weight:650;letter-spacing:-.025em;white-space:nowrap;color:var(--ink);font-variant-numeric:tabular-nums;align-self:start;padding:20px 8px 0 0;text-align:right;position:relative}
+.rail-time::after{content:'';position:absolute;top:24px;right:1px;width:5px;height:5px;background:var(--muted);border-radius:50%;box-shadow:0 0 0 2px var(--surface)}
+html[data-furin-agenda=timeRail] .time-rail-row .event-card{min-width:0;margin:0}
+html[data-furin-agenda=timeRail] .time-rail-row .event-card .card-body{padding:12px 12px 8px}
+html[data-furin-agenda=timeRail] .time-rail-row .event-card .card-open{padding-right:76px}
+html[data-furin-agenda=timeRail] .time-rail-row .event-card .card-top{top:12px;right:12px}
+html[data-furin-agenda=timeRail] .time-rail-row .event-card h3{font-size:15px}
+html[data-furin-agenda=timeRail] .time-rail-row .event-card .card-actions{margin-top:5px}
+:root[data-furin-agenda=stack] .time-rail-row{display:contents}
+:root[data-furin-agenda=stack] .time-rail-row::before,:root[data-furin-agenda=stack] .rail-time{display:none}
+[data-furin-density=roomy] .calendar.month-grid .day-cell{min-height:calc(68px * var(--furin-date-scale))}
+@media(min-width:1100px){
+ html[data-furin-wide-layout=calendarLeft] .calendar-layout,html[data-furin-wide-layout=agendaLeft] .calendar-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(340px,.88fr);align-items:start;gap:24px}
+ html:is([data-furin-wide-layout=calendarLeft],[data-furin-wide-layout=agendaLeft]) .calendar-panel{position:sticky;top:12px;align-self:start}
+ html:is([data-furin-wide-layout=calendarLeft],[data-furin-wide-layout=agendaLeft]) .agenda-panel{padding-top:0;min-width:0}
+ html:is([data-furin-wide-layout=calendarLeft],[data-furin-wide-layout=agendaLeft]) #agenda,html:is([data-furin-wide-layout=calendarLeft],[data-furin-wide-layout=agendaLeft]) #undated{grid-template-columns:minmax(0,1fr)}
+ html[data-furin-wide-layout=agendaLeft] .calendar-layout{grid-template-columns:minmax(340px,.88fr) minmax(0,1.12fr)}
+ html[data-furin-wide-layout=agendaLeft] .calendar-panel{grid-column:2;grid-row:1}
+ html[data-furin-wide-layout=agendaLeft] .agenda-panel{grid-column:1;grid-row:1}
+}
+@media(max-width:420px){
+ :root{--furin-rail-width:47px}
+ .time-rail-row{gap:5px}
+ .rail-time{font-size:11px}
+ html[data-furin-agenda=timeRail] .time-rail-row .event-card .card-open{padding-right:0}
+ html[data-furin-agenda=timeRail] .time-rail-row .event-card .card-top{position:static;flex-direction:row;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+ html[data-furin-agenda=timeRail] .time-rail-row .event-card h3{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.time-rail-row,.rail-time{transition:none!important}}
+
+html[data-furin-agenda=timeRail] .rail-duplicate-time{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+html[data-furin-calendar-count=hidden] #calendar-count{display:none}
+.sidebar nav a[data-view=changes] .nav-label{min-width:0;line-height:1.1;text-align:center}
+@media(max-width:700px){.sidebar nav a[data-view=changes] .nav-label{font-size:clamp(9px,2.55vw,11px);white-space:normal;text-wrap:balance}}
+
+html[data-furin-spacing=airier] #agenda:not(.time-rail),html[data-furin-spacing=airier] #favorites,html[data-furin-spacing=airier] #cards{gap:15px}

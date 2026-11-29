@@ -506,3 +506,17 @@ dialog::backdrop{overflow:hidden;overscroll-behavior:none;touch-action:none}
  main{padding-top:calc(23px + var(--furin-safe-top))}
  #calendar-view .calendar-panel,#calendar-view #agenda-title{scroll-margin-top:calc(var(--furin-safe-top) + 24px)}
 }
+
+html[data-furin-native]:not([data-furin-launch]) body::before{
+ content:"";position:fixed;inset:0 0 auto;z-index:19;pointer-events:none;
+ height:calc(var(--furin-safe-top) + var(--furin-top-feather));
+ background:linear-gradient(to bottom,var(--bg) 0,var(--bg) var(--furin-safe-top),transparent 100%);
+ -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+ -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 var(--furin-safe-top),transparent 100%);
+ mask-image:linear-gradient(to bottom,#000 0,#000 var(--furin-safe-top),transparent 100%);
+}
+@media(min-width:701px){
+ html[data-furin-native] main{padding-top:calc(30px + var(--furin-safe-top))}
+ html[data-furin-native] .sidebar{padding-top:calc(24px + var(--furin-safe-top))}
+ html[data-furin-native] .calendar-panel{top:calc(12px + var(--furin-safe-top))}
+}

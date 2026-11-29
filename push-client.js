@@ -1,6 +1,8 @@
 'use strict';
 (function(root){
  const KEY='alert-pwa-push-device-v1';
+ const artistOrder=['ebichu','batten','tokisen','tohokusan','oneloveoneheart','straightangeli','re-ge'];
+ const targetArtists=()=>[...(root.ALERT_ARTISTS||[])].sort((a,b)=>artistOrder.indexOf(a.id)-artistOrder.indexOf(b.id));
  function endpoint(config,origin){
   if(!config?.backendUrl)return null;
   try{const u=new URL(config.backendUrl);if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash||!(u.origin===origin||(config.allowedOrigins||[]).includes(u.origin)))return null;return u.href.replace(/\/$/,'');}catch{return null;}
@@ -8,6 +10,51 @@
  function keyBytes(value){if(typeof value!=='string'||!/^[A-Za-z0-9_-]{87}$/.test(value))throw Error('通知サーバーの設定を確認できません。');const raw=atob(value.replace(/-/g,'+').replace(/_/g,'/'));const bytes=Uint8Array.from(raw,c=>c.charCodeAt(0));if(bytes.length!==65||bytes[0]!==4)throw Error('通知サーバーの設定を確認できません。');return bytes;}
  root.AlertPush={endpoint,keyBytes};
  if(typeof document==='undefined')return;
+ if(globalThis.FurinNative){
+  const panel=document.querySelector('#push-settings');if(!panel)return;
+  const status=panel.querySelector('[role=status]'),switches=Array.from(panel.querySelectorAll('[data-notification-kind]')).filter(x=>x.dataset.notificationKind!=='personal');
+  panel.querySelector('[data-notification-kind="personal"]')?.closest('label')?.setAttribute('hidden','');
+  for(const k of ['data-enable','data-disable','data-test']){const e=panel.querySelector('['+k+']');if(e)e.hidden=true;}
+  const labels={news:'起動時の更新のみ',daily:''};
+  for(const x of switches){const label=panel.querySelector('[data-notification-status="'+x.dataset.notificationKind+'"]');if(label){label.textContent=labels[x.dataset.notificationKind];label.hidden=!labels[x.dataset.notificationKind];}}
+  let flags=null,busy=false,capable=false;const field=panel.querySelector('#native-notification-targets'),container=panel.querySelector('#native-notification-filter');
+  const say=text=>{status.textContent=text;};
+  const genres=['LIVE','EVENT','STREAM','TV','RADIO','REMIND','MEMO'];
+  const artistRows=[];
+  function buildTargets(){if(!container)return;
+   for(const artist of targetArtists()){
+    const details=document.createElement('details'),summary=document.createElement('summary'),name=document.createElement('span'),all=document.createElement('input'),list=document.createElement('div');
+    name.textContent=artist.name;all.type='checkbox';all.setAttribute('aria-label',artist.name+' のすべての通知');summary.append(name,all);details.append(summary,list);
+    const checks=genres.map(genre=>{const label=document.createElement('label'),box=document.createElement('input');box.type='checkbox';box.value=artist.id+':'+genre;box.setAttribute('aria-label',artist.name+' '+genre+' の通知');label.append(document.createTextNode(genre),box);list.append(label);return box;});
+    all.onclick=e=>e.stopPropagation();all.onchange=()=>{for(const box of checks)box.checked=all.checked;saveTargets();};
+    for(const box of checks)box.onchange=saveTargets;
+    artistRows.push({all,checks});container.append(details);
+   }
+  }
+  function targets(){const excluded=new Set(flags?.excluded||[]);for(const {all,checks} of artistRows){for(const x of checks)x.checked=!excluded.has(x.value);all.checked=checks.every(x=>x.checked);all.indeterminate=!all.checked&&checks.some(x=>x.checked);}}
+  function controls(){
+   for(const x of switches){x.disabled=busy||!flags||!capable;x.checked=flags?.[x.dataset.notificationKind]===true;}
+   if(field)field.disabled=busy||!flags||!capable;targets();
+   if(!flags)return;
+   if(flags.authorization==='denied')say('端末の設定で通知が許可されていません。');
+   else if(flags.problem)say('通知を一部登録できませんでした。再度設定を確認してください。');
+   else if(flags.truncated)say('端末の予約上限により、近い予定から登録しています。');
+   else say('新着・変更はアプリ起動時の更新のみです。');
+  }
+  async function readResult(response){if(!response.ok)throw Object.assign(Error('Notification change failed'),{status:response.status});return response.json();}
+  async function readFlags(){const v=await readResult(await root.FurinNative.notificationState());if(['news','daily'].some(k=>typeof v[k]!=='boolean')||!Array.isArray(v.excluded))throw Error('Invalid flags');flags=v;controls();return v;}
+  async function run(action){if(busy||!capable)return;busy=true;controls();try{await action();await readFlags();}catch(e){try{await readFlags();}catch{}say(e.status===403?'通知は許可されていません。端末の設定から変更できます。':'通知設定を完了できませんでした。再試行してください。');}finally{busy=false;controls();}}
+  function saveTargets(){const excluded=artistRows.flatMap(r=>r.checks.filter(x=>!x.checked).map(x=>x.value));run(async()=>{await readResult(await root.FurinNative.notificationFilterSet(excluded));});}
+  for(const x of switches)x.addEventListener('change',()=>{const enabled=x.checked,k=x.dataset.notificationKind;run(async()=>{await readResult(await root.FurinNative.notificationSet(k,enabled));});});
+  root.AlertPush.unmountPersonalBell=()=>{};root.AlertPush.mountPersonalBell=slot=>{if(slot)slot.hidden=true;};
+  buildTargets();controls();
+  root.FurinNative.capabilities().then(readResult).then(v=>{capable=v?.nativeNotifications===true&&v?.notificationFilter===true;if(!capable)throw Error('Native capability missing');return readFlags();}).catch(()=>say('通知設定を読み込めませんでした。'));
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!busy&&capable)readFlags().catch(()=>{});});
+  return;
+ }
+ const nativeField=document.querySelector('#native-notification-targets'),nativeList=document.querySelector('#native-notification-filter');
+ if(nativeField?.id==="native-notification-targets"&&nativeList?.id==="native-notification-filter"){nativeField.disabled=true;for(const artist of targetArtists()){const row=document.createElement('label'),box=document.createElement('input');box.type='checkbox';box.checked=true;box.disabled=true;row.append(document.createTextNode(artist.name),box);nativeList.append(row);}}
+
  const panel=document.querySelector('#push-settings');if(!panel)return;
  const status=panel.querySelector('[role=status]'),enable=panel.querySelector('[data-enable]'),disable=panel.querySelector('[data-disable]'),testPush=panel.querySelector('[data-test]');
  const types=panel.querySelector('[data-notification-types]'), switches=Array.from(types?.querySelectorAll('[data-notification-kind]')||[]);
