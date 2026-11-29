@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-29-omiya-sendai-details",
-  "dataGeneratedAt": "2026-11-29T11:12:10Z",
-  "inputSha256": "55be8f7e497bad6de07560227ea7b672ae9f8e4c6f20f1f78ca0a8fa53e3f50b",
+  "dataVersion": "2026-11-30-ebichu-media",
+  "dataGeneratedAt": "2026-11-29T15:20:14Z",
+  "inputSha256": "19f4092287d081f21f8825e8e835da29a41d7e078cc99d8455eb913db6e4ea6c",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -2964,6 +2964,38 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-girls-street-20261206\"]",
+      "uid": "public-v1-78549b16387c976e3ed1dc118e0d32128b1322d42664fdedd36bee43a05d69a2@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-girls-street-20261206",
+        "category": "media",
+        "title": "FM大阪「Girls Street」",
+        "start": "2026-12-06T23:55:00+09:00",
+        "end": "2026-12-07T00:00:00+09:00",
+        "allDay": false,
+        "location": "FM大阪",
+        "publicNote": "桜木心菜・小久保柚乃がコメント出演。\n私立恵比寿中学公式スケジュールで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/97217/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-29T15:20:14Z",
+      "modified": "2026-11-29T15:20:14Z",
+      "lastTiming": {
+        "start": "2026-12-06T23:55:00+09:00",
+        "end": "2026-12-07T00:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-gr8-live-20270206\"]",
       "uid": "public-v1-1cf41d97f787cf32efc8cc38f58667a8f3fcac559be454b0a38e0c3179fd89ae@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -4641,6 +4673,38 @@
       "memberships": [
         "ebichu-all",
         "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-peach-cafe-20261206\"]",
+      "uid": "public-v1-699b38f1d5ee32d8f332adcec25d3f193eec6771a992c378596ea55555c9ba6a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-peach-cafe-20261206",
+        "category": "media",
+        "title": "読売テレビ「すもももももも！ピーチCAFE」",
+        "start": "2026-12-06T02:50:00+09:00",
+        "end": "2026-12-06T03:20:00+09:00",
+        "allDay": false,
+        "location": "読売テレビ",
+        "publicNote": "安本彩花・風見和香・仲村悠菜がインタビュー出演。公式表記は12月5日（土）26:50〜27:20。\n私立恵比寿中学公式スケジュールで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/97216/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-29T15:20:14Z",
+      "modified": "2026-11-29T15:20:14Z",
+      "lastTiming": {
+        "start": "2026-12-06T02:50:00+09:00",
+        "end": "2026-12-06T03:20:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
       ]
     },
     {
@@ -19158,5 +19222,5 @@
       ]
     }
   ],
-  "integritySha256": "839543c2528e0cfa673698b48c8df29f7512bc28e20906eb639656d304bb5aa7"
+  "integritySha256": "3299ddddf8b783e5d86db8f5d08de9384bda5fe76912169e3e14559b2a6a3f6c"
 }
