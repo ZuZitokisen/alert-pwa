@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-30-ebichu-media",
-  "dataGeneratedAt": "2026-11-29T15:20:14Z",
-  "inputSha256": "19f4092287d081f21f8825e8e835da29a41d7e078cc99d8455eb913db6e4ea6c",
+  "dataVersion": "2026-11-30-batten-december-radio",
+  "dataGeneratedAt": "2026-11-30T03:20:05Z",
+  "inputSha256": "84fd82733299fa3afffd65c181c4179bb41fa1d37708cb2473e7919078f41e64",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -519,6 +519,166 @@
       "lastTiming": {
         "start": "2026-11-26T12:30:00+09:00",
         "end": "2026-11-26T16:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-dig-20261203\"]",
+      "uid": "public-v1-5f35de6f01da96d2d902d00dd8d2fbc268d25ff01e24273e4390914ffe3b8d75@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-dig-20261203",
+        "category": "media",
+        "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+        "start": "2026-12-03T12:30:00+09:00",
+        "end": "2026-12-03T16:30:00+09:00",
+        "allDay": false,
+        "location": "FM福岡",
+        "publicNote": "番組全体の放送枠。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/880213"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-03T12:30:00+09:00",
+        "end": "2026-12-03T16:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-dig-20261210\"]",
+      "uid": "public-v1-1b5460f746ccbe5d9174298c5ab95c7781e936a652aed456021f025b8f8090ae@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-dig-20261210",
+        "category": "media",
+        "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+        "start": "2026-12-10T12:30:00+09:00",
+        "end": "2026-12-10T16:30:00+09:00",
+        "allDay": false,
+        "location": "FM福岡",
+        "publicNote": "番組全体の放送枠。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/880210"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-10T12:30:00+09:00",
+        "end": "2026-12-10T16:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-dig-20261217\"]",
+      "uid": "public-v1-87e4f378a4e64bb85034cef8cdac4a43b4a0800a8baa95100a424da18dc4c9f6@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-dig-20261217",
+        "category": "media",
+        "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+        "start": "2026-12-17T12:30:00+09:00",
+        "end": "2026-12-17T16:30:00+09:00",
+        "allDay": false,
+        "location": "FM福岡",
+        "publicNote": "番組全体の放送枠。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/880211"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-17T12:30:00+09:00",
+        "end": "2026-12-17T16:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-dig-20261224\"]",
+      "uid": "public-v1-2b06f511f1ae8fa5f3d6ed03dbfe24243caf79f9e02ad885a3d9a4ab90c5414f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-dig-20261224",
+        "category": "media",
+        "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+        "start": "2026-12-24T12:30:00+09:00",
+        "end": "2026-12-24T16:30:00+09:00",
+        "allDay": false,
+        "location": "FM福岡",
+        "publicNote": "番組全体の放送枠。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/893784"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-24T12:30:00+09:00",
+        "end": "2026-12-24T16:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-dig-20261231\"]",
+      "uid": "public-v1-e8ded5b3d31f84308a7b440cb3376c898e74b0ac2447886d781f2ff701e7be3a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-dig-20261231",
+        "category": "media",
+        "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+        "start": "2026-12-31T12:30:00+09:00",
+        "end": "2026-12-31T16:30:00+09:00",
+        "allDay": false,
+        "location": "FM福岡",
+        "publicNote": "番組全体の放送枠。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/880212"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-31T12:30:00+09:00",
+        "end": "2026-12-31T16:30:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -1374,6 +1534,134 @@
       ]
     },
     {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-mbs-yanyan-20261207\"]",
+      "uid": "public-v1-13849e8ef6792d8eb1c773bbaf4ffba300540468313ce51e1fa2647b9cf61a9e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-mbs-yanyan-20261207",
+        "category": "media",
+        "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
+        "start": "2026-12-08T01:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MBSラジオ",
+        "publicNote": "公式表記は12月7日25:30。MBSラジオ・radikoの放送回。土曜のRadiotalk生配信とは別。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/928353"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-08T01:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-mbs-yanyan-20261214\"]",
+      "uid": "public-v1-5cec298226d792288160902edad622854eb7fb05ce79111c6beaee94bfe96380@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-mbs-yanyan-20261214",
+        "category": "media",
+        "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
+        "start": "2026-12-15T01:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MBSラジオ",
+        "publicNote": "公式表記は12月14日25:30。MBSラジオ・radikoの放送回。土曜のRadiotalk生配信とは別。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/928354"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-15T01:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-mbs-yanyan-20261221\"]",
+      "uid": "public-v1-081c8c3ca21e7894c64ab42e87de3e2a966ddc1cbe9155ce59070f3401c600f4@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-mbs-yanyan-20261221",
+        "category": "media",
+        "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
+        "start": "2026-12-22T01:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MBSラジオ",
+        "publicNote": "公式表記は12月21日25:30。MBSラジオ・radikoの放送回。土曜のRadiotalk生配信とは別。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/928350"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-22T01:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-mbs-yanyan-20261228\"]",
+      "uid": "public-v1-03be0330303abe780eebb03732bc2b8f782157eaf460bf5b3152e1e27cdacea9@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-mbs-yanyan-20261228",
+        "category": "media",
+        "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
+        "start": "2026-12-29T01:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MBSラジオ",
+        "publicNote": "公式表記は12月28日25:30。MBSラジオ・radikoの放送回。土曜のRadiotalk生配信とは別。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/928351"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-29T01:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
       "key": "[\"batten\",\"curated-calendar\",\"batten-nack5-podcast-20261122\"]",
       "uid": "public-v1-1602de8e9fa2624ddcfe60358925c89e268fbf555f532de2367a7bbda0ab14fd@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -1429,6 +1717,134 @@
       "modified": "2026-11-21T23:16:40.725Z",
       "lastTiming": {
         "start": "2026-11-29T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-nack5-podcast-20261206\"]",
+      "uid": "public-v1-d890e0680943691fa30a8307e4446da11a21b9eee27e6adc8cb34fa91cff18e4@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-nack5-podcast-20261206",
+        "category": "media",
+        "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+        "start": "2026-12-06T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "NACK5 Podcast",
+        "publicNote": "春乃・柳・逢里。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1074240"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-06T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-nack5-podcast-20261213\"]",
+      "uid": "public-v1-f3e8b00f04035b4e218a4c0c9563a7456bf946aeeeacad90a94b6890bd64f16a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-nack5-podcast-20261213",
+        "category": "media",
+        "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+        "start": "2026-12-13T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "NACK5 Podcast",
+        "publicNote": "春乃・柳・逢里。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1074241"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-13T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-nack5-podcast-20261220\"]",
+      "uid": "public-v1-deb90031a709e743c09cd53bef7a9bcdf5d558ec16e99eb7c5315950f22d149b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-nack5-podcast-20261220",
+        "category": "media",
+        "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+        "start": "2026-12-20T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "NACK5 Podcast",
+        "publicNote": "春乃・柳・逢里。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1074230"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-20T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-nack5-podcast-20261227\"]",
+      "uid": "public-v1-32a0dd663ae2437e643e8f3ff35f5c1ee47347941cc1945d24167d516ada1bbf@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-nack5-podcast-20261227",
+        "category": "media",
+        "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+        "start": "2026-12-27T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "NACK5 Podcast",
+        "publicNote": "春乃・柳・逢里。\nばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1074237"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-27T20:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -1623,6 +2039,134 @@
       "lastTiming": {
         "start": "2026-11-30T23:30:00+09:00",
         "end": "2026-11-30T23:59:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-rkb-20261207\"]",
+      "uid": "public-v1-9a627cc3b06b36d5d1ca7fb307fe2ca1830455ff25d861358feb37bc127222bc@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-rkb-20261207",
+        "category": "media",
+        "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
+        "start": "2026-12-07T23:30:00+09:00",
+        "end": "2026-12-07T23:59:00+09:00",
+        "allDay": false,
+        "location": "RKBラジオ",
+        "publicNote": "ばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/880216"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-07T23:30:00+09:00",
+        "end": "2026-12-07T23:59:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-rkb-20261214\"]",
+      "uid": "public-v1-737807c04e8bbb5c50af430c32fa5e83e005e4d0d88ea6c39a7ab2ba911a6117@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-rkb-20261214",
+        "category": "media",
+        "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
+        "start": "2026-12-14T23:30:00+09:00",
+        "end": "2026-12-14T23:59:00+09:00",
+        "allDay": false,
+        "location": "RKBラジオ",
+        "publicNote": "ばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/880214"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-14T23:30:00+09:00",
+        "end": "2026-12-14T23:59:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-rkb-20261221\"]",
+      "uid": "public-v1-6e26498c8de4e286675c67a1867be0ddfd273699bfa44af46a46edf4f1327c9a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-rkb-20261221",
+        "category": "media",
+        "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
+        "start": "2026-12-21T23:30:00+09:00",
+        "end": "2026-12-21T23:59:00+09:00",
+        "allDay": false,
+        "location": "RKBラジオ",
+        "publicNote": "ばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/882322"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-21T23:30:00+09:00",
+        "end": "2026-12-21T23:59:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-rkb-20261228\"]",
+      "uid": "public-v1-6d1c0e7d4894468a13d2b9b65e7e8b79088493b862fbe27451c541dd59724634@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-rkb-20261228",
+        "category": "media",
+        "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
+        "start": "2026-12-28T23:30:00+09:00",
+        "end": "2026-12-28T23:59:00+09:00",
+        "allDay": false,
+        "location": "RKBラジオ",
+        "publicNote": "ばってん少女隊公式の案内。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/880217"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T03:20:05Z",
+      "modified": "2026-11-30T03:20:05Z",
+      "lastTiming": {
+        "start": "2026-12-28T23:30:00+09:00",
+        "end": "2026-12-28T23:59:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -19222,5 +19766,5 @@
       ]
     }
   ],
-  "integritySha256": "3299ddddf8b783e5d86db8f5d08de9384bda5fe76912169e3e14559b2a6a3f6c"
+  "integritySha256": "a739ed5afdd4ee9a3cd14f7800c20f3886f8033b7b373f8165582984b480ba09"
 }
