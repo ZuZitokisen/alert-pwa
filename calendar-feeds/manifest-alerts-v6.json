@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-30-batten-december-radio",
-  "dataGeneratedAt": "2026-11-30T03:20:05Z",
+  "dataVersion": "2026-11-30-tokisen-straight-media-event",
+  "dataGeneratedAt": "2026-11-30T05:13:53Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "84fd82733299fa3afffd65c181c4179bb41fa1d37708cb2473e7919078f41e64",
+  "inputSha256": "e710cbf98534bed28b2e0e1514dd42c0a8bd90d27683144403e2d17f60e7a78e",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 211,
+      "count": 212,
       "omittedUnknownDate": 10,
-      "sha256": "8506b0a925018cf0c460cfafae04fc3a437dad1c6e63597af2a5bba782b37dee"
+      "sha256": "c2ca77d535322ac0e4964c699eab6eaa710d46d81c23d2da5639dcb9ae611a49"
     },
     {
       "id": "tokisen-live",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media-alerts.ics",
-      "count": 129,
+      "count": 130,
       "omittedUnknownDate": 2,
-      "sha256": "46caaf80c1117fed43a6c5d14475463afebded9ff2e8a184a06453b7858fd39d"
+      "sha256": "1b8ad5d280ff79b8284696545a0053a83a5eff012c3981f6bb25172b9361be82"
     },
     {
       "id": "tokisen-other",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all-alerts.ics",
-      "count": 42,
+      "count": 44,
       "omittedUnknownDate": 0,
-      "sha256": "44b1c5ff592183d82c34573caab9001d8eaf06eb4ec71e1ebffa521f86490d78"
+      "sha256": "0984bb8c7758d4837285fe5571c2aa41a7f444549dbfb1a5ee345ad61add41b0"
     },
     {
       "id": "straightangeli-live",
@@ -126,9 +126,9 @@
       "category": "live",
       "label": "Straight Angeli / ライブ・イベント",
       "path": "calendar-feeds/straightangeli-live-alerts.ics",
-      "count": 6,
+      "count": 8,
       "omittedUnknownDate": 0,
-      "sha256": "4ba21943980ba3adb0d2a9039dc89158d243a642a472b9acf3f2935c68a209ef"
+      "sha256": "6adb262391fcaaa5d5ef6283e28438f22a5149957b7be46652af2f148bb91655"
     },
     {
       "id": "straightangeli-benefit",
