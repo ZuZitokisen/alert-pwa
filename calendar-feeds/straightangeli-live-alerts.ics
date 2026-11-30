@@ -213,4 +213,25 @@ URL:https://straight-angeli.com/schedule/item-1370/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-55db483616ba62cf359c9dbfdb5efe624a7bddb68803a74d7cec2f2959a21
+ 574@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T103921Z
+CREATED:20261130T103921Z
+LAST-MODIFIED:20261130T103921Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261206
+SUMMARY:FC大阪 対 奈良クラブの試合にスペシャルサポータ
+ ーとして出演（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://straight-angeli.com
+ /schedule/item-1379/
+LOCATION:
+URL:https://straight-angeli.com/schedule/item-1379/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
