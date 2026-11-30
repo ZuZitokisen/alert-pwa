@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-30-ebichu-media",
-  "dataGeneratedAt": "2026-11-29T15:20:14Z",
+  "dataVersion": "2026-11-30-batten-december-radio",
+  "dataGeneratedAt": "2026-11-30T03:20:05Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "2354a1e80a3d980cd6397b3261116aebe255f00012f5089968c6c80e22ed6e7d",
+  "inputSha256": "1d7363b4e00ad6272216d63e6897f1a9bd5f55e46b842e7826fcbeb4dfc60061",
   "feeds": [
     {
       "id": "tokisen-all",

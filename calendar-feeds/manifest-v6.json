@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-30-ebichu-media",
-  "dataGeneratedAt": "2026-11-29T15:20:14Z",
+  "dataVersion": "2026-11-30-batten-december-radio",
+  "dataGeneratedAt": "2026-11-30T03:20:05Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "19f4092287d081f21f8825e8e835da29a41d7e078cc99d8455eb913db6e4ea6c",
+  "inputSha256": "84fd82733299fa3afffd65c181c4179bb41fa1d37708cb2473e7919078f41e64",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all.ics",
-      "count": 58,
+      "count": 75,
       "omittedUnknownDate": 0,
-      "sha256": "d15a3051c25a900184662720d53911112c36a94ce3d858794c6c0a1aaacaa4de"
+      "sha256": "e6ecdbafb42388ad9bbc0628eb9fe12be59e0736b09fd20ba16c1ac45a4851ba"
     },
     {
       "id": "batten-live",
@@ -346,9 +346,9 @@
       "category": "media",
       "label": "ばってん少女隊 / メディア",
       "path": "calendar-feeds/batten-media.ics",
-      "count": 9,
+      "count": 26,
       "omittedUnknownDate": 0,
-      "sha256": "0fdb4adef1b392fd1ef0574233ab5e32384e7e696d3f1a230cbeac7657bf73d3"
+      "sha256": "b9e9fdb98212ea98a5c579d27b5b8e3a352671e1dce6040a0228a7cf1cae41e9"
     },
     {
       "id": "batten-other",
