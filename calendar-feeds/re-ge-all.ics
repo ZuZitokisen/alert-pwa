@@ -4,6 +4,98 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:RE-GE / 全予定
 BEGIN:VEVENT
+UID:public-v1-1e48f365e9f5be327007a63b397f2f4a51d023b1513f2eaf6ca82dedfcdad
+ 16c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20261210T145900Z
+SUMMARY:スタプラFuture Culture Festival 先行抽選締切（かも？
+ ）
+DESCRIPTION:抽選結果は12/18頃予定。\n主催者の出演者一覧
+ に掲載。本人側の個別発表未確認。\nhttps://entame.knt.co.jp
+ /tour/2027/01/starplanet_2027/
+LOCATION:
+URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-a124f6ca49ee0bf91b4cadf4b2e972a59f909c93547f6f3ccb8eb94c3f84f
+ 51a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20270123T040000Z
+DTEND:20270123T080000Z
+SUMMARY:スタプラFuture Culture Festival（かも？）
+DESCRIPTION:12:00開場、13:00開演、17:00終演予定。個別出演時
+ 刻未発表。大人9900円。\n主催者の出演者一覧に掲載。
+ 本人側の個別発表未確認。\nhttps://entame.knt.co.jp/tour/2027/0
+ 1/starplanet_2027/
+LOCATION:アリーナ立川立飛
+URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f7d754d6e1cdddd4909ff7e6bde63beaadcac75208130e793923cf3688d3c
+ 5f6@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20261130T110000Z
+SUMMARY:スタプラFuture Culture Festival 先行抽選受付開始（か
+ も？）
+DESCRIPTION:抽選受付。12/10 23:59まで。\n主催者の出演者一
+ 覧に掲載。本人側の個別発表未確認。\nhttps://entame.knt.co
+ .jp/tour/2027/01/starplanet_2027/
+LOCATION:
+URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b9085a7e614a7171823d4ce96bde565149cb6bebc11ba62a3244674931640
+ 18d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20261223T060000Z
+SUMMARY:スタプラFuture Culture Festival 当選者入金締切（かも
+ ？）
+DESCRIPTION:当選者のみ。\n主催者の出演者一覧に掲載。本
+ 人側の個別発表未確認。\nhttps://entame.knt.co.jp/tour/2027/01/s
+ tarplanet_2027/
+LOCATION:
+URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-4427da0a6e20e551a785a5ba62ef7af147998c65c2b11dbe3dc96b8d22814
+ b97@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+SUMMARY:スタプラFuture Culture Festival 抽選結果通知（予定）
+ （かも？）（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n12/18頃。正確な通知時刻未発表。\n主催者の出演者
+ 一覧に掲載。本人側の個別発表未確認。\nhttps://entame.knt
+ .co.jp/tour/2027/01/starplanet_2027/
+LOCATION:
+URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-5c228dab670b026926857ea9b667451c923d814b35d12cdf7be2e2831adea
  abd@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261122T011755Z

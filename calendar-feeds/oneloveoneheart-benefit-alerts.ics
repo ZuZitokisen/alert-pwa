@@ -119,6 +119,97 @@ DESCRIPTION:立川立飛リリースイベント 商品購入整理番号
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-62413ed2c18df1cfab44a1dea263104c511340032d2706ede5708e4de1fa4
+ e93@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261118T062010Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:1
+DTSTART:20261206T043000Z
+SUMMARY:愛の証明 リリースイベント（ミニライブ・特典会
+ ）
+DESCRIPTION:10:00商品販売、13:00優先入場集合、13:30ミニライ
+ ブ、14:30頃特典会。商品購入整理番号は前日19時受付開
+ 始。\n本人公式個別記事で詳細確認。\nhttps://5th.oneloveone
+ heart.jp/\nhttps://oneloveoneheart.jp/news/news-7422/
+LOCATION:イクスピアリ 2F セレブレーション・プラザ
+URL:https://oneloveoneheart.jp/news/news-7422/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H30M
+DESCRIPTION:愛の証明 リリースイベント（ミニライブ・特
+ 典会）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:愛の証明 リリースイベント（ミニライブ・特
+ 典会）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-fa33f636353393907d86db5d400f1a06c78964dc051de3ec17770a8fe824d
+ ece@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20261206T010000Z
+SUMMARY:イクスピアリリリースイベント 商品購入整理番号
+  受付終了
+DESCRIPTION:購入順の整理番号。先着、予定数に達し次第終
+ 了。\n本人公式の個別告知を確認。\nhttps://oneloveoneheart.j
+ p/news/news-7422/
+LOCATION:AirWAIT
+URL:https://oneloveoneheart.jp/news/news-7422/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:イクスピアリリリースイベント 商品購入整理
+ 番号 受付終了
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:イクスピアリリリースイベント 商品購入整理
+ 番号 受付終了
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-eb6b52da1717c9b133b6511e27fdd386332afd9982b90115d28d527deee1f
+ 8bc@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20261205T100000Z
+SUMMARY:イクスピアリリリースイベント 商品購入整理番号
+  受付開始
+DESCRIPTION:購入順の整理番号。先着、予定数に達し次第終
+ 了。\n本人公式の個別告知を確認。\nhttps://oneloveoneheart.j
+ p/news/news-7422/
+LOCATION:AirWAIT
+URL:https://oneloveoneheart.jp/news/news-7422/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT11H
+DESCRIPTION:イクスピアリリリースイベント 商品購入整理
+ 番号 受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:イクスピアリリリースイベント 商品購入整理
+ 番号 受付開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-fe75bd29bd3ca1cb08984ebb0d000ded4cc21f834af7260caf6a4bec800af
  39c@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261118T062010Z

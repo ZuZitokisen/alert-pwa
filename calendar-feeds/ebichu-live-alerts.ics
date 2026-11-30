@@ -213,6 +213,25 @@ DESCRIPTION:DJ To-i & Yackle Pre.「FRIEFES Vol.03」
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-389551c729b978a09e9ba463af24cd3cc0f83cb410fbb76af1eba3088ae2c
+ b23@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20270123T040000Z
+DTEND:20270123T080000Z
+SUMMARY:スタプラFuture Culture Festival（かも？）
+DESCRIPTION:12:00開場、13:00開演、17:00終演予定。個別出演時
+ 刻未発表。大人9900円。中山莉子・桜木心菜は欠席、6人
+ 出演予定。\n主催者の出演者一覧に掲載。本人側の個別
+ 発表未確認。\nhttps://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+LOCATION:アリーナ立川立飛
+URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-ea7f9d85b57f8f9568677916e54e3814c5866c8501c3dabc480b51ec2d8f9
  392@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261128T131839Z

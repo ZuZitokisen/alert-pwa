@@ -186,6 +186,25 @@ DESCRIPTION:「ちゅぴ」リリースイベント ファイナル（豊
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-9a540f1ce1a634264335cb59b07a01b7982700c9f54d1d87607529e6bc4e9
+ e94@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20270123T040000Z
+DTEND:20270123T080000Z
+SUMMARY:スタプラFuture Culture Festival（かも？）
+DESCRIPTION:12:00開場、13:00開演、17:00終演予定。個別出演時
+ 刻未発表。大人9900円。\n主催者の出演者一覧に掲載。
+ 本人側の個別発表未確認。\nhttps://entame.knt.co.jp/tour/2027/0
+ 1/starplanet_2027/
+LOCATION:アリーナ立川立飛
+URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-8628e0c8fa3d38b99e06df5279e23c12339519eb8dbec4882a9b04cb48016
  ac6@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T173209Z
