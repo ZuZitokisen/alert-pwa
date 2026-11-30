@@ -523,9 +523,12 @@ html[data-furin-native]:not([data-furin-launch]) body::before{
 
 /* Expanded view is an independent layout; the normal eight buttons are unchanged. */
 #view-title{touch-action:manipulation}
-#artist-filters.artist-pills[data-extended=true]{grid-template-columns:repeat(6,minmax(0,1fr));width:306px;max-width:100%;row-gap:2px}
-#artist-filters[data-extended=true]::before{width:calc(100% / 6 + 2px);height:48px;bottom:auto}
-#artist-filters[data-extended=true][data-all-selected=true]::before{width:calc(100% + 2px);height:auto;bottom:0;border-radius:22px}
+#artist-filters.artist-pills[data-extended=true]{grid-template-columns:repeat(12,46px);width:368px;max-width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-inline:contain;touch-action:pan-x pan-y;border-radius:999px}
+#artist-filters[data-extended=true]::-webkit-scrollbar{display:none}
+#artist-filters[data-extended=true]>button.artist-option{touch-action:pan-x pan-y;scroll-snap-align:start}
+#artist-filters[data-extended=true]::before{width:48px;height:48px;bottom:auto}
+#artist-filters[data-extended=true][data-all-selected=true]{background:#202025}
+#artist-filters[data-extended=true][data-all-selected=true]::before{display:none}
 #artist-filters [data-artist=akb48]{--artist-ink:#a53a53;--artist-selected:#f49ab0}
 #artist-filters [data-artist=morningmusume]{--artist-ink:#4857a0;--artist-selected:#aebaff}
 #artist-filters [data-artist=juicejuice]{--artist-ink:#ae6927;--artist-selected:#f8ba7f}
@@ -533,3 +536,7 @@ html[data-furin-native]:not([data-furin-launch]) body::before{
 :root[data-theme=dark] #artist-filters [data-artist=akb48]{--artist-ink:#f49ab0}
 :root[data-theme=dark] #artist-filters [data-artist=morningmusume]{--artist-ink:#aebaff}
 :root[data-theme=dark] #artist-filters [data-artist=juicejuice]{--artist-ink:#f8ba7f}
+
+#artist-filters [data-artist=monaki]{--artist-ink:#527a55;--artist-selected:#abd7a5}
+#artist-filters [data-artist=monaki] .artist-label{font-size:10px;font-weight:800}
+:root[data-theme=dark] #artist-filters [data-artist=monaki]{--artist-ink:#abd7a5}
