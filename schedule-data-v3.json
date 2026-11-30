@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-30-batten-december-radio",
-  "generatedAt": "2026-11-30T03:20:05Z",
+  "version": "2026-11-30-tokisen-straight-media-event",
+  "generatedAt": "2026-11-30T05:13:53Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -14203,6 +14203,87 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-hiyori-koresawa-locks-20261209"
+    },
+    {
+      "id": "tokisen-media-1133193",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "＜吉川ひより＞テレビ朝日「朝メシまで。」3時間SP",
+      "start": "2026-12-02T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "テレビ朝日",
+      "note": "3時間SP。個別出演時刻は未発表。",
+      "evidence": "本人公式の個別告知を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1133193",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1133193",
+          "type": "artist_official_site",
+          "checkedAt": "2026-11-30T05:13:53Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T05:13:53Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "straightangeli-1378-talk",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "奈良クラブ 対 FC大阪 トークライブ",
+      "start": "2026-12-06T13:15:00+09:00",
+      "end": "2026-12-06T13:20:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "ロートフィールド奈良 Nフェスエリア 場外ステージ",
+      "note": "KICK OFF! KANSAI コラボ企画。14:00キックオフ。",
+      "evidence": "本人公式の個別告知を確認。",
+      "sourceUrl": "https://straight-angeli.com/news/item-1378/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/news/item-1378/",
+          "type": "artist_official_site",
+          "checkedAt": "2026-11-30T05:13:53Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T05:13:53Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "straightangeli-1378-halftime",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "奈良クラブ 対 FC大阪 ハーフタイムミニライブ",
+      "start": "2026-12-06",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "ロートフィールド奈良",
+      "note": "14:00キックオフ、ハーフタイムに出演。ミニライブの正確な時刻は未発表。",
+      "evidence": "本人公式の個別告知を確認。",
+      "sourceUrl": "https://straight-angeli.com/news/item-1378/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/news/item-1378/",
+          "type": "artist_official_site",
+          "checkedAt": "2026-11-30T05:13:53Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T05:13:53Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [
