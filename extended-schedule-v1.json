@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T12:51:03Z",
+  "generatedAt": "2026-11-30T13:08:10Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -235,6 +235,136 @@
       "note": "出演時刻はこの出典では未確認",
       "sourceUrl": "https://helloproject.com/event/ce123fb7f804fd6d77fbd0ae03385c6967acfeb8187ea2e11dc119b94387122b/",
       "checkedAt": "2026-11-30T12:51:03Z"
+    },
+    {
+      "id": "monaki-fns-2026-12-02",
+      "artistId": "monaki",
+      "title": "2026 FNS歌謡祭 第1夜",
+      "start": "2026-12-02T18:30:00+09:00",
+      "end": "2026-12-02T23:18:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "フジテレビ系列",
+      "note": "番組放送枠",
+      "sourceUrl": "https://monaki.jp/news/detail/96131",
+      "checkedAt": "2026-11-30T13:08:10Z"
+    },
+    {
+      "id": "monaki-fns-2026-12-09",
+      "artistId": "monaki",
+      "title": "2026 FNS歌謡祭 第2夜",
+      "start": "2026-12-09T18:30:00+09:00",
+      "end": "2026-12-09T21:54:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "フジテレビ系列",
+      "note": "番組放送枠",
+      "sourceUrl": "https://monaki.jp/news/detail/95028",
+      "checkedAt": "2026-11-30T13:08:10Z"
+    },
+    {
+      "id": "monaki-dinnershow-2026-12-23",
+      "artistId": "monaki",
+      "title": "純烈クリスマスディナーショー2026 ゲスト出演",
+      "start": "2026-12-23T15:00:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "ヒルトン東京お台場",
+      "note": "13:00受付、13:30食事",
+      "sourceUrl": "https://monaki.jp/news/detail/97396",
+      "checkedAt": "2026-11-30T13:08:10Z"
+    },
+    {
+      "id": "monaki-christmas-2026-12-23",
+      "artistId": "monaki",
+      "title": "クリスマスやで☆しらんけど",
+      "start": "2026-12-23T19:00:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "Zepp DiverCity (TOKYO)",
+      "note": "",
+      "sourceUrl": "https://monaki.jp/live_information/detail/44593",
+      "checkedAt": "2026-11-30T13:08:10Z"
+    },
+    {
+      "id": "monaki-christmas-2026-12-25",
+      "artistId": "monaki",
+      "title": "クリスマスやで☆しらんけど",
+      "start": "2026-12-25T19:00:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "Zepp Osaka Bayside",
+      "note": "",
+      "sourceUrl": "https://monaki.jp/live_information/detail/44594",
+      "checkedAt": "2026-11-30T13:08:10Z"
+    },
+    {
+      "id": "monaki-cdj-2026-12-27",
+      "artistId": "monaki",
+      "title": "COUNTDOWN JAPAN 26/27",
+      "start": "2026-12-27",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "幕張メッセ国際展示場",
+      "note": "",
+      "sourceUrl": "https://monaki.jp/live_information/detail/46911",
+      "checkedAt": "2026-11-30T13:08:10Z"
+    },
+    {
+      "id": "monaki-recordaward-2026-12-30",
+      "artistId": "monaki",
+      "title": "第68回 輝く！日本レコード大賞",
+      "start": "2026-12-30T17:30:00+09:00",
+      "end": null,
+      "category": "TV",
+      "status": "confirmed",
+      "location": "TBS",
+      "note": "番組放送枠",
+      "sourceUrl": "https://monaki.jp/news/detail/97169",
+      "checkedAt": "2026-11-30T13:08:10Z"
+    },
+    {
+      "id": "monaki-kohaku-2026-12-31",
+      "artistId": "monaki",
+      "title": "第77回NHK紅白歌合戦",
+      "start": "2026-12-31T19:20:00+09:00",
+      "end": null,
+      "category": "TV",
+      "status": "confirmed",
+      "location": "NHK",
+      "note": "番組放送枠",
+      "sourceUrl": "https://monaki.jp/news/detail/96284",
+      "checkedAt": "2026-11-30T13:08:10Z"
+    },
+    {
+      "id": "monaki-nhkradio-2027-01-11",
+      "artistId": "monaki",
+      "title": "モナキの今がそのトキ! 〜チャンスはいつでもそこにある!〜 第2弾",
+      "start": "2027-01-11T22:05:00+09:00",
+      "end": "2027-01-11T22:55:00+09:00",
+      "category": "RADIO",
+      "status": "confirmed",
+      "location": "NHK AM",
+      "note": "",
+      "sourceUrl": "https://monaki.jp/news/detail/98160",
+      "checkedAt": "2026-11-30T13:08:10Z"
+    },
+    {
+      "id": "monaki-single-2027-01-13",
+      "artistId": "monaki",
+      "title": "2ndシングル 愛と言う名のGloryDay 発売",
+      "start": "2027-01-13",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "",
+      "note": "",
+      "sourceUrl": "https://monaki.jp/news/detail/97343",
+      "checkedAt": "2026-11-30T13:08:10Z"
     }
   ]
 }

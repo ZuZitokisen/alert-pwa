@@ -11,7 +11,7 @@ const optionalArtists=globalThis.FurinOptionalArtists;
 let extendedArtists=false,extendedEvents=[],extendedGeneration=0;
 const displayArtists=()=>extendedArtists?[...artists,...optionalArtists.ARTISTS]:artists;
 const displayEvents=()=>extendedArtists?[...state.events,...extendedEvents]:state.events;
-const APP_RELEASE='0.7.50';
+const APP_RELEASE='0.7.51';
 const MONTH_NAMES=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const WEEKDAY_NAMES=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const artistOrder=['ebichu','batten','tokisen','tohokusan','oneloveoneheart','straightangeli','re-ge'];
