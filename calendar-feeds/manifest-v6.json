@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-30-tokisen-straight-media-event",
-  "dataGeneratedAt": "2026-11-30T05:13:53Z",
+  "dataVersion": "2026-11-30-batten-gow-ebichu-tour",
+  "dataGeneratedAt": "2026-11-30T09:14:47Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "e710cbf98534bed28b2e0e1514dd42c0a8bd90d27683144403e2d17f60e7a78e",
+  "inputSha256": "b6f23188feb6dd5af19ff4c61044aec04913d519e3f0f2525757d339f16cb1f6",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all.ics",
-      "count": 108,
+      "count": 110,
       "omittedUnknownDate": 0,
-      "sha256": "41142f82282328f12993218b79e6e870888ea218fdc068a04de8af399010a684"
+      "sha256": "6fe3626b90939ac2b627b091723ed9af85f43d2d50ef6975db0c88c53be5fbd2"
     },
     {
       "id": "ebichu-live",
@@ -276,9 +276,9 @@
       "category": "live",
       "label": "私立恵比寿中学 / ライブ・イベント",
       "path": "calendar-feeds/ebichu-live.ics",
-      "count": 34,
+      "count": 35,
       "omittedUnknownDate": 0,
-      "sha256": "8c99f1061dbc4de7ca9d42529d276e2f99422d0d2e55d127afa25ce56565e7e1"
+      "sha256": "d473f50b64ec3c358f952eb6d65b23bff5182c7bb7f44ed18a39f08d1760e614"
     },
     {
       "id": "ebichu-benefit",
@@ -286,9 +286,9 @@
       "category": "benefit",
       "label": "私立恵比寿中学 / 特典会・応募",
       "path": "calendar-feeds/ebichu-benefit.ics",
-      "count": 21,
+      "count": 22,
       "omittedUnknownDate": 0,
-      "sha256": "4ba5ca68d8660009a7b0b531391145d5ec0ac7df5946dab4853bf71ee7962975"
+      "sha256": "c832ac26c391c9891a46b8639a43318b71cb61b92d640c4bf544676edfd4a7a2"
     },
     {
       "id": "ebichu-media",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all.ics",
-      "count": 75,
+      "count": 76,
       "omittedUnknownDate": 0,
-      "sha256": "e6ecdbafb42388ad9bbc0628eb9fe12be59e0736b09fd20ba16c1ac45a4851ba"
+      "sha256": "4b351d6d5ee2955a9d95f150761bdcae6f88c7e3911fe1c2bb4c0981e02cea95"
     },
     {
       "id": "batten-live",
@@ -346,9 +346,9 @@
       "category": "media",
       "label": "ばってん少女隊 / メディア",
       "path": "calendar-feeds/batten-media.ics",
-      "count": 26,
+      "count": 27,
       "omittedUnknownDate": 0,
-      "sha256": "b9e9fdb98212ea98a5c579d27b5b8e3a352671e1dce6040a0228a7cf1cae41e9"
+      "sha256": "15678e35c4a1de7b27f2ac0cc1c6cffdb18cfc696fb7f64e0c9e9e28ff2e1cd4"
     },
     {
       "id": "batten-other",
