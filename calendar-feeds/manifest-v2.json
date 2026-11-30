@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-30-tokisen-straight-media-event",
-  "dataGeneratedAt": "2026-11-30T05:13:53Z",
+  "dataVersion": "2026-11-30-batten-gow-ebichu-tour",
+  "dataGeneratedAt": "2026-11-30T09:14:47Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "fc5935854de5a7221e53d6f0ac0a5654f7cee3319b3a6fab3c0b5380450a8314",
+  "inputSha256": "c272fcc7f65f9c0c70eed3423c09cc072844415ce4e06e131c4fbd09f2754b41",
   "feeds": [
     {
       "id": "tokisen-all",

@@ -374,6 +374,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-8a1d79e74fad9c7b575806fec7a9f47ecf6df87ba2198d54d8ca5032d84e9
+ a24@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T091447Z
+CREATED:20261130T091447Z
+LAST-MODIFIED:20261130T091447Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270228
+SUMMARY:真山りか30歳記念ファンツアー（開催予定）（時
+ 刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n2泊4日、20歳以上対象予定。詳細・旅行代金・正式
+ 申込は未発表。参加希望者数により中止の可能性あり
+ 。\n本人公式の個別告知を確認。\nhttps://www.shiritsuebichu.j
+ p/news/16310/
+LOCATION:海外（アジア圏予定）
+URL:https://www.shiritsuebichu.jp/news/16310/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-7b9d2a202f2441c1dffc8b2defcbbfeb90808e6f5aa6e32a6ef158185f891
  24b@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261128T071541Z

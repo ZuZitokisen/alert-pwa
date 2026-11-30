@@ -1,14 +1,46 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-30-tokisen-straight-media-event",
-  "dataGeneratedAt": "2026-11-30T05:13:53Z",
-  "inputSha256": "e710cbf98534bed28b2e0e1514dd42c0a8bd90d27683144403e2d17f60e7a78e",
+  "dataVersion": "2026-11-30-batten-gow-ebichu-tour",
+  "dataGeneratedAt": "2026-11-30T09:14:47Z",
+  "inputSha256": "b6f23188feb6dd5af19ff4c61044aec04913d519e3f0f2525757d339f16cb1f6",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
   "records": [
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-1133139-radio\"]",
+      "uid": "public-v1-d5d410713ae90bb6ab4384684c460c0f1fe8e08f2a81dbc1d0ddef187fb7c20a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-1133139-radio",
+        "category": "media",
+        "title": "FM福岡「Hyper Night Program GOW!!」（上田理子）",
+        "start": "2026-12-01T16:30:00+09:00",
+        "end": "2026-12-01T20:25:00+09:00",
+        "allDay": false,
+        "location": "JR HAKATA CITY Studio",
+        "publicNote": "火曜パーソナリティの代演、生放送。\n本人公式の個別告知を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1133139"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T09:14:47Z",
+      "modified": "2026-11-30T09:14:47Z",
+      "lastTiming": {
+        "start": "2026-12-01T16:30:00+09:00",
+        "end": "2026-12-01T20:25:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
     {
       "key": "[\"batten\",\"curated-calendar\",\"batten-11th-anniversary-video-20261118\"]",
       "uid": "public-v1-b2f791336076468c53e9fc5546773c3bb482bde569825c51b5ccad442844f742@alert-pwa.zuzitokisen.github.io",
@@ -4275,6 +4307,70 @@
       "memberships": [
         "ebichu-all",
         "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-30-fantour\"]",
+      "uid": "public-v1-8a1d79e74fad9c7b575806fec7a9f47ecf6df87ba2198d54d8ca5032d84e9a24@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-30-fantour",
+        "category": "live",
+        "title": "真山りか30歳記念ファンツアー（開催予定）",
+        "start": "2027-02-25",
+        "end": "2027-02-28",
+        "allDay": false,
+        "location": "海外（アジア圏予定）",
+        "publicNote": "2泊4日、20歳以上対象予定。詳細・旅行代金・正式申込は未発表。参加希望者数により中止の可能性あり。\n本人公式の個別告知を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16310/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T09:14:47Z",
+      "modified": "2026-11-30T09:14:47Z",
+      "lastTiming": {
+        "start": "2027-02-25",
+        "end": "2027-02-28",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-30-fantour-survey-close\"]",
+      "uid": "public-v1-62a4d7a1c5dc5d5e4d9993010efb2cf2ea203abe5e047fcf1eb629176a72532c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-30-fantour-survey-close",
+        "category": "benefit",
+        "title": "真山りか30歳記念ファンツアー 需要調査アンケート締切",
+        "start": "2026-12-04T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "正式な参加申込ではない。ツアーは20歳以上対象予定。\n本人公式の個別告知を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16310/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-11-30T09:14:47Z",
+      "modified": "2026-11-30T09:14:47Z",
+      "lastTiming": {
+        "start": "2026-12-04T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
       ]
     },
     {
@@ -19862,5 +19958,5 @@
       ]
     }
   ],
-  "integritySha256": "956cc2036c01b6270e10b5bdd2ca84c550936dfeac3032025ec1a8541fea2284"
+  "integritySha256": "dd2bfffa8929c603b80f36fb201bf0cd208b3a7889ff3dd0f0e2dbdfa36869a4"
 }
