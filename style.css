@@ -540,3 +540,6 @@ html[data-furin-native]:not([data-furin-launch]) body::before{
 #artist-filters [data-artist=monaki]{--artist-ink:#527a55;--artist-selected:#abd7a5}
 #artist-filters [data-artist=monaki] .artist-label{font-size:10px;font-weight:800}
 :root[data-theme=dark] #artist-filters [data-artist=monaki]{--artist-ink:#abd7a5}
+
+#artist-filters [data-artist=morningmusume] .artist-label{font-size:13px;font-weight:800;white-space:nowrap;text-align:center}
+#artist-filters [data-artist=monaki] .artist-label{font-size:10px;font-weight:800;white-space:nowrap;letter-spacing:0;text-align:center}

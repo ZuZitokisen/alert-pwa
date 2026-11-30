@@ -3,10 +3,10 @@
 (()=>{
  const ARTISTS=Object.freeze([
   {id:'akb48',name:'AKB48',buttonName:'AKB',accent:'#d34666',officialUrl:'https://www.akb48.co.jp/',sources:[{label:'公式劇場・ニュース',url:'https://www.akb48.co.jp/'},{label:'公式スケジュール',url:'https://www.akb48.co.jp/schedule/'}]},
-  {id:'morningmusume',name:'モーニング娘。',buttonName:'モ',accent:'#687ad2',officialUrl:'https://helloproject.com/morningmusume/',sources:[{label:'公式予定',url:'https://helloproject.com/morningmusume/schedule/'},{label:'公式サイト',url:'https://helloproject.com/morningmusume/'}]},
+  {id:'morningmusume',name:'モーニング娘。',buttonName:'娘。',accent:'#687ad2',officialUrl:'https://helloproject.com/morningmusume/',sources:[{label:'公式予定',url:'https://helloproject.com/morningmusume/schedule/'},{label:'公式サイト',url:'https://helloproject.com/morningmusume/'}]},
   {id:'juicejuice',name:'Juice=Juice',buttonName:'J=J',accent:'#d98938',officialUrl:'https://helloproject.com/juicejuice/',sources:[{label:'公式予定',url:'https://helloproject.com/juicejuice/schedule/'},{label:'公式サイト',url:'https://helloproject.com/juicejuice/'}]}
 ,
-  {id:'monaki',name:'モナキ',buttonName:'M',accent:'#67936b',officialUrl:'https://monaki.jp/',sources:[{label:'公式予定',url:'https://monaki.jp/live_information/schedule/list/'},{label:'公式ニュース',url:'https://monaki.jp/news/1/'}]}
+  {id:'monaki',name:'モナキ',buttonName:'モナキ',accent:'#67936b',officialUrl:'https://monaki.jp/',sources:[{label:'公式予定',url:'https://monaki.jp/live_information/schedule/list/'},{label:'公式ニュース',url:'https://monaki.jp/news/1/'}]}
  ]), ids=new Set(ARTISTS.map(a=>a.id)), URL='./extended-schedule-v1.json', KEY='furin-extended-schedule-cache-v1';
  const text=(v,max=1000)=>typeof v==='string'&&v.length<=max&&!/[\u0000-\u001f\u007f]/.test(v);
  const date=v=>typeof v==='string'&&/^\d{4}-\d\d-\d\d(?:T\d\d:\d\d(?::\d\d)?\+09:00)?$/.test(v)&&Number.isFinite(Date.parse(v))&&new Date(v.slice(0,10)+'T00:00:00Z').toISOString().slice(0,10)===v.slice(0,10);
