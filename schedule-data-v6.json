@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-30-ebichu-media",
-  "generatedAt": "2026-11-29T15:20:14Z",
+  "version": "2026-11-30-batten-december-radio",
+  "generatedAt": "2026-11-30T03:20:05Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -21366,6 +21366,465 @@
       "deadline": null,
       "revision": 1,
       "present": true
+    },
+    {
+      "id": "batten-dig-20261203",
+      "artistId": "batten",
+      "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+      "source": "curated-calendar",
+      "start": "2026-12-03T12:30:00+09:00",
+      "end": "2026-12-03T16:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "FM福岡",
+      "note": "番組全体の放送枠。",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/880213",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/880213",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "revision": 1,
+      "present": true,
+      "deadline": null
+    },
+    {
+      "id": "batten-nack5-podcast-20261206",
+      "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+      "start": "2026-12-06T20:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "location": "NACK5 Podcast",
+      "note": "春乃・柳・逢里。",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/1074240",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1074240",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-rkb-20261207",
+      "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
+      "start": "2026-12-07T23:30:00+09:00",
+      "end": "2026-12-07T23:59:00+09:00",
+      "category": "RADIO",
+      "location": "RKBラジオ",
+      "note": "",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/880216",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/880216",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-mbs-yanyan-20261207",
+      "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
+      "start": "2026-12-08T01:30:00+09:00",
+      "end": null,
+      "category": "RADIO",
+      "location": "MBSラジオ",
+      "note": "公式表記は12月7日25:30。MBSラジオ・radikoの放送回。土曜のRadiotalk生配信とは別。",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/928353",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/928353",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-dig-20261210",
+      "artistId": "batten",
+      "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+      "source": "curated-calendar",
+      "start": "2026-12-10T12:30:00+09:00",
+      "end": "2026-12-10T16:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "FM福岡",
+      "note": "番組全体の放送枠。",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/880210",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/880210",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "revision": 1,
+      "present": true,
+      "deadline": null
+    },
+    {
+      "id": "batten-nack5-podcast-20261213",
+      "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+      "start": "2026-12-13T20:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "location": "NACK5 Podcast",
+      "note": "春乃・柳・逢里。",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/1074241",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1074241",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-rkb-20261214",
+      "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
+      "start": "2026-12-14T23:30:00+09:00",
+      "end": "2026-12-14T23:59:00+09:00",
+      "category": "RADIO",
+      "location": "RKBラジオ",
+      "note": "",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/880214",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/880214",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-mbs-yanyan-20261214",
+      "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
+      "start": "2026-12-15T01:30:00+09:00",
+      "end": null,
+      "category": "RADIO",
+      "location": "MBSラジオ",
+      "note": "公式表記は12月14日25:30。MBSラジオ・radikoの放送回。土曜のRadiotalk生配信とは別。",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/928354",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/928354",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-dig-20261217",
+      "artistId": "batten",
+      "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+      "source": "curated-calendar",
+      "start": "2026-12-17T12:30:00+09:00",
+      "end": "2026-12-17T16:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "FM福岡",
+      "note": "番組全体の放送枠。",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/880211",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/880211",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "revision": 1,
+      "present": true,
+      "deadline": null
+    },
+    {
+      "id": "batten-nack5-podcast-20261220",
+      "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+      "start": "2026-12-20T20:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "location": "NACK5 Podcast",
+      "note": "春乃・柳・逢里。",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/1074230",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1074230",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-rkb-20261221",
+      "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
+      "start": "2026-12-21T23:30:00+09:00",
+      "end": "2026-12-21T23:59:00+09:00",
+      "category": "RADIO",
+      "location": "RKBラジオ",
+      "note": "",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/882322",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/882322",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-mbs-yanyan-20261221",
+      "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
+      "start": "2026-12-22T01:30:00+09:00",
+      "end": null,
+      "category": "RADIO",
+      "location": "MBSラジオ",
+      "note": "公式表記は12月21日25:30。MBSラジオ・radikoの放送回。土曜のRadiotalk生配信とは別。",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/928350",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/928350",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-dig-20261224",
+      "artistId": "batten",
+      "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+      "source": "curated-calendar",
+      "start": "2026-12-24T12:30:00+09:00",
+      "end": "2026-12-24T16:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "FM福岡",
+      "note": "番組全体の放送枠。",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/893784",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/893784",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "revision": 1,
+      "present": true,
+      "deadline": null
+    },
+    {
+      "id": "batten-nack5-podcast-20261227",
+      "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+      "start": "2026-12-27T20:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "location": "NACK5 Podcast",
+      "note": "春乃・柳・逢里。",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/1074237",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1074237",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-rkb-20261228",
+      "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
+      "start": "2026-12-28T23:30:00+09:00",
+      "end": "2026-12-28T23:59:00+09:00",
+      "category": "RADIO",
+      "location": "RKBラジオ",
+      "note": "",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/880217",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/880217",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-mbs-yanyan-20261228",
+      "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
+      "start": "2026-12-29T01:30:00+09:00",
+      "end": null,
+      "category": "RADIO",
+      "location": "MBSラジオ",
+      "note": "公式表記は12月28日25:30。MBSラジオ・radikoの放送回。土曜のRadiotalk生配信とは別。",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/928351",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/928351",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-dig-20261231",
+      "artistId": "batten",
+      "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+      "source": "curated-calendar",
+      "start": "2026-12-31T12:30:00+09:00",
+      "end": "2026-12-31T16:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "FM福岡",
+      "note": "番組全体の放送枠。",
+      "evidence": "ばってん少女隊公式の案内。",
+      "sourceUrl": "https://battengirls.com/contents/880212",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/880212",
+          "type": "artist_official",
+          "checkedAt": "2026-11-30T03:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-11-30T03:20:05Z",
+      "timings": [],
+      "revision": 1,
+      "present": true,
+      "deadline": null
     }
   ],
   "notes": [
