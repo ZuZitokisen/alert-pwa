@@ -636,9 +636,9 @@ test('optional artists: default 7 groups, triple title gesture, separate selecti
  const raw=fs.readFileSync(new URL('./extended-schedule-v1.json',import.meta.url),'utf8'), f=fixture({now:'2026-12-01T01:00:00Z'});
  f.context.extraRaw=raw;f.run("localStorage.setItem('furin-extended-schedule-cache-v1',extraRaw);");
  const header=f.get('view-title'),tap=()=>f.run("scheduleHeaderTap({target:document.getElementById('view-title')})"),buttons=()=>f.get('artist-filters').querySelectorAll('button[data-artist]');
- assert.equal(buttons().length,8);f.run("chooseArtist('tokisen')");tap();tap();assert.equal(buttons().length,8);tap();assert.equal(buttons().length,12);assert.deepEqual(Array.from(buttons()).slice(-5).map(b=>b.getAttribute('data-artist')),['re-ge','akb48','morningmusume','juicejuice','monaki']);assert.equal(f.run('extendedArtists'),true);assert.equal(f.run('matching().length'),28);
- f.run("chooseArtist('juicejuice');");assert.equal(f.run('matching().length'),1);
- f.run("favorites.add(F.stableEventKey(matching()[0]));render()");assert.ok(f.get('favorites').textContent.includes('COUNTDOWN JAPAN'));
+ assert.equal(buttons().length,8);f.run("chooseArtist('tokisen')");tap();tap();assert.equal(buttons().length,8);tap();assert.equal(buttons().length,12);assert.deepEqual(Array.from(buttons()).slice(-5).map(b=>b.getAttribute('data-artist')),['re-ge','akb48','morningmusume','juicejuice','monaki']);assert.equal(f.run('extendedArtists'),true);assert.equal(f.run('matching().length'),JSON.parse(raw).events.length);
+ f.run("chooseArtist('juicejuice');");assert.equal(f.run('matching().length'),JSON.parse(raw).events.filter(e=>e.artistId==='juicejuice').length);
+ f.run("favorites.add(F.stableEventKey(matching().find(e=>e.title.includes('COUNTDOWN JAPAN'))));render()");assert.ok(f.get('favorites').textContent.includes('COUNTDOWN JAPAN'));
  tap();tap();tap();assert.equal(buttons().length,8);assert.equal(f.run('artist'),'tokisen');assert.equal(f.run('matching().length'),0);assert.equal(f.get('favorite-count').textContent,'0');assert.ok(!f.get('favorites').textContent.includes('COUNTDOWN JAPAN'));
  tap();tap();tap();assert.equal(buttons().length,12);assert.equal(f.run('artist'),'juicejuice');assert.equal(f.get('favorite-count').textContent,'1');assert.ok(f.get('favorites').textContent.includes('COUNTDOWN JAPAN'));assert.equal(f.run('artists.length'),7);
 });
