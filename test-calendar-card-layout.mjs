@@ -56,7 +56,7 @@ function fixture({events=[],now='2026-11-12T03:00:00Z'}={}){
  const storage=data=>({getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,String(v)),removeItem:k=>data.delete(k)});
  class Clock extends Date{constructor(...args){super(...(args.length?args:[now]));}static now(){return new Date(now).getTime();}}
  const context={document,Date:Clock,Intl,URL,Blob,console,location:{hash:'#calendar'},navigator:{},localStorage:storage(saved),sessionStorage:storage(session),setTimeout:()=>1,setInterval:()=>1,clearTimeout(){},getComputedStyle:()=>({paddingRight:'0px'}),window:{scrollX:0,scrollY:0,innerWidth:390,scrollTo(){},addEventListener(){}},AlertCalendarSubscriptions:{ARTISTS:['tokisen','re-ge']}};
- vm.createContext(context);vm.runInContext(features,context);vm.runInContext(artistConfig,context);
+ vm.createContext(context);vm.runInContext(features,context);vm.runInContext(artistConfig,context);vm.runInContext(fs.readFileSync(new URL("./extended-artists.js",import.meta.url),"utf8"),context);
  // Register actual UI handlers, but do not fetch production data or register a worker.
  const beforeStartup=source.slice(0,source.indexOf("window.addEventListener('hashchange',route);"));
  assert.ok(beforeStartup.length>source.length/2,'locate the app startup boundary');
@@ -285,8 +285,8 @@ test('News favorite toggles shared identity without opening change details',()=>
 test('News missing record retains previous facts and does not claim cancellation',()=>{
  const e=event('missing-news','2026-11-12'),f=fixture({events:[e]});f.context.news={kind:'unavailable',before:e,after:null,fields:[],revision:2,detected:'2026-11-12T04:00:00Z'};f.run('state.changes=[news];renderChanges()');const n=f.get('changes').querySelector('.event-card');assert.ok(n.classList.contains('missing'));assert.equal(n.classList.contains('cancelled'),false);assert.equal(n.querySelector('h3').textContent,e.title);assert.match(n.querySelector('.card-bottom-note').textContent,/中止とは判断していません/);assert.equal(f.context.news.before.present,true);n.querySelector('.card-open').click();assert.match(f.get('detail-content').textContent,/中止とは判断しません/);
 });
-test('v0.7.48 markup and worker asset versions match without touching push config',()=>{
- const sw=fs.readFileSync(new URL('./sw.js',import.meta.url),'utf8');assert.match(sw,/static-shell-v7-48/);for(const file of ['app.js','style.css','artist-config.js','schedule-store.js','calendar-subscriptions.js','pwa-update.js']){assert.ok(html.includes(file+'?v=0.7.48'));assert.ok(sw.includes(file+'?v=0.7.48'));}assert.ok(html.includes('v0.7.12'));assert.ok(html.includes('v0.7.9'));
+test('v0.7.49 markup and worker asset versions match without touching push config',()=>{
+ const sw=fs.readFileSync(new URL('./sw.js',import.meta.url),'utf8');assert.match(sw,/static-shell-v7-49/);for(const file of ['app.js','style.css','artist-config.js','schedule-store.js','calendar-subscriptions.js','pwa-update.js']){assert.ok(html.includes(file+'?v=0.7.49'));assert.ok(sw.includes(file+'?v=0.7.49'));}assert.ok(html.includes('v0.7.12'));assert.ok(html.includes('v0.7.9'));
 });
 
 test('News creation/missing captions avoid duplicates and time changes collapse',()=>{const e=event('compact-news','2026-11-12'),f=fixture({events:[e]});f.context.news={kind:'new',after:e,fields:['start','end','title'],revision:1,detected:'2026-11-12T04:00:00Z'};f.run('state.changes=[news];renderChanges()');assert.equal(f.get('changes').querySelector('.card-bottom-note').textContent,'New!');f.context.news.kind='updated';f.run('renderChanges()');assert.equal(f.get('changes').querySelector('.card-bottom-note').textContent,'更新 · 日時変更・タイトル変更');f.context.news.kind='unavailable';f.run('renderChanges()');assert.equal(f.get('changes').querySelector('.card-bottom-note').textContent,'中止とは判断していません');assert.equal((f.get('changes').textContent.match(/掲載消失/g)||[]).length,1);});
@@ -629,4 +629,16 @@ test('day agenda uses full-width cards without a timeline rail and keeps time in
  assert.ok(agenda.children.every(node=>node.classList.contains('event-card')));
  assert.match(agenda.children.find(n=>n.querySelector('h3').textContent==='timed').querySelector('.card-time').textContent,/10:00/);
  assert.match(agenda.children.find(n=>n.querySelector('h3').textContent==='unknown').querySelector('.card-time').textContent,/時刻未定/);
+});
+
+
+test('optional artists: default 7 groups, triple title gesture, separate selection and favorite isolation',()=>{
+ const raw=fs.readFileSync(new URL('./extended-schedule-v1.json',import.meta.url),'utf8'), f=fixture({now:'2026-12-01T01:00:00Z'});
+ f.context.extraRaw=raw;f.run("localStorage.setItem('furin-extended-schedule-cache-v1',extraRaw);");
+ const header=f.get('view-title'),tap=()=>f.run("scheduleHeaderTap({target:document.getElementById('view-title')})"),buttons=()=>f.get('artist-filters').querySelectorAll('button[data-artist]');
+ assert.equal(buttons().length,8);f.run("chooseArtist('tokisen')");tap();tap();assert.equal(buttons().length,8);tap();assert.equal(buttons().length,11);assert.equal(f.run('extendedArtists'),true);assert.equal(f.run('matching().length'),18);
+ f.run("chooseArtist('juicejuice');");assert.equal(f.run('matching().length'),1);
+ f.run("favorites.add(F.stableEventKey(matching()[0]));render()");assert.ok(f.get('favorites').textContent.includes('COUNTDOWN JAPAN'));
+ tap();tap();tap();assert.equal(buttons().length,8);assert.equal(f.run('artist'),'tokisen');assert.equal(f.run('matching().length'),0);assert.equal(f.get('favorite-count').textContent,'0');assert.ok(!f.get('favorites').textContent.includes('COUNTDOWN JAPAN'));
+ tap();tap();tap();assert.equal(buttons().length,11);assert.equal(f.run('artist'),'juicejuice');assert.equal(f.get('favorite-count').textContent,'1');assert.ok(f.get('favorites').textContent.includes('COUNTDOWN JAPAN'));assert.equal(f.run('artists.length'),7);
 });
