@@ -7,27 +7,48 @@ const kindNames={new:'新着',updated:'更新',unavailable:'掲載消失',restor
 const colors={BENEFIT:'#eaa75d',LIVE:'#e65091',EVENT:'#eaa75d',STREAM:'#8a6cdb',TV:'#6886d3',RADIO:'#4da79f',REMIND:'#cf8958',MEMO:'#8693a7'};
 const icons={BENEFIT:'◇',LIVE:'♬',EVENT:'◇',STREAM:'▷',TV:'▣',RADIO:'◉',REMIND:'◷',MEMO:'▤'};
 const artists=globalThis.ALERT_ARTISTS;
-const APP_RELEASE='0.7.48';
+const optionalArtists=globalThis.FurinOptionalArtists;
+let extendedArtists=false,extendedEvents=[],extendedGeneration=0;
+const displayArtists=()=>extendedArtists?[...artists,...optionalArtists.ARTISTS]:artists;
+const displayEvents=()=>extendedArtists?[...state.events,...extendedEvents]:state.events;
+const APP_RELEASE='0.7.49';
 const MONTH_NAMES=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const WEEKDAY_NAMES=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const artistOrder=['ebichu','batten','tokisen','tohokusan','oneloveoneheart','straightangeli','re-ge'];
-const getArtist=id=>artists.find(a=>a.id===id);
+const getArtist=id=>displayArtists().find(a=>a.id===id);
 const readKey=artists.some(a=>a.id==='ebichu')?'alert-pwa-curated-read-v5':artists.some(a=>a.id==='tohokusan')?'alert-pwa-curated-read-v4':artists.some(a=>a.id==='oneloveoneheart')?'alert-pwa-curated-read-v3':'alert-pwa-curated-read-v2';
 let state={events:[],changes:[],sources:[],outboxCount:0},artist='all',selectedArtists=new Set(),filter='all',agendaFilter='all',agendaRange='day',selectedWeekStart=null,view='calendar',returnView='calendar';
 let selectedDate=F.dateKey(new Date().toISOString()),period=selectedDate.slice(0,7)+'-01',requestGeneration=0,mutating=false,toastTimer,storageFailed=false;
 function stored(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback;}catch{storageFailed=true;return fallback;}}
 function save(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true;}catch{storageFailed=true;renderStorage();toast('保存領域を利用できません。この画面でのみ設定を保持します。');return false;}}
 const ARTIST_SELECTION_KEY='alert-pwa-artist-selection-v1';
+const EXTENDED_KEY='furin-extended-artists-v1',EXTENDED_SELECTION_KEY='furin-extended-artist-selection-v1';
+extendedArtists=!!optionalArtists&&!globalThis.FurinNative&&stored(EXTENDED_KEY,false)===true;
+if(extendedArtists)extendedEvents=optionalArtists.cached();
+const selectionKey=()=>extendedArtists?EXTENDED_SELECTION_KEY:ARTIST_SELECTION_KEY;
+async function refreshExtended(){if(!extendedArtists)return;const g=++extendedGeneration;const rows=await optionalArtists.refresh();if(g===extendedGeneration&&extendedArtists){if(rows!==null)extendedEvents=rows;render();}}
+function toggleExtendedArtists(){
+ if(!optionalArtists||globalThis.FurinNative||view!=='calendar')return;
+ extendedArtists=!extendedArtists;extendedGeneration++;save(EXTENDED_KEY,extendedArtists);
+ extendedEvents=extendedArtists?optionalArtists.cached():[];restoreArtistSelection();renderSources();render();
+ toast(extendedArtists?'追加アーティストを表示します（閲覧のみ）':'通常の7組に戻しました');
+ if(extendedArtists)refreshExtended();
+}
+let headerTapCount=0,headerTapAt=0;
+function scheduleHeaderTap(e){if(!optionalArtists||globalThis.FurinNative||view!=='calendar'||e.target?.closest?.('.view-title-icon'))return;
+ const now=Date.now();if(now-headerTapAt>700)headerTapCount=0;headerTapAt=now;
+ if(++headerTapCount===3){headerTapCount=0;toggleExtendedArtists();}}
+
 function restoreArtistSelection(){
- const saved=stored(ARTIST_SELECTION_KEY,[]);
- selectedArtists=new Set(Array.isArray(saved)&&saved.every(id=>typeof id==='string'&&artists.some(a=>a.id===id))?saved:[]);
+ const saved=stored(selectionKey(),[]);
+ selectedArtists=new Set(Array.isArray(saved)&&saved.every(id=>typeof id==='string'&&displayArtists().some(a=>a.id===id))?saved:[]);
  artist=selectedArtists.size===1?[...selectedArtists][0]:'all';
 }
 function chooseArtist(id){
- if(id!=='all'&&!artists.some(a=>a.id===id))return;
+ if(id!=='all'&&!displayArtists().some(a=>a.id===id))return;
  if(id==='all')selectedArtists.clear();else if(selectedArtists.has(id))selectedArtists.delete(id);else selectedArtists.add(id);
  artist=selectedArtists.size===1?[...selectedArtists][0]:'all';
- save(ARTIST_SELECTION_KEY,[...selectedArtists]);
+ save(selectionKey(),[...selectedArtists]);
 }
 restoreArtistSelection();
 const storedFavorites=stored('alert-pwa-favorites-v1',[]),storedSelected=stored('alert-pwa-selected-v1',[]),storedReminders=stored('alert-pwa-reminders-v2',{});
@@ -48,7 +69,7 @@ function statusBadge(e){return el('span',e.present===false?'掲載消失':status
 // Keep source categories and subscribed feeds stable; merge special-event categories only in the UI.
 function uiEvent(e){return e.category==='BENEFIT'?{...e,category:'EVENT'}:e;}
 function matchesArtist(id){return selectedArtists.size===0||selectedArtists.has(id);}
-function matching(extra={}){return F.filterEvents(state.events.filter(e=>matchesArtist(e.artistId)).map(uiEvent),{artist:'all',category:'all',status:'all',sort:'date',favorites,...extra});}
+function matching(extra={}){return F.filterEvents(displayEvents().filter(e=>matchesArtist(e.artistId)).map(e=>optionalArtists?.isExtra(e.artistId)?{...uiEvent(e),artist:getArtist(e.artistId).name}:uiEvent(e)),{artist:'all',category:'all',status:'all',sort:'date',favorites,...extra});}
 function activeEvents(){return matching().filter(e=>e.present!==false&&e.status!=='cancelled');}
 function artistSymbol(id){
  const specs={batten:{viewBox:"0 0 32 32",kind:"batten-cross",paths:[{d:"M8 8l16 16m0-16L8 24",fill:"none",stroke:"currentColor","stroke-width":"3.6","stroke-linecap":"round"}]},ebichu:{viewBox:'2 1 32 32',kind:'shrimp',paths:[{"d":"M25.4 12.2c1.1-.7 1.2-2.3.2-3.2-1.8-1.7-4.5-2.8-7.5-2.8-7 0-12.9 4.6-12.9 11 0 5.9 4.7 9.3 10.4 9.3 2.9 0 5.1-.9 7.3-2.5l-1.5-2.6c-1.8 1-3.4 1.3-5.1 1.1-3.2-.3-5.3-2.2-5.3-5 0-2.6 1.9-4.8 4.7-5.4 2.7-.6 4.4.9 6.4 1.2 1.3.2 2.4-.2 3.3-1.1Z","fill":"currentColor"},{"d":"M23.1 10.2C25.7 5.7 28.4 4 30.7 4.5M25.2 11c2.1-1.9 4-2 5.6-1.4","fill":"none","stroke":"currentColor","stroke-width":"1.35","stroke-linecap":"round"},{"d":"M12.5 7.6l2.4 4.9M7.4 11.6l4.1 3.4M5.7 17.5l5.6.9M9.1 23.9l4-2.3M22 9.8h.2","fill":"none","stroke":"var(--artist-face-bg)","stroke-width":"1.25","stroke-linecap":"round"},{"d":"M20.6 22.1c1.1-.8 2.2-1.3 3.5-1.5 2.1-.3 4 .1 5.3.9.5.3.5.9 0 1.2l-3 1.6c1.4.3 2.5.9 3.1 1.9.3.5.1 1-.4 1.1l-4 .5.8 1.7c.2.5-.1 1-.7.9-2.5-.3-4.7-2-5.7-4.4-.5-1.4-.1-2.9 1.1-3.9Z","fill":"currentColor"},{"d":"M21 23.7c1.2.2 2.9.1 4.8-.3M21.5 25.1c1.3.9 2.4 1.8 3.2 2.9","fill":"none","stroke":"var(--artist-face-bg)","stroke-width":"1.1","stroke-linecap":"round"}]},tohokusan:{viewBox:'0 0 34 34',kind:'san-brush',paths:[{d:'M16 2Q19 2 20 3L19 6 16 6Z M6 6Q16 7 25 6L27 4 30 8 7 8Z M9 9Q14 10 13 13L11 14Q11 11 9 9Z M23 9L27 10Q24 13 21 14L20 13Z M5 14Q17 15 27 14L29 12 32 16 8 16Q8 26 2 31L1 30Q5 23 5 14Z M13 17L16 18Q14 22 10 24L9 23Z M19 17L22 18 21 29 18 29Z M13 21Q20 22 26 21L28 19 30 23 12 23Z M12 25L26 25 28 23 30 27 12 27Z M8 29Q19 30 28 29L30 27 33 31 8 31Z',fill:'currentColor'}]},oneloveoneheart:{viewBox:'0 0 32 32',kind:'heart',paths:[{d:'M16 27S3 19.4 3 10.9C3 4.8 10.9 2.3 16 8c5.1-5.7 13-3.2 13 2.9C29 19.4 16 27 16 27Z',fill:'currentColor'}]},tokisen:{viewBox:'2.5 0 32 32',kind:'megaphone',paths:[{d:'M5 12h6l13-6v20l-13-6H5z',fill:'currentColor'},{d:'M27 10l3-2m-3 8h4m-4 6 3 2',fill:'none',stroke:'currentColor','stroke-width':'2.2','stroke-linecap':'round','stroke-linejoin':'round'}]},straightangeli:{viewBox:'0 0 32 30',kind:'wings',paths:[{d:'M5 27C3 23 4 18 8 15c4-3 10-3 16-11l4-3c1 6-3 12-9 16 5-2 8-5 11-8 0 6-5 11-12 13 4 0 7-2 10-4-2 6-8 9-14 8l7 1c-6 4-12 3-16 0Z',fill:'currentColor'},{d:'M7 25c2-5 6-8 11-11',fill:'none',stroke:'var(--artist-face-bg)','stroke-width':'1.3','stroke-linecap':'round'}]}};
@@ -59,7 +80,7 @@ function artistSymbol(id){
  return svg;
 }
 function renderArtists(){
- const list=[{id:'all',name:'すべてのアーティスト'},...artists.slice().sort((a,b)=>artistOrder.indexOf(a.id)-artistOrder.indexOf(b.id))],container=$('#artist-filters');
+ const list=[{id:'all',name:'すべてのアーティスト'},...displayArtists().slice().sort((a,b)=>(artistOrder.includes(a.id)?artistOrder.indexOf(a.id):7+optionalArtists?.ARTISTS.findIndex(x=>x.id===a.id))-(artistOrder.includes(b.id)?artistOrder.indexOf(b.id):7+optionalArtists?.ARTISTS.findIndex(x=>x.id===b.id)))],container=$('#artist-filters');
  const existing=[...container.querySelectorAll('button[data-artist]')];
  const buttons=list.map(a=>{
   let button=existing.find(b=>b.getAttribute('data-artist')===a.id);
@@ -81,6 +102,7 @@ function renderArtists(){
  // or move focus. The static first-paint markup already has this same shape.
  if(existing.length!==buttons.length||existing.some((button,index)=>button!==buttons[index]))container.replaceChildren(...buttons);
  container.setAttribute('data-all-selected',String(selectedArtists.size===0));
+ container.setAttribute('data-extended',String(extendedArtists));
 }
 
 function toggleFavorite(e){const key=F.stableEventKey(e);favorites.has(key)?favorites.delete(key):favorites.add(key);save('alert-pwa-favorites-v1',[...favorites]);render();}
@@ -207,7 +229,7 @@ function openEvent(e,origin){
    const add=el('button','カレンダーに追加');add.type='button';add.onclick=async()=>{try{const r=await globalThis.FurinNative.addCalendarEvent(e.id);if(!r.ok)toast('日時を確認できませんでした。');}catch{toast('本体カレンダーを開けませんでした。');}};area.append(add);
  }
  appendSourcesAndTimes(area,e);
- openDialog(origin);globalThis.AlertPush?.mountPersonalBell?.(bell,e);}
+ openDialog(origin);if(!optionalArtists?.isExtra(e.artistId))globalThis.AlertPush?.mountPersonalBell?.(bell,e);}
 let subscriptionChoices=new Set();
 function openSubscriptions(artistId){
  if(artistId&&S.ARTISTS.includes(artistId))subscriptionChoices=new Set([artistId+'-all']);
@@ -321,7 +343,7 @@ function visibleCards(){
  return date?events.filter(e=>matchesSearchDate(e,date)):events;
 }
 function renderCards(){const list=visibleCards();$('#cards').replaceChildren(...(list.length?list.map(e=>card(e)):[el('p','該当する予定はありません。','empty')]));const f=matching({favoritesOnly:true});$('#favorites').replaceChildren(...(f.length?f.map(e=>card(e)):[el('p','お気に入りはまだありません。','empty')]));renderSelection();}
-function renderSelection(){const eligible=visibleCards().filter(e=>F.exportEligibility(e).eligible),all=eligible.length>0&&eligible.every(e=>selected.has(F.stableEventKey(e)));$('#select-visible').checked=all;$('#select-visible').indeterminate=!all&&eligible.some(e=>selected.has(F.stableEventKey(e)));$('#select-visible').disabled=!eligible.length;const count=state.events.filter(e=>selected.has(F.stableEventKey(e))&&F.exportEligibility(e).eligible).length;$('#selected-count').textContent=count;$('#export-selected').disabled=!count;}
+function renderSelection(){const eligible=visibleCards().filter(e=>!optionalArtists?.isExtra(e.artistId)&&F.exportEligibility(e).eligible),all=eligible.length>0&&eligible.every(e=>selected.has(F.stableEventKey(e)));$('#select-visible').checked=all;$('#select-visible').indeterminate=!all&&eligible.some(e=>selected.has(F.stableEventKey(e)));$('#select-visible').disabled=!eligible.length;const count=state.events.filter(e=>selected.has(F.stableEventKey(e))&&F.exportEligibility(e).eligible).length;$('#selected-count').textContent=count;$('#export-selected').disabled=!count;}
 // Calendar stays in month view. Range selection only changes the cards below it.
 function calendarEvent(e,key=period){const b=el('button',e.title,`calendar-event ${e.status}`);b.type='button';b.style.setProperty('--event-color',colorFor(e));b.title=`${e.title} · ${statusNames[e.status]} · ${timing(e)}`;b.onclick=()=>selectDay(key);return b;}
 // Keep the gesture state outside date nodes because selection replaces the calendar DOM.
@@ -396,7 +418,7 @@ function changeCard(change){
 }
 function renderChanges(){const list=state.changes.filter(c=>matchesArtist((c.after||c.before)?.artistId)).map(changeCard);$('#changes').replaceChildren(...(list.length?list:[el('p','新着・変更はまだありません。','empty')]));}
 function renderStorage(){$('#storage-status').replaceChildren(el('span','このブラウザへの保存'),el('strong',storageFailed?'利用できません':'端末内のみ'));}
-function render(){reconcileReadMarker();renderArtists();renderCalendar();renderCards();renderChanges();renderStorage();$('#favorite-count').textContent=state.events.filter(e=>favorites.has(F.stableEventKey(e))).length;$('#unread').textContent=state.changes.filter(c=>c.id>readThrough).length;const source=state.sources[0];$('#connection').classList.toggle('offline',!!source?.error);$('#connection').textContent=source?.error?source.error:`${state.events.length}件 · データ更新 ${prettyDate(state.generatedAt)}`;if(state.storageAvailable===false){storageFailed=true;renderStorage();}}
+function render(){reconcileReadMarker();renderArtists();renderCalendar();renderCards();renderChanges();renderStorage();$('#favorite-count').textContent=displayEvents().filter(e=>favorites.has(F.stableEventKey(e))).length;$('#unread').textContent=state.changes.filter(c=>c.id>readThrough).length;const source=state.sources[0];$('#connection').classList.toggle('offline',!!source?.error);$('#connection').textContent=source?.error?source.error:`${displayEvents().length}件 · データ更新 ${prettyDate(state.generatedAt)}`;if(state.storageAvailable===false){storageFailed=true;renderStorage();}}
 function markFurinReady(mode){
  const root=globalThis.document?.documentElement;if(!root)return;
  const publish=()=>{root.dataset.furinReady=mode;globalThis.window?.dispatchEvent?.(new Event('furin-calendar-ready'));};
@@ -531,6 +553,8 @@ if(hash==='settings'||hash==='about')$('#news-other-tab')?.click();
 view=['calendar','favorites','changes'].includes(hash)?hash:['find','cards','watch'].includes(hash)?'search':['about','settings'].includes(hash)?'changes':'calendar';
 const names={calendar:'Schedule',search:'Search',favorites:'Favorite',changes:globalThis.FurinPresentation?.current.newsLabel||'News & Setting'};
 $('#view-title').textContent=names[view];
+if(optionalArtists&&!globalThis.FurinNative&&view==='calendar'){$('#view-title').setAttribute('aria-description','3回押すと追加アーティストの表示を切り替えます');$('#view-title').tabIndex=0;}else{$('#view-title').removeAttribute('aria-description');$('#view-title').tabIndex=-1;}
+if(view!==previousView)headerTapCount=0;
 const menuIcon=$(`nav [data-view="${view}"] > span:first-child`);
 if(menuIcon){const icon=menuIcon.cloneNode(true);icon.className='view-title-icon';icon.setAttribute('aria-hidden','true');$('#view-title').prepend(icon);}
 const back=$('#back-to-view'),leavingLegacySearch=view==='search'&&hash==='find'&&!back.hidden;back.hidden=!['cards','watch'].includes(hash);back.href='#changes';back.setAttribute('aria-label',(globalThis.FurinPresentation?.current.newsLabel||'News & Setting')+'に戻る');
@@ -577,7 +601,7 @@ function initAppearance(){
 initAppearance();
 $('#refresh').onclick=refreshApp;$('#search').oninput=renderCards;$('#sort').onchange=renderCards;document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderCards();});$('#agenda-sort').onchange=renderAgenda;document.querySelectorAll('[data-agenda-filter]').forEach(b=>b.onclick=()=>{agendaFilter=b.dataset.agendaFilter;document.querySelectorAll('[data-agenda-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderAgenda();});$('#month-label').onclick=selectMonth;$('.calendar-panel').onclick=e=>{if(e.target.closest('button,a,input,select'))return;const day=e.target.closest('.day-cell');if(day)activateCalendarDate(day.dataset.date,e);};
 function movePeriod(direction){const d=dayDate(period);d.setUTCMonth(d.getUTCMonth()+direction);period=F.dateKey(d.toISOString()).slice(0,7)+'-01';selectedDate=period;agendaRange='month';selectedWeekStart=null;renderCalendar();}
-$('#prev-period').onclick=()=>movePeriod(-1);$('#next-period').onclick=()=>movePeriod(1);$('#today').onclick=selectToday;$('#read-all').onclick=()=>{readThrough=Math.max(readThrough,...state.changes.map(c=>c.id));save(readKey,readThrough);render();toast('確認済みにしました。履歴は残ります。');};$('#select-visible').onchange=()=>{for(const e of visibleCards().filter(e=>F.exportEligibility(e).eligible)){const key=F.stableEventKey(e);$('#select-visible').checked?selected.add(key):selected.delete(key);}save('alert-pwa-selected-v1',[...selected]);renderCards();};$('#export-selected').onclick=()=>openExport(state.events.filter(e=>selected.has(F.stableEventKey(e))));
+$('#prev-period').onclick=()=>movePeriod(-1);$('#next-period').onclick=()=>movePeriod(1);$('#today').onclick=selectToday;$('#read-all').onclick=()=>{readThrough=Math.max(readThrough,...state.changes.map(c=>c.id));save(readKey,readThrough);render();toast('確認済みにしました。履歴は残ります。');};$('#select-visible').onchange=()=>{for(const e of visibleCards().filter(e=>!optionalArtists?.isExtra(e.artistId)&&F.exportEligibility(e).eligible)){const key=F.stableEventKey(e);$('#select-visible').checked?selected.add(key):selected.delete(key);}save('alert-pwa-selected-v1',[...selected]);renderCards();};$('#export-selected').onclick=()=>openExport(state.events.filter(e=>selected.has(F.stableEventKey(e))));
 setupNewsTabs();$('#available-app-update').onclick=showAvailableAppRelease;
 document.querySelectorAll('[data-view]').forEach(link=>link.addEventListener('click',preventActiveTabNavigation));
-$('#source-list').replaceChildren(...artists.map(a=>{const row=el('div','','source-item'),link=el('a','公式サイト ↗');link.href=a.officialUrl;link.target='_blank';link.rel='noopener noreferrer';row.append(el('strong',a.name),link);return row;}));window.addEventListener('click',resetCalendarDateTap,true);window.addEventListener('hashchange',route);document.addEventListener('visibilitychange',()=>{if(!document.hidden){refresh();checkAppRelease();}});if(!globalThis.FurinNative&&'serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>toast('オフライン用の準備ができませんでした。'));renderArtists();route();initScheduleScroll();refresh({notice:takeAppReloadNotice(),bootstrap:true});window.addEventListener('furin-presentation-changed',()=>{renderAgenda();if(view==='changes'){const title=$('#view-title'),icon=title.querySelector('.view-title-icon');title.replaceChildren(...(icon?[icon]:[]),document.createTextNode(globalThis.FurinPresentation.current.newsLabel));}});window.addEventListener('furin-launch-closed',checkAppRelease,{once:true});checkAppRelease();setInterval(()=>{if(!document.hidden)checkAppRelease();},300000);
+function renderSources(){$('#source-list').replaceChildren(...displayArtists().map(a=>{const row=el('div','','source-item'),link=el('a','公式サイト ↗');link.href=a.officialUrl;link.target='_blank';link.rel='noopener noreferrer';row.append(el('strong',a.name),link);return row;}));}renderSources();document.addEventListener('click',e=>{if(!e.target.closest?.('#view-title'))headerTapCount=0;},true);$('#view-title').addEventListener('click',scheduleHeaderTap);$('#view-title').addEventListener('keydown',e=>{if(view==='calendar'&&!e.repeat&&(e.key==='Enter'||e.key===' ')){e.preventDefault();scheduleHeaderTap(e);}});window.addEventListener('click',resetCalendarDateTap,true);window.addEventListener('hashchange',route);document.addEventListener('visibilitychange',()=>{if(!document.hidden){refresh();refreshExtended();checkAppRelease();}});if(!globalThis.FurinNative&&'serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>toast('オフライン用の準備ができませんでした。'));renderArtists();route();initScheduleScroll();refresh({notice:takeAppReloadNotice(),bootstrap:true});refreshExtended();window.addEventListener('furin-presentation-changed',()=>{renderAgenda();if(view==='changes'){const title=$('#view-title'),icon=title.querySelector('.view-title-icon');title.replaceChildren(...(icon?[icon]:[]),document.createTextNode(globalThis.FurinPresentation.current.newsLabel));}});window.addEventListener('furin-launch-closed',checkAppRelease,{once:true});checkAppRelease();setInterval(()=>{if(!document.hidden)checkAppRelease();},300000);

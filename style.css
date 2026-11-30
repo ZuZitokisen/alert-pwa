@@ -520,3 +520,16 @@ html[data-furin-native]:not([data-furin-launch]) body::before{
  html[data-furin-native] .sidebar{padding-top:calc(24px + var(--furin-safe-top))}
  html[data-furin-native] .calendar-panel{top:calc(12px + var(--furin-safe-top))}
 }
+
+/* Expanded view is an independent layout; the normal eight buttons are unchanged. */
+#view-title{touch-action:manipulation}
+#artist-filters.artist-pills[data-extended=true]{grid-template-columns:repeat(6,minmax(0,1fr));width:306px;max-width:100%;row-gap:2px}
+#artist-filters[data-extended=true]::before{width:calc(100% / 6 + 2px);height:48px;bottom:auto}
+#artist-filters[data-extended=true][data-all-selected=true]::before{width:calc(100% + 2px);height:auto;bottom:0;border-radius:22px}
+#artist-filters [data-artist=akb48]{--artist-ink:#a53a53;--artist-selected:#f49ab0}
+#artist-filters [data-artist=morningmusume]{--artist-ink:#4857a0;--artist-selected:#aebaff}
+#artist-filters [data-artist=juicejuice]{--artist-ink:#ae6927;--artist-selected:#f8ba7f}
+#artist-filters [data-artist=akb48] .artist-label,#artist-filters [data-artist=juicejuice] .artist-label{font-size:10px;font-weight:800}
+:root[data-theme=dark] #artist-filters [data-artist=akb48]{--artist-ink:#f49ab0}
+:root[data-theme=dark] #artist-filters [data-artist=morningmusume]{--artist-ink:#aebaff}
+:root[data-theme=dark] #artist-filters [data-artist=juicejuice]{--artist-ink:#f8ba7f}
