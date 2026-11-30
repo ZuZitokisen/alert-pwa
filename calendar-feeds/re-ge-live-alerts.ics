@@ -4,6 +4,25 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:RE-GE / ライブ・イベント（通知あり）
 BEGIN:VEVENT
+UID:public-v1-a124f6ca49ee0bf91b4cadf4b2e972a59f909c93547f6f3ccb8eb94c3f84f
+ 51a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20270123T040000Z
+DTEND:20270123T080000Z
+SUMMARY:スタプラFuture Culture Festival（かも？）
+DESCRIPTION:12:00開場、13:00開演、17:00終演予定。個別出演時
+ 刻未発表。大人9900円。\n主催者の出演者一覧に掲載。
+ 本人側の個別発表未確認。\nhttps://entame.knt.co.jp/tour/2027/0
+ 1/starplanet_2027/
+LOCATION:アリーナ立川立飛
+URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-102eef82531fb3237a614fd8574e73f5a2612a8aa2578e26f61e5377f6a3e
  8af@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261123T151933Z

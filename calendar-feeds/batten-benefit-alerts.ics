@@ -231,6 +231,79 @@ DESCRIPTION:「ちゅぴ」福岡 特典会 第6部 · グループ動画
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-aeecb5853182567c486797ee9c8fe999b1426a641bd25264802f4cbd66d2f
+ a36@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20261210T145900Z
+SUMMARY:スタプラFuture Culture Festival 先行抽選締切（かも？
+ ）
+DESCRIPTION:抽選結果は12/18頃予定。\n主催者の出演者一覧
+ に掲載。本人側の個別発表未確認。\nhttps://entame.knt.co.jp
+ /tour/2027/01/starplanet_2027/
+LOCATION:
+URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f18fce20628a773d1b42dd19b5c19386bfadb01422703084ba7195c75497a
+ ef1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20261130T110000Z
+SUMMARY:スタプラFuture Culture Festival 先行抽選受付開始（か
+ も？）
+DESCRIPTION:抽選受付。12/10 23:59まで。\n主催者の出演者一
+ 覧に掲載。本人側の個別発表未確認。\nhttps://entame.knt.co
+ .jp/tour/2027/01/starplanet_2027/
+LOCATION:
+URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-0929e40097c6eb013530f43e4e2c44accbf94355cc216dd3ded652bac1ba9
+ 9b9@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20261223T060000Z
+SUMMARY:スタプラFuture Culture Festival 当選者入金締切（かも
+ ？）
+DESCRIPTION:当選者のみ。\n主催者の出演者一覧に掲載。本
+ 人側の個別発表未確認。\nhttps://entame.knt.co.jp/tour/2027/01/s
+ tarplanet_2027/
+LOCATION:
+URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-67977bbcd5e3484aef2ec7b7b1c4e6953b420ea5852dc6d0ee162a60e8623
+ 36f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+SUMMARY:スタプラFuture Culture Festival 抽選結果通知（予定）
+ （かも？）（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n12/18頃。正確な通知時刻未発表。\n主催者の出演者
+ 一覧に掲載。本人側の個別発表未確認。\nhttps://entame.knt
+ .co.jp/tour/2027/01/starplanet_2027/
+LOCATION:
+URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-2f594189c117f2b77712395cfe0a61cbeecc693718adbaefb0017ceeca773
  e47@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T191634Z

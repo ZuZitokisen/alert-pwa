@@ -353,6 +353,135 @@ DESCRIPTION:安杜羽加MC FM FUJI「音楽解放区」
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-f89d750bf976eec785b8777c596c45bbfc6bb220d6519deab43f55dd9f594
+ 7a7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20261210T145900Z
+SUMMARY:スタプラFuture Culture Festival 先行抽選締切
+DESCRIPTION:抽選結果は12/18頃予定。\n本人公式の告知と主
+ 催者情報を確認。\nhttps://entame.knt.co.jp/tour/2027/01/starplanet
+ _2027/\nhttps://madeintohoku.com/contents/1133400
+LOCATION:
+URL:https://madeintohoku.com/contents/1133400
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:スタプラFuture Culture Festival 先行抽選締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:スタプラFuture Culture Festival 先行抽選締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f41b64007ab94cb21e10cf6e79d830427ab24013cc44a5f5ad396ea545fce
+ 6ef@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20270123T040000Z
+DTEND:20270123T080000Z
+SUMMARY:スタプラFuture Culture Festival
+DESCRIPTION:12:00開場、13:00開演、17:00終演予定。個別出演時
+ 刻未発表。大人9900円。\n本人公式の告知と主催者情報
+ を確認。\nhttps://entame.knt.co.jp/tour/2027/01/starplanet_2027/\nhttp
+ s://madeintohoku.com/contents/1133400
+LOCATION:アリーナ立川立飛
+URL:https://madeintohoku.com/contents/1133400
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:スタプラFuture Culture Festival
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:スタプラFuture Culture Festival
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-d187c6c6ed1363c01bee763ac848b337714d65bc3a09adc7d0be9d210f580
+ e22@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20261130T110000Z
+SUMMARY:スタプラFuture Culture Festival 先行抽選受付開始
+DESCRIPTION:抽選受付。12/10 23:59まで。\n本人公式の告知と
+ 主催者情報を確認。\nhttps://entame.knt.co.jp/tour/2027/01/starpla
+ net_2027/\nhttps://madeintohoku.com/contents/1133400
+LOCATION:
+URL:https://madeintohoku.com/contents/1133400
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:スタプラFuture Culture Festival 先行抽選受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:スタプラFuture Culture Festival 先行抽選受付開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b21fd20b0135005047f3a308d217817844da4779aa8a20fb8385855f2ebad
+ f5d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART:20261223T060000Z
+SUMMARY:スタプラFuture Culture Festival 当選者入金締切
+DESCRIPTION:当選者のみ。\n本人公式の告知と主催者情報を
+ 確認。\nhttps://entame.knt.co.jp/tour/2027/01/starplanet_2027/\nhttps:/
+ /madeintohoku.com/contents/1133400
+LOCATION:
+URL:https://madeintohoku.com/contents/1133400
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:スタプラFuture Culture Festival 当選者入金締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:スタプラFuture Culture Festival 当選者入金締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-32441710fc9ae534f5fc7ded0a24b386f693d16a09865466229cb346f8b99
+ a6d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261130T112130Z
+CREATED:20261130T112130Z
+LAST-MODIFIED:20261130T112130Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+SUMMARY:スタプラFuture Culture Festival 抽選結果通知（予定）
+ （時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n12/18頃。正確な通知時刻未発表。\n本人公式の告知
+ と主催者情報を確認。\nhttps://entame.knt.co.jp/tour/2027/01/star
+ planet_2027/\nhttps://madeintohoku.com/contents/1133400
+LOCATION:
+URL:https://madeintohoku.com/contents/1133400
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-0c479d54a0c8c4d0191bdc6832bd8837193a219013fc2fe541d130ed8d94e
  092@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261125T052005Z
