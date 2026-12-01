@@ -518,20 +518,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-e011b60f75814d5e1c5ee56828c1b1a47097a829c8a07dd6808c026650171
  520@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261201T121803Z
+DTSTAMP:20261201T151736Z
 CREATED:20261201T121803Z
-LAST-MODIFIED:20261201T121803Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270102
+LAST-MODIFIED:20261201T151736Z
+SEQUENCE:1
+DTSTART:20270102T093000Z
+DTEND:20270102T095400Z
 SUMMARY:FM FUJI「GIRLS♡GIRLS♡GIRLS=flying high＝ Straight Angeliの
- エンジェルタイム」（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n本人公式スケジュールの日付を確認。開始・終了時
- 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
- 細のイベント日付属性・見出し・カテゴリ。公開日を
- 開催日として使用していません。\nhttps://straight-angeli.com
- /schedule/item-1382/
-LOCATION:
+ エンジェルタイム」
+DESCRIPTION:期間限定レギュラー。毎週土曜、初回は1月2日
+ 。終了時期未発表。\n本人公式ニュースで初回・時刻を
+ 確認。\nhttps://straight-angeli.com/news/item-1381/\nhttps://straight-a
+ ngeli.com/schedule/item-1382/
+LOCATION:FM FUJI
 URL:https://straight-angeli.com/schedule/item-1382/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

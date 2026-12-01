@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-01T12:18:03.365Z",
-  "dataGeneratedAt": "2026-12-01T12:18:03.365Z",
+  "dataVersion": "2026-12-02-official-media",
+  "dataGeneratedAt": "2026-12-01T15:17:36Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "29b9f8cd20ed6d00d2881e538257806f51a4d9d421c669c5a8ec0f14896ba0c0",
+  "inputSha256": "0e8ca45142404475a61ab71f6c40bbfa0b10cd6a4d5551e19d1dc76ad7e2fd63",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 212,
+      "count": 213,
       "omittedUnknownDate": 10,
-      "sha256": "33054debf119f91abfbeed2de19e0902697f0e2bdd397122b469cbefc8d4ad87"
+      "sha256": "c28083389eae66adcd23e571d349e9bdddc418c54eecc904a54587c19e9125e8"
     },
     {
       "id": "tokisen-live",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media.ics",
-      "count": 130,
+      "count": 131,
       "omittedUnknownDate": 2,
-      "sha256": "94018f823e03df0e12a58c60b8616c6be04fa7992d02e04af36e77a37adc93da"
+      "sha256": "f65341c869fc6a30b6b067f93b60168062955789eb2aafbd4cbf29a0f0b5683a"
     },
     {
       "id": "tokisen-other",
@@ -118,7 +118,7 @@
       "path": "calendar-feeds/straightangeli-all.ics",
       "count": 46,
       "omittedUnknownDate": 0,
-      "sha256": "7c91dd6df276a2fc4d3169245d8c10789c112963aeb47590d305008cd6e16989"
+      "sha256": "7c29f671d2aed47150bdda23fda2425ffcd46567ce308f486e85c615d993e3b3"
     },
     {
       "id": "straightangeli-live",
@@ -148,7 +148,7 @@
       "path": "calendar-feeds/straightangeli-media.ics",
       "count": 27,
       "omittedUnknownDate": 0,
-      "sha256": "a50fe61ad09187369d2944c401ac608d4078d36a4da9146a2cf5ed1f10eaf871"
+      "sha256": "4898f76815fff520812de56a65f2e25b47aaceb2accf3d3a2b73c56fec67556c"
     },
     {
       "id": "straightangeli-other",
