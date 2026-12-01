@@ -652,16 +652,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-3d9513924e34f2a208463ff756628e36a74d48429333ba376f21925a4a57e
  529@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261121T131516Z
+DTSTAMP:20261201T232049Z
 CREATED:20261121T131516Z
-LAST-MODIFIED:20261121T131516Z
-SEQUENCE:0
+LAST-MODIFIED:20261201T232049Z
+SEQUENCE:1
 DTSTART:20261217T143000Z
 SUMMARY:DJ To-i & Yackle Pre.「FRIEFES Vol.03」
-DESCRIPTION:安本彩花がDJ YASUMOTOとして出演。23:30はイベン
- ト全体の開始。個別の出演時刻・終演時刻は未発表。\n
- 私立恵比寿中学公式スケジュールで確認。\nhttps://www.shi
- ritsuebichu.jp/media/97269/
+DESCRIPTION:安本彩花がDJ YASUMOTOとして出演。イベント全体
+ は12/17 23:30開始、DJ YASUMOTO出演枠は翌12/18 01:10〜01:40。終
+ 演時刻は未発表（LAST）。\n私立恵比寿中学公式スケジ
+ ュールおよび公式タイムテーブルで確認。\nhttps://www.shi
+ ritsuebichu.jp/media/97269/\nhttps://www.shiritsuebichu.jp/news/16287/
 LOCATION:Ebisu TimeOut Café & Diner + KATA
 URL:https://www.shiritsuebichu.jp/media/97269/
 STATUS:CONFIRMED
@@ -675,6 +676,68 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:DJ To-i & Yackle Pre.「FRIEFES Vol.03」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9f9d6e77d6fa7de073d35b86e41add2ea2b6e63e7ccae466ea751df9804ae
+ d53@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261201T232049Z
+CREATED:20261201T232049Z
+LAST-MODIFIED:20261201T232049Z
+SEQUENCE:0
+DTSTART:20261203T145900Z
+SUMMARY:「FRIEFES Vol.03」オフィシャルグッズ事前購入予約
+ 締切
+DESCRIPTION:事前購入予約（抽選）。イベント当日の物販時
+ 間に現金支払い。当日販売もあり。\n私立恵比寿中学公
+ 式告知で予約期間を確認。\nhttps://www.shiritsuebichu.jp/news/1
+ 6287/
+LOCATION:オンライン予約
+URL:https://www.shiritsuebichu.jp/news/16287/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:「FRIEFES Vol.03」オフィシャルグッズ事前購入予
+ 約締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:「FRIEFES Vol.03」オフィシャルグッズ事前購入予
+ 約締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-daeb6c765023ee58694b7aa7282f4e108928d216667bd504434dba64ae384
+ 262@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261201T232049Z
+CREATED:20261201T232049Z
+LAST-MODIFIED:20261201T232049Z
+SEQUENCE:0
+DTSTART:20261201T120000Z
+SUMMARY:「FRIEFES Vol.03」オフィシャルグッズ事前購入予約
+ 開始
+DESCRIPTION:事前購入予約（抽選）。イベント当日の物販時
+ 間に現金支払い。当日販売もあり。\n私立恵比寿中学公
+ 式告知で予約期間を確認。\nhttps://www.shiritsuebichu.jp/news/1
+ 6287/
+LOCATION:オンライン予約
+URL:https://www.shiritsuebichu.jp/news/16287/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT35H
+DESCRIPTION:「FRIEFES Vol.03」オフィシャルグッズ事前購入予
+ 約開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT50H
+DESCRIPTION:「FRIEFES Vol.03」オフィシャルグッズ事前購入予
+ 約開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

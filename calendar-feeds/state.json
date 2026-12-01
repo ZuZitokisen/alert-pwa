@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-official-media",
-  "dataGeneratedAt": "2026-12-01T15:17:36Z",
-  "inputSha256": "7af754db69feeb0da1362b197ec8390cf915f2cce94a820232aa95db59b114bb",
+  "dataVersion": "2026-12-02-friefes-timetable-goods",
+  "dataGeneratedAt": "2026-12-01T23:20:49Z",
+  "inputSha256": "8d642709a54a121e9ec68c12f8f6d4f623b6a5ade1b8fbc63266114e99182116",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -3436,15 +3436,16 @@
         "end": null,
         "allDay": false,
         "location": "Ebisu TimeOut Café & Diner + KATA",
-        "publicNote": "安本彩花がDJ YASUMOTOとして出演。23:30はイベント全体の開始。個別の出演時刻・終演時刻は未発表。\n私立恵比寿中学公式スケジュールで確認。",
+        "publicNote": "安本彩花がDJ YASUMOTOとして出演。イベント全体は12/17 23:30開始、DJ YASUMOTO出演枠は翌12/18 01:10〜01:40。終演時刻は未発表（LAST）。\n私立恵比寿中学公式スケジュールおよび公式タイムテーブルで確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://www.shiritsuebichu.jp/media/97269/"
+          "https://www.shiritsuebichu.jp/media/97269/",
+          "https://www.shiritsuebichu.jp/news/16287/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-21T13:15:16.638Z",
-      "modified": "2026-11-21T13:15:16.638Z",
+      "modified": "2026-12-01T23:20:49Z",
       "lastTiming": {
         "start": "2026-12-17T23:30:00+09:00",
         "end": null,
@@ -3453,6 +3454,70 @@
       "memberships": [
         "ebichu-all",
         "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-friefes-goods-20261201-deadline\"]",
+      "uid": "public-v1-9f9d6e77d6fa7de073d35b86e41add2ea2b6e63e7ccae466ea751df9804aed53@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-friefes-goods-20261201-deadline",
+        "category": "benefit",
+        "title": "「FRIEFES Vol.03」オフィシャルグッズ事前購入予約締切",
+        "start": "2026-12-03T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オンライン予約",
+        "publicNote": "事前購入予約（抽選）。イベント当日の物販時間に現金支払い。当日販売もあり。\n私立恵比寿中学公式告知で予約期間を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16287/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-01T23:20:49Z",
+      "modified": "2026-12-01T23:20:49Z",
+      "lastTiming": {
+        "start": "2026-12-03T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-friefes-goods-20261201-open\"]",
+      "uid": "public-v1-daeb6c765023ee58694b7aa7282f4e108928d216667bd504434dba64ae384262@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-friefes-goods-20261201-open",
+        "category": "benefit",
+        "title": "「FRIEFES Vol.03」オフィシャルグッズ事前購入予約開始",
+        "start": "2026-12-01T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オンライン予約",
+        "publicNote": "事前購入予約（抽選）。イベント当日の物販時間に現金支払い。当日販売もあり。\n私立恵比寿中学公式告知で予約期間を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16287/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-01T23:20:49Z",
+      "modified": "2026-12-01T23:20:49Z",
+      "lastTiming": {
+        "start": "2026-12-01T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
       ]
     },
     {
@@ -20903,5 +20968,5 @@
       ]
     }
   ],
-  "integritySha256": "0f48d1aff19a0b07b2db2f75d770292b2c6e89e90e9f46b3d8c723989e5f83ee"
+  "integritySha256": "01bb0f312364586f7715e1a522c3a8f3c45fed38232febfcd813df666d3ebce0"
 }

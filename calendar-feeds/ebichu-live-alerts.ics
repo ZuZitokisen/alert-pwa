@@ -187,16 +187,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-3d9513924e34f2a208463ff756628e36a74d48429333ba376f21925a4a57e
  529@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261121T131516Z
+DTSTAMP:20261201T232049Z
 CREATED:20261121T131516Z
-LAST-MODIFIED:20261121T131516Z
-SEQUENCE:0
+LAST-MODIFIED:20261201T232049Z
+SEQUENCE:1
 DTSTART:20261217T143000Z
 SUMMARY:DJ To-i & Yackle Pre.「FRIEFES Vol.03」
-DESCRIPTION:安本彩花がDJ YASUMOTOとして出演。23:30はイベン
- ト全体の開始。個別の出演時刻・終演時刻は未発表。\n
- 私立恵比寿中学公式スケジュールで確認。\nhttps://www.shi
- ritsuebichu.jp/media/97269/
+DESCRIPTION:安本彩花がDJ YASUMOTOとして出演。イベント全体
+ は12/17 23:30開始、DJ YASUMOTO出演枠は翌12/18 01:10〜01:40。終
+ 演時刻は未発表（LAST）。\n私立恵比寿中学公式スケジ
+ ュールおよび公式タイムテーブルで確認。\nhttps://www.shi
+ ritsuebichu.jp/media/97269/\nhttps://www.shiritsuebichu.jp/news/16287/
 LOCATION:Ebisu TimeOut Café & Diner + KATA
 URL:https://www.shiritsuebichu.jp/media/97269/
 STATUS:CONFIRMED

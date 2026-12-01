@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-official-media",
-  "dataGeneratedAt": "2026-12-01T15:17:36Z",
+  "dataVersion": "2026-12-02-friefes-timetable-goods",
+  "dataGeneratedAt": "2026-12-01T23:20:49Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "c36a41955dcd2a8787cde7089c3f6a0156045bde3afe325270e6d522e7c329f2",
+  "inputSha256": "d5d71b65a464624997eec59d4e870bbf59504d7ac6f540a988eccd7fc3a9aeae",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all.ics",
-      "count": 119,
+      "count": 121,
       "omittedUnknownDate": 0,
-      "sha256": "494a5abd1cd38727837023711a1affd353cba691edff8391261588a5ffb7e36f"
+      "sha256": "77895eb48819005977a43ceb457c85d5dcf7a34e34ea273deef2bad95e787e23"
     },
     {
       "id": "ebichu-live",
@@ -278,7 +278,7 @@
       "path": "calendar-feeds/ebichu-live.ics",
       "count": 36,
       "omittedUnknownDate": 0,
-      "sha256": "00fb0c075a61f9a0d07c5f542f28c342f321128b0684b3190cfefaa9434f6087"
+      "sha256": "8d65b48d5af96286fa1f15a48e2187a30da89db1a025a7882d0a9bf62bdc8345"
     },
     {
       "id": "ebichu-benefit",
@@ -286,9 +286,9 @@
       "category": "benefit",
       "label": "私立恵比寿中学 / 特典会・応募",
       "path": "calendar-feeds/ebichu-benefit.ics",
-      "count": 30,
+      "count": 32,
       "omittedUnknownDate": 0,
-      "sha256": "8a3ca258d002439cf798b1e029d5718fc1263a7d7da4736597ec115d6537118d"
+      "sha256": "76f6a930f7ecfc9a14464e10a5342129a4f09c510f8e95d788db577a8ed9e206"
     },
     {
       "id": "ebichu-media",
