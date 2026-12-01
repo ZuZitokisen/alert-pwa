@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-11-30-future-culture-love-ikspiari",
-  "dataGeneratedAt": "2026-11-30T11:21:30Z",
+  "dataVersion": "2026-12-01-ebichu-gr8-ticket",
+  "dataGeneratedAt": "2026-12-01T03:15:49Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "83b67501f46f9f4edc192ddbe2f8e34ca10a11e62eb763b14170cb7933975daf",
+  "inputSha256": "9bb7f7a81dc7c361b1e62c5deb58c8acac931d815bb6d226c0ddc91bd664ba8e",
   "feeds": [
     {
       "id": "tokisen-all",

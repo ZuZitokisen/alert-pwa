@@ -784,6 +784,44 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-639077799fefa09edba402b8542e2c4821a11dd1b92c78c5c07d85a20ede3
+ 7f6@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261201T031549Z
+CREATED:20261201T031549Z
+LAST-MODIFIED:20261201T031549Z
+SEQUENCE:0
+DTSTART:20261209T145900Z
+SUMMARY:大学芸会2027「This is GR8」ローソンチケット3次先行
+ 締切
+DESCRIPTION:ローソンチケット プレリクエスト3次（抽選）
+ 。2/6・7東京ガーデンシアター公演。 https://l-tike.com/shiri
+ tsuebichu\n本人側の公式個別告知で確認。\nhttps://www.shirits
+ uebichu.jp/news/16082/
+LOCATION:ローソンチケット
+URL:https://www.shiritsuebichu.jp/news/16082/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-304febaa00732de306398540a0a05c29b0d4635468bfb9b4292c9d3c35395
+ fc1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261201T031549Z
+CREATED:20261201T031549Z
+LAST-MODIFIED:20261201T031549Z
+SEQUENCE:0
+DTSTART:20261127T030000Z
+SUMMARY:大学芸会2027「This is GR8」ローソンチケット3次先行
+ 開始
+DESCRIPTION:ローソンチケット プレリクエスト3次（抽選）
+ 。2/6・7東京ガーデンシアター公演。 https://l-tike.com/shiri
+ tsuebichu\n本人側の公式個別告知で確認。\nhttps://www.shirits
+ uebichu.jp/news/16082/
+LOCATION:ローソンチケット
+URL:https://www.shiritsuebichu.jp/news/16082/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b09690e7f900c566fa54e41d67cf6109fa42caedcfe73741db02c4de58f93
  8bb@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261126T131454Z
@@ -797,6 +835,42 @@ DESCRIPTION:イープラス プレオーダー3次（抽選）。2/6・7東
  人側の公式個別告知で確認。\nhttps://www.shiritsuebichu.jp/new
  s/16082/
 LOCATION:イープラス
+URL:https://www.shiritsuebichu.jp/news/16082/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-3792b0bd9654e115d217a94445bacfddab3c9a0e6546cb22e305b09985181
+ 805@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261201T031549Z
+CREATED:20261201T031549Z
+LAST-MODIFIED:20261201T031549Z
+SEQUENCE:0
+DTSTART:20261206T145900Z
+SUMMARY:大学芸会2027「This is GR8」チケットぴあ3次先行締切
+DESCRIPTION:チケットぴあ プレリザーブ3次（抽選）。2/6・7
+ 東京ガーデンシアター公演。 https://w.pia.jp/t/ebichu/\n本人
+ 側の公式個別告知で確認。\nhttps://www.shiritsuebichu.jp/news/1
+ 6082/
+LOCATION:チケットぴあ
+URL:https://www.shiritsuebichu.jp/news/16082/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-addb942a1e9d09749491e5f0f3d0f5a7b2288322677a275375696a75075b2
+ 025@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261201T031549Z
+CREATED:20261201T031549Z
+LAST-MODIFIED:20261201T031549Z
+SEQUENCE:0
+DTSTART:20261127T030000Z
+SUMMARY:大学芸会2027「This is GR8」チケットぴあ3次先行開始
+DESCRIPTION:チケットぴあ プレリザーブ3次（抽選）。2/6・7
+ 東京ガーデンシアター公演。 https://w.pia.jp/t/ebichu/\n本人
+ 側の公式個別告知で確認。\nhttps://www.shiritsuebichu.jp/news/1
+ 6082/
+LOCATION:チケットぴあ
 URL:https://www.shiritsuebichu.jp/news/16082/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
