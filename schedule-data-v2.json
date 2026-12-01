@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-01T12:18:03.365Z",
-  "generatedAt": "2026-12-01T12:18:03.365Z",
+  "version": "2026-12-02-official-media",
+  "generatedAt": "2026-12-01T15:17:36Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -13118,28 +13118,65 @@
       "source": "curated-calendar",
       "artistId": "straightangeli",
       "title": "FM FUJI「GIRLS♡GIRLS♡GIRLS=flying high＝ Straight Angeliのエンジェルタイム」",
-      "start": "2027-01-02",
-      "end": null,
+      "start": "2027-01-02T18:30:00+09:00",
+      "end": "2027-01-02T18:54:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "RADIO",
-      "location": "",
-      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
-      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "location": "FM FUJI",
+      "note": "期間限定レギュラー。毎週土曜、初回は1月2日。終了時期未発表。",
+      "evidence": "本人公式ニュースで初回・時刻を確認。",
       "sourceUrl": "https://straight-angeli.com/schedule/item-1382/",
       "sources": [
         {
           "url": "https://straight-angeli.com/schedule/item-1382/",
           "type": "artist_official",
           "checkedAt": "2026-12-01T12:18:03.365Z"
+        },
+        {
+          "url": "https://straight-angeli.com/news/item-1381/",
+          "type": "artist_official_site",
+          "checkedAt": "2026-12-01T13:19:00Z"
         }
       ],
-      "checkedAt": "2026-12-01T12:18:03.365Z",
+      "checkedAt": "2026-12-01T13:19:00Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
       "present": true,
       "groupId": "straightangeli-hourly-official-item-1382"
+    },
+    {
+      "id": "tokisen-media-1133846",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "＜菅田愛貴＞ TBS系「ラヴィット！」",
+      "start": "2026-12-02",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "TBS系",
+      "note": "本人公式カレンダーで12月2日の出演を確認。出演時刻未確認。",
+      "evidence": "本人公式カレンダーの日付・出演者・番組名を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1133846",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/calendar",
+          "type": "artist_official_site",
+          "checkedAt": "2026-12-01T11:18:00Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1133846",
+          "type": "artist_official",
+          "checkedAt": "2026-12-01T11:18:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-01T11:18:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [

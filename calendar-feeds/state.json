@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-01T12:18:03.365Z",
-  "dataGeneratedAt": "2026-12-01T12:18:03.365Z",
-  "inputSha256": "c5b5b40b97c00e7dda29664b8f2b9c6a39055be1f11ab79e5ad33ee5277a1180",
+  "dataVersion": "2026-12-02-official-media",
+  "dataGeneratedAt": "2026-12-01T15:17:36Z",
+  "inputSha256": "7af754db69feeb0da1362b197ec8390cf915f2cce94a820232aa95db59b114bb",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -11228,22 +11228,24 @@
         "id": "straightangeli-hourly-official-item-1382",
         "category": "media",
         "title": "FM FUJI「GIRLS♡GIRLS♡GIRLS=flying high＝ Straight Angeliのエンジェルタイム」",
-        "start": "2027-01-02",
-        "end": null,
+        "start": "2027-01-02T18:30:00+09:00",
+        "end": "2027-01-02T18:54:00+09:00",
         "allDay": false,
-        "location": "",
-        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "location": "FM FUJI",
+        "publicNote": "期間限定レギュラー。毎週土曜、初回は1月2日。終了時期未発表。\n本人公式ニュースで初回・時刻を確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://straight-angeli.com/news/item-1381/",
           "https://straight-angeli.com/schedule/item-1382/"
-        ]
+        ],
+        "sourceUrl": "https://straight-angeli.com/schedule/item-1382/"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-01T12:18:03.365Z",
-      "modified": "2026-12-01T12:18:03.365Z",
+      "modified": "2026-12-01T15:17:36Z",
       "lastTiming": {
-        "start": "2027-01-02",
-        "end": null,
+        "start": "2027-01-02T18:30:00+09:00",
+        "end": "2027-01-02T18:54:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -15992,6 +15994,40 @@
       "modified": "2026-11-30T05:13:53Z",
       "lastTiming": {
         "start": "2026-12-02T19:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-media-1133846\"]",
+      "uid": "public-v1-b0bba288e7e748d8940760424a9d0e58f6c038d82f9e096b026cd668d39f836a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-media-1133846",
+        "category": "media",
+        "title": "＜菅田愛貴＞ TBS系「ラヴィット！」",
+        "start": "2026-12-02",
+        "end": null,
+        "allDay": false,
+        "location": "TBS系",
+        "publicNote": "本人公式カレンダーで12月2日の出演を確認。出演時刻未確認。\n本人公式カレンダーの日付・出演者・番組名を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/calendar",
+          "https://toki-sen.com/contents/1133846"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1133846"
+      },
+      "sequence": 0,
+      "created": "2026-12-01T15:17:36Z",
+      "modified": "2026-12-01T15:17:36Z",
+      "lastTiming": {
+        "start": "2026-12-02",
         "end": null,
         "allDay": false
       },
@@ -20867,5 +20903,5 @@
       ]
     }
   ],
-  "integritySha256": "f97ffc3c81a3677f52f9b90fec083630c4d649f123a91d03a6a207ebac53aae4"
+  "integritySha256": "0f48d1aff19a0b07b2db2f75d770292b2c6e89e90e9f46b3d8c723989e5f83ee"
 }
