@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-30-future-culture-love-ikspiari",
-  "generatedAt": "2026-11-30T11:21:30Z",
+  "version": "2026-12-01-ebichu-gr8-ticket",
+  "generatedAt": "2026-12-01T03:15:49Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -22686,6 +22686,152 @@
       "revision": 1,
       "present": true,
       "groupId": "oneloveoneheart-release-2026-12-06"
+    },
+    {
+      "id": "ebichu-gr8-ticket-3rd-lawson-open-20261127",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "大学芸会2027「This is GR8」ローソンチケット3次先行開始",
+      "start": "2026-11-27T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "ローソンチケット",
+      "note": "ローソンチケット プレリクエスト3次（抽選）。2/6・7東京ガーデンシアター公演。 https://l-tike.com/shiritsuebichu",
+      "evidence": "本人側の公式個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16082/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16082/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-01T03:15:49Z"
+        }
+      ],
+      "checkedAt": "2026-12-01T03:15:49Z",
+      "timings": [
+        {
+          "label": "受付開始",
+          "kind": "application_start",
+          "at": "2026-11-27T12:00:00+09:00"
+        },
+        {
+          "label": "受付締切",
+          "kind": "application_deadline",
+          "at": "2026-12-09T23:59:00+09:00"
+        }
+      ],
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-this-is-gr8"
+    },
+    {
+      "id": "ebichu-gr8-ticket-3rd-lawson-deadline-20261209",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "大学芸会2027「This is GR8」ローソンチケット3次先行締切",
+      "start": "2026-12-09T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "ローソンチケット",
+      "note": "ローソンチケット プレリクエスト3次（抽選）。2/6・7東京ガーデンシアター公演。 https://l-tike.com/shiritsuebichu",
+      "evidence": "本人側の公式個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16082/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16082/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-01T03:15:49Z"
+        }
+      ],
+      "checkedAt": "2026-12-01T03:15:49Z",
+      "timings": [
+        {
+          "label": "受付締切",
+          "kind": "application_deadline",
+          "at": "2026-12-09T23:59:00+09:00"
+        }
+      ],
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-this-is-gr8"
+    },
+    {
+      "id": "ebichu-gr8-ticket-3rd-pia-open-20261127",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "大学芸会2027「This is GR8」チケットぴあ3次先行開始",
+      "start": "2026-11-27T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "チケットぴあ",
+      "note": "チケットぴあ プレリザーブ3次（抽選）。2/6・7東京ガーデンシアター公演。 https://w.pia.jp/t/ebichu/",
+      "evidence": "本人側の公式個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16082/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16082/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-01T03:15:49Z"
+        }
+      ],
+      "checkedAt": "2026-12-01T03:15:49Z",
+      "timings": [
+        {
+          "label": "受付開始",
+          "kind": "application_start",
+          "at": "2026-11-27T12:00:00+09:00"
+        },
+        {
+          "label": "受付締切",
+          "kind": "application_deadline",
+          "at": "2026-12-06T23:59:00+09:00"
+        }
+      ],
+      "deadline": "2026-12-06T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-this-is-gr8"
+    },
+    {
+      "id": "ebichu-gr8-ticket-3rd-pia-deadline-20261206",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "大学芸会2027「This is GR8」チケットぴあ3次先行締切",
+      "start": "2026-12-06T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "チケットぴあ",
+      "note": "チケットぴあ プレリザーブ3次（抽選）。2/6・7東京ガーデンシアター公演。 https://w.pia.jp/t/ebichu/",
+      "evidence": "本人側の公式個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16082/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16082/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-01T03:15:49Z"
+        }
+      ],
+      "checkedAt": "2026-12-01T03:15:49Z",
+      "timings": [
+        {
+          "label": "受付締切",
+          "kind": "application_deadline",
+          "at": "2026-12-06T23:59:00+09:00"
+        }
+      ],
+      "deadline": "2026-12-06T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-this-is-gr8"
     }
   ],
   "notes": [
