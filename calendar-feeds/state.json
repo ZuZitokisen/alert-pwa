@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-01-ebichu-gr8-ticket",
-  "dataGeneratedAt": "2026-12-01T03:15:49Z",
-  "inputSha256": "081cc6159def9a154d99b5afe7fc8bb586074b166e2e010ae14a2e05da0e2789",
+  "dataVersion": "hourly-2026-12-01T12:18:03.365Z",
+  "dataGeneratedAt": "2026-12-01T12:18:03.365Z",
+  "inputSha256": "c5b5b40b97c00e7dda29664b8f2b9c6a39055be1f11ab79e5ad33ee5277a1180",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -11220,6 +11220,38 @@
       ]
     },
     {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-hourly-official-item-1382\"]",
+      "uid": "public-v1-e011b60f75814d5e1c5ee56828c1b1a47097a829c8a07dd6808c026650171520@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-hourly-official-item-1382",
+        "category": "media",
+        "title": "FM FUJI「GIRLS♡GIRLS♡GIRLS=flying high＝ Straight Angeliのエンジェルタイム」",
+        "start": "2027-01-02",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://straight-angeli.com/schedule/item-1382/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-01T12:18:03.365Z",
+      "modified": "2026-12-01T12:18:03.365Z",
+      "lastTiming": {
+        "start": "2027-01-02",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-media"
+      ]
+    },
+    {
       "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-medaka-s2-premiere-stream\"]",
       "uid": "public-v1-b2fd06c612f6aff9de289b4d0a47f31c7e250e24d7073e4b35b673e60cfd94bb@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -20835,5 +20867,5 @@
       ]
     }
   ],
-  "integritySha256": "63c6e38e58d88f3cef5ab93b9a0762b94b1bf438c77fa5f606dfc39bfd28dc58"
+  "integritySha256": "f97ffc3c81a3677f52f9b90fec083630c4d649f123a91d03a6a207ebac53aae4"
 }

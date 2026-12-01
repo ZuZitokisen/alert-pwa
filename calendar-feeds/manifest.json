@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-01-ebichu-gr8-ticket",
-  "dataGeneratedAt": "2026-12-01T03:15:49Z",
+  "dataVersion": "hourly-2026-12-01T12:18:03.365Z",
+  "dataGeneratedAt": "2026-12-01T12:18:03.365Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "90d18947538ea76b447bf872e7c84a9694595c080bd28d41c8544249e5cc5789",
+  "inputSha256": "2be59d97cfba5657b6fad8e25108b6fe13a5ccf5ea341fb5ae644d61c407678f",
   "feeds": [
     {
       "id": "tokisen-all",

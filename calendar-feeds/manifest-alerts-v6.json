@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-01-ebichu-gr8-ticket",
-  "dataGeneratedAt": "2026-12-01T03:15:49Z",
+  "dataVersion": "hourly-2026-12-01T12:18:03.365Z",
+  "dataGeneratedAt": "2026-12-01T12:18:03.365Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "081cc6159def9a154d99b5afe7fc8bb586074b166e2e010ae14a2e05da0e2789",
+  "inputSha256": "c5b5b40b97c00e7dda29664b8f2b9c6a39055be1f11ab79e5ad33ee5277a1180",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all-alerts.ics",
-      "count": 45,
+      "count": 46,
       "omittedUnknownDate": 0,
-      "sha256": "35d2cb22d630cc01a319834e5dd0e3b5564a52ff766774f430b75a56caeb2b6f"
+      "sha256": "3d5c389423cb8129fb3e6e4312d8da92841b47a9b82c1cfb7af071a11c64b884"
     },
     {
       "id": "straightangeli-live",
@@ -146,9 +146,9 @@
       "category": "media",
       "label": "Straight Angeli / メディア",
       "path": "calendar-feeds/straightangeli-media-alerts.ics",
-      "count": 26,
+      "count": 27,
       "omittedUnknownDate": 0,
-      "sha256": "87ed24f79f874bd08b1cc3a12446e52c0ef2af16c8078b76a70a1d3351463700"
+      "sha256": "e86e3d3d79a71c9f60c40a0c57d09cd62aa96949df5e071c3760b4e2ed597f1b"
     },
     {
       "id": "straightangeli-other",
