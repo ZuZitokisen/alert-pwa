@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-02-official-media",
-  "generatedAt": "2026-12-01T15:17:36Z",
+  "version": "2026-12-02-friefes-timetable-goods",
+  "generatedAt": "2026-12-01T23:20:49Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -16025,18 +16025,36 @@
       "status": "confirmed",
       "category": "EVENT",
       "location": "Ebisu TimeOut Café & Diner + KATA",
-      "note": "安本彩花がDJ YASUMOTOとして出演。23:30はイベント全体の開始。個別の出演時刻・終演時刻は未発表。",
-      "evidence": "私立恵比寿中学公式スケジュールで確認。",
+      "note": "安本彩花がDJ YASUMOTOとして出演。イベント全体は12/17 23:30開始、DJ YASUMOTO出演枠は翌12/18 01:10〜01:40。終演時刻は未発表（LAST）。",
+      "evidence": "私立恵比寿中学公式スケジュールおよび公式タイムテーブルで確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/media/97269/",
       "sources": [
         {
           "url": "https://www.shiritsuebichu.jp/media/97269/",
           "type": "artist_official",
           "checkedAt": "2026-11-21T13:15:16.638Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16287/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-01T23:20:49Z"
         }
       ],
-      "checkedAt": "2026-11-21T13:15:16.638Z",
-      "timings": [],
+      "checkedAt": "2026-12-01T23:20:49Z",
+      "timings": [
+        {
+          "kind": "performance_start",
+          "label": "DJ YASUMOTO出演開始（翌日）",
+          "at": "2026-12-18T01:10:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "performance_end",
+          "label": "DJ YASUMOTO出演終了（翌日）",
+          "at": "2026-12-18T01:40:00+09:00",
+          "status": "confirmed"
+        }
+      ],
       "deadline": null,
       "revision": 1,
       "present": true
@@ -20418,6 +20436,74 @@
       "deadline": null,
       "revision": 1,
       "present": true
+    },
+    {
+      "id": "ebichu-friefes-goods-20261201-open",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「FRIEFES Vol.03」オフィシャルグッズ事前購入予約開始",
+      "start": "2026-12-01T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "オンライン予約",
+      "note": "事前購入予約（抽選）。イベント当日の物販時間に現金支払い。当日販売もあり。",
+      "evidence": "私立恵比寿中学公式告知で予約期間を確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16287/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16287/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-01T23:20:49Z"
+        }
+      ],
+      "checkedAt": "2026-12-01T23:20:49Z",
+      "timings": [
+        {
+          "kind": "application_start",
+          "label": "「FRIEFES Vol.03」オフィシャルグッズ事前購入予約開始",
+          "at": "2026-12-01T21:00:00+09:00"
+        }
+      ],
+      "deadline": "2026-12-03T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-friefes-dj-yasumoto-20261217"
+    },
+    {
+      "id": "ebichu-friefes-goods-20261201-deadline",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「FRIEFES Vol.03」オフィシャルグッズ事前購入予約締切",
+      "start": "2026-12-03T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "オンライン予約",
+      "note": "事前購入予約（抽選）。イベント当日の物販時間に現金支払い。当日販売もあり。",
+      "evidence": "私立恵比寿中学公式告知で予約期間を確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16287/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16287/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-01T23:20:49Z"
+        }
+      ],
+      "checkedAt": "2026-12-01T23:20:49Z",
+      "timings": [
+        {
+          "kind": "application_deadline",
+          "label": "「FRIEFES Vol.03」オフィシャルグッズ事前購入予約締切",
+          "at": "2026-12-03T23:59:00+09:00"
+        }
+      ],
+      "deadline": "2026-12-03T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-friefes-dj-yasumoto-20261217"
     }
   ],
   "notes": [
