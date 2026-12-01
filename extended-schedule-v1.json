@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T13:12:04Z",
+  "generatedAt": "2026-12-01T15:19:07Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -1886,6 +1886,45 @@
       "note": "ハロー！プロジェクト特別賞受賞。個別グループの出演は未発表。",
       "sourceUrl": "https://helloproject.com/juicejuice/news/21315/",
       "checkedAt": "2026-11-30T13:12:04Z"
+    },
+    {
+      "id": "akb48-new-year-stage-20270101",
+      "artistId": "akb48",
+      "title": "AKB48劇場 元日公演",
+      "start": "2027-01-01T15:00:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "AKB48劇場",
+      "note": "ファンクラブ会員限定公演。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499359783",
+      "checkedAt": "2026-12-01T15:19:07Z"
+    },
+    {
+      "id": "akb48-coming-of-age-20270111",
+      "artistId": "akb48",
+      "title": "AKB48二十歳のつどい2027",
+      "start": "2027-01-11",
+      "end": null,
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "",
+      "note": "早朝開催予定。開始時刻・会場未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499359783",
+      "checkedAt": "2026-12-01T15:19:07Z"
+    },
+    {
+      "id": "monaki-aigan-sticker-campaign-20261201",
+      "artistId": "monaki",
+      "title": "メガネの愛眼 × モナキ ステッカーキャンペーン",
+      "start": "2026-12-01",
+      "end": null,
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "メガネの愛眼",
+      "note": "対象商品5,000円以上のお買い上げで4人分のステッカー1セット。商品お渡し時に開始、なくなり次第終了。主催者 https://www.aigan.co.jp/feature/monaki/",
+      "sourceUrl": "https://monaki.jp/news/detail/98173",
+      "checkedAt": "2026-12-01T15:19:07Z"
     }
   ]
 }

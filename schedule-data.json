@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-01T12:18:03.365Z",
-  "generatedAt": "2026-12-01T12:18:03.365Z",
+  "version": "2026-12-02-official-media",
+  "generatedAt": "2026-12-01T15:17:36Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -11338,6 +11338,38 @@
       "revision": 1,
       "present": true,
       "groupId": "re-ge-future-culture-20270123"
+    },
+    {
+      "id": "tokisen-media-1133846",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "＜菅田愛貴＞ TBS系「ラヴィット！」",
+      "start": "2026-12-02",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "TBS系",
+      "note": "本人公式カレンダーで12月2日の出演を確認。出演時刻未確認。",
+      "evidence": "本人公式カレンダーの日付・出演者・番組名を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1133846",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/calendar",
+          "type": "artist_official_site",
+          "checkedAt": "2026-12-01T11:18:00Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1133846",
+          "type": "artist_official",
+          "checkedAt": "2026-12-01T11:18:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-01T11:18:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [
