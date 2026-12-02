@@ -293,6 +293,40 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-6ad7facc11680bb5767eab94c6981733aa8b77c3e26ca299281df19d703f2
+ 9d9@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261202T132311Z
+CREATED:20261202T132311Z
+LAST-MODIFIED:20261202T132311Z
+SEQUENCE:0
+DTSTART:20261209T145900Z
+SUMMARY:私立恵比寿中学放送部 公開収録 第1次申込締切
+DESCRIPTION:1/16の公開収録。受付先 https://w.pia.jp/t/ebichu-hosou
+ bu/\nアーティスト公式ニュースで確認。\nhttps://www.shirits
+ uebichu.jp/news/16316/
+LOCATION:チケットぴあ
+URL:https://www.shiritsuebichu.jp/news/16316/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-a4f63dca81774ad43f9d53d40a712b51dff2bd842a4d6427f631d2409d1ba
+ 753@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261202T132311Z
+CREATED:20261202T132311Z
+LAST-MODIFIED:20261202T132311Z
+SEQUENCE:0
+DTSTART:20261202T123000Z
+SUMMARY:私立恵比寿中学放送部 公開収録 第1次申込開始
+DESCRIPTION:1/16の公開収録。受付先 https://w.pia.jp/t/ebichu-hosou
+ bu/\nアーティスト公式ニュースで確認。\nhttps://www.shirits
+ uebichu.jp/news/16316/
+LOCATION:チケットぴあ
+URL:https://www.shiritsuebichu.jp/news/16316/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-62a4d7a1c5dc5d5e4d9993010efb2cf2ea203abe5e047fcf1eb629176a725
  32c@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261130T091447Z
