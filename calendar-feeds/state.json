@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-official-media-1215",
-  "dataGeneratedAt": "2026-12-02T03:14:47Z",
-  "inputSha256": "459b9bc20ecb288fe2443cfc0d783ac7f352bf4f6845215c1eee712a04dfe6f2",
+  "dataVersion": "2026-12-02-ebichu-shop-stream",
+  "dataGeneratedAt": "2026-12-02T09:21:43Z",
+  "inputSha256": "f744c05919a0e1d6a5af441f3c0d74172acd46326fea14ccac5092906981edd8",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -5862,6 +5862,38 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-runway-entertainmentnow-sakuragi-20261203\"]",
+      "uid": "public-v1-8236cbd148fd79bdf34347d3aaab9792b0d233721d435d8dd6f7bd4d84b3ede2@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-runway-entertainmentnow-sakuragi-20261203",
+        "category": "media",
+        "title": "桜木心菜「RUNWAY+ by GirlsAward」エンタメNOW！",
+        "start": "2026-12-03T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "YouTube",
+        "publicNote": "桜木心菜出演。配信先 https://www.youtube.com/@GirlsAward_official\n私立恵比寿中学公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16314/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-02T09:21:43Z",
+      "modified": "2026-12-02T09:21:43Z",
+      "lastTiming": {
+        "start": "2026-12-03T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-sakuragi-nonaka-radio-20261123-fmnagasaki\"]",
       "uid": "public-v1-cf0bf1c959f8cb760bbca25335eb794199c6ff31c384242b52d1cd1f6ca451a3@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -6410,6 +6442,70 @@
       "lastTiming": {
         "start": "2027-01-11T13:00:00+09:00",
         "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-superblue-shibuya-shop-20261208\"]",
+      "uid": "public-v1-82d6ce20ae9ca579a215d0a834ee4b6d7a535a5e629ccf8cb42e39048afb2aae@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-superblue-shibuya-shop-20261208",
+        "category": "live",
+        "title": "「スーパーブルー」渋谷エリアCDショップキャンペーン",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "allDay": false,
+        "location": "SHIBUYA TSUTAYA B2F／タワーレコード渋谷店／HMV & BOOKS SHIBUYA",
+        "publicNote": "12/8～12/14。3店舗スタンプラリー（景品なくなり次第終了）、パネル展・抽選プレゼント、SHIBUYA TSUTAYA衣装展。店舗ごとの詳細は公式案内。\n私立恵比寿中学公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16315/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-02T09:21:43Z",
+      "modified": "2026-12-02T09:21:43Z",
+      "lastTiming": {
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-superblue-tokai-shop-20261208\"]",
+      "uid": "public-v1-ba2a4253d1c98457a67cb22f2b9c0a62c388400a17403b101ccc030c12465b93@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-superblue-tokai-shop-20261208",
+        "category": "live",
+        "title": "「スーパーブルー」東海エリア限定CDショップキャンペーン",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "allDay": false,
+        "location": "タワーレコード大高店・東浦店・ミニららぽーと名古屋みなとアクルス店・名古屋パルコ店",
+        "publicNote": "12/8～12/14。直筆コメントカード掲出、コメント入り店内放送、特別レシート発行、撮り下ろしチェキ抽選券配布。店舗ごとの対象メンバーは公式案内。\n私立恵比寿中学公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16315/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-02T09:21:43Z",
+      "modified": "2026-12-02T09:21:43Z",
+      "lastTiming": {
+        "start": "2026-12-08",
+        "end": "2026-12-14",
         "allDay": false
       },
       "memberships": [
@@ -21033,5 +21129,5 @@
       ]
     }
   ],
-  "integritySha256": "37f849d6e541a685c63cf70c08360d6bd91a25f8bd934c5e27e39075fbbd8b3e"
+  "integritySha256": "b7563a2bdb9f082e9bd5d9ce17e11f06265a439baf8385667efe622d814cb714"
 }
