@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-furin-app-receipt-test",
-  "dataGeneratedAt": "2026-12-02T12:19:20Z",
+  "dataVersion": "2026-12-02-batten-ebi-rege-evening",
+  "dataGeneratedAt": "2026-12-02T13:23:11Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "ac836b2f1b61a6a016a42bc4930a104dc79500e1aa2db15f85271633516b9434",
+  "inputSha256": "1c6e0c1556b6aa4cf83e0960229b962e76e00dbd4afc575d5ca3f5580ca60599",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all-alerts.ics",
-      "count": 75,
+      "count": 77,
       "omittedUnknownDate": 0,
-      "sha256": "e06da1535f3e69d1a24aaf0d445df9fd8d382b6a4a2c12ed26531fb73923e447"
+      "sha256": "7a636266892cf8e30380025f4ebc063cf5c2bc74d42c78beffb94e9d37e8d417"
     },
     {
       "id": "re-ge-live",
@@ -86,9 +86,9 @@
       "category": "benefit",
       "label": "RE-GE / 特典会・応募",
       "path": "calendar-feeds/re-ge-benefit-alerts.ics",
-      "count": 42,
+      "count": 44,
       "omittedUnknownDate": 0,
-      "sha256": "76481cc197f527d332484147fb4350eb892f09ea67f6b2d46ee70bbaaf3c7ae7"
+      "sha256": "3c1cdde2382e39b3b54889465025247c77bb1a8cb10273d24f52bd798b8f7aed"
     },
     {
       "id": "re-ge-media",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all-alerts.ics",
-      "count": 124,
+      "count": 128,
       "omittedUnknownDate": 0,
-      "sha256": "3b46fd553f7accf48252e4b22ab6db98582d8c341e7713c518db50733e011f93"
+      "sha256": "869359f1b1b07d8957f094c44671bf22a1e6688412a9481f6e0e24da7b936772"
     },
     {
       "id": "ebichu-live",
@@ -276,9 +276,9 @@
       "category": "live",
       "label": "私立恵比寿中学 / ライブ・イベント",
       "path": "calendar-feeds/ebichu-live-alerts.ics",
-      "count": 38,
+      "count": 40,
       "omittedUnknownDate": 0,
-      "sha256": "5d8074491ed483c9bed5f4c87c38e7ddd181607a30f4e78c892f5a48b6878945"
+      "sha256": "49f5acd0645ca2b306c67a6d3deddfa44b12991c810cb7b0c5c924d349271752"
     },
     {
       "id": "ebichu-benefit",
@@ -286,9 +286,9 @@
       "category": "benefit",
       "label": "私立恵比寿中学 / 特典会・応募",
       "path": "calendar-feeds/ebichu-benefit-alerts.ics",
-      "count": 32,
+      "count": 34,
       "omittedUnknownDate": 0,
-      "sha256": "38a11303478a60859ba6a68f1df83a256e5f0187af42d10504f304b489ffa854"
+      "sha256": "1be1747e3463b68b42b9a130a8041cfaa49cf400a5de1ddcd1629f83b48cf5a6"
     },
     {
       "id": "ebichu-media",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all-alerts.ics",
-      "count": 81,
+      "count": 83,
       "omittedUnknownDate": 0,
-      "sha256": "e100007623a262ee7e860ea3754e0aaafe707cfd09371a597a26e83ed12b0345"
+      "sha256": "cd603cb16bb602935d6fbc014a94aa516d3a175cddd62032d9048a9c4657249e"
     },
     {
       "id": "batten-live",
@@ -336,9 +336,9 @@
       "category": "benefit",
       "label": "ばってん少女隊 / 特典会・応募",
       "path": "calendar-feeds/batten-benefit-alerts.ics",
-      "count": 29,
+      "count": 31,
       "omittedUnknownDate": 0,
-      "sha256": "dfe67bb9fa7a39ee7753dfb28a92cddef3497cb0ed1a1da41da5247546c866ca"
+      "sha256": "bd2c50a35b5ae482f9d968939f3d5a56f1499cf4b3f39b65915512a6d92ad44c"
     },
     {
       "id": "batten-media",

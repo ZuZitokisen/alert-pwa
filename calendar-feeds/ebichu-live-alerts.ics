@@ -322,6 +322,68 @@ DESCRIPTION:私立恵比寿中学 大学芸会2027「This is GR8」
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-757a9fb0f153cb4077fb4ef4ef74192fddab017544b111876813066f8da17
+ b2e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261202T132311Z
+CREATED:20261202T132311Z
+LAST-MODIFIED:20261202T132311Z
+SEQUENCE:0
+DTSTART:20270116T050000Z
+SUMMARY:文化放送「私立恵比寿中学 放送部」公開収録 第1
+ 公演
+DESCRIPTION:13:00開場。中山莉子欠席。座席指定券付入園券1
+ \,800円。1人2枚まで。\nアーティスト公式ニュースで確
+ 認。\nhttps://www.shiritsuebichu.jp/media/97391/\nhttps://www.shiritsueb
+ ichu.jp/news/16316/
+LOCATION:よみうりランド オーロラスペース
+URL:https://www.shiritsuebichu.jp/news/16316/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」公開収録 
+ 第1公演
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」公開収録 
+ 第1公演
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-42b9996ac9f62ba3a4992249e9226fb3d29a036368daf334c84589ae234bf
+ 3fd@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261202T132311Z
+CREATED:20261202T132311Z
+LAST-MODIFIED:20261202T132311Z
+SEQUENCE:0
+DTSTART:20270116T080000Z
+SUMMARY:文化放送「私立恵比寿中学 放送部」公開収録 第2
+ 公演
+DESCRIPTION:16:00開場。中山莉子欠席。座席指定券付入園券1
+ \,800円。1人2枚まで。\nアーティスト公式ニュースで確
+ 認。\nhttps://www.shiritsuebichu.jp/media/97391/\nhttps://www.shiritsueb
+ ichu.jp/news/16316/
+LOCATION:よみうりランド オーロラスペース
+URL:https://www.shiritsuebichu.jp/news/16316/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT9H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」公開収録 
+ 第2公演
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」公開収録 
+ 第2公演
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-5968ba9a5f21918efbcb81ebe957c6cdb648b3066c57621662c88061a1071
  cee@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T171804Z

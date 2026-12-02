@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-furin-app-receipt-test",
-  "dataGeneratedAt": "2026-12-02T12:19:20Z",
-  "inputSha256": "ac836b2f1b61a6a016a42bc4930a104dc79500e1aa2db15f85271633516b9434",
+  "dataVersion": "2026-12-02-batten-ebi-rege-evening",
+  "dataGeneratedAt": "2026-12-02T13:23:11Z",
+  "inputSha256": "1c6e0c1556b6aa4cf83e0960229b962e76e00dbd4afc575d5ca3f5580ca60599",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -716,6 +716,70 @@
       "memberships": [
         "batten-all",
         "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-fairy-garden-store-20261202-close\"]",
+      "uid": "public-v1-5019bf9702d1b4ab7ea1e9d1e8beaf98ff76b4bc66759c6a534b74c10005b761@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-fairy-garden-store-20261202-close",
+        "category": "benefit",
+        "title": "FAIRY GARDEN CAFE コラボグッズ再販売 販売締切",
+        "start": "2026-12-13T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "BATTEN Store",
+        "publicNote": "12/2 20:00から12/13 21:00まで。12月下旬頃順次出荷予定。販売先 https://store.battengirls.com/collections/202612fgc\nアーティスト公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1083014"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-02T13:23:11Z",
+      "modified": "2026-12-02T13:23:11Z",
+      "lastTiming": {
+        "start": "2026-12-13T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-fairy-garden-store-20261202-open\"]",
+      "uid": "public-v1-150f8ebb459379d667019ac2348c9eac46b5172997d8fc984b5c8e41a3d5d9c2@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-fairy-garden-store-20261202-open",
+        "category": "benefit",
+        "title": "FAIRY GARDEN CAFE コラボグッズ再販売 販売開始",
+        "start": "2026-12-02T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "BATTEN Store",
+        "publicNote": "12/2 20:00から12/13 21:00まで。12月下旬頃順次出荷予定。販売先 https://store.battengirls.com/collections/202612fgc\nアーティスト公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1083014"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-02T13:23:11Z",
+      "modified": "2026-12-02T13:23:11Z",
+      "lastTiming": {
+        "start": "2026-12-02T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
       ]
     },
     {
@@ -4241,6 +4305,138 @@
       "modified": "2026-12-01T03:15:49Z",
       "lastTiming": {
         "start": "2026-11-27T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-hosoubu-recording-20270116-1\"]",
+      "uid": "public-v1-757a9fb0f153cb4077fb4ef4ef74192fddab017544b111876813066f8da17b2e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-hosoubu-recording-20270116-1",
+        "category": "live",
+        "title": "文化放送「私立恵比寿中学 放送部」公開収録 第1公演",
+        "start": "2027-01-16T14:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "よみうりランド オーロラスペース",
+        "publicNote": "13:00開場。中山莉子欠席。座席指定券付入園券1,800円。1人2枚まで。\nアーティスト公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/97391/",
+          "https://www.shiritsuebichu.jp/news/16316/"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/news/16316/"
+      },
+      "sequence": 0,
+      "created": "2026-12-02T13:23:11Z",
+      "modified": "2026-12-02T13:23:11Z",
+      "lastTiming": {
+        "start": "2027-01-16T14:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-hosoubu-recording-20270116-2\"]",
+      "uid": "public-v1-42b9996ac9f62ba3a4992249e9226fb3d29a036368daf334c84589ae234bf3fd@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-hosoubu-recording-20270116-2",
+        "category": "live",
+        "title": "文化放送「私立恵比寿中学 放送部」公開収録 第2公演",
+        "start": "2027-01-16T17:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "よみうりランド オーロラスペース",
+        "publicNote": "16:00開場。中山莉子欠席。座席指定券付入園券1,800円。1人2枚まで。\nアーティスト公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/97391/",
+          "https://www.shiritsuebichu.jp/news/16316/"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/news/16316/"
+      },
+      "sequence": 0,
+      "created": "2026-12-02T13:23:11Z",
+      "modified": "2026-12-02T13:23:11Z",
+      "lastTiming": {
+        "start": "2027-01-16T17:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-hosoubu-recording-20270116-close\"]",
+      "uid": "public-v1-6ad7facc11680bb5767eab94c6981733aa8b77c3e26ca299281df19d703f29d9@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-hosoubu-recording-20270116-close",
+        "category": "benefit",
+        "title": "私立恵比寿中学放送部 公開収録 第1次申込締切",
+        "start": "2026-12-09T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "チケットぴあ",
+        "publicNote": "1/16の公開収録。受付先 https://w.pia.jp/t/ebichu-hosoubu/\nアーティスト公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16316/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-02T13:23:11Z",
+      "modified": "2026-12-02T13:23:11Z",
+      "lastTiming": {
+        "start": "2026-12-09T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-hosoubu-recording-20270116-open\"]",
+      "uid": "public-v1-a4f63dca81774ad43f9d53d40a712b51dff2bd842a4d6427f631d2409d1ba753@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-hosoubu-recording-20270116-open",
+        "category": "benefit",
+        "title": "私立恵比寿中学放送部 公開収録 第1次申込開始",
+        "start": "2026-12-02T21:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "チケットぴあ",
+        "publicNote": "1/16の公開収録。受付先 https://w.pia.jp/t/ebichu-hosoubu/\nアーティスト公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16316/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-02T13:23:11Z",
+      "modified": "2026-12-02T13:23:11Z",
+      "lastTiming": {
+        "start": "2026-12-02T21:30:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -10027,6 +10223,70 @@
       "modified": "2026-11-20T13:22:56.712Z",
       "lastTiming": {
         "start": "2026-12-02T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-benefit"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"rege-ruri-birthday-talkport-20261214\"]",
+      "uid": "public-v1-50c60dc67fcc2cbc97a8389723cd523faafe5feeafa9ba281815ccf3063f1ce4@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "rege-ruri-birthday-talkport-20261214",
+        "category": "benefit",
+        "title": "白石るり 生誕Talkport オンラインお話し会",
+        "start": "2026-12-14T19:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "Talkport",
+        "publicNote": "1枠60秒、3,000円。複数枠購入可。販売先 https://talkport.com/ja/2031e2fb\nアーティスト公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-842/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-02T13:23:11Z",
+      "modified": "2026-12-02T13:23:11Z",
+      "lastTiming": {
+        "start": "2026-12-14T19:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-benefit"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"rege-ruri-birthday-talkport-20261214-sale\"]",
+      "uid": "public-v1-2461b4ebb01e5d5116264ab0bdc0329a227e246bef868568068af9648427ef62@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "rege-ruri-birthday-talkport-20261214-sale",
+        "category": "benefit",
+        "title": "白石るり 生誕Talkport 販売開始",
+        "start": "2026-12-02T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "Talkport",
+        "publicNote": "12/14 19:00からのオンラインお話し会。販売先 https://talkport.com/ja/2031e2fb\nアーティスト公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-842/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-02T13:23:11Z",
+      "modified": "2026-12-02T13:23:11Z",
+      "lastTiming": {
+        "start": "2026-12-02T21:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -21161,5 +21421,5 @@
       ]
     }
   ],
-  "integritySha256": "99631c5175fcfa266b91e995cb59ade901b4677ca9e1566d607255564021ba6f"
+  "integritySha256": "9738b7d97f8e257a0f94b94e202f2fb17d9aea08d2301b4126086005945d5900"
 }
