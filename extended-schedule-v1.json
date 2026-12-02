@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T09:21:43Z",
+  "generatedAt": "2026-12-02T15:20:28Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -2159,6 +2159,45 @@
       "note": "公式の21日（月）27:00～28:30、翌日早朝の実日付で収録。",
       "sourceUrl": "https://monaki.jp/news/detail/98421",
       "checkedAt": "2026-12-02T09:21:43Z"
+    },
+    {
+      "id": "juicejuice-fc-merikuri-20261209-1",
+      "artistId": "juicejuice",
+      "title": "Juice=Juice FCイベント2026 ～メリクリ×Juice×Box～ 1部",
+      "start": "2026-12-09T16:45:00+09:00",
+      "end": null,
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "市川市文化会館 大ホール（千葉）",
+      "note": "FC会員限定。開場 16:00。 詳細公式FC：https://www.upfc.jp/helloproject/news_detail.php?@uid=j6NV9t4QIwtGu3Yw",
+      "sourceUrl": "https://helloproject.com/juicejuice/",
+      "checkedAt": "2026-12-02T15:20:28Z"
+    },
+    {
+      "id": "juicejuice-fc-merikuri-20261209-2",
+      "artistId": "juicejuice",
+      "title": "Juice=Juice FCイベント2026 ～メリクリ×Juice×Box～ 2部",
+      "start": "2026-12-09T19:30:00+09:00",
+      "end": null,
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "市川市文化会館 大ホール（千葉）",
+      "note": "FC会員限定。開場 18:45。 詳細公式FC：https://www.upfc.jp/helloproject/news_detail.php?@uid=j6NV9t4QIwtGu3Yw",
+      "sourceUrl": "https://helloproject.com/juicejuice/",
+      "checkedAt": "2026-12-02T15:20:28Z"
+    },
+    {
+      "id": "morningmusume-rays-of-light-makino-bd-dvd-20261209",
+      "artistId": "morningmusume",
+      "title": "モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～ BD/DVD発売",
+      "start": "2026-12-09",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "",
+      "note": "BD: EPXE-5296、DVD: EPBE-5645（https://helloproject.com/release/7713/）。",
+      "sourceUrl": "https://helloproject.com/release/7712/",
+      "checkedAt": "2026-12-02T15:20:28Z"
     }
   ]
 }
