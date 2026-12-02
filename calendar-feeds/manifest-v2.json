@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-friefes-timetable-goods",
-  "dataGeneratedAt": "2026-12-01T23:20:49Z",
+  "dataVersion": "2026-12-02-official-media-1015",
+  "dataGeneratedAt": "2026-12-02T01:20:05Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "341e2c30aa353af331ab489471c830da5cc974f3f1cb2ed9af6d653444640d74",
+  "inputSha256": "9bdfa05c8500810544ad941b36b3a3bd3a2a24096769af71355850bf790ae26f",
   "feeds": [
     {
       "id": "tokisen-all",

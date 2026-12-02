@@ -269,6 +269,42 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-602f6bc415cb0660f9e6180996c72a59bb52298291ba5cae9c72655891f74
+ e16@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261202T012005Z
+CREATED:20261202T012005Z
+LAST-MODIFIED:20261202T012005Z
+SEQUENCE:0
+DTSTART:20261130T110000Z
+SUMMARY:＜橘花怜＞ Date fm「BANG! BANG!!」コメント出演
+DESCRIPTION:20時から番組放送。個別出演時刻・放送終了時
+ 刻未確認。\n本人公式ニュース・スケジュールで確認。
+ \nhttps://madeintohoku.com/contents/1133620
+LOCATION:Date fm
+URL:https://madeintohoku.com/contents/1133620
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f8fcc829f92dba8f503fe28f4c1f999b8aac2dca35f8b0e160ab184e2b84f
+ 723@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261202T012005Z
+CREATED:20261202T012005Z
+LAST-MODIFIED:20261202T012005Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261201
+SUMMARY:＜葉月結菜＞「ホットペッパーグルメ」CM 放映開
+ 始（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n12月1日より放映開始。放映終了日・放映時刻未発表
+ 。\n本人公式ニュース・スケジュールで確認。\nhttps://ma
+ deintohoku.com/contents/1133911
+LOCATION:ミヤギテレビ
+URL:https://madeintohoku.com/contents/1133911
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-fb3e006a7c0b9ec28cb237b40ed242e8188e34ce8e04c6ea92a99dbcea82c
  b17@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T012018Z
