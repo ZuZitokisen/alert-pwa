@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-official-media-1215",
-  "dataGeneratedAt": "2026-12-02T03:14:47Z",
+  "dataVersion": "2026-12-02-ebichu-shop-stream",
+  "dataGeneratedAt": "2026-12-02T09:21:43Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "b407221af93876ab7681724ddb58a9774251c3a2e98fdfe853d47f9836ff880f",
+  "inputSha256": "1178fb60289413663d1f618edbfef1767bdfb8f69809e1d986649080313fd063",
   "feeds": [
     {
       "id": "tokisen-all",

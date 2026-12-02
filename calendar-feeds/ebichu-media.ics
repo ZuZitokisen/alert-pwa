@@ -858,6 +858,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-8236cbd148fd79bdf34347d3aaab9792b0d233721d435d8dd6f7bd4d84b3e
+ de2@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261202T092143Z
+CREATED:20261202T092143Z
+LAST-MODIFIED:20261202T092143Z
+SEQUENCE:0
+DTSTART:20261203T090000Z
+SUMMARY:桜木心菜「RUNWAY+ by GirlsAward」エンタメNOW！
+DESCRIPTION:桜木心菜出演。配信先 https://www.youtube.com/@GirlsAw
+ ard_official\n私立恵比寿中学公式ニュースで確認。\nhttps:/
+ /www.shiritsuebichu.jp/news/16314/
+LOCATION:YouTube
+URL:https://www.shiritsuebichu.jp/news/16314/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-cf0bf1c959f8cb760bbca25335eb794199c6ff31c384242b52d1cd1f6ca45
  1a3@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T091555Z
