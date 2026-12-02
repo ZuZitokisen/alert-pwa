@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-02-furin-app-receipt-test",
-  "generatedAt": "2026-12-02T12:19:20Z",
+  "version": "2026-12-02-batten-ebi-rege-evening",
+  "generatedAt": "2026-12-02T13:23:11Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -16530,6 +16530,76 @@
       "deadline": null,
       "revision": 1,
       "present": true
+    },
+    {
+      "id": "rege-ruri-birthday-talkport-20261214",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "白石るり 生誕Talkport オンラインお話し会",
+      "start": "2026-12-14T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "Talkport",
+      "note": "1枠60秒、3,000円。複数枠購入可。販売先 https://talkport.com/ja/2031e2fb",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://re-ge.com/news/item-842/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-842/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T13:23:11Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T13:23:11Z",
+      "timings": [
+        {
+          "kind": "application_start",
+          "label": "販売開始",
+          "at": "2026-12-02T21:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-ruri-birthday-talkport-20261214"
+    },
+    {
+      "id": "rege-ruri-birthday-talkport-20261214-sale",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "白石るり 生誕Talkport 販売開始",
+      "start": "2026-12-02T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "Talkport",
+      "note": "12/14 19:00からのオンラインお話し会。販売先 https://talkport.com/ja/2031e2fb",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://re-ge.com/news/item-842/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-842/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T13:23:11Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T13:23:11Z",
+      "timings": [
+        {
+          "kind": "application_start",
+          "label": "販売開始",
+          "at": "2026-12-02T21:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-ruri-birthday-talkport-20261214"
     }
   ],
   "notes": [

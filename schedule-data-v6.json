@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-02-furin-app-receipt-test",
-  "generatedAt": "2026-12-02T12:19:20Z",
+  "version": "2026-12-02-batten-ebi-rege-evening",
+  "generatedAt": "2026-12-02T13:23:11Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -23150,6 +23150,296 @@
       "deadline": null,
       "revision": 1,
       "present": true
+    },
+    {
+      "id": "batten-fairy-garden-store-20261202-open",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "FAIRY GARDEN CAFE コラボグッズ再販売 販売開始",
+      "start": "2026-12-02T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "BATTEN Store",
+      "note": "12/2 20:00から12/13 21:00まで。12月下旬頃順次出荷予定。販売先 https://store.battengirls.com/collections/202612fgc",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://battengirls.com/contents/1083014",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1083014",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T13:23:11Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T13:23:11Z",
+      "timings": [
+        {
+          "kind": "application_start",
+          "label": "販売開始",
+          "at": "2026-12-02T20:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-13T21:00:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-fairy-garden-store-20261202"
+    },
+    {
+      "id": "batten-fairy-garden-store-20261202-close",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "FAIRY GARDEN CAFE コラボグッズ再販売 販売締切",
+      "start": "2026-12-13T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "BATTEN Store",
+      "note": "12/2 20:00から12/13 21:00まで。12月下旬頃順次出荷予定。販売先 https://store.battengirls.com/collections/202612fgc",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://battengirls.com/contents/1083014",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1083014",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T13:23:11Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T13:23:11Z",
+      "timings": [
+        {
+          "kind": "application_deadline",
+          "label": "販売締切",
+          "at": "2026-12-13T21:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-13T21:00:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-fairy-garden-store-20261202"
+    },
+    {
+      "id": "ebichu-hosoubu-recording-20270116-1",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "文化放送「私立恵比寿中学 放送部」公開収録 第1公演",
+      "start": "2027-01-16T14:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "よみうりランド オーロラスペース",
+      "note": "13:00開場。中山莉子欠席。座席指定券付入園券1,800円。1人2枚まで。",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16316/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16316/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T13:23:11Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97391/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T13:23:11Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T13:23:11Z",
+      "timings": [
+        {
+          "kind": "open",
+          "label": "開場",
+          "at": "2027-01-16T13:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-hosoubu-recording-20270116"
+    },
+    {
+      "id": "ebichu-hosoubu-recording-20270116-2",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "文化放送「私立恵比寿中学 放送部」公開収録 第2公演",
+      "start": "2027-01-16T17:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "よみうりランド オーロラスペース",
+      "note": "16:00開場。中山莉子欠席。座席指定券付入園券1,800円。1人2枚まで。",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16316/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16316/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T13:23:11Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97391/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T13:23:11Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T13:23:11Z",
+      "timings": [
+        {
+          "kind": "open",
+          "label": "開場",
+          "at": "2027-01-16T16:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-hosoubu-recording-20270116"
+    },
+    {
+      "id": "ebichu-hosoubu-recording-20270116-open",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "私立恵比寿中学放送部 公開収録 第1次申込開始",
+      "start": "2026-12-02T21:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "チケットぴあ",
+      "note": "1/16の公開収録。受付先 https://w.pia.jp/t/ebichu-hosoubu/",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16316/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16316/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T13:23:11Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T13:23:11Z",
+      "timings": [
+        {
+          "kind": "application_start",
+          "label": "第1次申込開始",
+          "at": "2026-12-02T21:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-hosoubu-recording-20270116"
+    },
+    {
+      "id": "ebichu-hosoubu-recording-20270116-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "私立恵比寿中学放送部 公開収録 第1次申込締切",
+      "start": "2026-12-09T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "チケットぴあ",
+      "note": "1/16の公開収録。受付先 https://w.pia.jp/t/ebichu-hosoubu/",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16316/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16316/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T13:23:11Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T13:23:11Z",
+      "timings": [
+        {
+          "kind": "application_deadline",
+          "label": "第1次申込締切",
+          "at": "2026-12-09T23:59:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-hosoubu-recording-20270116"
+    },
+    {
+      "id": "rege-ruri-birthday-talkport-20261214",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "白石るり 生誕Talkport オンラインお話し会",
+      "start": "2026-12-14T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "Talkport",
+      "note": "1枠60秒、3,000円。複数枠購入可。販売先 https://talkport.com/ja/2031e2fb",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://re-ge.com/news/item-842/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-842/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T13:23:11Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T13:23:11Z",
+      "timings": [
+        {
+          "kind": "application_start",
+          "label": "販売開始",
+          "at": "2026-12-02T21:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-ruri-birthday-talkport-20261214"
+    },
+    {
+      "id": "rege-ruri-birthday-talkport-20261214-sale",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "白石るり 生誕Talkport 販売開始",
+      "start": "2026-12-02T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "Talkport",
+      "note": "12/14 19:00からのオンラインお話し会。販売先 https://talkport.com/ja/2031e2fb",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://re-ge.com/news/item-842/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-842/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T13:23:11Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T13:23:11Z",
+      "timings": [
+        {
+          "kind": "application_start",
+          "label": "販売開始",
+          "at": "2026-12-02T21:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-ruri-birthday-talkport-20261214"
     }
   ],
   "notes": [
