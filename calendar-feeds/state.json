@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-ebichu-shop-stream",
-  "dataGeneratedAt": "2026-12-02T09:21:43Z",
-  "inputSha256": "f744c05919a0e1d6a5af441f3c0d74172acd46326fea14ccac5092906981edd8",
+  "dataVersion": "2026-12-02-furin-app-receipt-test",
+  "dataGeneratedAt": "2026-12-02T12:19:20Z",
+  "inputSha256": "ac836b2f1b61a6a016a42bc4930a104dc79500e1aa2db15f85271633516b9434",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -14412,6 +14412,38 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-furin-test-card-20261202\"]",
+      "uid": "public-v1-b4f45c837d5ae2ff591ed99b55cb2aee0d81f08813bb98643ce24ee23156c3b6@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-furin-test-card-20261202",
+        "category": "other",
+        "title": "【動作確認用・実イベントではありません】Furin アプリ受信テスト",
+        "start": "2026-12-03T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "Furin 動作確認（会場・出演なし）",
+        "publicNote": "アプリ版のデータ受信確認用の一時カードです。実際のイベント、アーティストの告知、参加・申込を意味しません。確認後に取り下げます。\nFurin運営による動作確認データ。アーティスト公式情報ではありません。",
+        "status": "unknown",
+        "sourceUrls": [
+          "https://zuzitokisen.github.io/alert-pwa/support-and-privacy.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-02T12:19:20Z",
+      "modified": "2026-12-02T12:19:20Z",
+      "lastTiming": {
+        "start": "2026-12-03T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-other"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-gift-2026-2026-11-27\"]",
       "uid": "public-v1-fe27ef9c54d51648c5f1b6b03c980ff7cb68c69fd8512a0564e97b4656261339@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -21129,5 +21161,5 @@
       ]
     }
   ],
-  "integritySha256": "b7563a2bdb9f082e9bd5d9ce17e11f06265a439baf8385667efe622d814cb714"
+  "integritySha256": "99631c5175fcfa266b91e995cb59ade901b4677ca9e1566d607255564021ba6f"
 }

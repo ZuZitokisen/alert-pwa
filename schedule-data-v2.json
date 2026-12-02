@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-02-ebichu-shop-stream",
-  "generatedAt": "2026-12-02T09:21:43Z",
+  "version": "2026-12-02-furin-app-receipt-test",
+  "generatedAt": "2026-12-02T12:19:20Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -13173,6 +13173,33 @@
         }
       ],
       "checkedAt": "2026-12-01T11:18:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-furin-test-card-20261202",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "【動作確認用・実イベントではありません】Furin アプリ受信テスト",
+      "start": "2026-12-03T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "unknown",
+      "category": "MEMO",
+      "location": "Furin 動作確認（会場・出演なし）",
+      "note": "アプリ版のデータ受信確認用の一時カードです。実際のイベント、アーティストの告知、参加・申込を意味しません。確認後に取り下げます。",
+      "evidence": "Furin運営による動作確認データ。アーティスト公式情報ではありません。",
+      "sourceUrl": "https://zuzitokisen.github.io/alert-pwa/support-and-privacy.html",
+      "sources": [
+        {
+          "url": "https://zuzitokisen.github.io/alert-pwa/support-and-privacy.html",
+          "type": "app_test",
+          "checkedAt": "2026-12-02T12:19:20Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T12:19:20Z",
       "timings": [],
       "deadline": null,
       "revision": 1,

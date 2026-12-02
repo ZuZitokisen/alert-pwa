@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-ebichu-shop-stream",
-  "dataGeneratedAt": "2026-12-02T09:21:43Z",
+  "dataVersion": "2026-12-02-furin-app-receipt-test",
+  "dataGeneratedAt": "2026-12-02T12:19:20Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "7e1330e7c52be3bc80c82175e98538f45f039e5c0ea416b38de6a4739ef7278b",
+  "inputSha256": "d97d164b0f9011407bb1a44266b7dbdee2a0def723baf097d90f8436e1e83355",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 213,
+      "count": 214,
       "omittedUnknownDate": 10,
-      "sha256": "c28083389eae66adcd23e571d349e9bdddc418c54eecc904a54587c19e9125e8"
+      "sha256": "6ef5b5a96a9258692eba632f27a6b479debb27e42297eeef3674ce5e78a410f5"
     },
     {
       "id": "tokisen-live",
@@ -56,9 +56,9 @@
       "category": "other",
       "label": "超ときめき♡宣伝部 / その他",
       "path": "calendar-feeds/tokisen-other.ics",
-      "count": 2,
+      "count": 3,
       "omittedUnknownDate": 0,
-      "sha256": "cca40ec9c8ed385e99996e7edad099ed7f1336019e863a8fdba48babcb48c442"
+      "sha256": "b3aa8cbcb140f661d432f76786f0ea214fea0c0267a46da8268f42638eb71b66"
     },
     {
       "id": "re-ge-all",

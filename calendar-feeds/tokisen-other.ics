@@ -4,6 +4,27 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:超ときめき♡宣伝部 / その他
 BEGIN:VEVENT
+UID:public-v1-b4f45c837d5ae2ff591ed99b55cb2aee0d81f08813bb98643ce24ee23156c
+ 3b6@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261202T121920Z
+CREATED:20261202T121920Z
+LAST-MODIFIED:20261202T121920Z
+SEQUENCE:0
+DTSTART:20261203T030000Z
+SUMMARY:【動作確認用・実イベントではありません】Furin 
+ アプリ受信テスト（未確認）
+DESCRIPTION:アプリ版のデータ受信確認用の一時カードです
+ 。実際のイベント、アーティストの告知、参加・申込
+ を意味しません。確認後に取り下げます。\nFurin運営に
+ よる動作確認データ。アーティスト公式情報ではあり
+ ません。\nhttps://zuzitokisen.github.io/alert-pwa/support-and-privacy.
+ html
+LOCATION:Furin 動作確認（会場・出演なし）
+URL:https://zuzitokisen.github.io/alert-pwa/support-and-privacy.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-6c99c326654269ca22ee4ee7db1927a976f2d96025ff8d88961391a4b7f61
  b7b@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261127T151500Z
