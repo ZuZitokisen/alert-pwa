@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T03:14:47Z",
+  "generatedAt": "2026-12-02T07:22:55Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -128,9 +128,9 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "AKB48劇場",
-      "note": "",
-      "sourceUrl": "https://www.akb48.co.jp/",
-      "checkedAt": "2026-11-30T12:51:03Z"
+      "note": "秋山由奈・太田有紀・工藤華純・倉野尾成美・坂川陽香・福岡聖菜・山内瑞葵・山口結愛出演。DMM、VR SQUARE配信あり。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499830810",
+      "checkedAt": "2026-12-02T07:22:55Z"
     },
     {
       "id": "akb48-theater-2026-12-11-1830",
@@ -1951,6 +1951,136 @@
       "note": "番組放送開始時刻。個別出演時刻・番組終了時刻は未確認。",
       "sourceUrl": "https://monaki.jp/news/detail/98330",
       "checkedAt": "2026-12-02T03:14:47Z"
+    },
+    {
+      "id": "akb48-dream-popstar-20261210-member-deadline",
+      "artistId": "akb48",
+      "title": "12/10 夢のポップスター公演 会員等枠受付締切",
+      "start": "2026-12-03T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "受付開始時刻は公式明記なし。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499830810",
+      "checkedAt": "2026-12-02T07:22:55Z"
+    },
+    {
+      "id": "akb48-dream-popstar-20261210-member-payment",
+      "artistId": "akb48",
+      "title": "12/10 夢のポップスター公演 会員等枠当選発表・入金期間",
+      "start": "2026-12-04T20:00:00+09:00",
+      "end": "2026-12-05T20:00:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499830810",
+      "checkedAt": "2026-12-02T07:22:55Z"
+    },
+    {
+      "id": "akb48-dream-popstar-20261210-general-deadline",
+      "artistId": "akb48",
+      "title": "12/10 夢のポップスター公演 一般等枠受付締切",
+      "start": "2026-12-05T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "受付開始時刻は公式明記なし。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499830810",
+      "checkedAt": "2026-12-02T07:22:55Z"
+    },
+    {
+      "id": "akb48-dream-popstar-20261210-general-payment",
+      "artistId": "akb48",
+      "title": "12/10 夢のポップスター公演 一般等枠当選発表・入金期間",
+      "start": "2026-12-06T20:00:00+09:00",
+      "end": "2026-12-07T20:00:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499830810",
+      "checkedAt": "2026-12-02T07:22:55Z"
+    },
+    {
+      "id": "akb48-dream-popstar-20261210-lobby-deadline",
+      "artistId": "akb48",
+      "title": "12/10 夢のポップスター公演 ロビー観覧受付締切",
+      "start": "2026-12-07T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "受付開始時刻は公式明記なし。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499830810",
+      "checkedAt": "2026-12-02T07:22:55Z"
+    },
+    {
+      "id": "akb48-dream-popstar-20261210-lobby-payment",
+      "artistId": "akb48",
+      "title": "12/10 夢のポップスター公演 ロビー観覧当選発表・入金期間",
+      "start": "2026-12-08T20:00:00+09:00",
+      "end": "2026-12-09T20:00:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499830810",
+      "checkedAt": "2026-12-02T07:22:55Z"
+    },
+    {
+      "id": "akb48-sakokudo-podcast-20261209",
+      "artistId": "akb48",
+      "title": "さこくど しゃべり納めパーティー 第1回",
+      "start": "2026-12-09T20:00:00+09:00",
+      "end": null,
+      "category": "RADIO",
+      "status": "confirmed",
+      "location": "AuDee ポッドキャストメンバーシップ",
+      "note": "迫由芽実・工藤華純出演。12/9から毎週水曜、全4回。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499820778",
+      "checkedAt": "2026-12-02T07:22:55Z"
+    },
+    {
+      "id": "akb48-sakokudo-podcast-20261216",
+      "artistId": "akb48",
+      "title": "さこくど しゃべり納めパーティー 第2回",
+      "start": "2026-12-16T20:00:00+09:00",
+      "end": null,
+      "category": "RADIO",
+      "status": "confirmed",
+      "location": "AuDee ポッドキャストメンバーシップ",
+      "note": "迫由芽実・工藤華純出演。12/9から毎週水曜、全4回。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499820778",
+      "checkedAt": "2026-12-02T07:22:55Z"
+    },
+    {
+      "id": "akb48-sakokudo-podcast-20261223",
+      "artistId": "akb48",
+      "title": "さこくど しゃべり納めパーティー 第3回",
+      "start": "2026-12-23T20:00:00+09:00",
+      "end": null,
+      "category": "RADIO",
+      "status": "confirmed",
+      "location": "AuDee ポッドキャストメンバーシップ",
+      "note": "迫由芽実・工藤華純出演。12/9から毎週水曜、全4回。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499820778",
+      "checkedAt": "2026-12-02T07:22:55Z"
+    },
+    {
+      "id": "akb48-sakokudo-podcast-20261230",
+      "artistId": "akb48",
+      "title": "さこくど しゃべり納めパーティー 第4回",
+      "start": "2026-12-30T20:00:00+09:00",
+      "end": null,
+      "category": "RADIO",
+      "status": "confirmed",
+      "location": "AuDee ポッドキャストメンバーシップ",
+      "note": "迫由芽実・工藤華純出演。12/9から毎週水曜、全4回。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/499820778",
+      "checkedAt": "2026-12-02T07:22:55Z"
     }
   ]
 }
