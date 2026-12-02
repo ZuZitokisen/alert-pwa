@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-02-official-media-1015",
-  "generatedAt": "2026-12-02T01:20:05Z",
+  "version": "2026-12-02-official-media-1215",
+  "generatedAt": "2026-12-02T03:14:47Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -16987,17 +16987,22 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "Veats Shibuya",
-      "note": "18:00開場。",
-      "evidence": "ばってん少女隊公式の案内。",
+      "note": "18:00開場、18:30開演。希山愛・柳美舞のゲスト出演が決定。",
+      "evidence": "ばってん少女隊公式の案内および12月2日ゲスト発表で確認。",
       "sourceUrl": "https://battengirls.com/contents/1108094",
       "sources": [
         {
           "url": "https://battengirls.com/contents/1108094",
           "type": "artist_official",
           "checkedAt": "2026-11-21T17:32:09Z"
+        },
+        {
+          "url": "https://battengirls.com/contents/1109243",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T03:14:47Z"
         }
       ],
-      "checkedAt": "2026-11-21T17:32:09Z",
+      "checkedAt": "2026-12-02T03:14:47Z",
       "timings": [],
       "revision": 1,
       "present": true

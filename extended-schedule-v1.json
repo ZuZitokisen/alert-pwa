@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T01:20:05Z",
+  "generatedAt": "2026-12-02T03:14:47Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -1925,6 +1925,32 @@
       "note": "対象商品5,000円以上のお買い上げで4人分のステッカー1セット。商品お渡し時に開始、なくなり次第終了。主催者 https://www.aigan.co.jp/feature/monaki/",
       "sourceUrl": "https://monaki.jp/news/detail/98173",
       "checkedAt": "2026-12-01T15:19:07Z"
+    },
+    {
+      "id": "monaki-monitoring-20261203",
+      "artistId": "monaki",
+      "title": "TBSテレビ「ニンゲン観察モニタリング」",
+      "start": "2026-12-03T20:00:00+09:00",
+      "end": null,
+      "category": "TV",
+      "status": "confirmed",
+      "location": "TBSテレビ",
+      "note": "番組放送開始時刻。個別出演時刻・番組終了時刻は未確認。",
+      "sourceUrl": "https://monaki.jp/news/detail/98333",
+      "checkedAt": "2026-12-02T03:14:47Z"
+    },
+    {
+      "id": "monaki-utacon-20261208",
+      "artistId": "monaki",
+      "title": "NHK総合「うたコン」いよいよ紅白SP～会見の舞台裏に密着～",
+      "start": "2026-12-08T19:57:00+09:00",
+      "end": null,
+      "category": "TV",
+      "status": "confirmed",
+      "location": "NHK総合",
+      "note": "番組放送開始時刻。個別出演時刻・番組終了時刻は未確認。",
+      "sourceUrl": "https://monaki.jp/news/detail/98330",
+      "checkedAt": "2026-12-02T03:14:47Z"
     }
   ]
 }

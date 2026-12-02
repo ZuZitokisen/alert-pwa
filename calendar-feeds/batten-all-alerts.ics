@@ -1784,15 +1784,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-280a1ef0f0f206163e42103e61d87f9d220a35ba11acf274aaef63419fcc9
  d99@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261121T173209Z
+DTSTAMP:20261202T031447Z
 CREATED:20261121T173209Z
-LAST-MODIFIED:20261121T173209Z
-SEQUENCE:0
+LAST-MODIFIED:20261202T031447Z
+SEQUENCE:1
 DTSTART:20261216T093000Z
 SUMMARY:蒼井りるあ生誕ソロライブ「りるわーるど♡♡〜
  はっぴい20歳〜」
-DESCRIPTION:18:00開場。\nばってん少女隊公式の案内。\nhttps:
- //battengirls.com/contents/1108094
+DESCRIPTION:18:00開場、18:30開演。希山愛・柳美舞のゲスト
+ 出演が決定。\nばってん少女隊公式の案内および12月2日
+ ゲスト発表で確認。\nhttps://battengirls.com/contents/1108094\nhtt
+ ps://battengirls.com/contents/1109243
 LOCATION:Veats Shibuya
 URL:https://battengirls.com/contents/1108094
 STATUS:CONFIRMED

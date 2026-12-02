@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-official-media-1015",
-  "dataGeneratedAt": "2026-12-02T01:20:05Z",
-  "inputSha256": "977ffbb916a62cabebf63b5b7c8e5380537348808578968e9a30be6fb14c671f",
+  "dataVersion": "2026-12-02-official-media-1215",
+  "dataGeneratedAt": "2026-12-02T03:14:47Z",
+  "inputSha256": "459b9bc20ecb288fe2443cfc0d783ac7f352bf4f6845215c1eee712a04dfe6f2",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -2155,15 +2155,16 @@
         "end": null,
         "allDay": false,
         "location": "Veats Shibuya",
-        "publicNote": "18:00開場。\nばってん少女隊公式の案内。",
+        "publicNote": "18:00開場、18:30開演。希山愛・柳美舞のゲスト出演が決定。\nばってん少女隊公式の案内および12月2日ゲスト発表で確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://battengirls.com/contents/1108094"
+          "https://battengirls.com/contents/1108094",
+          "https://battengirls.com/contents/1109243"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-21T17:32:09Z",
-      "modified": "2026-11-21T17:32:09Z",
+      "modified": "2026-12-02T03:14:47Z",
       "lastTiming": {
         "start": "2026-12-16T18:30:00+09:00",
         "end": null,
@@ -21032,5 +21033,5 @@
       ]
     }
   ],
-  "integritySha256": "618ffd6179f874c16759f5b8582fc57d2220dc4eafafa6e4f3e0dc85e0415dc4"
+  "integritySha256": "37f849d6e541a685c63cf70c08360d6bd91a25f8bd934c5e27e39075fbbd8b3e"
 }
