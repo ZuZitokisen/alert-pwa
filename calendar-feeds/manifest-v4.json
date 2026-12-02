@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-friefes-timetable-goods",
-  "dataGeneratedAt": "2026-12-01T23:20:49Z",
+  "dataVersion": "2026-12-02-official-media-1015",
+  "dataGeneratedAt": "2026-12-02T01:20:05Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "b4d2efbea16dd1a206703dc90aa2aa60a19f90fd0da44d5bd9624afc264f4560",
+  "inputSha256": "6d747fb10f987787c489ecd96b5435436429b425efcf03380d51c01e022d4c2d",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all.ics",
-      "count": 51,
+      "count": 53,
       "omittedUnknownDate": 0,
-      "sha256": "06ebb2aa99dd232b2d1d74434dd94ef7a2a1880951bbb733893001ab9a496ea9"
+      "sha256": "f6029c67545f760f0c9de9857ff1519524a4dd8f8f557da79dd3527c041a7b4a"
     },
     {
       "id": "tohokusan-live",
@@ -246,9 +246,9 @@
       "category": "media",
       "label": "いぎなり東北産 / メディア",
       "path": "calendar-feeds/tohokusan-media.ics",
-      "count": 18,
+      "count": 20,
       "omittedUnknownDate": 0,
-      "sha256": "318068beeb3e9a284752bfa630a0f61b963cc475ff6cfddaa4d319f7edd5d7bb"
+      "sha256": "ab1cb70d87466af1193c10ead36861538e708fe169748a7fa71504ff88237cae"
     },
     {
       "id": "tohokusan-other",
