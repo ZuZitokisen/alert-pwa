@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-02-friefes-timetable-goods",
-  "generatedAt": "2026-12-01T23:20:49Z",
+  "version": "2026-12-02-official-media-1015",
+  "generatedAt": "2026-12-02T01:20:05Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -16445,6 +16445,60 @@
         }
       ],
       "checkedAt": "2026-12-01T11:18:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tohokusan-media-1133911",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "＜葉月結菜＞「ホットペッパーグルメ」CM 放映開始",
+      "start": "2026-12-01",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "ミヤギテレビ",
+      "note": "12月1日より放映開始。放映終了日・放映時刻未発表。",
+      "evidence": "本人公式ニュース・スケジュールで確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1133911",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1133911",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T01:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T01:20:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tohokusan-media-1133620",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "＜橘花怜＞ Date fm「BANG! BANG!!」コメント出演",
+      "start": "2026-11-30T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "Date fm",
+      "note": "20時から番組放送。個別出演時刻・放送終了時刻未確認。",
+      "evidence": "本人公式ニュース・スケジュールで確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1133620",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1133620",
+          "type": "artist_official",
+          "checkedAt": "2026-12-02T01:20:05Z"
+        }
+      ],
+      "checkedAt": "2026-12-02T01:20:05Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
