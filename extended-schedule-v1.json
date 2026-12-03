@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T15:20:28Z",
+  "generatedAt": "2026-12-03T07:24:06Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -141,9 +141,9 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "AKB48劇場",
-      "note": "",
-      "sourceUrl": "https://www.akb48.co.jp/",
-      "checkedAt": "2026-11-30T12:51:03Z"
+      "note": "出演：新井彩永・倉野尾成美・坂川陽香・成田香姫奈・橋本陽菜・水島美結・山﨑空・近藤沙樹。DMM・VR SQUARE配信あり。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500057993",
+      "checkedAt": "2026-12-03T07:24:06Z"
     },
     {
       "id": "akb48-theater-2026-12-12-1300",
@@ -2198,6 +2198,84 @@
       "note": "BD: EPXE-5296、DVD: EPBE-5645（https://helloproject.com/release/7713/）。",
       "sourceUrl": "https://helloproject.com/release/7712/",
       "checkedAt": "2026-12-02T15:20:28Z"
+    },
+    {
+      "id": "akb48-reset-20261211-member-close",
+      "artistId": "akb48",
+      "title": "12/11 RESET公演 会員等枠受付締切",
+      "start": "2026-12-04T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "公式チケット受付日程。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500057993",
+      "checkedAt": "2026-12-03T07:24:06Z"
+    },
+    {
+      "id": "akb48-reset-20261211-member-pay",
+      "artistId": "akb48",
+      "title": "12/11 RESET公演 会員等枠当選発表・入金期間",
+      "start": "2026-12-05T20:00:00+09:00",
+      "end": "2026-12-06T20:00:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "公式チケット受付日程。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500057993",
+      "checkedAt": "2026-12-03T07:24:06Z"
+    },
+    {
+      "id": "akb48-reset-20261211-general-close",
+      "artistId": "akb48",
+      "title": "12/11 RESET公演 一般等枠受付締切",
+      "start": "2026-12-06T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "公式チケット受付日程。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500057993",
+      "checkedAt": "2026-12-03T07:24:06Z"
+    },
+    {
+      "id": "akb48-reset-20261211-general-pay",
+      "artistId": "akb48",
+      "title": "12/11 RESET公演 一般等枠当選発表・入金期間",
+      "start": "2026-12-07T20:00:00+09:00",
+      "end": "2026-12-08T20:00:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "公式チケット受付日程。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500057993",
+      "checkedAt": "2026-12-03T07:24:06Z"
+    },
+    {
+      "id": "akb48-reset-20261211-lobby-close",
+      "artistId": "akb48",
+      "title": "12/11 RESET公演 ロビー観覧受付締切",
+      "start": "2026-12-08T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "公式チケット受付日程。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500057993",
+      "checkedAt": "2026-12-03T07:24:06Z"
+    },
+    {
+      "id": "akb48-reset-20261211-lobby-pay",
+      "artistId": "akb48",
+      "title": "12/11 RESET公演 ロビー観覧当選発表・入金期間",
+      "start": "2026-12-09T20:00:00+09:00",
+      "end": "2026-12-10T20:00:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "公式チケット受付日程。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500057993",
+      "checkedAt": "2026-12-03T07:24:06Z"
     }
   ]
 }
