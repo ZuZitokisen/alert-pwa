@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-03-tokisen-tokicri-booths",
-  "generatedAt": "2026-12-03T10:42:06Z",
+  "version": "hourly-2026-12-03T19:34:14.134Z",
+  "generatedAt": "2026-12-03T19:34:14.134Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -24061,6 +24061,72 @@
       "deadline": null,
       "revision": 1,
       "present": true
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-265565ac-0440-461c-859c-6d6c17d2a12c",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "InterFM・KissFM KOBE「朝みみ！Precious Family」（飯塚・藤咲）",
+      "start": "2026-12-06",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/265565ac-0440-461c-859c-6d6c17d2a12c",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "type": "artist_official",
+          "checkedAt": "2026-12-03T19:34:14.134Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/265565ac-0440-461c-859c-6d6c17d2a12c",
+          "type": "artist_official",
+          "checkedAt": "2026-12-03T19:34:14.134Z"
+        }
+      ],
+      "checkedAt": "2026-12-03T19:34:14.134Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-265565ac-0440-461c-859c-6d6c17d2a12c"
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-278fdfeb-67c1-4f52-9ec3-ab10259b948c",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "InterFM・KissFM KOBE「朝みみ！Precious Family」（飯塚・藤咲）",
+      "start": "2026-12-13",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/278fdfeb-67c1-4f52-9ec3-ab10259b948c",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "type": "artist_official",
+          "checkedAt": "2026-12-03T19:34:14.134Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/278fdfeb-67c1-4f52-9ec3-ab10259b948c",
+          "type": "artist_official",
+          "checkedAt": "2026-12-03T19:34:14.134Z"
+        }
+      ],
+      "checkedAt": "2026-12-03T19:34:14.134Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-278fdfeb-67c1-4f52-9ec3-ab10259b948c"
     }
   ],
   "notes": [

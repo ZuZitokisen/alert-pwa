@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-03-tokisen-tokicri-booths",
-  "dataGeneratedAt": "2026-12-03T10:42:06Z",
+  "dataVersion": "hourly-2026-12-03T19:34:14.134Z",
+  "dataGeneratedAt": "2026-12-03T19:34:14.134Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "6615c8088b0ba7acd79ab7d416be9ab08cdec114f246c475ad91b4158bd0f0d3",
+  "inputSha256": "2202a6495d96520cc560584e5866bc91eb797b66aad6601cf3b625acee8afb94",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
-      "count": 43,
+      "count": 45,
       "omittedUnknownDate": 0,
-      "sha256": "c37c5654c712ed77c65ad0cb5c018f6e9f12ac03a9c4b0579134190e2db38059"
+      "sha256": "f252e2dbc45884a97a0c2ae1a0ae2ffed374cdbb2291d6db91ac2ea778d88a3d"
     },
     {
       "id": "oneloveoneheart-live",
@@ -196,9 +196,9 @@
       "category": "media",
       "label": "ONE LOVE ONE HEART / メディア",
       "path": "calendar-feeds/oneloveoneheart-media-alerts.ics",
-      "count": 11,
+      "count": 13,
       "omittedUnknownDate": 0,
-      "sha256": "7cd481981104a0cef4001091b0519b689338e0d42a397877d0483450767bf0a7"
+      "sha256": "6e1e654ea6a8d721bd10e84321402d0d58cc31213be55d8bdc4cf23b1e17c6ed"
     },
     {
       "id": "oneloveoneheart-other",

@@ -102,6 +102,52 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-409ea8f801391845809e0b2e9df293375ef33604635f93eb2e22b3c3acb70
+ 516@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261203T193414Z
+CREATED:20261203T193414Z
+LAST-MODIFIED:20261203T193414Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261206
+SUMMARY:InterFM・KissFM KOBE「朝みみ！Precious Family」（飯塚・
+ 藤咲）（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
+ 場詳細は未確認。一覧内部時刻は管理用の場合がある
+ ため採用していません。\n本人公式FCの一般公開カレン
+ ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
+ alfc.jp/calendars/2026/12\nhttps://oneloveoneheart.officialfc.jp/schedules
+ /265565ac-0440-461c-859c-6d6c17d2a12c
+LOCATION:
+URL:https://oneloveoneheart.officialfc.jp/schedules/265565ac-0440-461c-859c
+ -6d6c17d2a12c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-c9b69428e32a001a7e692e0a3fb34424aed35ba3738abc9b4e6ac6d661f46
+ 72c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261203T193414Z
+CREATED:20261203T193414Z
+LAST-MODIFIED:20261203T193414Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261213
+SUMMARY:InterFM・KissFM KOBE「朝みみ！Precious Family」（飯塚・
+ 藤咲）（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
+ 場詳細は未確認。一覧内部時刻は管理用の場合がある
+ ため採用していません。\n本人公式FCの一般公開カレン
+ ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
+ alfc.jp/calendars/2026/12\nhttps://oneloveoneheart.officialfc.jp/schedules
+ /278fdfeb-67c1-4f52-9ec3-ab10259b948c
+LOCATION:
+URL:https://oneloveoneheart.officialfc.jp/schedules/278fdfeb-67c1-4f52-9ec3
+ -ab10259b948c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-90e2230b85932583c2174de7e8d4027645f02cb350e354840a9214045d732
  b2c@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261125T152147Z

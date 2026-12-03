@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-03-tokisen-tokicri-booths",
-  "dataGeneratedAt": "2026-12-03T10:42:06Z",
-  "inputSha256": "6615c8088b0ba7acd79ab7d416be9ab08cdec114f246c475ad91b4158bd0f0d3",
+  "dataVersion": "hourly-2026-12-03T19:34:14.134Z",
+  "dataGeneratedAt": "2026-12-03T19:34:14.134Z",
+  "inputSha256": "2202a6495d96520cc560584e5866bc91eb797b66aad6601cf3b625acee8afb94",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -7577,6 +7577,74 @@
       "modified": "2026-11-18T06:20:10Z",
       "lastTiming": {
         "start": "2026-11-20T19:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-media"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-hourly-fc-265565ac-0440-461c-859c-6d6c17d2a12c\"]",
+      "uid": "public-v1-409ea8f801391845809e0b2e9df293375ef33604635f93eb2e22b3c3acb70516@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-hourly-fc-265565ac-0440-461c-859c-6d6c17d2a12c",
+        "category": "media",
+        "title": "InterFM・KissFM KOBE「朝みみ！Precious Family」（飯塚・藤咲）",
+        "start": "2026-12-06",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。\n本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "https://oneloveoneheart.officialfc.jp/schedules/265565ac-0440-461c-859c-6d6c17d2a12c"
+        ],
+        "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/265565ac-0440-461c-859c-6d6c17d2a12c"
+      },
+      "sequence": 0,
+      "created": "2026-12-03T19:34:14.134Z",
+      "modified": "2026-12-03T19:34:14.134Z",
+      "lastTiming": {
+        "start": "2026-12-06",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-media"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-hourly-fc-278fdfeb-67c1-4f52-9ec3-ab10259b948c\"]",
+      "uid": "public-v1-c9b69428e32a001a7e692e0a3fb34424aed35ba3738abc9b4e6ac6d661f4672c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-hourly-fc-278fdfeb-67c1-4f52-9ec3-ab10259b948c",
+        "category": "media",
+        "title": "InterFM・KissFM KOBE「朝みみ！Precious Family」（飯塚・藤咲）",
+        "start": "2026-12-13",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。\n本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "https://oneloveoneheart.officialfc.jp/schedules/278fdfeb-67c1-4f52-9ec3-ab10259b948c"
+        ],
+        "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/278fdfeb-67c1-4f52-9ec3-ab10259b948c"
+      },
+      "sequence": 0,
+      "created": "2026-12-03T19:34:14.134Z",
+      "modified": "2026-12-03T19:34:14.134Z",
+      "lastTiming": {
+        "start": "2026-12-13",
         "end": null,
         "allDay": false
       },
@@ -22157,5 +22225,5 @@
       ]
     }
   ],
-  "integritySha256": "719bfcbcbba16fc4baabe7a95f4c04fa13f8e3d94bce1bf69973bb39fa412247"
+  "integritySha256": "59d1d863aad5c56ab4a40b0a61b9bc237e34c3b7813f9ee51b133b5734d4ece2"
 }

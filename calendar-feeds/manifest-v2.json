@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-03-tokisen-tokicri-booths",
-  "dataGeneratedAt": "2026-12-03T10:42:06Z",
+  "dataVersion": "hourly-2026-12-03T19:34:14.134Z",
+  "dataGeneratedAt": "2026-12-03T19:34:14.134Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "f6f79e9055d0abc3362e9f0eb7c0658d85dcd1d479a6e8b1baefe58e3ef8cc52",
+  "inputSha256": "75b943d3420c37b207ddb0842265f5dffdc2ab7f59b22df2d1b39883ff797364",
   "feeds": [
     {
       "id": "tokisen-all",
