@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-03-tokisen-precious-live",
-  "dataGeneratedAt": "2026-12-03T09:18:54Z",
+  "dataVersion": "2026-12-03-tokisen-tokicri-booths",
+  "dataGeneratedAt": "2026-12-03T10:42:06Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "3571e9339feaf3d7cd4ef3207771ff35a212cb2964c619d6d11f4c76623e6e4f",
+  "inputSha256": "99b99b350e04178cf642f8df650c12cd2afd4d19e713dbcc18fb613bf234330e",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 215,
+      "count": 221,
       "omittedUnknownDate": 10,
-      "sha256": "b4513bb73903cf4811224b4ef4eb90b017186f2a6603e688a0fe878eabf1f440"
+      "sha256": "0cb8d86fc327cd37ad23d3d470bd4abf09a163d11f5112f02eeb586d795b9eaa"
     },
     {
       "id": "tokisen-live",
@@ -26,9 +26,9 @@
       "category": "live",
       "label": "超ときめき♡宣伝部 / ライブ・イベント",
       "path": "calendar-feeds/tokisen-live.ics",
-      "count": 12,
+      "count": 18,
       "omittedUnknownDate": 3,
-      "sha256": "2ef8b291d4c70decec075b8beefc872b175f4ded3804b91710ddcb2ae2afc331"
+      "sha256": "192d889b24ca361e08ae212a834a57741138f2e86aa4ad3fbb8f7b312aeeef0a"
     },
     {
       "id": "tokisen-benefit",
