@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-03-ebichu-mayama-stage",
-  "dataGeneratedAt": "2026-12-03T07:24:06Z",
+  "dataVersion": "2026-12-03-tokisen-precious-live",
+  "dataGeneratedAt": "2026-12-03T09:18:54Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "61fbf97c4c1bcb9c8433ae97a6252eeaab027017345087a81c2ed0dbd3429216",
+  "inputSha256": "d85e9d394d340548b83ee63a8dd58238408c559d90069ca4c35c2b87db331484",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 214,
+      "count": 215,
       "omittedUnknownDate": 10,
-      "sha256": "6ef5b5a96a9258692eba632f27a6b479debb27e42297eeef3674ce5e78a410f5"
+      "sha256": "b4513bb73903cf4811224b4ef4eb90b017186f2a6603e688a0fe878eabf1f440"
     },
     {
       "id": "tokisen-live",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media.ics",
-      "count": 131,
+      "count": 132,
       "omittedUnknownDate": 2,
-      "sha256": "f65341c869fc6a30b6b067f93b60168062955789eb2aafbd4cbf29a0f0b5683a"
+      "sha256": "10b7abc8e4bbb7e8b66e08f1f1ed767f6415e1767e74e0d15781f0097a3ea488"
     },
     {
       "id": "tokisen-other",
