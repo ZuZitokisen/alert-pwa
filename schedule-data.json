@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-03-tokisen-precious-live",
-  "generatedAt": "2026-12-03T09:18:54Z",
+  "version": "2026-12-03-tokisen-tokicri-booths",
+  "generatedAt": "2026-12-03T10:42:06Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -11490,6 +11490,168 @@
         }
       ],
       "checkedAt": "2026-12-03T09:18:54Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-tokicri-20261212-fc-1",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 FCブース受付 1回目",
+      "start": "2026-12-12T12:00:00+09:00",
+      "end": "2026-12-12T15:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "京王アリーナ",
+      "note": "公演チケット所持者限定。デジタル抽選1人1日1回、ログイン・本人参加が必要。当日中引換。新規入会/紹介特典、チケット画像、来場ポイント。開演中は受付停止、終演後は列が途切れ次第終了（時刻未発表）。",
+      "evidence": "とき宣公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134187",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134187",
+          "type": "artist_official",
+          "checkedAt": "2026-12-03T10:42:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-03T10:42:06Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-tokicri-20261212-fc-2",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 FCブース受付 2回目",
+      "start": "2026-12-12T16:00:00+09:00",
+      "end": "2026-12-12T17:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "京王アリーナ",
+      "note": "公演チケット所持者限定。デジタル抽選1人1日1回、ログイン・本人参加が必要。当日中引換。新規入会/紹介特典、チケット画像、来場ポイント。開演中は受付停止、終演後は列が途切れ次第終了（時刻未発表）。",
+      "evidence": "とき宣公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134187",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134187",
+          "type": "artist_official",
+          "checkedAt": "2026-12-03T10:42:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-03T10:42:06Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-tokicri-20261212-goods",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 グッズ・組長くじ会場販売開始",
+      "start": "2026-12-12T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "京王アリーナ",
+      "note": "場外販売。先行は公演チケット所持者のみ、開演後（17:00以降）はチケットなしでも購入可。組長くじ・グッズ・会場受取は別列。終演後約30分、列が切れ次第終了予定。在庫限り。",
+      "evidence": "とき宣公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134145",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134145",
+          "type": "artist_official",
+          "checkedAt": "2026-12-03T10:42:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-03T10:42:06Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-tokicri-20261213-fc-1",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 FCブース受付 1回目",
+      "start": "2026-12-13T10:30:00+09:00",
+      "end": "2026-12-13T13:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "京王アリーナ",
+      "note": "公演チケット所持者限定。デジタル抽選1人1日1回、ログイン・本人参加が必要。当日中引換。新規入会/紹介特典、チケット画像、来場ポイント。開演中は受付停止、終演後は列が途切れ次第終了（時刻未発表）。",
+      "evidence": "とき宣公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134187",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134187",
+          "type": "artist_official",
+          "checkedAt": "2026-12-03T10:42:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-03T10:42:06Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-tokicri-20261213-fc-2",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 FCブース受付 2回目",
+      "start": "2026-12-13T14:00:00+09:00",
+      "end": "2026-12-13T15:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "京王アリーナ",
+      "note": "公演チケット所持者限定。デジタル抽選1人1日1回、ログイン・本人参加が必要。当日中引換。新規入会/紹介特典、チケット画像、来場ポイント。開演中は受付停止、終演後は列が途切れ次第終了（時刻未発表）。",
+      "evidence": "とき宣公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134187",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134187",
+          "type": "artist_official",
+          "checkedAt": "2026-12-03T10:42:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-03T10:42:06Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-tokicri-20261213-goods",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 グッズ・組長くじ会場販売開始",
+      "start": "2026-12-13T10:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "京王アリーナ",
+      "note": "場外販売。先行は公演チケット所持者のみ、開演後（15:00以降）はチケットなしでも購入可。組長くじ・グッズ・会場受取は別列。終演後約30分、列が切れ次第終了予定。在庫限り。",
+      "evidence": "とき宣公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134145",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134145",
+          "type": "artist_official",
+          "checkedAt": "2026-12-03T10:42:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-03T10:42:06Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
