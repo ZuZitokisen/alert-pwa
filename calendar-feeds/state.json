@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-03-ebichu-mayama-stage",
-  "dataGeneratedAt": "2026-12-03T07:24:06Z",
-  "inputSha256": "b19778b76f34c5a282e3a30bc2ac2716ad8ff6ab7ef11440a7e94d84ad5114fe",
+  "dataVersion": "2026-12-03-tokisen-precious-live",
+  "dataGeneratedAt": "2026-12-03T09:18:54Z",
+  "inputSha256": "818631dca14666527851d572dd7adc2c514cfcc09595c0c9db7ab6745e1744e8",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -20132,6 +20132,38 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-precious-live-tokicri-sp-20261204\"]",
+      "uid": "public-v1-fcc1370b74e36b2ffa2685d01e45a1e528f486a8b293c7a41e2dbdaf687fd15a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-precious-live-tokicri-sp-20261204",
+        "category": "media",
+        "title": "小泉遥香・坂井仁香・吉川ひより：ときめき♡プレシャス生配信 ときクリ2026直前SP",
+        "start": "2026-12-04T19:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "テレ朝動画logirl",
+        "publicNote": "特別生配信。配信ページ：https://douga.tv-asahi.co.jp/program/43421-43422\nとき宣公式個別発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1134474"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T09:18:54Z",
+      "modified": "2026-12-03T09:18:54Z",
+      "lastTiming": {
+        "start": "2026-12-04T19:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-rakuten-campaign-close-1123557\"]",
       "uid": "public-v1-e8bf867c597ecf0eccf528d94293156bf35fdf407db48d6d7e19bd0b448abb8c@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -21933,5 +21965,5 @@
       ]
     }
   ],
-  "integritySha256": "7b6f46fb69968152f7b57c6998c278a23b028783bf9b23f10b52a4443fea008f"
+  "integritySha256": "0ad8d416d47e54f180e09128db03401eb85da413772c66ed6e88824251cfec56"
 }

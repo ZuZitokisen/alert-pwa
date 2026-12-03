@@ -2352,6 +2352,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-fcc1370b74e36b2ffa2685d01e45a1e528f486a8b293c7a41e2dbdaf687fd
+ 15a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261203T091854Z
+CREATED:20261203T091854Z
+LAST-MODIFIED:20261203T091854Z
+SEQUENCE:0
+DTSTART:20261204T100000Z
+SUMMARY:小泉遥香・坂井仁香・吉川ひより：ときめき♡プ
+ レシャス生配信 ときクリ2026直前SP
+DESCRIPTION:特別生配信。配信ページ：https://douga.tv-asahi.co.j
+ p/program/43421-43422\nとき宣公式個別発表で確認。\nhttps://to
+ ki-sen.com/contents/1134474
+LOCATION:テレ朝動画logirl
+URL:https://toki-sen.com/contents/1134474
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-a1d0850d90f8318ecb6129848776a8afeecaa0fc8655439d00c174b92eab6
  688@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261122T131932Z
