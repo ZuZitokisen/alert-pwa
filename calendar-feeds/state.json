@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-batten-ebi-rege-evening",
-  "dataGeneratedAt": "2026-12-02T13:23:11Z",
-  "inputSha256": "1c6e0c1556b6aa4cf83e0960229b962e76e00dbd4afc575d5ca3f5580ca60599",
+  "dataVersion": "2026-12-03-tohoku-batten-upgrade",
+  "dataGeneratedAt": "2026-12-03T03:23:45Z",
+  "inputSha256": "fa4f445227327ea4a93261e65041265258c4f4f12860dbab65ca1c225476193b",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -1062,6 +1062,70 @@
       "modified": "2026-11-21T19:16:34.909Z",
       "lastTiming": {
         "start": "2026-11-23T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-greatest-ever-show-general-upgrade-close\"]",
+      "uid": "public-v1-9f9069d528a1c45198a467a78251dabb0005b70c15ad7e22ebd0197b7370d585@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-greatest-ever-show-general-upgrade-close",
+        "category": "benefit",
+        "title": "GREATEST EVER SHOW 一般アップグレード抽選 受付締切",
+        "start": "2026-12-13T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "対象となる先行でS席購入済みの方のみ。申込：https://w.pia.jp/v/battengirls27i-upg/\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1088910"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T03:23:45Z",
+      "modified": "2026-12-03T03:23:45Z",
+      "lastTiming": {
+        "start": "2026-12-13T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-greatest-ever-show-general-upgrade-open\"]",
+      "uid": "public-v1-5c889e67a4f752eb6c9cd749ca98f4a9e2326375031142760728697bf7874511@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-greatest-ever-show-general-upgrade-open",
+        "category": "benefit",
+        "title": "GREATEST EVER SHOW 一般アップグレード抽選 受付開始",
+        "start": "2026-12-03T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "対象となる先行でS席購入済みの方のみ。申込：https://w.pia.jp/v/battengirls27i-upg/\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1088910"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T03:23:45Z",
+      "modified": "2026-12-03T03:23:45Z",
+      "lastTiming": {
+        "start": "2026-12-03T12:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -12417,6 +12481,38 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-appare-kanagawa-20261209\"]",
+      "uid": "public-v1-f6307085f3b0fbcaa6c8406f23a91dc4d2a5cf4bf0944d41e56914a2a595b609@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-appare-kanagawa-20261209",
+        "category": "media",
+        "title": "律月ひかる・桜ひなの：Appare!かながわ大冒険",
+        "start": "2026-12-09T23:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "tvkテレビ神奈川",
+        "publicNote": "放送後TVerで30日間見逃し配信。終了時刻未発表。\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1122483"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T03:23:45Z",
+      "modified": "2026-12-03T03:23:45Z",
+      "lastTiming": {
+        "start": "2026-12-09T23:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-day1-20261219\"]",
       "uid": "public-v1-d8185ae46ff34a646e7cd6b047b438e7aa72d24497611144307c4794167c5ef1@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -21421,5 +21517,5 @@
       ]
     }
   ],
-  "integritySha256": "9738b7d97f8e257a0f94b94e202f2fb17d9aea08d2301b4126086005945d5900"
+  "integritySha256": "8ffc1b202ea3d173dc87e2f677c722fa04d2ce00a87c934314d850f6ea325caf"
 }

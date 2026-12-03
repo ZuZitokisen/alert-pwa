@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-batten-ebi-rege-evening",
-  "dataGeneratedAt": "2026-12-02T13:23:11Z",
+  "dataVersion": "2026-12-03-tohoku-batten-upgrade",
+  "dataGeneratedAt": "2026-12-03T03:23:45Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "407cb5606e417fcfc4c2b23bd2b95c3158bc1d036fb60f77b001015b76aba21d",
+  "inputSha256": "a3775ce7f58e48aa1cd25ac67eccfc3ee28e8fa5045f87a2449fba05d7b8a688",
   "feeds": [
     {
       "id": "tokisen-all",
