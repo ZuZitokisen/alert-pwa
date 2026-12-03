@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-02-batten-ebi-rege-evening",
-  "dataGeneratedAt": "2026-12-02T13:23:11Z",
+  "dataVersion": "2026-12-03-tohoku-batten-upgrade",
+  "dataGeneratedAt": "2026-12-03T03:23:45Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "1c6e0c1556b6aa4cf83e0960229b962e76e00dbd4afc575d5ca3f5580ca60599",
+  "inputSha256": "fa4f445227327ea4a93261e65041265258c4f4f12860dbab65ca1c225476193b",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all.ics",
-      "count": 53,
+      "count": 54,
       "omittedUnknownDate": 0,
-      "sha256": "f6029c67545f760f0c9de9857ff1519524a4dd8f8f557da79dd3527c041a7b4a"
+      "sha256": "ebff44a7bf2b5154fcf74188043f174d3da2a8164cb5efa4132ac6dbfff29382"
     },
     {
       "id": "tohokusan-live",
@@ -246,9 +246,9 @@
       "category": "media",
       "label": "いぎなり東北産 / メディア",
       "path": "calendar-feeds/tohokusan-media.ics",
-      "count": 20,
+      "count": 21,
       "omittedUnknownDate": 0,
-      "sha256": "ab1cb70d87466af1193c10ead36861538e708fe169748a7fa71504ff88237cae"
+      "sha256": "fd4bce2deb04b0b1471c1327664086757b45fe4456aece8f3df733899f5478cf"
     },
     {
       "id": "tohokusan-other",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all.ics",
-      "count": 83,
+      "count": 85,
       "omittedUnknownDate": 0,
-      "sha256": "c221a65aa0208a79425febb5e5cd73275bf2eebed5359ac6d8cee7f6a56e398d"
+      "sha256": "9cb3ea12a80dfd79464f9d96608519c263701c75a1d125e442bcae0e87b5829c"
     },
     {
       "id": "batten-live",
@@ -336,9 +336,9 @@
       "category": "benefit",
       "label": "ばってん少女隊 / 特典会・応募",
       "path": "calendar-feeds/batten-benefit.ics",
-      "count": 31,
+      "count": 33,
       "omittedUnknownDate": 0,
-      "sha256": "cd6ffca7e6560c8fe9e5ee342472d3b0d6e8302db32e3a58faa61c9a0ef47372"
+      "sha256": "0f19de2b62d75ee112135a74915c8564d62b3c5236fde39b9c73b1fde9b9f717"
     },
     {
       "id": "batten-media",
