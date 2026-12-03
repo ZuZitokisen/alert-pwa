@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-03-tohoku-batten-upgrade",
-  "dataGeneratedAt": "2026-12-03T03:23:45Z",
+  "dataVersion": "2026-12-03-ebichu-mayama-stage",
+  "dataGeneratedAt": "2026-12-03T07:24:06Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "33557442a4144d4e53793c0b7559cb411b6bf610c971b8201e37f5c07fb44bdb",
+  "inputSha256": "6bbf956249304e2d84c2a0240f4bf00681abeb51691a98477cde222a3406f058",
   "feeds": [
     {
       "id": "tokisen-all",

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "2026-12-03-tohoku-batten-upgrade",
-  "dataGeneratedAt": "2026-12-03T03:23:45Z",
-  "inputSha256": "fa4f445227327ea4a93261e65041265258c4f4f12860dbab65ca1c225476193b",
+  "dataVersion": "2026-12-03-ebichu-mayama-stage",
+  "dataGeneratedAt": "2026-12-03T07:24:06Z",
+  "inputSha256": "b19778b76f34c5a282e3a30bc2ac2716ad8ff6ab7ef11440a7e94d84ad5114fe",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -5309,6 +5309,422 @@
       "modified": "2026-11-28T07:15:41Z",
       "lastTiming": {
         "start": "2026-12-04T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-20270401-1800\"]",
+      "uid": "public-v1-7a22159a65101673886b730a435d2860d0ddb515adb4bab3a4662cadd0831c7b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-20270401-1800",
+        "category": "live",
+        "title": "真山りか：舞台「四畳半の大宇宙」",
+        "start": "2027-04-01T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "紀伊國屋ホール（新宿）",
+        "publicNote": "真山りか出演回。ロビー開場1時間前、客席開場30分前。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2027-04-01T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-20270402-1300\"]",
+      "uid": "public-v1-dd6cd9cedbb5ff44eadde5e608d11114b29de54ab2bc6d111b07416a00ab12ac@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-20270402-1300",
+        "category": "live",
+        "title": "真山りか：舞台「四畳半の大宇宙」",
+        "start": "2027-04-02T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "紀伊國屋ホール（新宿）",
+        "publicNote": "真山りか出演回。ロビー開場1時間前、客席開場30分前。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2027-04-02T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-20270402-1800\"]",
+      "uid": "public-v1-b0921c335a004048ae503042440cbe5c82837e89f87b4f2fbc0ca5398fcb4fca@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-20270402-1800",
+        "category": "live",
+        "title": "真山りか：舞台「四畳半の大宇宙」",
+        "start": "2027-04-02T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "紀伊國屋ホール（新宿）",
+        "publicNote": "真山りか出演回。ロビー開場1時間前、客席開場30分前。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2027-04-02T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-20270408-1300\"]",
+      "uid": "public-v1-6f2080930d9512faa5f144dd16eb7ee106a331c954db40f1f05fa273d81441e8@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-20270408-1300",
+        "category": "live",
+        "title": "真山りか：舞台「四畳半の大宇宙」",
+        "start": "2027-04-08T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "紀伊國屋ホール（新宿）",
+        "publicNote": "真山りか出演回。ロビー開場1時間前、客席開場30分前。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2027-04-08T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-20270408-1800\"]",
+      "uid": "public-v1-a02dfeae5a7c583d0e9e168b32d82a20320beb8c952b5c5129052c54aabd900d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-20270408-1800",
+        "category": "live",
+        "title": "真山りか：舞台「四畳半の大宇宙」",
+        "start": "2027-04-08T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "紀伊國屋ホール（新宿）",
+        "publicNote": "真山りか出演回。ロビー開場1時間前、客席開場30分前。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2027-04-08T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-20270409-1300\"]",
+      "uid": "public-v1-5f781c7396a0b99c9092178a0c162b296b49c3529766c088bf1d41b2f4181e9b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-20270409-1300",
+        "category": "live",
+        "title": "真山りか：舞台「四畳半の大宇宙」",
+        "start": "2027-04-09T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "紀伊國屋ホール（新宿）",
+        "publicNote": "真山りか出演回。ロビー開場1時間前、客席開場30分前。終演後アフタートーク真山りか出演。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2027-04-09T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-20270409-1800\"]",
+      "uid": "public-v1-5608bc818fd38f85b536ddb3fe039134bcde3778d33cdff11bd2d888ddc4023c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-20270409-1800",
+        "category": "live",
+        "title": "真山りか：舞台「四畳半の大宇宙」",
+        "start": "2027-04-09T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "紀伊國屋ホール（新宿）",
+        "publicNote": "真山りか出演回。ロビー開場1時間前、客席開場30分前。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2027-04-09T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-20270410-1300\"]",
+      "uid": "public-v1-a942fac91a04618bfd31cb75b6303254529681ba510d12814b41e7e3c0a6f93f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-20270410-1300",
+        "category": "live",
+        "title": "真山りか：舞台「四畳半の大宇宙」",
+        "start": "2027-04-10T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "紀伊國屋ホール（新宿）",
+        "publicNote": "真山りか出演回。ロビー開場1時間前、客席開場30分前。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2027-04-10T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-20270410-1800\"]",
+      "uid": "public-v1-fdc6e031b3ff83d55969ae4191c7f14f9f6b10d383c40a2870d251b27892d869@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-20270410-1800",
+        "category": "live",
+        "title": "真山りか：舞台「四畳半の大宇宙」",
+        "start": "2027-04-10T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "紀伊國屋ホール（新宿）",
+        "publicNote": "真山りか出演回。ロビー開場1時間前、客席開場30分前。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2027-04-10T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-20270411-1730\"]",
+      "uid": "public-v1-b4ee02b8326861fe1f90683f94a33d865399d9209e4455a24bf0e0640b5595af@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-20270411-1730",
+        "category": "live",
+        "title": "真山りか：舞台「四畳半の大宇宙」",
+        "start": "2027-04-11T17:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "紀伊國屋ホール（新宿）",
+        "publicNote": "真山りか出演回。ロビー開場1時間前、客席開場30分前。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2027-04-11T17:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-general-open\"]",
+      "uid": "public-v1-c473a12f6048cface10ee35256f01a113862e091a0765276aede738314cd380f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-general-open",
+        "category": "benefit",
+        "title": "真山りか：舞台「四畳半の大宇宙」 一般発売開始",
+        "start": "2027-01-30T10:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "平日12,000円、土日13,000円。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2027-01-30T10:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-hp-close\"]",
+      "uid": "public-v1-a09cecbcb8913fbb25771014f4e6ae45157b951684082231c09e275ae3258d24@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-hp-close",
+        "category": "benefit",
+        "title": "真山りか：舞台「四畳半の大宇宙」 公式HP先行抽選 受付締切",
+        "start": "2026-12-15T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "平日12,000円、土日13,000円。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2026-12-15T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-yojohan-hp-open\"]",
+      "uid": "public-v1-6d40e1dfb108bd13af7fd3402452dbf41a211e6b0baa9dc2fdd13e89c01dfc7c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-yojohan-hp-open",
+        "category": "benefit",
+        "title": "真山りか：舞台「四畳半の大宇宙」 公式HP先行抽選 受付開始",
+        "start": "2026-12-04T11:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "平日12,000円、土日13,000円。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16155/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-03T07:24:06Z",
+      "modified": "2026-12-03T07:24:06Z",
+      "lastTiming": {
+        "start": "2026-12-04T11:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -21517,5 +21933,5 @@
       ]
     }
   ],
-  "integritySha256": "8ffc1b202ea3d173dc87e2f677c722fa04d2ce00a87c934314d850f6ea325caf"
+  "integritySha256": "7b6f46fb69968152f7b57c6998c278a23b028783bf9b23f10b52a4443fea008f"
 }
