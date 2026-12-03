@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-03-ebichu-mayama-stage",
-  "generatedAt": "2026-12-03T07:24:06Z",
+  "version": "2026-12-03-tokisen-precious-live",
+  "generatedAt": "2026-12-03T09:18:54Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -21260,6 +21260,33 @@
         }
       ],
       "checkedAt": "2026-12-03T07:24:06Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-precious-live-tokicri-sp-20261204",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "小泉遥香・坂井仁香・吉川ひより：ときめき♡プレシャス生配信 ときクリ2026直前SP",
+      "start": "2026-12-04T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "テレ朝動画logirl",
+      "note": "特別生配信。配信ページ：https://douga.tv-asahi.co.jp/program/43421-43422",
+      "evidence": "とき宣公式個別発表で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134474",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134474",
+          "type": "artist_official",
+          "checkedAt": "2026-12-03T09:18:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-03T09:18:54Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
