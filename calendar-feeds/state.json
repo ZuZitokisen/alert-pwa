@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-03T19:34:14.134Z",
-  "dataGeneratedAt": "2026-12-03T19:34:14.134Z",
-  "inputSha256": "2202a6495d96520cc560584e5866bc91eb797b66aad6601cf3b625acee8afb94",
+  "dataVersion": "data-20261204-034445",
+  "dataGeneratedAt": "2026-12-04T03:44:45Z",
+  "inputSha256": "0a385929510d0d00ccc52ce4c55455f4178d6307487251d965cb0f9e50b1ddf9",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -19816,6 +19816,72 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-newyear-20270124-pia-prereserve-close\"]",
+      "uid": "public-v1-b59a6186abf5a8817cb7ebb6a01f0de5436d73a0d9e2a9a65f9efe1473e56cbb@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-newyear-20270124-pia-prereserve-close",
+        "category": "benefit",
+        "title": "超ときめき♡STAGE 2027 あけおめ新年会フォーエバー プレリザーブ（先行抽選）締切",
+        "start": "2026-12-09T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "受付期間：12月3日18:00～12月9日23:59。チケットぴあ。指定席・着席指定席。番組二次先行とは別枠。\n主催ニッポン放送の公式チケット案内とチケットぴあ掲載を確認。とき宣側による同受付枠の告知は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://event.1242.com/events/tokimeki_stage/",
+          "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672203"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T03:44:45Z",
+      "modified": "2026-12-04T03:44:45Z",
+      "lastTiming": {
+        "start": "2026-12-09T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-newyear-20270124-pia-prereserve-open\"]",
+      "uid": "public-v1-8af7573282eeb776b46aa3c2aa0eee76a16429b0d19054b7a3d026a952c9410c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-newyear-20270124-pia-prereserve-open",
+        "category": "benefit",
+        "title": "超ときめき♡STAGE 2027 あけおめ新年会フォーエバー プレリザーブ（先行抽選）開始",
+        "start": "2026-12-03T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "受付期間：12月3日18:00～12月9日23:59。チケットぴあ。指定席・着席指定席。番組二次先行とは別枠。\n主催ニッポン放送の公式チケット案内とチケットぴあ掲載を確認。とき宣側による同受付枠の告知は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://event.1242.com/events/tokimeki_stage/",
+          "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672203"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T03:44:45Z",
+      "modified": "2026-12-04T03:44:45Z",
+      "lastTiming": {
+        "start": "2026-12-03T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-newyear-20270124-program-second-close\"]",
       "uid": "public-v1-18eb7b547d52cbc47287973a48e64684c7003a7f41af9743ab25d90a50868a14@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -22225,5 +22291,5 @@
       ]
     }
   ],
-  "integritySha256": "59d1d863aad5c56ab4a40b0a61b9bc237e34c3b7813f9ee51b133b5734d4ece2"
+  "integritySha256": "a5c9b7586779060c15376d83885d98eba45e40da045292c4de8be04fee2f4050"
 }

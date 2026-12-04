@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-03T19:34:14.134Z",
-  "generatedAt": "2026-12-03T19:34:14.134Z",
+  "version": "data-20261204-034445",
+  "generatedAt": "2026-12-04T03:44:45Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -16882,6 +16882,72 @@
       "revision": 1,
       "present": true,
       "groupId": "oneloveoneheart-hourly-fc-278fdfeb-67c1-4f52-9ec3-ab10259b948c"
+    },
+    {
+      "id": "tokisen-newyear-20270124-pia-prereserve-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡STAGE 2027 あけおめ新年会フォーエバー プレリザーブ（先行抽選）開始",
+      "start": "2026-12-03T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "REMIND",
+      "location": "",
+      "note": "受付期間：12月3日18:00～12月9日23:59。チケットぴあ。指定席・着席指定席。番組二次先行とは別枠。",
+      "evidence": "主催ニッポン放送の公式チケット案内とチケットぴあ掲載を確認。とき宣側による同受付枠の告知は未確認。",
+      "sourceUrl": "https://event.1242.com/events/tokimeki_stage/",
+      "sources": [
+        {
+          "url": "https://event.1242.com/events/tokimeki_stage/",
+          "type": "organizer",
+          "checkedAt": "2026-12-04T03:44:45Z"
+        },
+        {
+          "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672203",
+          "type": "seller_official",
+          "checkedAt": "2026-12-04T03:44:45Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T03:44:45Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-newyear-20270124"
+    },
+    {
+      "id": "tokisen-newyear-20270124-pia-prereserve-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡STAGE 2027 あけおめ新年会フォーエバー プレリザーブ（先行抽選）締切",
+      "start": "2026-12-09T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "REMIND",
+      "location": "",
+      "note": "受付期間：12月3日18:00～12月9日23:59。チケットぴあ。指定席・着席指定席。番組二次先行とは別枠。",
+      "evidence": "主催ニッポン放送の公式チケット案内とチケットぴあ掲載を確認。とき宣側による同受付枠の告知は未確認。",
+      "sourceUrl": "https://event.1242.com/events/tokimeki_stage/",
+      "sources": [
+        {
+          "url": "https://event.1242.com/events/tokimeki_stage/",
+          "type": "organizer",
+          "checkedAt": "2026-12-04T03:44:45Z"
+        },
+        {
+          "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672203",
+          "type": "seller_official",
+          "checkedAt": "2026-12-04T03:44:45Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T03:44:45Z",
+      "timings": [],
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-newyear-20270124"
     }
   ],
   "notes": [
