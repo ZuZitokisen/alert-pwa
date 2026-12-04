@@ -196,22 +196,32 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-42262ef2ff26b6f7cf67ec14856cc9e0fcad5f191598a97b1fee68d8778a2
  00e@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261204T072054Z
+DTSTAMP:20261204T092048Z
 CREATED:20261204T072054Z
-LAST-MODIFIED:20261204T072054Z
-SEQUENCE:0
+LAST-MODIFIED:20261204T092048Z
+SEQUENCE:1
 DTSTART:20261231T023000Z
 DTEND:20261231T101000Z
-SUMMARY:第10回 ももいろ歌合戦 ABEMA生放送（かも？）
+SUMMARY:第10回 ももいろ歌合戦 ABEMA生放送
 DESCRIPTION:主催公式の番組放送時間。個別出番・各組の放
  送部分は未発表。https://abema.tv/channels/abema-special/slots/91Mz
- CRtoMFbnXq\n主催公式出演者一覧で確認。本人公式サイト
- は取得できず、本人側発表は未確認。\nhttps://www.momoclo.n
- et/momoiroutagassen_10/
+ CRtoMFbnXq\n本人側の公式発表および主催公式で確認。\nhtt
+ ps://straight-angeli.com/schedule/item-1386/\nhttps://www.momoclo.net/momo
+ iroutagassen_10/
 LOCATION:ABEMA SPECIAL
-URL:https://www.momoclo.net/momoiroutagassen_10/
-STATUS:TENTATIVE
+URL:https://straight-angeli.com/schedule/item-1386/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H30M
+DESCRIPTION:第10回 ももいろ歌合戦 ABEMA生放送
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 ABEMA生放送
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-f2c57de9b66d40879337b36203fba2971c9b8b3d492a1ff3e13ffca43e95c
