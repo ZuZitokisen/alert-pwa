@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-04T09:20:48Z",
-  "dataGeneratedAt": "2026-12-04T09:20:48Z",
-  "inputSha256": "743dc7c2297edf86d0df2a63d18bef6d78c1f5b7564bfe7036bb8b2fdc8bdceb",
+  "dataVersion": "hourly-2026-12-04T09:44:12Z",
+  "dataGeneratedAt": "2026-12-04T09:44:12Z",
+  "inputSha256": "243e93ca4e8f8ca7144ce1262bd52f918cdcd130e8c01ae22ffc707d266fccb2",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -22787,6 +22787,70 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-sugata-22nd-birthday-hoodie-2026-close\"]",
+      "uid": "public-v1-83375dfb00f4d1c0ab37ed85d89034b2e80d898f5fec6a17c3b22c6888fcaf75@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-sugata-22nd-birthday-hoodie-2026-close",
+        "category": "benefit",
+        "title": "菅田愛貴22歳生誕パーカー 受注締切",
+        "start": "2026-12-21T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MAILIVIS",
+        "publicNote": "受注期間：12/9 19:00〜12/21 23:59。2色展開。ときクリ物販スペースで展示予定（個別日時未発表）。お届けは2027年3月中旬〜下旬以降順次予定。くじ・生写真の詳細は後日。https://mailivis.jp/shop/r/r3-tokisen/\nアーティスト本人側公式発表。開始日12/9の曜日表記は公式本文と暦が不一致のため、明記された日付・時刻を採用。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1134747"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T09:44:12Z",
+      "modified": "2026-12-04T09:44:12Z",
+      "lastTiming": {
+        "start": "2026-12-21T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-sugata-22nd-birthday-hoodie-2026-open\"]",
+      "uid": "public-v1-abdc9732fcf62e07e23014450ae01f043b34003fed7662915da050d874e8c1df@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-sugata-22nd-birthday-hoodie-2026-open",
+        "category": "benefit",
+        "title": "菅田愛貴22歳生誕パーカー 受注開始",
+        "start": "2026-12-09T19:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MAILIVIS",
+        "publicNote": "受注期間：12/9 19:00〜12/21 23:59。2色展開。ときクリ物販スペースで展示予定（個別日時未発表）。お届けは2027年3月中旬〜下旬以降順次予定。くじ・生写真の詳細は後日。https://mailivis.jp/shop/r/r3-tokisen/\nアーティスト本人側公式発表。開始日12/9の曜日表記は公式本文と暦が不一致のため、明記された日付・時刻を採用。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1134747"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T09:44:12Z",
+      "modified": "2026-12-04T09:44:12Z",
+      "lastTiming": {
+        "start": "2026-12-09T19:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-tiktok-close-1123559\"]",
       "uid": "public-v1-2993bc24a2e79fb2ba7c9224f52e95d15b2c2929de47f70f44215902dbe8588e@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -23414,5 +23478,5 @@
       ]
     }
   ],
-  "integritySha256": "59a87aaa2b8b6b35ec61917c665f71fbb69ec2d6e495a98458abf14eb3df30a6"
+  "integritySha256": "3db9dcd7e522d762a359656e2daf91c5cf0844795d450b7d2edd646a170ba1da"
 }
