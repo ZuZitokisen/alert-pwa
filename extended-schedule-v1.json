@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T07:20:54Z",
+  "generatedAt": "2026-12-04T09:20:48Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -2549,6 +2549,71 @@
       "note": "21期研究生がAKB48コミュニティおよびWeverse DMに参加開始。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500266328",
       "checkedAt": "2026-12-04T07:20:54Z"
+    },
+    {
+      "id": "morningmusume-makino-rays-shop-20261208",
+      "artistId": "morningmusume",
+      "title": "牧野真莉愛 卒業スペシャル発売記念 店頭キャンペーン開始",
+      "start": "2026-12-08",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "タワーレコード・HMV対象店舗",
+      "note": "対象商品の特別レシート（対象店舗）とタワーレコード渋谷店衣装展示。12/14まで。",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21373/",
+      "checkedAt": "2026-12-04T09:20:48Z"
+    },
+    {
+      "id": "morningmusume-makino-rays-shop-20261214",
+      "artistId": "morningmusume",
+      "title": "牧野真莉愛 卒業スペシャル発売記念 店頭キャンペーン最終日",
+      "start": "2026-12-14",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "タワーレコード・HMV対象店舗",
+      "note": "対象店舗の特別レシート・タワーレコード渋谷店衣装展示の最終日。",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21373/",
+      "checkedAt": "2026-12-04T09:20:48Z"
+    },
+    {
+      "id": "morningmusume-oda-memorial-venue-sale-20261211",
+      "artistId": "morningmusume",
+      "title": "小田さくら 卒業記念CD予約・「さくらのしらべFINAL」BD会場販売",
+      "start": "2026-12-11T10:30:00+09:00",
+      "end": "2026-12-11T16:30:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "横浜アリーナ センテニアルホール",
+      "note": "先行販売予定10:30〜16:30、チケットなしで購入可。CDは引換券、BDは商品受取。終演後は正面2階ロビー販売、CD直接受取。",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21372/",
+      "checkedAt": "2026-12-04T09:20:48Z"
+    },
+    {
+      "id": "morningmusume-oda-memorial-cd-pickup-20261211",
+      "artistId": "morningmusume",
+      "title": "小田さくら 卒業記念CD 会場引換",
+      "start": "2026-12-11T20:30:00+09:00",
+      "end": "2026-12-11T21:30:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "横浜アリーナ 正面エントランス左手・西券売所前",
+      "note": "予定時間、公演時間で前後する可能性。引換券は当日限り有効。",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21372/",
+      "checkedAt": "2026-12-04T09:20:48Z"
+    },
+    {
+      "id": "morningmusume-oda-sakura-final-bd-20270120",
+      "artistId": "morningmusume",
+      "title": "小田さくら「さくらのしらべFINAL」Blu-ray一般発売",
+      "start": "2027-01-20",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "",
+      "note": "一般発売日。卒業記念CDは一般発売・配信なし。",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21372/",
+      "checkedAt": "2026-12-04T09:20:48Z"
     }
   ]
 }

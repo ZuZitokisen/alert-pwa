@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-04T08:42:26.458Z",
-  "dataGeneratedAt": "2026-12-04T08:42:26.458Z",
-  "inputSha256": "1e0bbe971daea094a388043aad3cf286797035148c5d5f1edc8c77a1aafa0d50",
+  "dataVersion": "hourly-2026-12-04T09:20:48Z",
+  "dataGeneratedAt": "2026-12-04T09:20:48Z",
+  "inputSha256": "743dc7c2297edf86d0df2a63d18bef6d78c1f5b7564bfe7036bb8b2fdc8bdceb",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -12961,19 +12961,19 @@
         "id": "straightangeli-hourly-official-item-1386",
         "category": "live",
         "title": "「第10回 ももいろ歌合戦 」出演",
-        "start": "2026-12-31",
+        "start": null,
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
-        "status": "confirmed",
+        "publicNote": "すでに掲載済みの歌合戦オープニングアクト予定へ統合。重複掲載の取り下げであり、実際の公演中止ではありません。\n本人公式予定を既存の歌合戦カードの根拠に追加。",
+        "status": "missing",
         "sourceUrls": [
           "https://straight-angeli.com/schedule/item-1386/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-04T08:42:26.458Z",
-      "modified": "2026-12-04T08:42:26.458Z",
+      "modified": "2026-12-04T09:20:48Z",
       "lastTiming": {
         "start": "2026-12-31",
         "end": null,
@@ -13065,15 +13065,16 @@
         "end": null,
         "allDay": false,
         "location": "有明アリーナ",
-        "publicNote": "開場11:30、開演13:00、終演20:30予定（当初発表より前倒し）。オープニングアクト「THE FIRST IMPACT2026」は開場後間もなく開催。個別出番時刻未発表。\n主催公式出演者一覧で確認。本人公式サイトは取得できず、本人側発表は未確認。",
-        "status": "possible",
+        "publicNote": "開場11:30、開演13:00、終演20:30予定（当初発表より前倒し）。オープニングアクト「THE FIRST IMPACT2026」は開場後間もなく開催。個別出番時刻未発表。\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
         "sourceUrls": [
+          "https://straight-angeli.com/schedule/item-1386/",
           "https://www.momoclo.net/momoiroutagassen_10/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-04T07:20:54Z",
-      "modified": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T09:20:48Z",
       "lastTiming": {
         "start": "2026-12-31",
         "end": null,
@@ -13097,15 +13098,16 @@
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n主催公式出演者一覧で確認。本人公式サイトは取得できず、本人側発表は未確認。",
-        "status": "possible",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
         "sourceUrls": [
+          "https://straight-angeli.com/schedule/item-1386/",
           "https://www.momoclo.net/momoiroutagassen_10/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-04T07:20:54Z",
-      "modified": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T09:20:48Z",
       "lastTiming": {
         "start": "2026-12-08T23:59:00+09:00",
         "end": null,
@@ -13129,15 +13131,16 @@
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n主催公式出演者一覧で確認。本人公式サイトは取得できず、本人側発表は未確認。",
-        "status": "possible",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
         "sourceUrls": [
+          "https://straight-angeli.com/schedule/item-1386/",
           "https://www.momoclo.net/momoiroutagassen_10/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-04T07:20:54Z",
-      "modified": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T09:20:48Z",
       "lastTiming": {
         "start": "2026-12-04T15:00:00+09:00",
         "end": null,
@@ -13161,15 +13164,16 @@
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n主催公式出演者一覧で確認。本人公式サイトは取得できず、本人側発表は未確認。",
-        "status": "possible",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
         "sourceUrls": [
+          "https://straight-angeli.com/schedule/item-1386/",
           "https://www.momoclo.net/momoiroutagassen_10/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-04T07:20:54Z",
-      "modified": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T09:20:48Z",
       "lastTiming": {
         "start": "2026-12-12T13:00:00+09:00",
         "end": null,
@@ -13193,15 +13197,16 @@
         "end": "2026-12-31T19:10:00+09:00",
         "allDay": false,
         "location": "ABEMA SPECIAL",
-        "publicNote": "主催公式の番組放送時間。個別出番・各組の放送部分は未発表。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\n主催公式出演者一覧で確認。本人公式サイトは取得できず、本人側発表は未確認。",
-        "status": "possible",
+        "publicNote": "主催公式の番組放送時間。個別出番・各組の放送部分は未発表。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
         "sourceUrls": [
+          "https://straight-angeli.com/schedule/item-1386/",
           "https://www.momoclo.net/momoiroutagassen_10/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-04T07:20:54Z",
-      "modified": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T09:20:48Z",
       "lastTiming": {
         "start": "2026-12-31T11:30:00+09:00",
         "end": "2026-12-31T19:10:00+09:00",
@@ -23409,5 +23414,5 @@
       ]
     }
   ],
-  "integritySha256": "084fa83903b54da0a2428bcb1edbb41417875b92b75b7ab97b90b701fe502c85"
+  "integritySha256": "59a87aaa2b8b6b35ec61917c665f71fbb69ec2d6e495a98458abf14eb3df30a6"
 }

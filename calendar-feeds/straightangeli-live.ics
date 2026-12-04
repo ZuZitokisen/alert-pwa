@@ -193,42 +193,45 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-ac6b4f00715a03bba35543a8d7ebdcdbe7647b8a4b1f46a4fd6158ecf55ba
  1d0@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261204T084226Z
+DTSTAMP:20261204T092048Z
 CREATED:20261204T084226Z
-LAST-MODIFIED:20261204T084226Z
-SEQUENCE:0
+LAST-MODIFIED:20261204T092048Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261231
-SUMMARY:「第10回 ももいろ歌合戦 」出演（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n本人公式スケジュールの日付を確認。開始・終了時
- 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
- 細のイベント日付属性・見出し・カテゴリ。公開日を
- 開催日として使用していません。\nhttps://straight-angeli.com
- /schedule/item-1386/
+SUMMARY:「第10回 ももいろ歌合戦 」出演（旧掲載取り下げ
+ ）（時刻未定）
+DESCRIPTION:日時未定に変更したため旧日時の配信を取り下
+ げ。予定自体の中止ではありません。\n掲載消失。中止
+ とは未確認です。最後に確認した情報を保持していま
+ す。\n時刻未定。終日開催という意味ではありません。
+ \nすでに掲載済みの歌合戦オープニングアクト予定へ統
+ 合。重複掲載の取り下げであり、実際の公演中止では
+ ありません。\n本人公式予定を既存の歌合戦カードの根
+ 拠に追加。\nhttps://straight-angeli.com/schedule/item-1386/
 LOCATION:
 URL:https://straight-angeli.com/schedule/item-1386/
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-ca56988303a3842a5d3dd3687e490ff21df9938d94e8669fe1860a13fc043
  3ad@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261204T072054Z
+DTSTAMP:20261204T092048Z
 CREATED:20261204T072054Z
-LAST-MODIFIED:20261204T072054Z
-SEQUENCE:0
+LAST-MODIFIED:20261204T092048Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261231
-SUMMARY:第10回 ももいろ歌合戦 オープニングアクト（かも
- ？）（時刻未定）
+SUMMARY:第10回 ももいろ歌合戦 オープニングアクト（時刻
+ 未定）
 DESCRIPTION:時刻未定。終日開催という意味ではありません
  。\n開場11:30、開演13:00、終演20:30予定（当初発表より前
  倒し）。オープニングアクト「THE FIRST IMPACT2026」は開場
- 後間もなく開催。個別出番時刻未発表。\n主催公式出演
- 者一覧で確認。本人公式サイトは取得できず、本人側
- 発表は未確認。\nhttps://www.momoclo.net/momoiroutagassen_10/
+ 後間もなく開催。個別出番時刻未発表。\n本人側の公式
+ 発表および主催公式で確認。\nhttps://straight-angeli.com/sched
+ ule/item-1386/\nhttps://www.momoclo.net/momoiroutagassen_10/
 LOCATION:有明アリーナ
-URL:https://www.momoclo.net/momoiroutagassen_10/
-STATUS:TENTATIVE
+URL:https://straight-angeli.com/schedule/item-1386/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
