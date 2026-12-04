@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T03:18:58Z",
+  "generatedAt": "2026-12-04T05:23:55Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -2523,6 +2523,19 @@
       "note": "2026/6/24日本武道館公演のライブ音源。各種ストリーミングサービス。配信開始時間はサービスにより異なる。BD/DVD発売とは別。",
       "sourceUrl": "https://helloproject.com/morningmusume/news/21367/",
       "checkedAt": "2026-12-04T03:18:58Z"
+    },
+    {
+      "id": "akb48-video-archive-new-titles-20261204",
+      "artistId": "akb48",
+      "title": "AKB48グループ映像倉庫 12/4配信開始タイトル",
+      "start": "2026-12-04",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "AKB48グループ映像倉庫",
+      "note": "19期生昇格記念LIVE DAY1夜公演、AKB48 17研究所！#92・#93の配信開始。開始時刻未公表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500246894",
+      "checkedAt": "2026-12-04T05:23:55Z"
     }
   ]
 }

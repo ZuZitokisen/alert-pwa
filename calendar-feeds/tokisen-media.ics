@@ -4,6 +4,25 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:超ときめき♡宣伝部 / メディア
 BEGIN:VEVENT
+UID:public-v1-3af961eb8f182ca6f4874fa73ef974b89d12dae4f7d390660add01feb9c87
+ 087@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T052355Z
+CREATED:20261204T052355Z
+LAST-MODIFIED:20261204T052355Z
+SEQUENCE:0
+DTSTART:20261213T060000Z
+SUMMARY:どきどきクリスマスパーティー2026 テラサ独占生
+ 配信
+DESCRIPTION:京王アリーナTOKYOの12/13公演を独占生配信。終
+ 了時刻未発表。配信案内：https://navi.telasa.jp/tokikuri2026/\n
+ アーティスト公式発表で確認。\nhttps://toki-sen.com/contents/
+ 1134732?tag=all
+LOCATION:TELASA
+URL:https://toki-sen.com/contents/1134732?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-2321fef8ecbc37bb7786715830df0a4ab43500e35353dd3106982ece0e5c0
  a76@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261128T031644Z
