@@ -255,6 +255,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-dd4d81a7c5fa6336d545c893427dfb8717dac89e2a2ca625ecbf6aa486c1d
+ 34c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261231T023000Z
+DTEND:20261231T101000Z
+SUMMARY:第10回 ももいろ歌合戦 ABEMA生放送
+DESCRIPTION:主催公式の番組放送時間。個別出番・各組の放
+ 送部分は未発表。https://abema.tv/channels/abema-special/slots/91Mz
+ CRtoMFbnXq\n本人側の公式発表および主催公式で確認。\nhtt
+ ps://battengirls.com/contents/1134645\nhttps://www.momoclo.net/momoiroutag
+ assen_10/
+LOCATION:ABEMA SPECIAL
+URL:https://battengirls.com/contents/1134645
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-1602de8e9fa2624ddcfe60358925c89e268fbf555f532de2367a7bbda0ab1
  4fd@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T173209Z

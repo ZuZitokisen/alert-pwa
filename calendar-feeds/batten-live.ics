@@ -377,6 +377,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-1b622c9e3a9abcb6b0d785699fcbebe43850cfd1deabf0b4cde565f05f7f4
+ b33@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+SUMMARY:第10回 ももいろ歌合戦 オープニングアクト（時刻
+ 未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開場11:30、開演13:00、終演20:30予定（当初発表より前
+ 倒し）。オープニングアクト「THE FIRST IMPACT2026」は開場
+ 後間もなく開催。個別出番時刻未発表。\n本人側の公式
+ 発表および主催公式で確認。\nhttps://battengirls.com/contents/
+ 1134645\nhttps://www.momoclo.net/momoiroutagassen_10/
+LOCATION:有明アリーナ
+URL:https://battengirls.com/contents/1134645
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-280a1ef0f0f206163e42103e61d87f9d220a35ba11acf274aaef63419fcc9
  d99@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261202T031447Z

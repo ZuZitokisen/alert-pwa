@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-04T05:23:55Z",
-  "dataGeneratedAt": "2026-12-04T05:23:55Z",
-  "inputSha256": "72f61557d014ac833b94aa3cbaba77c2ad5e2a0b0018ddeeb50f2d2daa20d958",
+  "dataVersion": "hourly-2026-12-04T07:20:54Z",
+  "dataGeneratedAt": "2026-12-04T07:20:54Z",
+  "inputSha256": "d4dbb14b1623301b72811a1e74e023ac014a35a25b694d6ccd95c5536891228b",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -1974,6 +1974,171 @@
       "lastTiming": {
         "start": "2026-12-29T01:30:00+09:00",
         "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-momoiro-utagassen-20261231-live\"]",
+      "uid": "public-v1-1b622c9e3a9abcb6b0d785699fcbebe43850cfd1deabf0b4cde565f05f7f4b33@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-momoiro-utagassen-20261231-live",
+        "category": "live",
+        "title": "第10回 ももいろ歌合戦 オープニングアクト",
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false,
+        "location": "有明アリーナ",
+        "publicNote": "開場11:30、開演13:00、終演20:30予定（当初発表より前倒し）。オープニングアクト「THE FIRST IMPACT2026」は開場後間もなく開催。個別出番時刻未発表。\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1134645",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-live"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-momoiro-utagassen-20261231-preorder-close\"]",
+      "uid": "public-v1-828544434683e8e8a2b0ad1380d9241f7e7d634a738949da1e2bda7ba461e530@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-momoiro-utagassen-20261231-preorder-close",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー受付締切",
+        "start": "2026-12-08T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1134645",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-08T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-momoiro-utagassen-20261231-preorder-open\"]",
+      "uid": "public-v1-7b2020fee770a5069cfd263c767e88c9d7e04f5ec22bf5f970a78fdee3b1a508@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-momoiro-utagassen-20261231-preorder-open",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー受付開始",
+        "start": "2026-12-04T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1134645",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-04T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-momoiro-utagassen-20261231-preorder-result\"]",
+      "uid": "public-v1-c4392302431252832999be95558ba810139ca0e9a167007edbab7c0134b5614f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-momoiro-utagassen-20261231-preorder-result",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー抽選結果発表",
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1134645",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-momoiro-utagassen-20261231-stream\"]",
+      "uid": "public-v1-dd4d81a7c5fa6336d545c893427dfb8717dac89e2a2ca625ecbf6aa486c1d34c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-momoiro-utagassen-20261231-stream",
+        "category": "media",
+        "title": "第10回 ももいろ歌合戦 ABEMA生放送",
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
+        "allDay": false,
+        "location": "ABEMA SPECIAL",
+        "publicNote": "主催公式の番組放送時間。個別出番・各組の放送部分は未発表。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1134645",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -6269,6 +6434,176 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-momoiro-utagassen-20261231-live\"]",
+      "uid": "public-v1-5ea5e0a5989233240a4b4c2b66ac3db832dee3eda4f70654c80819f55241410c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-momoiro-utagassen-20261231-live",
+        "category": "live",
+        "title": "第10回 ももいろ歌合戦",
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false,
+        "location": "有明アリーナ",
+        "publicNote": "開場11:30、開演13:00、終演20:30予定（当初発表より前倒し）。個別出番時刻未発表。\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/",
+          "https://www.shiritsuebichu.jp/news/16319/"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/news/16319/"
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-momoiro-utagassen-20261231-preorder-close\"]",
+      "uid": "public-v1-b8fb22571611af3b9cc7d44862c73739032ea4b1721d45cd29878c005f9eaedb@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-momoiro-utagassen-20261231-preorder-close",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー受付締切",
+        "start": "2026-12-08T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/",
+          "https://www.shiritsuebichu.jp/news/16319/"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/news/16319/"
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-08T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-momoiro-utagassen-20261231-preorder-open\"]",
+      "uid": "public-v1-01068eca84dcb42954a6391c6a7a78a8a8e9e4015cbe42f4240a671126bb6fad@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-momoiro-utagassen-20261231-preorder-open",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー受付開始",
+        "start": "2026-12-04T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/",
+          "https://www.shiritsuebichu.jp/news/16319/"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/news/16319/"
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-04T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-momoiro-utagassen-20261231-preorder-result\"]",
+      "uid": "public-v1-b9a166f27073d77e0859875dfadc9a0ac866d14b038661ba45e5e830107a3596@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-momoiro-utagassen-20261231-preorder-result",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー抽選結果発表",
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/",
+          "https://www.shiritsuebichu.jp/news/16319/"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/news/16319/"
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-momoiro-utagassen-20261231-stream\"]",
+      "uid": "public-v1-79a656ce2383de6d2edd1c6b0b384aa13b29e2bcaa7afb6edbf1c1bf8232c820@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-momoiro-utagassen-20261231-stream",
+        "category": "media",
+        "title": "第10回 ももいろ歌合戦 ABEMA生放送",
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
+        "allDay": false,
+        "location": "ABEMA SPECIAL",
+        "publicNote": "主催公式の番組放送時間。個別出番・各組の放送部分は未発表。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/",
+          "https://www.shiritsuebichu.jp/news/16319/"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/news/16319/"
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-myfave4-nakamura-20261128\"]",
       "uid": "public-v1-90b49561c9f1eb26aaf08744f0f91c0540283c9c125a087cc8148306f377a2dd@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -7854,6 +8189,171 @@
       ]
     },
     {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-momoiro-utagassen-20261231-live\"]",
+      "uid": "public-v1-bc17cc5e07e0217ffa9b0678fb3ee1e165f5c1c74d57615f2cd794753778d648@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-momoiro-utagassen-20261231-live",
+        "category": "live",
+        "title": "第10回 ももいろ歌合戦 オープニングアクト",
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false,
+        "location": "有明アリーナ",
+        "publicNote": "開場11:30、開演13:00、終演20:30予定（当初発表より前倒し）。オープニングアクト「THE FIRST IMPACT2026」は開場後間もなく開催。個別出番時刻未発表。\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7435/",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-momoiro-utagassen-20261231-preorder-close\"]",
+      "uid": "public-v1-2d0db49b7b81526717ed1feb2e5585af6211de922e82a48bfb783cb97370ae9c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-momoiro-utagassen-20261231-preorder-close",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー受付締切",
+        "start": "2026-12-08T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7435/",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-08T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-benefit"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-momoiro-utagassen-20261231-preorder-open\"]",
+      "uid": "public-v1-80fb84248f113fc07c0d4c20e8198f5f402a12b894a98959f1bb17f5f71c540e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-momoiro-utagassen-20261231-preorder-open",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー受付開始",
+        "start": "2026-12-04T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7435/",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-04T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-benefit"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-momoiro-utagassen-20261231-preorder-result\"]",
+      "uid": "public-v1-b5eaf291547b392e56d953452ca564b88f588482d7c18c1afce9a0a40945acdb@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-momoiro-utagassen-20261231-preorder-result",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー抽選結果発表",
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7435/",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-benefit"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-momoiro-utagassen-20261231-stream\"]",
+      "uid": "public-v1-92e795817bc90b43326a364ce13d315fc5b45d83aeda9e323aa73ecd231328ef@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-momoiro-utagassen-20261231-stream",
+        "category": "media",
+        "title": "第10回 ももいろ歌合戦 ABEMA生放送",
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
+        "allDay": false,
+        "location": "ABEMA SPECIAL",
+        "publicNote": "主催公式の番組放送時間。個別出番・各組の放送部分は未発表。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7435/",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-media"
+      ]
+    },
+    {
       "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-monitoring-20261119\"]",
       "uid": "public-v1-66406c2cc6a8ea27fc2284e66aea30abe3ef43adf55c3b1326202c96d6b96bcb@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -9112,6 +9612,171 @@
       "memberships": [
         "re-ge-all",
         "re-ge-live"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-momoiro-utagassen-20261231-live\"]",
+      "uid": "public-v1-0482ba6945b40db483468d1755bb81d87f008f656723f31cd42d575a4cae186a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-momoiro-utagassen-20261231-live",
+        "category": "live",
+        "title": "第10回 ももいろ歌合戦 オープニングアクト",
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false,
+        "location": "有明アリーナ",
+        "publicNote": "開場11:30、開演13:00、終演20:30予定（当初発表より前倒し）。オープニングアクト「THE FIRST IMPACT2026」は開場後間もなく開催。個別出番時刻未発表。\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-845/",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-live"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-momoiro-utagassen-20261231-preorder-close\"]",
+      "uid": "public-v1-1a0c3f9bf33f7318d11cf677b2a176ea51779b2911d38894cbd2a3f48df1ee7a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-momoiro-utagassen-20261231-preorder-close",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー受付締切",
+        "start": "2026-12-08T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-845/",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-08T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-benefit"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-momoiro-utagassen-20261231-preorder-open\"]",
+      "uid": "public-v1-830120a9764e9950d1f3474a794480e6c3d58b80d74858ce46a10c7e6806b1e8@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-momoiro-utagassen-20261231-preorder-open",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー受付開始",
+        "start": "2026-12-04T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-845/",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-04T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-benefit"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-momoiro-utagassen-20261231-preorder-result\"]",
+      "uid": "public-v1-7b0a309a9730fd2f6223a050bdc05eaea010f997bb544cb61e6939cedfebcc7a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-momoiro-utagassen-20261231-preorder-result",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー抽選結果発表",
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-845/",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-benefit"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-momoiro-utagassen-20261231-stream\"]",
+      "uid": "public-v1-c8cd29337b811b01b4cfe07dcaa3c1d9389a23d1e02420a8749a12f0fd98de04@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-momoiro-utagassen-20261231-stream",
+        "category": "media",
+        "title": "第10回 ももいろ歌合戦 ABEMA生放送",
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
+        "allDay": false,
+        "location": "ABEMA SPECIAL",
+        "publicNote": "主催公式の番組放送時間。個別出番・各組の放送部分は未発表。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-845/",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-media"
       ]
     },
     {
@@ -12356,6 +13021,166 @@
       ]
     },
     {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-momoiro-utagassen-20261231-live\"]",
+      "uid": "public-v1-ca56988303a3842a5d3dd3687e490ff21df9938d94e8669fe1860a13fc0433ad@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-momoiro-utagassen-20261231-live",
+        "category": "live",
+        "title": "第10回 ももいろ歌合戦 オープニングアクト",
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false,
+        "location": "有明アリーナ",
+        "publicNote": "開場11:30、開演13:00、終演20:30予定（当初発表より前倒し）。オープニングアクト「THE FIRST IMPACT2026」は開場後間もなく開催。個別出番時刻未発表。\n主催公式出演者一覧で確認。本人公式サイトは取得できず、本人側発表は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-live"
+      ]
+    },
+    {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-momoiro-utagassen-20261231-preorder-close\"]",
+      "uid": "public-v1-acaf84d8833fbb7bd04937b0ae5bf209f2f6a0cfddffe88d7973f899584dc9d6@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-momoiro-utagassen-20261231-preorder-close",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー受付締切",
+        "start": "2026-12-08T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n主催公式出演者一覧で確認。本人公式サイトは取得できず、本人側発表は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-08T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-benefit"
+      ]
+    },
+    {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-momoiro-utagassen-20261231-preorder-open\"]",
+      "uid": "public-v1-64a0e9b3ba32825a841c906b2735a3f58635c1e87e9587b761e6e88f02581504@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-momoiro-utagassen-20261231-preorder-open",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー受付開始",
+        "start": "2026-12-04T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n主催公式出演者一覧で確認。本人公式サイトは取得できず、本人側発表は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-04T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-benefit"
+      ]
+    },
+    {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-momoiro-utagassen-20261231-preorder-result\"]",
+      "uid": "public-v1-5a76ace87206c69dfa3c7692e5d09f2e6ac6812ab7c7e519d526bfdb7cf00679@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-momoiro-utagassen-20261231-preorder-result",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー抽選結果発表",
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n主催公式出演者一覧で確認。本人公式サイトは取得できず、本人側発表は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-benefit"
+      ]
+    },
+    {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-momoiro-utagassen-20261231-stream\"]",
+      "uid": "public-v1-42262ef2ff26b6f7cf67ec14856cc9e0fcad5f191598a97b1fee68d8778a200e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-momoiro-utagassen-20261231-stream",
+        "category": "media",
+        "title": "第10回 ももいろ歌合戦 ABEMA生放送",
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
+        "allDay": false,
+        "location": "ABEMA SPECIAL",
+        "publicNote": "主催公式の番組放送時間。個別出番・各組の放送部分は未発表。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\n主催公式出演者一覧で確認。本人公式サイトは取得できず、本人側発表は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-media"
+      ]
+    },
+    {
       "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-nene-jrt-20261113\"]",
       "uid": "public-v1-f2c57de9b66d40879337b36203fba2971c9b8b3d492a1ff3e13ffca43e95c42a@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -14252,6 +15077,171 @@
       "lastTiming": {
         "start": "2026-12-01",
         "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-momoiro-utagassen-20261231-live\"]",
+      "uid": "public-v1-a95022e00f74b7f26f815bb62117b15c77e9fe055611456c3fa4c643dbea0604@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-momoiro-utagassen-20261231-live",
+        "category": "live",
+        "title": "第10回 ももいろ歌合戦",
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false,
+        "location": "有明アリーナ",
+        "publicNote": "開場11:30、開演13:00、終演20:30予定（当初発表より前倒し）。個別出番時刻未発表。\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1134664",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-momoiro-utagassen-20261231-preorder-close\"]",
+      "uid": "public-v1-f85ff0837c6b9c21a5704f20e2829dec12da1a7cc1ff876b08e237d8fe05aabc@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-momoiro-utagassen-20261231-preorder-close",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー受付締切",
+        "start": "2026-12-08T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1134664",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-08T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-momoiro-utagassen-20261231-preorder-open\"]",
+      "uid": "public-v1-0ce8a407c2c795099d2121c9e2115eab1ba4809e63ad97b18c1fc69548c1e5c1@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-momoiro-utagassen-20261231-preorder-open",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー受付開始",
+        "start": "2026-12-04T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1134664",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-04T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-momoiro-utagassen-20261231-preorder-result\"]",
+      "uid": "public-v1-00ae0294783810aace308783da16d28ce8f7e3ef906dc9ec9bff4a555c26a933@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-momoiro-utagassen-20261231-preorder-result",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 プレオーダー抽選結果発表",
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1134664",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-momoiro-utagassen-20261231-stream\"]",
+      "uid": "public-v1-75d2e63c7d885e569c003b46d221e3e300aa44818783b714c305d5173ed66189@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-momoiro-utagassen-20261231-stream",
+        "category": "media",
+        "title": "第10回 ももいろ歌合戦 ABEMA生放送",
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
+        "allDay": false,
+        "location": "ABEMA SPECIAL",
+        "publicNote": "主催公式の番組放送時間。個別出番・各組の放送部分は未発表。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1134664",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T07:20:54Z",
+      "modified": "2026-12-04T07:20:54Z",
+      "lastTiming": {
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -22387,5 +23377,5 @@
       ]
     }
   ],
-  "integritySha256": "98b74c5ba87efe52945c39c00d413a3d7e780844c34b47868ec096bfb6dfccef"
+  "integritySha256": "ef7ebc198bd50d412ac3d25c7a9557d8bf3bf6f9a81f770447953cafe7d75b96"
 }

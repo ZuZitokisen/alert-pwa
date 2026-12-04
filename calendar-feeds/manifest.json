@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-04T05:23:55Z",
-  "dataGeneratedAt": "2026-12-04T05:23:55Z",
+  "dataVersion": "hourly-2026-12-04T07:20:54Z",
+  "dataGeneratedAt": "2026-12-04T07:20:54Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "2a4eda671ab9c304cd5149af93aca1b0d8a72ea0a8095dc20c61091cd325bf26",
+  "inputSha256": "072a92b541ded8da21521cae17b469b89243a4235ca192f7f9b4161daaf90f77",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all.ics",
-      "count": 79,
+      "count": 84,
       "omittedUnknownDate": 0,
-      "sha256": "35d5a80d3b39adec368b1c5a6387129e321c4acbbf633f5a44df72d75cf12389"
+      "sha256": "9c6bf3c98dbb38bab78121204e706bd80d0c9fc0d2c0f23b042ac8a5103963cd"
     },
     {
       "id": "re-ge-live",
@@ -76,9 +76,9 @@
       "category": "live",
       "label": "RE-GE / ライブ・イベント",
       "path": "calendar-feeds/re-ge-live.ics",
-      "count": 13,
+      "count": 14,
       "omittedUnknownDate": 0,
-      "sha256": "9c44f97dd509f3ea107cf051e96ac159b9e6ae15df383e3d2c68c65635247504"
+      "sha256": "2e1da1f36ef8076002feb11442b0c9febc7c49ba852251311668b57a36804503"
     },
     {
       "id": "re-ge-benefit",
@@ -86,9 +86,9 @@
       "category": "benefit",
       "label": "RE-GE / 特典会・応募",
       "path": "calendar-feeds/re-ge-benefit.ics",
-      "count": 46,
+      "count": 49,
       "omittedUnknownDate": 0,
-      "sha256": "49c7cae680da76d6cc33a1d1f0a391668d878a8b71b1f404455ad31b81e66ee0"
+      "sha256": "b921a1e851e96ab0ff00c638d0b6fe72ec8dbec838a7814dc4fab56c745c6e04"
     },
     {
       "id": "re-ge-media",
@@ -96,9 +96,9 @@
       "category": "media",
       "label": "RE-GE / メディア",
       "path": "calendar-feeds/re-ge-media.ics",
-      "count": 20,
+      "count": 21,
       "omittedUnknownDate": 0,
-      "sha256": "634e453e8cf53e7628f0e19b84d5ec6801ffae4ea7c04772d92ae21b32611245"
+      "sha256": "7b219c68cb5b2500526a770344ceabfe09c9a1b96e6d5f88fe6513b8ac7fcc2b"
     },
     {
       "id": "re-ge-other",

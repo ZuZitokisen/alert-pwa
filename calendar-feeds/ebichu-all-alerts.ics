@@ -2829,6 +2829,144 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-5ea5e0a5989233240a4b4c2b66ac3db832dee3eda4f70654c80819f552414
+ 10c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+SUMMARY:第10回 ももいろ歌合戦（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開場11:30、開演13:00、終演20:30予定（当初発表より前
+ 倒し）。個別出番時刻未発表。\n本人側の公式発表およ
+ び主催公式で確認。\nhttps://www.momoclo.net/momoiroutagassen_10/\
+ nhttps://www.shiritsuebichu.jp/news/16319/
+LOCATION:有明アリーナ
+URL:https://www.shiritsuebichu.jp/news/16319/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b8fb22571611af3b9cc7d44862c73739032ea4b1721d45cd29878c005f9ea
+ edb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261208T145900Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付締切
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://www.momoclo.net/momoiroutagassen_10/\nhttps://www.shiritsuebichu.j
+ p/news/16319/
+LOCATION:
+URL:https://www.shiritsuebichu.jp/news/16319/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-01068eca84dcb42954a6391c6a7a78a8a8e9e4015cbe42f4240a671126bb6
+ fad@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261204T060000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付開始
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://www.momoclo.net/momoiroutagassen_10/\nhttps://www.shiritsuebichu.j
+ p/news/16319/
+LOCATION:
+URL:https://www.shiritsuebichu.jp/news/16319/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b9a166f27073d77e0859875dfadc9a0ac866d14b038661ba45e5e830107a3
+ 596@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261212T040000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー抽選結果発表
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://www.momoclo.net/momoiroutagassen_10/\nhttps://www.shiritsuebichu.j
+ p/news/16319/
+LOCATION:
+URL:https://www.shiritsuebichu.jp/news/16319/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー抽選結果
+ 発表
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー抽選結果
+ 発表
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-79a656ce2383de6d2edd1c6b0b384aa13b29e2bcaa7afb6edbf1c1bf8232c
+ 820@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261231T023000Z
+DTEND:20261231T101000Z
+SUMMARY:第10回 ももいろ歌合戦 ABEMA生放送
+DESCRIPTION:主催公式の番組放送時間。個別出番・各組の放
+ 送部分は未発表。https://abema.tv/channels/abema-special/slots/91Mz
+ CRtoMFbnXq\n本人側の公式発表および主催公式で確認。\nhtt
+ ps://www.momoclo.net/momoiroutagassen_10/\nhttps://www.shiritsuebichu.jp/n
+ ews/16319/
+LOCATION:ABEMA SPECIAL
+URL:https://www.shiritsuebichu.jp/news/16319/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H30M
+DESCRIPTION:第10回 ももいろ歌合戦 ABEMA生放送
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 ABEMA生放送
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-90b49561c9f1eb26aaf08744f0f91c0540283c9c125a087cc8148306f377a
  2dd@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261127T031353Z

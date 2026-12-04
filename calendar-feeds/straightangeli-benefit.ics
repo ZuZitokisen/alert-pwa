@@ -260,4 +260,64 @@ URL:https://straight-angeli.com/news/item-1357/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-acaf84d8833fbb7bd04937b0ae5bf209f2f6a0cfddffe88d7973f899584dc
+ 9d6@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261208T145900Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付締切（か
+ も？）
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n主催公式出演者一覧で確認。本人公式サイ
+ トは取得できず、本人側発表は未確認。\nhttps://www.momocl
+ o.net/momoiroutagassen_10/
+LOCATION:
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-64a0e9b3ba32825a841c906b2735a3f58635c1e87e9587b761e6e88f02581
+ 504@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261204T060000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付開始（か
+ も？）
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n主催公式出演者一覧で確認。本人公式サイ
+ トは取得できず、本人側発表は未確認。\nhttps://www.momocl
+ o.net/momoiroutagassen_10/
+LOCATION:
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5a76ace87206c69dfa3c7692e5d09f2e6ac6812ab7c7e519d526bfdb7cf00
+ 679@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261212T040000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー抽選結果発表
+ （かも？）
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n主催公式出演者一覧で確認。本人公式サイ
+ トは取得できず、本人側発表は未確認。\nhttps://www.momocl
+ o.net/momoiroutagassen_10/
+LOCATION:
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -358,6 +358,25 @@ DESCRIPTION:安杜羽加「アリーナへ直行便！from郡山」
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-a95022e00f74b7f26f815bb62117b15c77e9fe055611456c3fa4c643dbea0
+ 604@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+SUMMARY:第10回 ももいろ歌合戦（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開場11:30、開演13:00、終演20:30予定（当初発表より前
+ 倒し）。個別出番時刻未発表。\n本人側の公式発表およ
+ び主催公式で確認。\nhttps://madeintohoku.com/contents/1134664\nht
+ tps://www.momoclo.net/momoiroutagassen_10/
+LOCATION:有明アリーナ
+URL:https://madeintohoku.com/contents/1134664
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-7bae664c3806389bdb5b640853e7c02eac71b7b64b588bd5549a4c90deab8
  c77@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T012018Z
