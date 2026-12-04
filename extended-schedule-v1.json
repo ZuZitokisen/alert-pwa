@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T15:14:53Z",
+  "generatedAt": "2026-12-04T03:18:58Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -2458,6 +2458,71 @@
       "note": "番組公式：https://www.ytv.co.jp/kenmin_show/",
       "sourceUrl": "https://helloproject.com/juicejuice/",
       "checkedAt": "2026-12-03T15:14:53Z"
+    },
+    {
+      "id": "monaki-kanmuri-event-20270201-1430",
+      "artistId": "monaki",
+      "title": "冠モナキ 初の番組イベント「モナキ紅白」昼公演",
+      "start": "2027-02-01T14:30:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "EXシアター六本木",
+      "note": "開場13:30。出演：モナキ、森本しんたろう 他。音楽ライブ・バラエティ企画。",
+      "sourceUrl": "https://monaki.jp/news/detail/98474",
+      "checkedAt": "2026-12-04T03:18:58Z"
+    },
+    {
+      "id": "monaki-kanmuri-event-20270201-1900",
+      "artistId": "monaki",
+      "title": "冠モナキ 初の番組イベント「モナキ紅白」夜公演",
+      "start": "2027-02-01T19:00:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "EXシアター六本木",
+      "note": "開場18:00。出演：モナキ、森本しんたろう 他。音楽ライブ・バラエティ企画。",
+      "sourceUrl": "https://monaki.jp/news/detail/98474",
+      "checkedAt": "2026-12-04T03:18:58Z"
+    },
+    {
+      "id": "monaki-kanmuri-event-fc-start-20261207",
+      "artistId": "monaki",
+      "title": "冠モナキ 番組イベント FC先行受付開始",
+      "start": "2026-12-07T12:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "",
+      "note": "抽選受付。モナキファミリークラブ会員限定、2026/12/15 23:59締切。電子チケット・テレ朝チケット登録が必要。",
+      "sourceUrl": "https://monaki.jp/news/detail/98474",
+      "checkedAt": "2026-12-04T03:18:58Z"
+    },
+    {
+      "id": "monaki-kanmuri-event-fc-deadline-20261215",
+      "artistId": "monaki",
+      "title": "冠モナキ 番組イベント FC先行受付締切",
+      "start": "2026-12-15T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "",
+      "note": "抽選受付。モナキファミリークラブ会員限定。",
+      "sourceUrl": "https://monaki.jp/news/detail/98474",
+      "checkedAt": "2026-12-04T03:18:58Z"
+    },
+    {
+      "id": "morningmusume-rays-of-light-makino-audio-20261209",
+      "artistId": "morningmusume",
+      "title": "モーニング娘。'26 牧野真莉愛 卒業スペシャル ライブ音源配信リリース",
+      "start": "2026-12-09",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "",
+      "note": "2026/6/24日本武道館公演のライブ音源。各種ストリーミングサービス。配信開始時間はサービスにより異なる。BD/DVD発売とは別。",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21367/",
+      "checkedAt": "2026-12-04T03:18:58Z"
     }
   ]
 }
