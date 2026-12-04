@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T15:20:16Z",
+  "generatedAt": "2026-12-04T17:15:06Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -2731,6 +2731,19 @@
       "note": "クレジット決済締切。",
       "sourceUrl": "https://helloproject.com/juicejuice/event/83873f6fd6af2ffb0830255ae9945f22e9ea4d6be1cdc1d1dd816fc1737aeb52/",
       "checkedAt": "2026-12-04T15:20:16Z"
+    },
+    {
+      "id": "akb48-dream-popstar-20261204-archive",
+      "artistId": "akb48",
+      "title": "12/4「夢のポップスター」公演 アーカイブ配信開始",
+      "start": "2026-12-05T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/4 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26120401/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500357821",
+      "checkedAt": "2026-12-04T17:15:06Z"
     }
   ]
 }
