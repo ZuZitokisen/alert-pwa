@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-04T13:23:58Z",
-  "generatedAt": "2026-12-04T13:23:58Z",
+  "version": "hourly-2026-12-04T23:16:53Z",
+  "generatedAt": "2026-12-04T23:16:53Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -22724,6 +22724,40 @@
       ],
       "checkedAt": "2026-12-04T13:23:58Z",
       "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "ebichu-mbs-homeruchan-20261212",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "MBS「土曜のあさはほめるちゃん」（安本・風見・仲村）",
+      "start": "2026-12-12T06:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "MBS",
+      "note": "安本彩花・風見和香・仲村悠菜がコメント出演。終了時刻未確認。番組公式 https://www.mbs.jp/homeruchan/",
+      "evidence": "エビ中公式スケジュールで12/12 6:30放送を確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/96905/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/96905/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T23:16:53Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T23:16:53Z",
+      "timings": [
+        {
+          "kind": "broadcast_start",
+          "label": "放送開始",
+          "at": "2026-12-12T06:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
       "deadline": null,
       "revision": 1,
       "present": true
