@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T05:23:55Z",
+  "generatedAt": "2026-12-04T07:20:54Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -2536,6 +2536,19 @@
       "note": "19期生昇格記念LIVE DAY1夜公演、AKB48 17研究所！#92・#93の配信開始。開始時刻未公表。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500246894",
       "checkedAt": "2026-12-04T05:23:55Z"
+    },
+    {
+      "id": "akb48-weverse-21st-20261211-start",
+      "artistId": "akb48",
+      "title": "21期研究生 Weverseコミュニティ・DMサービス開始",
+      "start": "2026-12-11T14:00:00+09:00",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "Weverse",
+      "note": "21期研究生がAKB48コミュニティおよびWeverse DMに参加開始。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500266328",
+      "checkedAt": "2026-12-04T07:20:54Z"
     }
   ]
 }

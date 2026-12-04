@@ -178,6 +178,63 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-f85ff0837c6b9c21a5704f20e2829dec12da1a7cc1ff876b08e237d8fe05a
+ abc@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261208T145900Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付締切
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://madeintohoku.com/contents/1134664\nhttps://www.momoclo.net/momoiro
+ utagassen_10/
+LOCATION:
+URL:https://madeintohoku.com/contents/1134664
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-0ce8a407c2c795099d2121c9e2115eab1ba4809e63ad97b18c1fc69548c1e
+ 5c1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261204T060000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付開始
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://madeintohoku.com/contents/1134664\nhttps://www.momoclo.net/momoiro
+ utagassen_10/
+LOCATION:
+URL:https://madeintohoku.com/contents/1134664
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-00ae0294783810aace308783da16d28ce8f7e3ef906dc9ec9bff4a555c26a
+ 933@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261212T040000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー抽選結果発表
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://madeintohoku.com/contents/1134664\nhttps://www.momoclo.net/momoiro
+ utagassen_10/
+LOCATION:
+URL:https://madeintohoku.com/contents/1134664
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-6fe535f0d9fa51650d8a25c9e0accc3dcbf5fcf4639aea268954544e93043
  d25@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261124T131823Z

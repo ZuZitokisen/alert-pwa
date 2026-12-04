@@ -476,6 +476,63 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-828544434683e8e8a2b0ad1380d9241f7e7d634a738949da1e2bda7ba461e
+ 530@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261208T145900Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付締切
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://battengirls.com/contents/1134645\nhttps://www.momoclo.net/momoirou
+ tagassen_10/
+LOCATION:
+URL:https://battengirls.com/contents/1134645
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-7b2020fee770a5069cfd263c767e88c9d7e04f5ec22bf5f970a78fdee3b1a
+ 508@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261204T060000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付開始
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://battengirls.com/contents/1134645\nhttps://www.momoclo.net/momoirou
+ tagassen_10/
+LOCATION:
+URL:https://battengirls.com/contents/1134645
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-c4392302431252832999be95558ba810139ca0e9a167007edbab7c0134b56
+ 14f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261212T040000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー抽選結果発表
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://battengirls.com/contents/1134645\nhttps://www.momoclo.net/momoirou
+ tagassen_10/
+LOCATION:
+URL:https://battengirls.com/contents/1134645
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-450eed552afbcc472eb34efc0f0c42402b5139f7282aab593f9946044ef74
  3c0@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T211740Z

@@ -77,6 +77,95 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-1a0c3f9bf33f7318d11cf677b2a176ea51779b2911d38894cbd2a3f48df1e
+ e7a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261208T145900Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付締切
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://re-ge.com/news/item-845/\nhttps://www.momoclo.net/momoiroutagassen
+ _10/
+LOCATION:
+URL:https://re-ge.com/news/item-845/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-830120a9764e9950d1f3474a794480e6c3d58b80d74858ce46a10c7e6806b
+ 1e8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261204T060000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付開始
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://re-ge.com/news/item-845/\nhttps://www.momoclo.net/momoiroutagassen
+ _10/
+LOCATION:
+URL:https://re-ge.com/news/item-845/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-7b0a309a9730fd2f6223a050bdc05eaea010f997bb544cb61e6939cedfebc
+ c7a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261212T040000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー抽選結果発表
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://re-ge.com/news/item-845/\nhttps://www.momoclo.net/momoiroutagassen
+ _10/
+LOCATION:
+URL:https://re-ge.com/news/item-845/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー抽選結果
+ 発表
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー抽選結果
+ 発表
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-36a2a68b9b6a98301a5c04db4147dc1da3b122812716089c7bea4ba41800a
  3e9@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261116T033812Z

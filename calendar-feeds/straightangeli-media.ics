@@ -155,6 +155,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-42262ef2ff26b6f7cf67ec14856cc9e0fcad5f191598a97b1fee68d8778a2
+ 00e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261231T023000Z
+DTEND:20261231T101000Z
+SUMMARY:第10回 ももいろ歌合戦 ABEMA生放送（かも？）
+DESCRIPTION:主催公式の番組放送時間。個別出番・各組の放
+ 送部分は未発表。https://abema.tv/channels/abema-special/slots/91Mz
+ CRtoMFbnXq\n主催公式出演者一覧で確認。本人公式サイト
+ は取得できず、本人側発表は未確認。\nhttps://www.momoclo.n
+ et/momoiroutagassen_10/
+LOCATION:ABEMA SPECIAL
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-f2c57de9b66d40879337b36203fba2971c9b8b3d492a1ff3e13ffca43e95c
  42a@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261112T045559Z

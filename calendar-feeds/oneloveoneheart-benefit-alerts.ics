@@ -4,6 +4,95 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:ONE LOVE ONE HEART / 特典会・応募（通知あり）
 BEGIN:VEVENT
+UID:public-v1-2d0db49b7b81526717ed1feb2e5585af6211de922e82a48bfb783cb97370a
+ e9c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261208T145900Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付締切
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://oneloveoneheart.jp/news/news-7435/\nhttps://www.momoclo.net/momoir
+ outagassen_10/
+LOCATION:
+URL:https://oneloveoneheart.jp/news/news-7435/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-80fb84248f113fc07c0d4c20e8198f5f402a12b894a98959f1bb17f5f71c5
+ 40e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261204T060000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付開始
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://oneloveoneheart.jp/news/news-7435/\nhttps://www.momoclo.net/momoir
+ outagassen_10/
+LOCATION:
+URL:https://oneloveoneheart.jp/news/news-7435/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b5eaf291547b392e56d953452ca564b88f588482d7c18c1afce9a0a40945a
+ cdb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261212T040000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー抽選結果発表
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://oneloveoneheart.jp/news/news-7435/\nhttps://www.momoclo.net/momoir
+ outagassen_10/
+LOCATION:
+URL:https://oneloveoneheart.jp/news/news-7435/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー抽選結果
+ 発表
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー抽選結果
+ 発表
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-a36421ba302c3446fae7fcf2e8ad811cf0043aca464d83fd8debcd43d2738
  4f3@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261123T131549Z

@@ -713,6 +713,95 @@ DESCRIPTION:真山りか：舞台「四畳半の大宇宙」 公式HP先行
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-b8fb22571611af3b9cc7d44862c73739032ea4b1721d45cd29878c005f9ea
+ edb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261208T145900Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付締切
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://www.momoclo.net/momoiroutagassen_10/\nhttps://www.shiritsuebichu.j
+ p/news/16319/
+LOCATION:
+URL:https://www.shiritsuebichu.jp/news/16319/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-01068eca84dcb42954a6391c6a7a78a8a8e9e4015cbe42f4240a671126bb6
+ fad@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261204T060000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー受付開始
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://www.momoclo.net/momoiroutagassen_10/\nhttps://www.shiritsuebichu.j
+ p/news/16319/
+LOCATION:
+URL:https://www.shiritsuebichu.jp/news/16319/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー受付開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b9a166f27073d77e0859875dfadc9a0ac866d14b038661ba45e5e830107a3
+ 596@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T072054Z
+CREATED:20261204T072054Z
+LAST-MODIFIED:20261204T072054Z
+SEQUENCE:0
+DTSTART:20261212T040000Z
+SUMMARY:第10回 ももいろ歌合戦 プレオーダー抽選結果発表
+DESCRIPTION:イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選
+ 結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiro
+ utagassen_10/\n本人側の公式発表および主催公式で確認。\n
+ https://www.momoclo.net/momoiroutagassen_10/\nhttps://www.shiritsuebichu.j
+ p/news/16319/
+LOCATION:
+URL:https://www.shiritsuebichu.jp/news/16319/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー抽選結果
+ 発表
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー抽選結果
+ 発表
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-669771e390af830503ae56eb7ad576be9f1101860a2e32f815815a4cc8ae0
  0ce@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261124T031653Z
