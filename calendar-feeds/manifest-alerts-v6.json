@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "data-20261204-034445",
-  "dataGeneratedAt": "2026-12-04T03:44:45Z",
+  "dataVersion": "hourly-2026-12-04T05:23:55Z",
+  "dataGeneratedAt": "2026-12-04T05:23:55Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "0a385929510d0d00ccc52ce4c55455f4178d6307487251d965cb0f9e50b1ddf9",
+  "inputSha256": "72f61557d014ac833b94aa3cbaba77c2ad5e2a0b0018ddeeb50f2d2daa20d958",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 223,
+      "count": 224,
       "omittedUnknownDate": 10,
-      "sha256": "29384a88f4cc318d8e47120be00c2f39f67691d513a30fb14c0edc0ccb145f8c"
+      "sha256": "3dba8e8b39e210640f87b79a064c0d72cf9253703836827d3e3ea0dd941bc4c1"
     },
     {
       "id": "tokisen-live",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media-alerts.ics",
-      "count": 132,
+      "count": 133,
       "omittedUnknownDate": 2,
-      "sha256": "67ff71dc5efdb35bfec0011f1d3506c6fc3d41cad8b135d02db50031aca59851"
+      "sha256": "2a128c900bcc19e28f2851cd63c87328476bd1abbeaa52eb066810149a09b4f8"
     },
     {
       "id": "tokisen-other",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all-alerts.ics",
-      "count": 77,
+      "count": 79,
       "omittedUnknownDate": 0,
-      "sha256": "7a636266892cf8e30380025f4ebc063cf5c2bc74d42c78beffb94e9d37e8d417"
+      "sha256": "c237ee12377cf0a09ca8a94196732a7d7c0168ae8e2c577b2baf8cb26f0eddaa"
     },
     {
       "id": "re-ge-live",
@@ -86,9 +86,9 @@
       "category": "benefit",
       "label": "RE-GE / 特典会・応募",
       "path": "calendar-feeds/re-ge-benefit-alerts.ics",
-      "count": 44,
+      "count": 46,
       "omittedUnknownDate": 0,
-      "sha256": "3c1cdde2382e39b3b54889465025247c77bb1a8cb10273d24f52bd798b8f7aed"
+      "sha256": "ad5bab2e84232de95f44cff5c6067b5b2748098c04a0974b4abb57f5dfc62669"
     },
     {
       "id": "re-ge-media",
