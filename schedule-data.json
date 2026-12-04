@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "data-20261204-034445",
-  "generatedAt": "2026-12-04T03:44:45Z",
+  "version": "hourly-2026-12-04T05:23:55Z",
+  "generatedAt": "2026-12-04T05:23:55Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -11409,17 +11409,17 @@
       "status": "confirmed",
       "category": "BENEFIT",
       "location": "Talkport",
-      "note": "1枠60秒、3,000円。複数枠購入可。販売先 https://talkport.com/ja/2031e2fb",
+      "note": "1枠60秒、3,000円。複数枠購入可。販売先 https://talkport.com/ja/2031e2fb 19:00枠は完売。20:10の追加枠は別途掲載。",
       "evidence": "アーティスト公式ニュースで確認。",
       "sourceUrl": "https://re-ge.com/news/item-842/",
       "sources": [
         {
           "url": "https://re-ge.com/news/item-842/",
           "type": "artist_official",
-          "checkedAt": "2026-12-02T13:23:11Z"
+          "checkedAt": "2026-12-04T05:23:55Z"
         }
       ],
-      "checkedAt": "2026-12-02T13:23:11Z",
+      "checkedAt": "2026-12-04T05:23:55Z",
       "timings": [
         {
           "kind": "application_start",
@@ -11722,6 +11722,90 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-newyear-20270124"
+    },
+    {
+      "id": "tokisen-christmas-2026-20261213-telasa",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "どきどきクリスマスパーティー2026 テラサ独占生配信",
+      "start": "2026-12-13T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "TELASA",
+      "note": "京王アリーナTOKYOの12/13公演を独占生配信。終了時刻未発表。配信案内：https://navi.telasa.jp/tokikuri2026/",
+      "evidence": "アーティスト公式発表で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134732?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134732?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T05:23:55Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T05:23:55Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-christmas-2026"
+    },
+    {
+      "id": "rege-ruri-birthday-talkport-20261214-extra",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "白石るり 生誕Talkport オンラインお話し会 追加枠",
+      "start": "2026-12-14T20:10:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "Talkport",
+      "note": "追加枠。1枠60秒、3,000円。12/4 21:00販売開始。https://talkport.com/ja/2031e2fb",
+      "evidence": "アーティスト公式発表で確認。",
+      "sourceUrl": "https://re-ge.com/news/item-842/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-842/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T05:23:55Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T05:23:55Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-ruri-birthday-talkport-20261214"
+    },
+    {
+      "id": "rege-ruri-birthday-talkport-20261214-extra-sale",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "白石るり 生誕Talkport 追加販売開始",
+      "start": "2026-12-04T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "12/14 20:10追加枠の販売。19:00枠は完売。https://talkport.com/ja/2031e2fb",
+      "evidence": "アーティスト公式発表で確認。",
+      "sourceUrl": "https://re-ge.com/news/item-842/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-842/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T05:23:55Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T05:23:55Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-ruri-birthday-talkport-20261214"
     }
   ],
   "notes": [
