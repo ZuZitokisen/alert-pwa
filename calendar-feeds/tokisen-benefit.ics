@@ -307,6 +307,48 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-b59a6186abf5a8817cb7ebb6a01f0de5436d73a0d9e2a9a65f9efe1473e56
+ cbb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T034445Z
+CREATED:20261204T034445Z
+LAST-MODIFIED:20261204T034445Z
+SEQUENCE:0
+DTSTART:20261209T145900Z
+SUMMARY:超ときめき♡STAGE 2027 あけおめ新年会フォーエバ
+ ー プレリザーブ（先行抽選）締切（かも？）
+DESCRIPTION:受付期間：12月3日18:00～12月9日23:59。チケット
+ ぴあ。指定席・着席指定席。番組二次先行とは別枠。\n
+ 主催ニッポン放送の公式チケット案内とチケットぴあ
+ 掲載を確認。とき宣側による同受付枠の告知は未確認
+ 。\nhttps://event.1242.com/events/tokimeki_stage/\nhttps://t.pia.jp/pia/e
+ vent/event.do?eventBundleCd=b2672203
+LOCATION:
+URL:https://event.1242.com/events/tokimeki_stage/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-8af7573282eeb776b46aa3c2aa0eee76a16429b0d19054b7a3d026a952c94
+ 10c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T034445Z
+CREATED:20261204T034445Z
+LAST-MODIFIED:20261204T034445Z
+SEQUENCE:0
+DTSTART:20261203T090000Z
+SUMMARY:超ときめき♡STAGE 2027 あけおめ新年会フォーエバ
+ ー プレリザーブ（先行抽選）開始（かも？）
+DESCRIPTION:受付期間：12月3日18:00～12月9日23:59。チケット
+ ぴあ。指定席・着席指定席。番組二次先行とは別枠。\n
+ 主催ニッポン放送の公式チケット案内とチケットぴあ
+ 掲載を確認。とき宣側による同受付枠の告知は未確認
+ 。\nhttps://event.1242.com/events/tokimeki_stage/\nhttps://t.pia.jp/pia/e
+ vent/event.do?eventBundleCd=b2672203
+LOCATION:
+URL:https://event.1242.com/events/tokimeki_stage/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-18eb7b547d52cbc47287973a48e64684c7003a7f41af9743ab25d90a50868
  a14@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261120T164214Z
