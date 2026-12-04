@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-04T09:44:12Z",
-  "generatedAt": "2026-12-04T09:44:12Z",
+  "version": "hourly-2026-12-04T13:23:58Z",
+  "generatedAt": "2026-12-04T13:23:58Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -17852,6 +17852,60 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-sugata-22nd-birthday-hoodie-2026"
+    },
+    {
+      "id": "tohokusan-kita-mirene-infra-z-20261206",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "北美梨寧：ももいろインフラーZ",
+      "start": "2026-12-06T11:00:00+09:00",
+      "end": "2026-12-06T11:55:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "TOKYO MX1",
+      "note": "番組表：https://s.mxtv.jp/bangumi/program.html?date=20261206&ch=1&hm=1100",
+      "evidence": "アーティスト公式スケジュールで確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1134938",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1134938",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T13:23:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T13:23:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tohokusan-music-time-comment-20261204",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "MUSIC TIME コメント出演",
+      "start": "2026-12-04T20:54:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "福島テレビ",
+      "note": "コメント出演。終了時刻未発表。番組：https://www.fukushima-tv.co.jp/program/musictime.htm",
+      "evidence": "アーティスト公式スケジュールで確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1134862",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1134862",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T13:23:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T13:23:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [
