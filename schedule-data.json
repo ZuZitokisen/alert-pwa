@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-04T05:23:55Z",
-  "generatedAt": "2026-12-04T05:23:55Z",
+  "version": "hourly-2026-12-04T07:20:54Z",
+  "generatedAt": "2026-12-04T07:20:54Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -11806,6 +11806,190 @@
       "revision": 1,
       "present": true,
       "groupId": "rege-ruri-birthday-talkport-20261214"
+    },
+    {
+      "id": "re-ge-momoiro-utagassen-20261231-live",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "第10回 ももいろ歌合戦 オープニングアクト",
+      "start": "2026-12-31",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "有明アリーナ",
+      "note": "開場11:30、開演13:00、終演20:30予定（当初発表より前倒し）。オープニングアクト「THE FIRST IMPACT2026」は開場後間もなく開催。個別出番時刻未発表。",
+      "evidence": "本人側の公式発表および主催公式で確認。",
+      "sourceUrl": "https://re-ge.com/news/item-845/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-845/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T07:20:54Z"
+        },
+        {
+          "url": "https://www.momoclo.net/momoiroutagassen_10/",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-04T07:20:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T07:20:54Z",
+      "timings": [
+        {
+          "kind": "doors_open",
+          "label": "イベント開場（予定）",
+          "at": "2026-12-31T11:30:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "festival_start",
+          "label": "イベント全体の開演（予定）",
+          "at": "2026-12-31T13:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "festival_end",
+          "label": "イベント全体の終演（予定）",
+          "at": "2026-12-31T20:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "re-ge-momoiro-utagassen-20261231"
+    },
+    {
+      "id": "re-ge-momoiro-utagassen-20261231-stream",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "第10回 ももいろ歌合戦 ABEMA生放送",
+      "start": "2026-12-31T11:30:00+09:00",
+      "end": "2026-12-31T19:10:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "ABEMA SPECIAL",
+      "note": "主催公式の番組放送時間。個別出番・各組の放送部分は未発表。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq",
+      "evidence": "本人側の公式発表および主催公式で確認。",
+      "sourceUrl": "https://re-ge.com/news/item-845/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-845/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T07:20:54Z"
+        },
+        {
+          "url": "https://www.momoclo.net/momoiroutagassen_10/",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-04T07:20:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T07:20:54Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "re-ge-momoiro-utagassen-20261231"
+    },
+    {
+      "id": "re-ge-momoiro-utagassen-20261231-preorder-open",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "第10回 ももいろ歌合戦 プレオーダー受付開始",
+      "start": "2026-12-04T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/",
+      "evidence": "本人側の公式発表および主催公式で確認。",
+      "sourceUrl": "https://re-ge.com/news/item-845/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-845/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T07:20:54Z"
+        },
+        {
+          "url": "https://www.momoclo.net/momoiroutagassen_10/",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-04T07:20:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T07:20:54Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "re-ge-momoiro-utagassen-20261231"
+    },
+    {
+      "id": "re-ge-momoiro-utagassen-20261231-preorder-close",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "第10回 ももいろ歌合戦 プレオーダー受付締切",
+      "start": "2026-12-08T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/",
+      "evidence": "本人側の公式発表および主催公式で確認。",
+      "sourceUrl": "https://re-ge.com/news/item-845/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-845/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T07:20:54Z"
+        },
+        {
+          "url": "https://www.momoclo.net/momoiroutagassen_10/",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-04T07:20:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T07:20:54Z",
+      "timings": [],
+      "deadline": "2026-12-08T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "re-ge-momoiro-utagassen-20261231"
+    },
+    {
+      "id": "re-ge-momoiro-utagassen-20261231-preorder-result",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "第10回 ももいろ歌合戦 プレオーダー抽選結果発表",
+      "start": "2026-12-12T13:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "イープラス抽選受付。12/4 15:00〜12/8 23:59、抽選結果12/12 13:00。クレジット決済限定。https://eplus.jp/momoiroutagassen_10/",
+      "evidence": "本人側の公式発表および主催公式で確認。",
+      "sourceUrl": "https://re-ge.com/news/item-845/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-845/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T07:20:54Z"
+        },
+        {
+          "url": "https://www.momoclo.net/momoiroutagassen_10/",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-04T07:20:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T07:20:54Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "re-ge-momoiro-utagassen-20261231"
     }
   ],
   "notes": [
