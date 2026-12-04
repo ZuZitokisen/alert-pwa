@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-04T09:20:48Z",
-  "generatedAt": "2026-12-04T09:20:48Z",
+  "version": "hourly-2026-12-04T09:44:12Z",
+  "generatedAt": "2026-12-04T09:44:12Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -25409,6 +25409,62 @@
       "revision": 1,
       "present": false,
       "groupId": "straightangeli-hourly-official-item-1386"
+    },
+    {
+      "id": "tokisen-sugata-22nd-birthday-hoodie-2026-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "菅田愛貴22歳生誕パーカー 受注開始",
+      "start": "2026-12-09T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "MAILIVIS",
+      "note": "受注期間：12/9 19:00〜12/21 23:59。2色展開。ときクリ物販スペースで展示予定（個別日時未発表）。お届けは2027年3月中旬〜下旬以降順次予定。くじ・生写真の詳細は後日。https://mailivis.jp/shop/r/r3-tokisen/",
+      "evidence": "アーティスト本人側公式発表。開始日12/9の曜日表記は公式本文と暦が不一致のため、明記された日付・時刻を採用。",
+      "sourceUrl": "https://toki-sen.com/contents/1134747",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134747",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T09:44:12Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T09:44:12Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-sugata-22nd-birthday-hoodie-2026"
+    },
+    {
+      "id": "tokisen-sugata-22nd-birthday-hoodie-2026-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "菅田愛貴22歳生誕パーカー 受注締切",
+      "start": "2026-12-21T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "MAILIVIS",
+      "note": "受注期間：12/9 19:00〜12/21 23:59。2色展開。ときクリ物販スペースで展示予定（個別日時未発表）。お届けは2027年3月中旬〜下旬以降順次予定。くじ・生写真の詳細は後日。https://mailivis.jp/shop/r/r3-tokisen/",
+      "evidence": "アーティスト本人側公式発表。開始日12/9の曜日表記は公式本文と暦が不一致のため、明記された日付・時刻を採用。",
+      "sourceUrl": "https://toki-sen.com/contents/1134747",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134747",
+          "type": "artist_official",
+          "checkedAt": "2026-12-04T09:44:12Z"
+        }
+      ],
+      "checkedAt": "2026-12-04T09:44:12Z",
+      "timings": [],
+      "deadline": "2026-12-21T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-sugata-22nd-birthday-hoodie-2026"
     }
   ],
   "notes": [

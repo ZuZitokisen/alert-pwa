@@ -1176,6 +1176,48 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-83375dfb00f4d1c0ab37ed85d89034b2e80d898f5fec6a17c3b22c6888fca
+ f75@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T094412Z
+CREATED:20261204T094412Z
+LAST-MODIFIED:20261204T094412Z
+SEQUENCE:0
+DTSTART:20261221T145900Z
+SUMMARY:菅田愛貴22歳生誕パーカー 受注締切
+DESCRIPTION:受注期間：12/9 19:00〜12/21 23:59。2色展開。とき
+ クリ物販スペースで展示予定（個別日時未発表）。お
+ 届けは2027年3月中旬〜下旬以降順次予定。くじ・生写真
+ の詳細は後日。https://mailivis.jp/shop/r/r3-tokisen/\nアーティ
+ スト本人側公式発表。開始日12/9の曜日表記は公式本文
+ と暦が不一致のため、明記された日付・時刻を採用。\n
+ https://toki-sen.com/contents/1134747
+LOCATION:MAILIVIS
+URL:https://toki-sen.com/contents/1134747
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-abdc9732fcf62e07e23014450ae01f043b34003fed7662915da050d874e8c
+ 1df@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T094412Z
+CREATED:20261204T094412Z
+LAST-MODIFIED:20261204T094412Z
+SEQUENCE:0
+DTSTART:20261209T100000Z
+SUMMARY:菅田愛貴22歳生誕パーカー 受注開始
+DESCRIPTION:受注期間：12/9 19:00〜12/21 23:59。2色展開。とき
+ クリ物販スペースで展示予定（個別日時未発表）。お
+ 届けは2027年3月中旬〜下旬以降順次予定。くじ・生写真
+ の詳細は後日。https://mailivis.jp/shop/r/r3-tokisen/\nアーティ
+ スト本人側公式発表。開始日12/9の曜日表記は公式本文
+ と暦が不一致のため、明記された日付・時刻を採用。\n
+ https://toki-sen.com/contents/1134747
+LOCATION:MAILIVIS
+URL:https://toki-sen.com/contents/1134747
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-2993bc24a2e79fb2ba7c9224f52e95d15b2c2929de47f70f44215902dbe85
  88e@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261111T093246Z
