@@ -817,6 +817,31 @@ DESCRIPTION:劇場版「恐竜島大冒険」日本語吹替版 第3回
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-7b93c7e6a899f136744f6b46958010d29b8292d185a59c7bff1b996a5f21e
+ 975@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261204T231653Z
+CREATED:20261204T231653Z
+LAST-MODIFIED:20261204T231653Z
+SEQUENCE:0
+DTSTART:20261211T213000Z
+SUMMARY:MBS「土曜のあさはほめるちゃん」（安本・風見・
+ 仲村）
+DESCRIPTION:安本彩花・風見和香・仲村悠菜がコメント出演
+ 。終了時刻未確認。番組公式 https://www.mbs.jp/homeruchan/\n
+ エビ中公式スケジュールで12/12 6:30放送を確認。\nhttps://
+ www.shiritsuebichu.jp/media/96905/
+LOCATION:MBS
+URL:https://www.shiritsuebichu.jp/media/96905/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:MBS「土曜のあさはほめるちゃん」（安本・風見
+ ・仲村）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-70578d1bbb1ff100315f121abcdcd93748cbd96fa0a96525d57b882345c97
  4cc@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T231640Z

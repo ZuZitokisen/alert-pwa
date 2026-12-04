@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-04T13:23:58Z",
-  "dataGeneratedAt": "2026-12-04T13:23:58Z",
-  "inputSha256": "32928c400842e72d15c2c22be29e30089117a6a95b9a2e07416ffd435c8d9f18",
+  "dataVersion": "hourly-2026-12-04T23:16:53Z",
+  "dataGeneratedAt": "2026-12-04T23:16:53Z",
+  "inputSha256": "49de3a8ef53a22ccfbea817f4749cbd70beb4b0d25f575454f0e12fc167003f2",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -5928,6 +5928,38 @@
       "memberships": [
         "ebichu-all",
         "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mbs-homeruchan-20261212\"]",
+      "uid": "public-v1-7b93c7e6a899f136744f6b46958010d29b8292d185a59c7bff1b996a5f21e975@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mbs-homeruchan-20261212",
+        "category": "media",
+        "title": "MBS「土曜のあさはほめるちゃん」（安本・風見・仲村）",
+        "start": "2026-12-12T06:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MBS",
+        "publicNote": "安本彩花・風見和香・仲村悠菜がコメント出演。終了時刻未確認。番組公式 https://www.mbs.jp/homeruchan/\nエビ中公式スケジュールで12/12 6:30放送を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/96905/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-04T23:16:53Z",
+      "modified": "2026-12-04T23:16:53Z",
+      "lastTiming": {
+        "start": "2026-12-12T06:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
       ]
     },
     {
@@ -23542,5 +23574,5 @@
       ]
     }
   ],
-  "integritySha256": "d407bb3dfa912c01eedbb70867f1a4f78489c7ffc3855a92e9db91431beac7db"
+  "integritySha256": "09a78c9999da5e13cad47c35dbc32ee632e5ff95025a0655cfd60759797eb6c2"
 }
