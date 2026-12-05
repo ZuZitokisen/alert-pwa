@@ -4,6 +4,82 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:いぎなり東北産 / 全予定
 BEGIN:VEVENT
+UID:public-v1-158e203d2a62cc0dd84a68165af0c4f226b58601d6955eced39e6bd928094
+ d5f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261205T131601Z
+CREATED:20261205T131601Z
+LAST-MODIFIED:20261205T131601Z
+SEQUENCE:0
+DTSTART:20270227T050000Z
+SUMMARY:おねがいアイプリ バズリウムライブ 昼の部
+DESCRIPTION:開場13:00、開演14:00。いぎなり東北産がアーテ
+ ィストとして出演。一般11\,980円（指定席・別途1ドリン
+ ク）、親子席あり。終演時刻は未発表。\n本人公式12/5
+ 個別発表で開催・受付日時を確認。\nhttps://madeintohoku.com
+ /contents/1134661\nhttps://w.pia.jp/t/aipri-buzzriumlive/
+LOCATION:Shibuya LOVEZ
+URL:https://madeintohoku.com/contents/1134661
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-1c20b21f11104d98a8313dc4cd6b238efd1bc6985eb91e5847c423ec64589
+ e2c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261205T131601Z
+CREATED:20261205T131601Z
+LAST-MODIFIED:20261205T131601Z
+SEQUENCE:0
+DTSTART:20270227T090000Z
+SUMMARY:おねがいアイプリ バズリウムライブ 夜の部
+DESCRIPTION:開場17:00、開演18:00。いぎなり東北産がアーテ
+ ィストとして出演。一般11\,980円（指定席・別途1ドリン
+ ク）、親子席あり。終演時刻は未発表。\n本人公式12/5
+ 個別発表で開催・受付日時を確認。\nhttps://madeintohoku.com
+ /contents/1134661\nhttps://w.pia.jp/t/aipri-buzzriumlive/
+LOCATION:Shibuya LOVEZ
+URL:https://madeintohoku.com/contents/1134661
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-63e44d36973893d0342ef58585cf249b83c30242aea9366a977246edd6052
+ e33@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261205T131601Z
+CREATED:20261205T131601Z
+LAST-MODIFIED:20261205T131601Z
+SEQUENCE:0
+DTSTART:20261219T145900Z
+SUMMARY:おねがいアイプリ バズリウムライブ 公式HP一次先
+ 行 受付締切
+DESCRIPTION:抽選。一般チケット11\,980円、親子席あり。受
+ 付期間12/5 21:00〜12/19 23:59。当落日時未発表。\n本人公式
+ 12/5個別発表で開催・受付日時を確認。\nhttps://madeintohoku
+ .com/contents/1134661\nhttps://w.pia.jp/t/aipri-buzzriumlive/
+LOCATION:チケットぴあ
+URL:https://madeintohoku.com/contents/1134661
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-1e796414f9452e908906ce243d8d6d9a5036dc50febb1a646aa1e5e211f91
+ 5b7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261205T131601Z
+CREATED:20261205T131601Z
+LAST-MODIFIED:20261205T131601Z
+SEQUENCE:0
+DTSTART:20261205T120000Z
+SUMMARY:おねがいアイプリ バズリウムライブ 公式HP一次先
+ 行 受付開始
+DESCRIPTION:抽選。一般チケット11\,980円、親子席あり。受
+ 付期間12/5 21:00〜12/19 23:59。当落日時未発表。\n本人公式
+ 12/5個別発表で開催・受付日時を確認。\nhttps://madeintohoku
+ .com/contents/1134661\nhttps://w.pia.jp/t/aipri-buzzriumlive/
+LOCATION:チケットぴあ
+URL:https://madeintohoku.com/contents/1134661
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-712a9f93ad062b5ed28d3b5f55c3db27c5828c859e61918324231bce219d2
  c90@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261126T131454Z

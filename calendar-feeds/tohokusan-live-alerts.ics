@@ -5,6 +5,64 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:いぎなり東北産 / ライブ・イベント（通知あ
  り）
 BEGIN:VEVENT
+UID:public-v1-158e203d2a62cc0dd84a68165af0c4f226b58601d6955eced39e6bd928094
+ d5f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261205T131601Z
+CREATED:20261205T131601Z
+LAST-MODIFIED:20261205T131601Z
+SEQUENCE:0
+DTSTART:20270227T050000Z
+SUMMARY:おねがいアイプリ バズリウムライブ 昼の部
+DESCRIPTION:開場13:00、開演14:00。いぎなり東北産がアーテ
+ ィストとして出演。一般11\,980円（指定席・別途1ドリン
+ ク）、親子席あり。終演時刻は未発表。\n本人公式12/5
+ 個別発表で開催・受付日時を確認。\nhttps://madeintohoku.com
+ /contents/1134661\nhttps://w.pia.jp/t/aipri-buzzriumlive/
+LOCATION:Shibuya LOVEZ
+URL:https://madeintohoku.com/contents/1134661
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:おねがいアイプリ バズリウムライブ 昼の部
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:おねがいアイプリ バズリウムライブ 昼の部
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-1c20b21f11104d98a8313dc4cd6b238efd1bc6985eb91e5847c423ec64589
+ e2c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261205T131601Z
+CREATED:20261205T131601Z
+LAST-MODIFIED:20261205T131601Z
+SEQUENCE:0
+DTSTART:20270227T090000Z
+SUMMARY:おねがいアイプリ バズリウムライブ 夜の部
+DESCRIPTION:開場17:00、開演18:00。いぎなり東北産がアーテ
+ ィストとして出演。一般11\,980円（指定席・別途1ドリン
+ ク）、親子席あり。終演時刻は未発表。\n本人公式12/5
+ 個別発表で開催・受付日時を確認。\nhttps://madeintohoku.com
+ /contents/1134661\nhttps://w.pia.jp/t/aipri-buzzriumlive/
+LOCATION:Shibuya LOVEZ
+URL:https://madeintohoku.com/contents/1134661
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10H
+DESCRIPTION:おねがいアイプリ バズリウムライブ 夜の部
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:おねがいアイプリ バズリウムライブ 夜の部
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-d8185ae46ff34a646e7cd6b047b438e7aa72d24497611144307c4794167c5
  ef1@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261119T084531Z
