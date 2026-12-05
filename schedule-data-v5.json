@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-05T13:16:01Z",
-  "generatedAt": "2026-12-05T13:16:01Z",
+  "version": "hourly-2026-12-05T15:21:43Z",
+  "generatedAt": "2026-12-05T15:21:43Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -12398,7 +12398,7 @@
       "status": "confirmed",
       "category": "BENEFIT",
       "location": "イクスピアリ 2F セレブレーション・プラザ",
-      "note": "10:00商品販売、13:00優先入場集合、13:30ミニライブ、14:30頃特典会。商品購入整理番号は前日19時受付開始。 12/5公式発表：久昌歩夢は体調不良のため欠席。",
+      "note": "10:00商品販売、13:00優先入場集合、13:30ミニライブ、14:30頃特典会。商品購入整理番号は前日19時受付開始。 12/5公式発表：久昌歩夢・藤咲碧羽は体調不良のため欠席。",
       "evidence": "本人公式個別記事と12/5の欠席告知で確認。",
       "sourceUrl": "https://oneloveoneheart.jp/news/news-7422/",
       "sources": [
@@ -12416,9 +12416,14 @@
           "url": "https://oneloveoneheart.jp/news/news-7461/",
           "type": "artist_official",
           "checkedAt": "2026-12-05T07:17:21Z"
+        },
+        {
+          "url": "https://oneloveoneheart.jp/news/news-7469/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-05T15:21:43Z"
         }
       ],
-      "checkedAt": "2026-12-05T07:17:21Z",
+      "checkedAt": "2026-12-05T15:21:43Z",
       "timings": [
         {
           "kind": "sales_start",
