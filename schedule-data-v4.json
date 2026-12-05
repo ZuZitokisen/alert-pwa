@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-05T08:46:14Z",
-  "generatedAt": "2026-12-05T08:46:14Z",
+  "version": "hourly-2026-12-05T10:50:59.430Z",
+  "generatedAt": "2026-12-05T10:50:59.430Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -17916,6 +17916,39 @@
       "deadline": null,
       "revision": 1,
       "present": true
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-66a62ff5-4926-4c4c-9487-e1ebbbdddd6c",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "Spotify「ONE TALK ONE TIME」#169（洸瑛）",
+      "start": "2026-12-05",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/66a62ff5-4926-4c4c-9487-e1ebbbdddd6c",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "type": "artist_official",
+          "checkedAt": "2026-12-05T10:50:59.430Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/66a62ff5-4926-4c4c-9487-e1ebbbdddd6c",
+          "type": "artist_official",
+          "checkedAt": "2026-12-05T10:50:59.430Z"
+        }
+      ],
+      "checkedAt": "2026-12-05T10:50:59.430Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-66a62ff5-4926-4c4c-9487-e1ebbbdddd6c"
     }
   ],
   "notes": [

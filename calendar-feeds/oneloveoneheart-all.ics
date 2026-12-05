@@ -148,6 +148,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-b032da1b32382db561911859e8b3f081217b87fd7185ec4b46539422017f2
+ c48@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261205T105059Z
+CREATED:20261205T105059Z
+LAST-MODIFIED:20261205T105059Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+SUMMARY:Spotify「ONE TALK ONE TIME」#169（洸瑛）（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
+ 場詳細は未確認。一覧内部時刻は管理用の場合がある
+ ため採用していません。\n本人公式FCの一般公開カレン
+ ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
+ alfc.jp/calendars/2026/12\nhttps://oneloveoneheart.officialfc.jp/schedules
+ /66a62ff5-4926-4c4c-9487-e1ebbbdddd6c
+LOCATION:
+URL:https://oneloveoneheart.officialfc.jp/schedules/66a62ff5-4926-4c4c-9487
+ -e1ebbbdddd6c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-90e2230b85932583c2174de7e8d4027645f02cb350e354840a9214045d732
  b2c@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261125T152147Z
