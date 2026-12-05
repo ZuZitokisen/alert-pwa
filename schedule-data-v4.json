@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-05T11:16:16Z",
-  "generatedAt": "2026-12-05T11:16:16Z",
+  "version": "hourly-2026-12-05T13:16:01Z",
+  "generatedAt": "2026-12-05T13:16:01Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -17949,6 +17949,164 @@
       "revision": 1,
       "present": true,
       "groupId": "oneloveoneheart-hourly-fc-66a62ff5-4926-4c4c-9487-e1ebbbdddd6c"
+    },
+    {
+      "id": "tohokusan-aipri-buzzrium-20270227-day",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "おねがいアイプリ バズリウムライブ 昼の部",
+      "start": "2027-02-27T14:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "Shibuya LOVEZ",
+      "note": "開場13:00、開演14:00。いぎなり東北産がアーティストとして出演。一般11,980円（指定席・別途1ドリンク）、親子席あり。終演時刻は未発表。",
+      "evidence": "本人公式12/5個別発表で開催・受付日時を確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1134661",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1134661",
+          "type": "artist_official",
+          "checkedAt": "2026-12-05T13:16:01Z"
+        },
+        {
+          "url": "https://w.pia.jp/t/aipri-buzzriumlive/",
+          "type": "ticket_url_from_artist_official",
+          "checkedAt": "2026-12-05T13:16:01Z"
+        }
+      ],
+      "checkedAt": "2026-12-05T13:16:01Z",
+      "timings": [
+        {
+          "kind": "doors_open",
+          "label": "開場",
+          "at": "2027-02-27T13:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "event_start",
+          "label": "開演",
+          "at": "2027-02-27T14:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-aipri-buzzrium-20270227"
+    },
+    {
+      "id": "tohokusan-aipri-buzzrium-20270227-night",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "おねがいアイプリ バズリウムライブ 夜の部",
+      "start": "2027-02-27T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "Shibuya LOVEZ",
+      "note": "開場17:00、開演18:00。いぎなり東北産がアーティストとして出演。一般11,980円（指定席・別途1ドリンク）、親子席あり。終演時刻は未発表。",
+      "evidence": "本人公式12/5個別発表で開催・受付日時を確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1134661",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1134661",
+          "type": "artist_official",
+          "checkedAt": "2026-12-05T13:16:01Z"
+        },
+        {
+          "url": "https://w.pia.jp/t/aipri-buzzriumlive/",
+          "type": "ticket_url_from_artist_official",
+          "checkedAt": "2026-12-05T13:16:01Z"
+        }
+      ],
+      "checkedAt": "2026-12-05T13:16:01Z",
+      "timings": [
+        {
+          "kind": "doors_open",
+          "label": "開場",
+          "at": "2027-02-27T17:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "event_start",
+          "label": "開演",
+          "at": "2027-02-27T18:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-aipri-buzzrium-20270227"
+    },
+    {
+      "id": "tohokusan-aipri-buzzrium-20270227-ticket-start",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "おねがいアイプリ バズリウムライブ 公式HP一次先行 受付開始",
+      "start": "2026-12-05T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "チケットぴあ",
+      "note": "抽選。一般チケット11,980円、親子席あり。受付期間12/5 21:00〜12/19 23:59。当落日時未発表。",
+      "evidence": "本人公式12/5個別発表で開催・受付日時を確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1134661",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1134661",
+          "type": "artist_official",
+          "checkedAt": "2026-12-05T13:16:01Z"
+        },
+        {
+          "url": "https://w.pia.jp/t/aipri-buzzriumlive/",
+          "type": "ticket_url_from_artist_official",
+          "checkedAt": "2026-12-05T13:16:01Z"
+        }
+      ],
+      "checkedAt": "2026-12-05T13:16:01Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-aipri-buzzrium-20270227"
+    },
+    {
+      "id": "tohokusan-aipri-buzzrium-20270227-ticket-deadline",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "おねがいアイプリ バズリウムライブ 公式HP一次先行 受付締切",
+      "start": "2026-12-19T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "チケットぴあ",
+      "note": "抽選。一般チケット11,980円、親子席あり。受付期間12/5 21:00〜12/19 23:59。当落日時未発表。",
+      "evidence": "本人公式12/5個別発表で開催・受付日時を確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1134661",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1134661",
+          "type": "artist_official",
+          "checkedAt": "2026-12-05T13:16:01Z"
+        },
+        {
+          "url": "https://w.pia.jp/t/aipri-buzzriumlive/",
+          "type": "ticket_url_from_artist_official",
+          "checkedAt": "2026-12-05T13:16:01Z"
+        }
+      ],
+      "checkedAt": "2026-12-05T13:16:01Z",
+      "timings": [],
+      "deadline": "2026-12-19T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-aipri-buzzrium-20270227"
     }
   ],
   "notes": [
