@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-05T10:50:59.430Z",
-  "dataGeneratedAt": "2026-12-05T10:50:59.430Z",
+  "dataVersion": "hourly-2026-12-05T11:16:16Z",
+  "dataGeneratedAt": "2026-12-05T11:16:16Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "4ca3021869accc2aeb0de04801abe6fbe148a8b0c3667dbbbef79239518f3772",
+  "inputSha256": "6f3e77eb82a8afaf6a1b00ad22375d073775d73e82061838bb65ec663c91a41e",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -118,7 +118,7 @@
       "path": "calendar-feeds/straightangeli-all.ics",
       "count": 52,
       "omittedUnknownDate": 0,
-      "sha256": "58c27e8554469bd194bffa89d2d8f98e11d78ba089bb47a0ce0d80482c9161ff"
+      "sha256": "7d07c0dd33ab30a99d961abc26e6e70b360a785311fca2e6d602e961bf21ef0e"
     },
     {
       "id": "straightangeli-live",
@@ -128,7 +128,7 @@
       "path": "calendar-feeds/straightangeli-live.ics",
       "count": 11,
       "omittedUnknownDate": 0,
-      "sha256": "b51fd47a1365a9742e59b7859f178fa703db40a0a516cd632484da8a074498bf"
+      "sha256": "1d9820ea596bbbf94dd97e831fd1b039f826b9c94c87dd59e552be8eaf313acb"
     },
     {
       "id": "straightangeli-benefit",

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-05T10:50:59.430Z",
-  "dataGeneratedAt": "2026-12-05T10:50:59.430Z",
-  "inputSha256": "4ca3021869accc2aeb0de04801abe6fbe148a8b0c3667dbbbef79239518f3772",
+  "dataVersion": "hourly-2026-12-05T11:16:16Z",
+  "dataGeneratedAt": "2026-12-05T11:16:16Z",
+  "inputSha256": "6f3e77eb82a8afaf6a1b00ad22375d073775d73e82061838bb65ec663c91a41e",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -12870,15 +12870,15 @@
         "end": null,
         "allDay": false,
         "location": "ロートフィールド奈良",
-        "publicNote": "14:00キックオフ、ハーフタイムに出演。ミニライブの正確な時刻は未発表。\n本人公式の個別告知を確認。",
+        "publicNote": "14:00キックオフ、ハーフタイムに出演。ミニライブの正確な時刻は未発表。 出演：松元寧音、吉田有梨沙、大山蒼生、高嶋杏、相羽星良、織田ひまり。 12/5追記：松元寧音は喉の不調のため歌唱を控えたパフォーマンス。\n本人公式個別告知12/5更新で確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://straight-angeli.com/news/item-1378/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-30T05:13:53Z",
-      "modified": "2026-11-30T05:13:53Z",
+      "modified": "2026-12-05T11:16:16Z",
       "lastTiming": {
         "start": "2026-12-06",
         "end": null,
@@ -12902,15 +12902,15 @@
         "end": "2026-12-06T13:20:00+09:00",
         "allDay": false,
         "location": "ロートフィールド奈良 Nフェスエリア 場外ステージ",
-        "publicNote": "KICK OFF! KANSAI コラボ企画。14:00キックオフ。\n本人公式の個別告知を確認。",
+        "publicNote": "KICK OFF! KANSAI コラボ企画。14:00キックオフ。 出演：松元寧音、吉田有梨沙、大山蒼生、高嶋杏、相羽星良、織田ひまり。\n本人公式個別告知12/5更新で確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://straight-angeli.com/news/item-1378/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-30T05:13:53Z",
-      "modified": "2026-11-30T05:13:53Z",
+      "modified": "2026-12-05T11:16:16Z",
       "lastTiming": {
         "start": "2026-12-06T13:15:00+09:00",
         "end": "2026-12-06T13:20:00+09:00",
@@ -23675,5 +23675,5 @@
       ]
     }
   ],
-  "integritySha256": "74e723a449c7d13092e4680ca69ac1581e928100e0d4de1d20c1382c262cf105"
+  "integritySha256": "0b6f44288a5ec19798a307387e703328cdbe844a03812098c3af2dc9fd9b441e"
 }

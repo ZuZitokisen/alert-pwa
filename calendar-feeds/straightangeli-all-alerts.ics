@@ -571,17 +571,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-d1cc17fe04ba8c513a6398c8591ecb52573c7929e5c0509a5cd8c8aeb6446
  fe4@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261130T051353Z
+DTSTAMP:20261205T111616Z
 CREATED:20261130T051353Z
-LAST-MODIFIED:20261130T051353Z
-SEQUENCE:0
+LAST-MODIFIED:20261205T111616Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261206
 SUMMARY:奈良クラブ 対 FC大阪 ハーフタイムミニライブ（
  時刻未定）
 DESCRIPTION:時刻未定。終日開催という意味ではありません
  。\n14:00キックオフ、ハーフタイムに出演。ミニライブ
- の正確な時刻は未発表。\n本人公式の個別告知を確認。
- \nhttps://straight-angeli.com/news/item-1378/
+ の正確な時刻は未発表。 出演：松元寧音、吉田有梨沙
+ 、大山蒼生、高嶋杏、相羽星良、織田ひまり。 12/5追記
+ ：松元寧音は喉の不調のため歌唱を控えたパフォーマ
+ ンス。\n本人公式個別告知12/5更新で確認。\nhttps://straigh
+ t-angeli.com/news/item-1378/
 LOCATION:ロートフィールド奈良
 URL:https://straight-angeli.com/news/item-1378/
 STATUS:CONFIRMED
@@ -590,16 +593,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-a652209755219c98deb06bc493ffc66f709934e26934ab3f00f9ca59d152e
  a47@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261130T051353Z
+DTSTAMP:20261205T111616Z
 CREATED:20261130T051353Z
-LAST-MODIFIED:20261130T051353Z
-SEQUENCE:0
+LAST-MODIFIED:20261205T111616Z
+SEQUENCE:1
 DTSTART:20261206T041500Z
 DTEND:20261206T042000Z
 SUMMARY:奈良クラブ 対 FC大阪 トークライブ
-DESCRIPTION:KICK OFF! KANSAI コラボ企画。14:00キックオフ。\n本
- 人公式の個別告知を確認。\nhttps://straight-angeli.com/news/ite
- m-1378/
+DESCRIPTION:KICK OFF! KANSAI コラボ企画。14:00キックオフ。 出
+ 演：松元寧音、吉田有梨沙、大山蒼生、高嶋杏、相羽
+ 星良、織田ひまり。\n本人公式個別告知12/5更新で確認
+ 。\nhttps://straight-angeli.com/news/item-1378/
 LOCATION:ロートフィールド奈良 Nフェスエリア 場外ステー
  ジ
 URL:https://straight-angeli.com/news/item-1378/
