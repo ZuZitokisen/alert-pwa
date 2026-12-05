@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-05T07:17:21Z",
-  "generatedAt": "2026-12-05T07:17:21Z",
+  "version": "hourly-2026-12-05T08:46:14Z",
+  "generatedAt": "2026-12-05T08:46:14Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -13032,27 +13032,32 @@
       "artistId": "tokisen",
       "title": "＜完全版＞きみのハートにロックオンTOUR 2026 有明アリーナ公演",
       "start": "2026-12-26T12:00:00+09:00",
-      "end": null,
+      "end": "2026-12-26T15:00:00+09:00",
       "allDay": false,
       "status": "possible",
       "category": "TV",
       "location": "テレ朝チャンネル1",
-      "note": "有明アリーナ公演最終日の映像に舞台裏を加えた完全版。10/25の生中継とは別の放送枠。終了時刻は採用していません。放送日時・内容は変更の場合があります。",
-      "evidence": "放送局公式の番組ページと音楽特集で開始日時・チャンネルを確認。同じ放送枠の本人公式告知は未確認のため「かも？」に区分。",
+      "note": "有明アリーナ公演最終日の映像に舞台裏を加えた完全版。10/25の生中継とは別の録画番組。スカパー！番組配信で同時配信および1週間の見逃し配信あり（正確な終了日時は未確認）。放送日時・内容は変更の場合があります。",
+      "evidence": "放送局公式番組ページとJ:COM番組表で12:00〜15:00の放送枠を確認。放送局公式で同時・見逃し配信を確認。本人公式の同枠告知は未確認のため「かも？」を維持。",
       "sourceUrl": "https://www.tv-asahi.co.jp/ch/contents/variety/0898/",
       "sources": [
         {
           "url": "https://www.tv-asahi.co.jp/ch/contents/variety/0898/",
           "type": "broadcaster",
-          "checkedAt": "2026-11-19T07:46:12.911Z"
+          "checkedAt": "2026-12-05T08:46:14Z"
         },
         {
           "url": "https://www.tv-asahi.co.jp/ch/recommend/music/",
           "type": "broadcaster",
           "checkedAt": "2026-11-19T07:46:12.911Z"
+        },
+        {
+          "url": "https://tvguide.myjcom.jp/program/1017798/",
+          "type": "program_guide",
+          "checkedAt": "2026-12-05T08:46:14Z"
         }
       ],
-      "checkedAt": "2026-11-19T07:46:12.911Z",
+      "checkedAt": "2026-12-05T08:46:14Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
