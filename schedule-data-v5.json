@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-04T23:16:53Z",
-  "generatedAt": "2026-12-04T23:16:53Z",
+  "version": "hourly-2026-12-05T03:17:06Z",
+  "generatedAt": "2026-12-05T03:17:06Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -22759,6 +22759,74 @@
         }
       ],
       "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "ebichu-mayama-score-20270109-fc-start",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "真山りか「SCORE!!」FC先行受付開始",
+      "start": "2026-12-05T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "秘密結社★ブラックタイガー",
+      "note": "1/9 18:00 日本青年館ホール出演。FC抽選受付12/5 12:00〜12/9 23:59、S席12500円・A席9500円。",
+      "evidence": "エビ中公式NEWSのFC先行特報で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16308/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16308/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-05T03:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-05T03:17:06Z",
+      "timings": [
+        {
+          "kind": "sale_start",
+          "label": "FC先行受付開始",
+          "at": "2026-12-05T12:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "ebichu-mayama-score-20270109-fc-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "真山りか「SCORE!!」FC先行受付締切",
+      "start": "2026-12-09T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "秘密結社★ブラックタイガー",
+      "note": "1/9 18:00 日本青年館ホール出演。FC抽選受付12/5 12:00〜12/9 23:59、S席12500円・A席9500円。",
+      "evidence": "エビ中公式NEWSのFC先行特報で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16308/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16308/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-05T03:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-05T03:17:06Z",
+      "timings": [
+        {
+          "kind": "deadline",
+          "label": "FC先行受付締切",
+          "at": "2026-12-09T23:59:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-09T23:59:00+09:00",
       "revision": 1,
       "present": true
     }

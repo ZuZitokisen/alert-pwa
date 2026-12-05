@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-04T23:16:53Z",
-  "dataGeneratedAt": "2026-12-04T23:16:53Z",
-  "inputSha256": "49de3a8ef53a22ccfbea817f4749cbd70beb4b0d25f575454f0e12fc167003f2",
+  "dataVersion": "hourly-2026-12-05T03:17:06Z",
+  "dataGeneratedAt": "2026-12-05T03:17:06Z",
+  "inputSha256": "20768e5bbbd63a39ddc1e2e7a0b306a39a96183df9843cc79946f6c618a032e6",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -5372,6 +5372,70 @@
       "modified": "2026-11-28T07:15:41Z",
       "lastTiming": {
         "start": "2026-12-09T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-score-20270109-fc-close\"]",
+      "uid": "public-v1-6ae7a19e6b97d2e35210e0cf336e6fc2a63c1c4555bfe37568d80bfafe99c05e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-score-20270109-fc-close",
+        "category": "benefit",
+        "title": "真山りか「SCORE!!」FC先行受付締切",
+        "start": "2026-12-09T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "秘密結社★ブラックタイガー",
+        "publicNote": "1/9 18:00 日本青年館ホール出演。FC抽選受付12/5 12:00〜12/9 23:59、S席12500円・A席9500円。\nエビ中公式NEWSのFC先行特報で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16308/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-05T03:17:06Z",
+      "modified": "2026-12-05T03:17:06Z",
+      "lastTiming": {
+        "start": "2026-12-09T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-score-20270109-fc-start\"]",
+      "uid": "public-v1-0b373dd1b52edf9f50123b4a40e1002a5f17729df8c6f6b8a85fd8c7be445196@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-score-20270109-fc-start",
+        "category": "benefit",
+        "title": "真山りか「SCORE!!」FC先行受付開始",
+        "start": "2026-12-05T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "秘密結社★ブラックタイガー",
+        "publicNote": "1/9 18:00 日本青年館ホール出演。FC抽選受付12/5 12:00〜12/9 23:59、S席12500円・A席9500円。\nエビ中公式NEWSのFC先行特報で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16308/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-05T03:17:06Z",
+      "modified": "2026-12-05T03:17:06Z",
+      "lastTiming": {
+        "start": "2026-12-05T12:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -23574,5 +23638,5 @@
       ]
     }
   ],
-  "integritySha256": "09a78c9999da5e13cad47c35dbc32ee632e5ff95025a0655cfd60759797eb6c2"
+  "integritySha256": "454b36a5171ae5ee604f4642d46b5b2b2bb364c3443613c4af9473fa7b3cada5"
 }
