@@ -496,17 +496,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-62413ed2c18df1cfab44a1dea263104c511340032d2706ede5708e4de1fa4
  e93@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261130T112130Z
+DTSTAMP:20261205T071721Z
 CREATED:20261118T062010Z
-LAST-MODIFIED:20261130T112130Z
-SEQUENCE:1
+LAST-MODIFIED:20261205T071721Z
+SEQUENCE:2
 DTSTART:20261206T043000Z
 SUMMARY:愛の証明 リリースイベント（ミニライブ・特典会
  ）
 DESCRIPTION:10:00商品販売、13:00優先入場集合、13:30ミニライ
  ブ、14:30頃特典会。商品購入整理番号は前日19時受付開
- 始。\n本人公式個別記事で詳細確認。\nhttps://5th.oneloveone
- heart.jp/\nhttps://oneloveoneheart.jp/news/news-7422/
+ 始。 12/5公式発表：久昌歩夢は体調不良のため欠席。\n
+ 本人公式個別記事と12/5の欠席告知で確認。\nhttps://5th.on
+ eloveoneheart.jp/\nhttps://oneloveoneheart.jp/news/news-7422/\nhttps://one
+ loveoneheart.jp/news/news-7461/
 LOCATION:イクスピアリ 2F セレブレーション・プラザ
 URL:https://oneloveoneheart.jp/news/news-7422/
 STATUS:CONFIRMED
