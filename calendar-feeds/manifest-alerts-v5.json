@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-05T13:16:01Z",
-  "dataGeneratedAt": "2026-12-05T13:16:01Z",
+  "dataVersion": "hourly-2026-12-05T15:21:43Z",
+  "dataGeneratedAt": "2026-12-05T15:21:43Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
   },
-  "inputSha256": "af04b513798bcc1308de20974602b3b1ab85063eb75b34d8b5ea7729c97f5f9b",
+  "inputSha256": "e11e5977dd50cce3bcc492cbabad9593fb5ae699cc6fe32623dbcac9c2ac087f",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -168,7 +168,7 @@
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
       "count": 51,
       "omittedUnknownDate": 0,
-      "sha256": "5d846cefcad62da8e053e14016d47205596ef9f4ce7638eee15ee1608cc3c986"
+      "sha256": "1b458eb58ab96a3d8b309a21c20afab4210892b2f10cb494f574dd22bd394f2d"
     },
     {
       "id": "oneloveoneheart-live",
@@ -178,7 +178,7 @@
       "path": "calendar-feeds/oneloveoneheart-live-alerts.ics",
       "count": 12,
       "omittedUnknownDate": 0,
-      "sha256": "d2210c39f497c62f438cf6a9181b4303dcd73a3b9732d01b082c36be86031ef0"
+      "sha256": "c341896f7d89ce80f9c9ac99527f79974c74b5af4ed0a2ef282da72c716f6063"
     },
     {
       "id": "oneloveoneheart-benefit",
@@ -188,7 +188,7 @@
       "path": "calendar-feeds/oneloveoneheart-benefit-alerts.ics",
       "count": 22,
       "omittedUnknownDate": 0,
-      "sha256": "5fad7f2abbc792c30489782cfc35c8c48bb6bc6f3782949fd04c6051e1c1bd0d"
+      "sha256": "a5aec411c7ac55a56745a9d4c16ce935a1cc6b2786e1f616ca8d9d262d5113e4"
     },
     {
       "id": "oneloveoneheart-media",
