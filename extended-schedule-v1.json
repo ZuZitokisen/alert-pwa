@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T08:46:14Z",
+  "generatedAt": "2026-12-05T17:24:53Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3082,6 +3082,32 @@
       "note": "",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500512473",
       "checkedAt": "2026-12-05T08:46:14Z"
+    },
+    {
+      "id": "akb48-kokokarada-20261205-1300-archive",
+      "artistId": "akb48",
+      "title": "12/5 13:00「ここからだ」公演 アーカイブ配信開始",
+      "start": "2026-12-06T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/5 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26120501/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500585342",
+      "checkedAt": "2026-12-05T17:24:53Z"
+    },
+    {
+      "id": "akb48-kokokarada-20261205-1730-archive",
+      "artistId": "akb48",
+      "title": "12/5 17:30「ここからだ」公演 アーカイブ配信開始",
+      "start": "2026-12-06T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/5 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26120502/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500585343",
+      "checkedAt": "2026-12-05T17:24:53Z"
     }
   ]
 }
