@@ -85,20 +85,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-62413ed2c18df1cfab44a1dea263104c511340032d2706ede5708e4de1fa4
  e93@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261205T071721Z
+DTSTAMP:20261205T152143Z
 CREATED:20261118T062010Z
-LAST-MODIFIED:20261205T071721Z
-SEQUENCE:2
+LAST-MODIFIED:20261205T152143Z
+SEQUENCE:3
 DTSTART:20261206T043000Z
 SUMMARY:愛の証明 リリースイベント（ミニライブ・特典会
  ）（旧掲載取り下げ）
 DESCRIPTION:区分変更のためこの購読から取り下げ。予定自
  体の中止ではありません。\n10:00商品販売、13:00優先入
  場集合、13:30ミニライブ、14:30頃特典会。商品購入整理
- 番号は前日19時受付開始。 12/5公式発表：久昌歩夢は体
- 調不良のため欠席。\n本人公式個別記事と12/5の欠席告
- 知で確認。\nhttps://5th.oneloveoneheart.jp/\nhttps://oneloveoneheart.
- jp/news/news-7422/\nhttps://oneloveoneheart.jp/news/news-7461/
+ 番号は前日19時受付開始。 12/5公式発表：久昌歩夢・藤
+ 咲碧羽は体調不良のため欠席。\n本人公式個別記事と12/
+ 5の欠席告知で確認。\nhttps://5th.oneloveoneheart.jp/\nhttps://one
+ loveoneheart.jp/news/news-7422/\nhttps://oneloveoneheart.jp/news/news-7461
+ /\nhttps://oneloveoneheart.jp/news/news-7469/
 LOCATION:イクスピアリ 2F セレブレーション・プラザ
 URL:https://oneloveoneheart.jp/news/news-7422/
 STATUS:CANCELLED
