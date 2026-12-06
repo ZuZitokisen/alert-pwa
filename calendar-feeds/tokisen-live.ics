@@ -4,6 +4,96 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:超ときめき♡宣伝部 / ライブ・イベント
 BEGIN:VEVENT
+UID:public-v1-0194d33366cc9cb8c6d7679ec1926a59a51c6c9716d0d149add5c07d66368
+ 54e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270219
+SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n現地開催日。主催：LIVE NATION TERO。開演・チケット
+ 詳細は後日発表。\nアーティスト公式ニュースで開催日
+ ・会場を確認。\nhttps://toki-sen.com/contents/1134966
+LOCATION:バンコク・Siam Pic-Ganesha Theatre
+URL:https://toki-sen.com/contents/1134966
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-06b667ca180575d37f219bfb6fc00cdeb437792c004a7ef3e05c2aaba8c03
+ 4a3@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270221
+SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n現地開催日。主催：ASTELLAR EXPERIENCE。開演・チケッ
+ ト詳細は後日発表。\nアーティスト公式ニュースで開催
+ 日・会場を確認。\nhttps://toki-sen.com/contents/1134966
+LOCATION:シンガポール・SOTA Drama Theatre
+URL:https://toki-sen.com/contents/1134966
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-a8c48cba9572b99bcb0af956db6705e5ebea3ac639995b47378364605217a
+ 8ab@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270226
+SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n現地開催日。主催：PUFFIN ENTERTAINMENT。開演・チケッ
+ ト詳細は後日発表。\nアーティスト公式ニュースで開催
+ 日・会場を確認。\nhttps://toki-sen.com/contents/1134966
+LOCATION:香港・TIDES
+URL:https://toki-sen.com/contents/1134966
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-06b2a2642e3632a765672a8df0d43ee437e1b6a6ba845f6dbd51449de429f
+ f82@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270228
+SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n現地開催日。主催：SUPER DOME。開演・チケット詳細
+ は後日発表。\nアーティスト公式ニュースで開催日・会
+ 場を確認。\nhttps://toki-sen.com/contents/1134966
+LOCATION:台北・TICC
+URL:https://toki-sen.com/contents/1134966
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-6836799011113e8765674119992728fad781f8e90826465b34ffab3faf608
+ f89@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270306
+SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n現地開催日。主催：RUIENM。開演・チケット詳細は後
+ 日発表。\nアーティスト公式ニュースで開催日・会場を
+ 確認。\nhttps://toki-sen.com/contents/1134966
+LOCATION:ソウル・YES24 WANDERLOCH HALL
+URL:https://toki-sen.com/contents/1134966
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-4547acf4c60c50d6a85597a75d0837b34b5776e27a34aeb5db413d605a4f8
  ec4@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261123T012214Z
@@ -128,6 +218,121 @@ DESCRIPTION:坂井仁香・菅田愛貴がパフォーマンス、辻野か
  x.com/sendenbu_staff/status/2123612301538505066
 LOCATION:
 URL:https://toki-sen.com/contents/1102025?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-45c0cb0a5d88b9d7def3c94412acd4ebfe10694ac6caf882325bc40f29f45
+ 902@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開演・チケット詳細は後日発表。\nアーティスト公
+ 式ニュースで開催日・会場を確認。\nhttps://toki-sen.com/con
+ tents/1135092
+LOCATION:北海道・カナモトホール
+URL:https://toki-sen.com/contents/1135092
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-7320da2b2738d094c67a0ef7fb71844621a41f6ad098eff08edeabb9718f0
+ e68@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開演・チケット詳細は後日発表。\nアーティスト公
+ 式ニュースで開催日・会場を確認。\nhttps://toki-sen.com/con
+ tents/1135092
+LOCATION:大阪・グランキューブ大阪 メインホール
+URL:https://toki-sen.com/contents/1135092
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-158198e5d777747e6c9b57239ceae96c568a3be45db9ac2030ffc9c091d1a
+ f59@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270322
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開演・チケット詳細は後日発表。\nアーティスト公
+ 式ニュースで開催日・会場を確認。\nhttps://toki-sen.com/con
+ tents/1135092
+LOCATION:大阪・グランキューブ大阪 メインホール
+URL:https://toki-sen.com/contents/1135092
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-beace7ebe4dc1b7b7b9c505ea8d65fb347aefbecf42ebd8bdd6335170ccec
+ a3e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270324
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開演・チケット詳細は後日発表。\nアーティスト公
+ 式ニュースで開催日・会場を確認。\nhttps://toki-sen.com/con
+ tents/1135092
+LOCATION:福岡・福岡サンパレス
+URL:https://toki-sen.com/contents/1135092
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-8161f9edd841aaad1726d05178fc4d34c741a1c9db2fe1992f7079082194d
+ f6d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270405
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開演・チケット詳細は後日発表。\nアーティスト公
+ 式ニュースで開催日・会場を確認。\nhttps://toki-sen.com/con
+ tents/1135092
+LOCATION:愛知・Niterra日本特殊陶業市民会館フォレストホ
+ ール
+URL:https://toki-sen.com/contents/1135092
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-0ae64fbf00acd83d4d82cbfd8b73836fe56072c773b032139f8a284534f1a
+ 2d3@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270411
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開演・チケット詳細は後日発表。\nアーティスト公
+ 式ニュースで開催日・会場を確認。\nhttps://toki-sen.com/con
+ tents/1135092
+LOCATION:宮城・東京エレクトロンホール宮城
+URL:https://toki-sen.com/contents/1135092
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -347,6 +552,44 @@ DESCRIPTION:終了時刻は未発表。\n本人側の公式発表で確認
  。\nhttps://toki-sen.com/contents/1101208
 LOCATION:Zepp Osaka Bayside
 URL:https://toki-sen.com/contents/1101208
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-a2293a698aaa6e73d9f790a6126eeb8faafe5772bc787c51cc00b68b10547
+ dd4@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270424
+SUMMARY:行くぜ！超ときめき♡宣伝部 at 横浜スタジアム（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n最後のワンマンライブ。開演・チケット詳細は後日
+ 発表。\nアーティスト公式ニュースで開催日・会場を確
+ 認。\nhttps://toki-sen.com/contents/1135093
+LOCATION:神奈川・横浜スタジアム
+URL:https://toki-sen.com/contents/1135093
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f400b44e11d41bbd70a449369cd8dc74c7cbff3603203c70f968822b0cdc5
+ b40@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261206T031858Z
+CREATED:20261206T031858Z
+LAST-MODIFIED:20261206T031858Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270425
+SUMMARY:行くぜ！超ときめき♡宣伝部 at 横浜スタジアム（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n最後のワンマンライブ。開演・チケット詳細は後日
+ 発表。\nアーティスト公式ニュースで開催日・会場を確
+ 認。\nhttps://toki-sen.com/contents/1135093
+LOCATION:神奈川・横浜スタジアム
+URL:https://toki-sen.com/contents/1135093
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
