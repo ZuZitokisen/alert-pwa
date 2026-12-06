@@ -210,20 +210,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-62413ed2c18df1cfab44a1dea263104c511340032d2706ede5708e4de1fa4
  e93@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261205T152143Z
+DTSTAMP:20261206T051608Z
 CREATED:20261118T062010Z
-LAST-MODIFIED:20261205T152143Z
-SEQUENCE:3
+LAST-MODIFIED:20261206T051608Z
+SEQUENCE:4
 DTSTART:20261206T043000Z
 SUMMARY:愛の証明 リリースイベント（ミニライブ・特典会
  ）
 DESCRIPTION:10:00商品販売、13:00優先入場集合、13:30ミニライ
  ブ、14:30頃特典会。商品購入整理番号は前日19時受付開
  始。 12/5公式発表：久昌歩夢・藤咲碧羽は体調不良のた
- め欠席。\n本人公式個別記事と12/5の欠席告知で確認。\n
- https://5th.oneloveoneheart.jp/\nhttps://oneloveoneheart.jp/news/news-7422
- /\nhttps://oneloveoneheart.jp/news/news-7461/\nhttps://oneloveoneheart.jp/
- news/news-7469/
+ め欠席。 12/6公式発表：矢嶋由菜も体調不良により欠席
+ 。本日の特典会参加券・矢嶋お渡し会参加券は今後の
+ リリースイベントで使用可能（具体的な期間は後日発
+ 表）。\n本人公式個別記事と12/5・12/6欠席告知で確認。\
+ nhttps://5th.oneloveoneheart.jp/\nhttps://oneloveoneheart.jp/news/news-742
+ 2/\nhttps://oneloveoneheart.jp/news/news-7461/\nhttps://oneloveoneheart.jp
+ /news/news-7469/\nhttps://oneloveoneheart.jp/news/news-7472/
 LOCATION:イクスピアリ 2F セレブレーション・プラザ
 URL:https://oneloveoneheart.jp/news/news-7422/
 STATUS:CONFIRMED

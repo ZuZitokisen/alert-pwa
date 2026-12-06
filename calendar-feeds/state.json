@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-06T03:18:58Z",
-  "dataGeneratedAt": "2026-12-06T03:18:58Z",
-  "inputSha256": "3443db74d0117e85aea1a6be5cd746861b3934eed3375a240f49894240f0221a",
+  "dataVersion": "hourly-2026-12-06T05:16:08Z",
+  "dataGeneratedAt": "2026-12-06T05:16:08Z",
+  "inputSha256": "0fd754ebe5f228ac1a44ddc5d3b1bffbda30e59fea381bb2d1960530b684db8f",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -8723,19 +8723,20 @@
         "end": null,
         "allDay": false,
         "location": "イクスピアリ 2F セレブレーション・プラザ",
-        "publicNote": "10:00商品販売、13:00優先入場集合、13:30ミニライブ、14:30頃特典会。商品購入整理番号は前日19時受付開始。 12/5公式発表：久昌歩夢・藤咲碧羽は体調不良のため欠席。\n本人公式個別記事と12/5の欠席告知で確認。",
+        "publicNote": "10:00商品販売、13:00優先入場集合、13:30ミニライブ、14:30頃特典会。商品購入整理番号は前日19時受付開始。 12/5公式発表：久昌歩夢・藤咲碧羽は体調不良のため欠席。 12/6公式発表：矢嶋由菜も体調不良により欠席。本日の特典会参加券・矢嶋お渡し会参加券は今後のリリースイベントで使用可能（具体的な期間は後日発表）。\n本人公式個別記事と12/5・12/6欠席告知で確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://5th.oneloveoneheart.jp/",
           "https://oneloveoneheart.jp/news/news-7422/",
           "https://oneloveoneheart.jp/news/news-7461/",
-          "https://oneloveoneheart.jp/news/news-7469/"
+          "https://oneloveoneheart.jp/news/news-7469/",
+          "https://oneloveoneheart.jp/news/news-7472/"
         ],
         "sourceUrl": "https://oneloveoneheart.jp/news/news-7422/"
       },
-      "sequence": 3,
+      "sequence": 4,
       "created": "2026-11-18T06:20:10Z",
-      "modified": "2026-12-05T15:21:43Z",
+      "modified": "2026-12-06T05:16:08Z",
       "lastTiming": {
         "start": "2026-12-06T13:30:00+09:00",
         "end": null,
@@ -24256,5 +24257,5 @@
       ]
     }
   ],
-  "integritySha256": "64829a3f079ab7f53e7f6f9e457454008b0e01aee35fc25160de5ac8d657aeab"
+  "integritySha256": "358f90efc4ec477b1bc75885b858db1895286a38f28576345ce47bd9d767389a"
 }
