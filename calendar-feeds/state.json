@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-05T15:21:43Z",
-  "dataGeneratedAt": "2026-12-05T15:21:43Z",
-  "inputSha256": "d0b54de4b94b23fdaed9aa1337070841664517c9afc6784d5ca34dcffa8eb7c8",
+  "dataVersion": "hourly-2026-12-06T01:15:13Z",
+  "dataGeneratedAt": "2026-12-06T01:15:13Z",
+  "inputSha256": "4a7c7c46b5facc14ddf634228eaf7ab0f8fdb84f61a75bf8d8e5991ade02d528",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -14555,6 +14555,38 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-fujitani-miumi-yamagata-choice-20261212\"]",
+      "uid": "public-v1-95613eb4501d94d4e5847c368a3f3b5b224dd781da06dca0f7645b31d353c0d3@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-fujitani-miumi-yamagata-choice-20261212",
+        "category": "media",
+        "title": "藤谷美海：昼ドキ!TV やまがたチョイす",
+        "start": "2026-12-12T11:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "さくらんぼテレビ",
+        "publicNote": "藤谷美海が生出演。番組終了時刻はアーティスト公式告知に記載なし。\nアーティスト公式ニュース・スケジュールで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1135191"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-06T01:15:13Z",
+      "modified": "2026-12-06T01:15:13Z",
+      "lastTiming": {
+        "start": "2026-12-12T11:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-future-culture-20270123-close\"]",
       "uid": "public-v1-f89d750bf976eec785b8777c596c45bbfc6bb220d6519deab43f55dd9f5947a7@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -23808,5 +23840,5 @@
       ]
     }
   ],
-  "integritySha256": "bea907b591525071896fd547bcbd89fb06a3cbd2ccf1801548637a79918e57c5"
+  "integritySha256": "32ebe0d3ade8d151895145dc2574ade8e1727cc0e6dae11263953ba65ce9dd6b"
 }
