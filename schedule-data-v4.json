@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-06T05:16:08Z",
-  "generatedAt": "2026-12-06T05:16:08Z",
+  "version": "hourly-2026-12-06T06:32:33Z",
+  "generatedAt": "2026-12-06T06:32:33Z",
   "coverage": {
     "from": "2026-11-11",
-    "through": "2027-03-31"
+    "through": "2027-04-25"
   },
   "events": [
     {
@@ -17790,34 +17790,6 @@
       "groupId": "straightangeli-momoiro-utagassen-20261231"
     },
     {
-      "id": "straightangeli-hourly-official-item-1386",
-      "source": "curated-calendar",
-      "artistId": "straightangeli",
-      "title": "「第10回 ももいろ歌合戦 」出演",
-      "start": null,
-      "end": null,
-      "allDay": false,
-      "status": "confirmed",
-      "category": "EVENT",
-      "location": "",
-      "note": "すでに掲載済みの歌合戦オープニングアクト予定へ統合。重複掲載の取り下げであり、実際の公演中止ではありません。",
-      "evidence": "本人公式予定を既存の歌合戦カードの根拠に追加。",
-      "sourceUrl": "https://straight-angeli.com/schedule/item-1386/",
-      "sources": [
-        {
-          "url": "https://straight-angeli.com/schedule/item-1386/",
-          "type": "artist_official",
-          "checkedAt": "2026-12-04T08:42:26.458Z"
-        }
-      ],
-      "checkedAt": "2026-12-04T09:20:48Z",
-      "timings": [],
-      "deadline": null,
-      "revision": 1,
-      "present": false,
-      "groupId": "straightangeli-hourly-official-item-1386"
-    },
-    {
       "id": "tokisen-sugata-22nd-birthday-hoodie-2026-open",
       "source": "curated-calendar",
       "artistId": "tokisen",
@@ -18149,14 +18121,14 @@
       "id": "tokisen-mirai-tour-20270315",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
-      "start": "2027-03-15",
-      "end": null,
+      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027（時刻仮）",
+      "start": "2027-03-15T16:00:00+09:00",
+      "end": "2027-03-15T20:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "北海道・カナモトホール",
-      "note": "開演・チケット詳細は後日発表。",
+      "note": "開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1135092",
       "sources": [
@@ -18167,23 +18139,39 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-03-15T16:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-03-15T20:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     },
     {
       "id": "tokisen-mirai-tour-20270321",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
-      "start": "2027-03-21",
-      "end": null,
+      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027（時刻仮）",
+      "start": "2027-03-21T16:00:00+09:00",
+      "end": "2027-03-21T20:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "大阪・グランキューブ大阪 メインホール",
-      "note": "開演・チケット詳細は後日発表。",
+      "note": "開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1135092",
       "sources": [
@@ -18194,23 +18182,39 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-03-21T16:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-03-21T20:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     },
     {
       "id": "tokisen-mirai-tour-20270322",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
-      "start": "2027-03-22",
-      "end": null,
+      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027（時刻仮）",
+      "start": "2027-03-22T16:00:00+09:00",
+      "end": "2027-03-22T20:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "大阪・グランキューブ大阪 メインホール",
-      "note": "開演・チケット詳細は後日発表。",
+      "note": "開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1135092",
       "sources": [
@@ -18221,23 +18225,39 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-03-22T16:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-03-22T20:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     },
     {
       "id": "tokisen-mirai-tour-20270324",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
-      "start": "2027-03-24",
-      "end": null,
+      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027（時刻仮）",
+      "start": "2027-03-24T16:00:00+09:00",
+      "end": "2027-03-24T20:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "福岡・福岡サンパレス",
-      "note": "開演・チケット詳細は後日発表。",
+      "note": "開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1135092",
       "sources": [
@@ -18248,23 +18268,39 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-03-24T16:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-03-24T20:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     },
     {
       "id": "tokisen-mirai-tour-20270405",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
-      "start": "2027-04-05",
-      "end": null,
+      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027（時刻仮）",
+      "start": "2027-04-05T16:00:00+09:00",
+      "end": "2027-04-05T20:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "愛知・Niterra日本特殊陶業市民会館フォレストホール",
-      "note": "開演・チケット詳細は後日発表。",
+      "note": "開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1135092",
       "sources": [
@@ -18275,23 +18311,39 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-04-05T16:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-04-05T20:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     },
     {
       "id": "tokisen-mirai-tour-20270411",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
-      "start": "2027-04-11",
-      "end": null,
+      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027（時刻仮）",
+      "start": "2027-04-11T16:00:00+09:00",
+      "end": "2027-04-11T20:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "宮城・東京エレクトロンホール宮城",
-      "note": "開演・チケット詳細は後日発表。",
+      "note": "開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1135092",
       "sources": [
@@ -18302,23 +18354,39 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-04-11T16:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-04-11T20:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     },
     {
       "id": "tokisen-asia-tour-20270219",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
-      "start": "2027-02-19",
-      "end": null,
+      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）",
+      "start": "2027-02-19T18:00:00+09:00",
+      "end": "2027-02-19T22:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "バンコク・Siam Pic-Ganesha Theatre",
-      "note": "現地開催日。主催：LIVE NATION TERO。開演・チケット詳細は後日発表。",
+      "note": "現地開催日。主催：LIVE NATION TERO。開演・チケット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00（日本時間18:00〜22:00）。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1134966",
       "sources": [
@@ -18329,23 +18397,39 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-02-19T18:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-02-19T22:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     },
     {
       "id": "tokisen-asia-tour-20270221",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
-      "start": "2027-02-21",
-      "end": null,
+      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）",
+      "start": "2027-02-21T17:00:00+09:00",
+      "end": "2027-02-21T21:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "シンガポール・SOTA Drama Theatre",
-      "note": "現地開催日。主催：ASTELLAR EXPERIENCE。開演・チケット詳細は後日発表。",
+      "note": "現地開催日。主催：ASTELLAR EXPERIENCE。開演・チケット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00（日本時間17:00〜21:00）。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1134966",
       "sources": [
@@ -18356,23 +18440,39 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-02-21T17:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-02-21T21:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     },
     {
       "id": "tokisen-asia-tour-20270226",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
-      "start": "2027-02-26",
-      "end": null,
+      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）",
+      "start": "2027-02-26T17:00:00+09:00",
+      "end": "2027-02-26T21:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "香港・TIDES",
-      "note": "現地開催日。主催：PUFFIN ENTERTAINMENT。開演・チケット詳細は後日発表。",
+      "note": "現地開催日。主催：PUFFIN ENTERTAINMENT。開演・チケット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00（日本時間17:00〜21:00）。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1134966",
       "sources": [
@@ -18383,23 +18483,39 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-02-26T17:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-02-26T21:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     },
     {
       "id": "tokisen-asia-tour-20270228",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
-      "start": "2027-02-28",
-      "end": null,
+      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）",
+      "start": "2027-02-28T17:00:00+09:00",
+      "end": "2027-02-28T21:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "台北・TICC",
-      "note": "現地開催日。主催：SUPER DOME。開演・チケット詳細は後日発表。",
+      "note": "現地開催日。主催：SUPER DOME。開演・チケット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00（日本時間17:00〜21:00）。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1134966",
       "sources": [
@@ -18410,23 +18526,39 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-02-28T17:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-02-28T21:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     },
     {
       "id": "tokisen-asia-tour-20270306",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
-      "start": "2027-03-06",
-      "end": null,
+      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）",
+      "start": "2027-03-06T16:00:00+09:00",
+      "end": "2027-03-06T20:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "ソウル・YES24 WANDERLOCH HALL",
-      "note": "現地開催日。主催：RUIENM。開演・チケット詳細は後日発表。",
+      "note": "現地開催日。主催：RUIENM。開演・チケット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00（日本時間16:00〜20:00）。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1134966",
       "sources": [
@@ -18437,23 +18569,39 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-03-06T16:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-03-06T20:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     },
     {
       "id": "tokisen-yokohama-stadium-20270424",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "行くぜ！超ときめき♡宣伝部 at 横浜スタジアム",
-      "start": "2027-04-24",
-      "end": null,
+      "title": "行くぜ！超ときめき♡宣伝部 at 横浜スタジアム（時刻仮）",
+      "start": "2027-04-24T16:00:00+09:00",
+      "end": "2027-04-24T20:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "神奈川・横浜スタジアム",
-      "note": "最後のワンマンライブ。開演・チケット詳細は後日発表。",
+      "note": "最後のワンマンライブ。開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1135093",
       "sources": [
@@ -18464,23 +18612,39 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-04-24T16:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-04-24T20:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     },
     {
       "id": "tokisen-yokohama-stadium-20270425",
       "source": "curated-calendar",
       "artistId": "tokisen",
-      "title": "行くぜ！超ときめき♡宣伝部 at 横浜スタジアム",
-      "start": "2027-04-25",
-      "end": null,
+      "title": "行くぜ！超ときめき♡宣伝部 at 横浜スタジアム（時刻仮）",
+      "start": "2027-04-25T16:00:00+09:00",
+      "end": "2027-04-25T20:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "神奈川・横浜スタジアム",
-      "note": "最後のワンマンライブ。開演・チケット詳細は後日発表。",
+      "note": "最後のワンマンライブ。開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。",
       "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1135093",
       "sources": [
@@ -18491,10 +18655,26 @@
         }
       ],
       "checkedAt": "2026-12-06T03:18:58Z",
-      "timings": [],
+      "timings": [
+        {
+          "kind": "event_start",
+          "label": "開演（仮）",
+          "at": "2027-04-25T16:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        },
+        {
+          "kind": "event_end",
+          "label": "終演（仮）",
+          "at": "2027-04-25T20:00:00+09:00",
+          "status": "possible",
+          "note": "公式時刻未発表・表示用の仮時刻"
+        }
+      ],
       "deadline": null,
       "revision": 1,
-      "present": true
+      "present": true,
+      "dateLabel": "開催日確定・開演／終演時刻仮設定"
     }
   ],
   "notes": [
