@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T09:21:26Z",
+  "generatedAt": "2026-12-06T15:25:07Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -83,15 +83,15 @@
     {
       "id": "akb48-theater-2026-12-06-1730",
       "artistId": "akb48",
-      "title": "「ここからだ」公演",
+      "title": "「ここからだ」公演 女性限定公演",
       "start": "2026-12-06T17:30:00+09:00",
       "end": null,
       "category": "LIVE",
       "status": "confirmed",
       "location": "AKB48劇場",
-      "note": "",
-      "sourceUrl": "https://www.akb48.co.jp/",
-      "checkedAt": "2026-11-30T12:51:03Z"
+      "note": "女性限定公演。公式配信案内で確認。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500815745",
+      "checkedAt": "2026-12-06T15:25:07Z"
     },
     {
       "id": "akb48-theater-2026-12-08-1800",
@@ -3225,6 +3225,32 @@
       "note": "",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500742111",
       "checkedAt": "2026-12-06T09:21:26Z"
+    },
+    {
+      "id": "akb48-kokokarada-20261206-1300-archive",
+      "artistId": "akb48",
+      "title": "12/6 13:00「ここからだ」公演 アーカイブ配信開始",
+      "start": "2026-12-07T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/6 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26120601/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500815744",
+      "checkedAt": "2026-12-06T15:25:07Z"
+    },
+    {
+      "id": "akb48-kokokarada-20261206-1730-archive",
+      "artistId": "akb48",
+      "title": "12/6 17:30「ここからだ」公演 女性限定公演 アーカイブ配信開始",
+      "start": "2026-12-07T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/6 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26120602/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500815745",
+      "checkedAt": "2026-12-06T15:25:07Z"
     }
   ]
 }
