@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-06T01:15:13Z",
-  "generatedAt": "2026-12-06T01:15:13Z",
+  "version": "hourly-2026-12-06T03:18:58Z",
+  "generatedAt": "2026-12-06T03:18:58Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -15789,6 +15789,357 @@
       "revision": 1,
       "present": true,
       "groupId": "oneloveoneheart-hourly-fc-66a62ff5-4926-4c4c-9487-e1ebbbdddd6c"
+    },
+    {
+      "id": "tokisen-mirai-tour-20270315",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
+      "start": "2027-03-15",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "北海道・カナモトホール",
+      "note": "開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1135092",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1135092",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-mirai-tour-20270321",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
+      "start": "2027-03-21",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "大阪・グランキューブ大阪 メインホール",
+      "note": "開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1135092",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1135092",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-mirai-tour-20270322",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
+      "start": "2027-03-22",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "大阪・グランキューブ大阪 メインホール",
+      "note": "開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1135092",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1135092",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-mirai-tour-20270324",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
+      "start": "2027-03-24",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "福岡・福岡サンパレス",
+      "note": "開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1135092",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1135092",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-mirai-tour-20270405",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
+      "start": "2027-04-05",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "愛知・Niterra日本特殊陶業市民会館フォレストホール",
+      "note": "開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1135092",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1135092",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-mirai-tour-20270411",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
+      "start": "2027-04-11",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "宮城・東京エレクトロンホール宮城",
+      "note": "開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1135092",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1135092",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-asia-tour-20270219",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
+      "start": "2027-02-19",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "バンコク・Siam Pic-Ganesha Theatre",
+      "note": "現地開催日。主催：LIVE NATION TERO。開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134966",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134966",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-asia-tour-20270221",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
+      "start": "2027-02-21",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "シンガポール・SOTA Drama Theatre",
+      "note": "現地開催日。主催：ASTELLAR EXPERIENCE。開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134966",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134966",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-asia-tour-20270226",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
+      "start": "2027-02-26",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "香港・TIDES",
+      "note": "現地開催日。主催：PUFFIN ENTERTAINMENT。開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134966",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134966",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-asia-tour-20270228",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
+      "start": "2027-02-28",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "台北・TICC",
+      "note": "現地開催日。主催：SUPER DOME。開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134966",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134966",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-asia-tour-20270306",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
+      "start": "2027-03-06",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "ソウル・YES24 WANDERLOCH HALL",
+      "note": "現地開催日。主催：RUIENM。開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1134966",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1134966",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-yokohama-stadium-20270424",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "行くぜ！超ときめき♡宣伝部 at 横浜スタジアム",
+      "start": "2027-04-24",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "神奈川・横浜スタジアム",
+      "note": "最後のワンマンライブ。開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1135093",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1135093",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-yokohama-stadium-20270425",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "行くぜ！超ときめき♡宣伝部 at 横浜スタジアム",
+      "start": "2027-04-25",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "神奈川・横浜スタジアム",
+      "note": "最後のワンマンライブ。開演・チケット詳細は後日発表。",
+      "evidence": "アーティスト公式ニュースで開催日・会場を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1135093",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1135093",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [

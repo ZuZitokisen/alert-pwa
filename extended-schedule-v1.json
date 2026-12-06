@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T17:24:53Z",
+  "generatedAt": "2026-12-06T03:18:58Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3108,6 +3108,45 @@
       "note": "12/5 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26120502/",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500585343",
       "checkedAt": "2026-12-05T17:24:53Z"
+    },
+    {
+      "id": "monaki-newyear-card-2027-cutoff",
+      "artistId": "monaki",
+      "title": "FC年賀状 年額入会・住所変更期限",
+      "start": "2026-12-10T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "モナキファミリークラブ",
+      "note": "年額会員の入金完了が条件。12/11 0:00登録住所へ発送、2027/1/1到着予定。月額会員は対象外。",
+      "sourceUrl": "https://monaki.jp/news/detail/98504",
+      "checkedAt": "2026-12-06T03:18:58Z"
+    },
+    {
+      "id": "monaki-newyear-card-2027-inquiry-start",
+      "artistId": "monaki",
+      "title": "FC年賀状 未着・不良品問い合わせ受付開始",
+      "start": "2027-01-12",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "モナキファミリークラブ",
+      "note": "受付期間1/12～1/19、時刻未記載。",
+      "sourceUrl": "https://monaki.jp/news/detail/98504",
+      "checkedAt": "2026-12-06T03:18:58Z"
+    },
+    {
+      "id": "monaki-newyear-card-2027-inquiry-close",
+      "artistId": "monaki",
+      "title": "FC年賀状 未着・不良品問い合わせ受付期限",
+      "start": "2027-01-19",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "モナキファミリークラブ",
+      "note": "受付期間外は対応なし。時刻未記載。",
+      "sourceUrl": "https://monaki.jp/news/detail/98504",
+      "checkedAt": "2026-12-06T03:18:58Z"
     }
   ]
 }
