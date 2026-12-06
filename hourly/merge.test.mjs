@@ -28,8 +28,10 @@ test('official alias never replaces more complete existing slots or emits duplic
 });
 test('outside scope, invalid hosts, conflicts and downgraded precision never publish',()=>{
  const a=candidate(),badHost='https://other.example/event';
+ // The live snapshot coverage can grow: derive an actually out-of-range date.
+ const outsideDate=new Date(Date.parse(base.coverage.through)+86400000).toISOString().slice(0,10);
  assert.equal(merge(base,[a,{...a,start:'2026-12-08'}],now).next,base);
- assert.equal(merge(base,[{...a,start:'2027-04-01'},{...a,id:'oneloveoneheart-hourly-b',sourceUrl:badHost,sources:[{url:badHost,type:'artist_official',checkedAt:a.checkedAt}]}],now).next,base);
+ assert.equal(merge(base,[{...a,start:outsideDate},{...a,id:'oneloveoneheart-hourly-b',sourceUrl:badHost,sources:[{url:badHost,type:'artist_official',checkedAt:a.checkedAt}]}],now).next,base);
  const saved=merge(base,[a],now).next;
  assert.equal(merge(saved,[{...a,start:'2026-12-07'}],new Date('2026-11-18T10:00:00Z')).next,saved);
 });
