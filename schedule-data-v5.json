@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-05T15:21:43Z",
-  "generatedAt": "2026-12-05T15:21:43Z",
+  "version": "hourly-2026-12-06T01:15:13Z",
+  "generatedAt": "2026-12-06T01:15:13Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-03-31"
@@ -23035,6 +23035,33 @@
       "revision": 1,
       "present": true,
       "groupId": "tohokusan-aipri-buzzrium-20270227"
+    },
+    {
+      "id": "tohokusan-fujitani-miumi-yamagata-choice-20261212",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "藤谷美海：昼ドキ!TV やまがたチョイす",
+      "start": "2026-12-12T11:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "さくらんぼテレビ",
+      "note": "藤谷美海が生出演。番組終了時刻はアーティスト公式告知に記載なし。",
+      "evidence": "アーティスト公式ニュース・スケジュールで確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1135191",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1135191",
+          "type": "artist_official",
+          "checkedAt": "2026-12-06T01:15:13Z"
+        }
+      ],
+      "checkedAt": "2026-12-06T01:15:13Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [
