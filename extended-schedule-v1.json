@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T09:16:06Z",
+  "generatedAt": "2026-12-07T11:25:22Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3303,6 +3303,110 @@
       "note": "対象店舗5階レジで当選番号記載の抽選券と引換。発送対応なし。営業時間内。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500983789",
       "checkedAt": "2026-12-07T09:16:06Z"
+    },
+    {
+      "id": "akb48-theater-2026-12-15-1830",
+      "artistId": "akb48",
+      "title": "「ここからだ」公演 布袋百椛 生誕祭",
+      "start": "2026-12-15T18:30:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "AKB48劇場",
+      "note": "新井彩永・岩立沙穂・太田有紀・工藤華純・久保姫菜乃・迫由芽実・永野芹佳・橋本恵理子・畠山希美・福岡聖菜・布袋百椛・正鋳真優・水島美結・山口結愛・大賀彩姫・髙橋舞桜出演。4,300円。DMM・VR SQUARE配信あり。DMMアーカイブは当日24:00開始予定、30日間。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500993263",
+      "checkedAt": "2026-12-07T11:25:22Z"
+    },
+    {
+      "id": "akb48-kokokarada-20261215-member-deadline",
+      "artistId": "akb48",
+      "title": "12/15 ここからだ公演 会員等枠受付締切",
+      "start": "2026-12-08T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "100発98中権利、柱の会・映像倉庫会員枠。受付開始時刻は公式明記なし。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500993263",
+      "checkedAt": "2026-12-07T11:25:22Z"
+    },
+    {
+      "id": "akb48-kokokarada-20261215-member-payment",
+      "artistId": "akb48",
+      "title": "12/15 ここからだ公演 会員等枠当選発表・入金期間",
+      "start": "2026-12-09T20:00:00+09:00",
+      "end": "2026-12-10T20:00:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500993263",
+      "checkedAt": "2026-12-07T11:25:22Z"
+    },
+    {
+      "id": "akb48-kokokarada-20261215-general-deadline",
+      "artistId": "akb48",
+      "title": "12/15 ここからだ公演 一般等枠受付締切",
+      "start": "2026-12-10T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "一般・ファミリーカップル・女性小中学生枠。受付開始時刻は公式明記なし。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500993263",
+      "checkedAt": "2026-12-07T11:25:22Z"
+    },
+    {
+      "id": "akb48-kokokarada-20261215-general-payment",
+      "artistId": "akb48",
+      "title": "12/15 ここからだ公演 一般等枠当選発表・入金期間",
+      "start": "2026-12-11T20:00:00+09:00",
+      "end": "2026-12-12T20:00:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500993263",
+      "checkedAt": "2026-12-07T11:25:22Z"
+    },
+    {
+      "id": "akb48-kokokarada-20261215-lobby-deadline",
+      "artistId": "akb48",
+      "title": "12/15 ここからだ公演 ロビー観覧受付締切",
+      "start": "2026-12-12T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "お見送り参加権付きロビー観覧1,800円。受付開始時刻は公式明記なし。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500993263",
+      "checkedAt": "2026-12-07T11:25:22Z"
+    },
+    {
+      "id": "akb48-kokokarada-20261215-lobby-payment",
+      "artistId": "akb48",
+      "title": "12/15 ここからだ公演 ロビー観覧当選発表・入金期間",
+      "start": "2026-12-13T20:00:00+09:00",
+      "end": "2026-12-14T20:00:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500993263",
+      "checkedAt": "2026-12-07T11:25:22Z"
+    },
+    {
+      "id": "monaki-tokyo-beach-reflections-20261224",
+      "artistId": "monaki",
+      "title": "TOKYO BEACH REFLECTIONS オープニングステージ",
+      "start": "2026-12-24T17:00:00+09:00",
+      "end": "2026-12-24T19:00:00+09:00",
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "お台場海浜公園 砂浜エリア",
+      "note": "入場無料。ステージ前エリア入場16:30。17:00〜19:00はイベント全体の時間で、モナキ個別出演時刻は未発表。公式主催 https://tokyo-nighttime-project.jp/tbr/",
+      "sourceUrl": "https://monaki.jp/news/detail/98810",
+      "checkedAt": "2026-12-07T11:25:22Z"
     }
   ]
 }

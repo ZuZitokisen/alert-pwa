@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-07T05:21:16Z",
-  "dataGeneratedAt": "2026-12-07T05:21:16Z",
-  "inputSha256": "7760d8e284a8c2df797d8bc45be37165dcc3b98b4d611a64e6bf51074aa0ae27",
+  "dataVersion": "hourly-2026-12-07T11:25:22Z",
+  "dataGeneratedAt": "2026-12-07T11:25:22Z",
+  "inputSha256": "e259527a7e44bad378e956d8c9e3f3a8cb74836018d324b33d47e3ff6f4f7b9f",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -14951,6 +14951,70 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-idol-file-fashion-card-20261208-close\"]",
+      "uid": "public-v1-064a7bec1d7d81559e9637ca80e5edc3cd2a09d35814c79c36b067aa38c51baf@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-idol-file-fashion-card-20261208-close",
+        "category": "benefit",
+        "title": "北美梨寧 IDOL FILE FASHION CARD 販売締切",
+        "start": "2027-01-05T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オンライン",
+        "publicNote": "公式トレカ。ガチャ1回2,000円（税込）、はずれなし。販売期間12/8 20:00〜1/5 23:59。販売先 https://oshicolle.app/c/2aYu\n本人公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1135286"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-07T11:25:22Z",
+      "modified": "2026-12-07T11:25:22Z",
+      "lastTiming": {
+        "start": "2027-01-05T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-idol-file-fashion-card-20261208-open\"]",
+      "uid": "public-v1-63faf5fb66051a125dc2a850ec3ef9cf4f0521514b97708291d38d178ec74585@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-idol-file-fashion-card-20261208-open",
+        "category": "benefit",
+        "title": "北美梨寧 IDOL FILE FASHION CARD 販売開始",
+        "start": "2026-12-08T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オンライン",
+        "publicNote": "公式トレカ。ガチャ1回2,000円（税込）、はずれなし。販売期間12/8 20:00〜1/5 23:59。販売先 https://oshicolle.app/c/2aYu\n本人公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1135286"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-07T11:25:22Z",
+      "modified": "2026-12-07T11:25:22Z",
+      "lastTiming": {
+        "start": "2026-12-08T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-jre-train-20270130\"]",
       "uid": "public-v1-d6630b058627bb1c5b5ce9982ea27985c870011c066fa78eb3b3ed3b953a68c4@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -24516,5 +24580,5 @@
       ]
     }
   ],
-  "integritySha256": "fe48a0f2737f8c24412e2cb706c97c401e9205ad23da7135e1f51d0b24f4e2dd"
+  "integritySha256": "cb6b23406b4ddeac84e292498899b1142c79c190785f9fe8baa22daee8d82c74"
 }

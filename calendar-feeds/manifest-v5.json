@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-07T05:21:16Z",
-  "dataGeneratedAt": "2026-12-07T05:21:16Z",
+  "dataVersion": "hourly-2026-12-07T11:25:22Z",
+  "dataGeneratedAt": "2026-12-07T11:25:22Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "436857f08f9c9232441308d2af1d53bd05fba0056850cbb0113b676a6b742c0f",
+  "inputSha256": "36b22e367d534dc1ba0c81c3bde93adbcbfdcfdcd11857374e9d768553a83351",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all.ics",
-      "count": 71,
+      "count": 73,
       "omittedUnknownDate": 0,
-      "sha256": "78e6de9cd637a9ca5929a1d1e16fee569f414ba1a22e0beaf0f4558c817d2d6a"
+      "sha256": "c8c2e58b3adfed88f641046518095acf6dc1ec5eef0762be64243ba4f3a4074f"
     },
     {
       "id": "tohokusan-live",
@@ -236,9 +236,9 @@
       "category": "benefit",
       "label": "いぎなり東北産 / 特典会・応募",
       "path": "calendar-feeds/tohokusan-benefit.ics",
-      "count": 20,
+      "count": 22,
       "omittedUnknownDate": 0,
-      "sha256": "d8b3e1b59876af2c192cdc929edfc2adba680a06dca1f37a506f4397f3cef7b8"
+      "sha256": "669a00e7d2d9ff04547a56aabf722bd8215335c7d93b2db01d4476b89c31fd1c"
     },
     {
       "id": "tohokusan-media",
