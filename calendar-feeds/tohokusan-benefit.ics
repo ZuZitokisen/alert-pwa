@@ -318,4 +318,74 @@ URL:https://livepocket.jp/e/gtfes01
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-8d7bdceec5f9e3bf9147ca0e8a96031e1dce9614107bc4d5bb918ba783d85
+ e55@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261207T031858Z
+CREATED:20261207T031858Z
+LAST-MODIFIED:20261207T031858Z
+SEQUENCE:0
+DTSTART:20261212T040000Z
+SUMMARY:年末大特典会 購入整理券先着受付締切
+DESCRIPTION:上限に達し次第終了。https://livepocket.jp/e/mq8px\n
+ 本人公式の告知で確認。終了時刻は未発表のため補完
+ していません。\nhttps://madeintohoku.com/contents/1127435
+LOCATION:LivePocket
+URL:https://madeintohoku.com/contents/1127435
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-378f7c2989f18773e101bd681bfb4ea303c0ec3f0626e1a6c7103f408061b
+ 882@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261207T031858Z
+CREATED:20261207T031858Z
+LAST-MODIFIED:20261207T031858Z
+SEQUENCE:0
+DTSTART:20261211T100000Z
+SUMMARY:年末大特典会 購入整理券先着受付開始
+DESCRIPTION:無料・先着。上限に達し次第終了。12/12 13:00締
+ 切。https://livepocket.jp/e/mq8px\n本人公式の告知で確認。終
+ 了時刻は未発表のため補完していません。\nhttps://madeint
+ ohoku.com/contents/1127435
+LOCATION:LivePocket
+URL:https://madeintohoku.com/contents/1127435
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b950b5400d7a0917a68158dddf559a0be90dc8a40e8f27fecfe016cc85bb7
+ 88c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261207T031858Z
+CREATED:20261207T031858Z
+LAST-MODIFIED:20261207T031858Z
+SEQUENCE:0
+DTSTART:20261212T050000Z
+SUMMARY:年末大特典会 対象商品販売開始
+DESCRIPTION:特設カウンターで特典券配布。整理番号1〜100
+ は13:50集合。整理券なし/追加購入は16:00予定、状況によ
+ る。\n本人公式の告知で確認。終了時刻は未発表のため
+ 補完していません。\nhttps://madeintohoku.com/contents/1127435
+LOCATION:錦糸町マルイ8F すみだ産業会館
+URL:https://madeintohoku.com/contents/1127435
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-c0e1fa0075354d0bf5faa829d6c8a957ef82cb183a007a3086b5e8c469eb5
+ d9f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261207T031858Z
+CREATED:20261207T031858Z
+LAST-MODIFIED:20261207T031858Z
+SEQUENCE:0
+DTSTART:20261210T100000Z
+SUMMARY:年末大特典会 購入整理券ページ公開
+DESCRIPTION:閲覧開始。受付は翌11日19:00。https://livepocket.jp/e
+ /mq8px\n本人公式の告知で確認。終了時刻は未発表のため
+ 補完していません。\nhttps://madeintohoku.com/contents/1127435
+LOCATION:LivePocket
+URL:https://madeintohoku.com/contents/1127435
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

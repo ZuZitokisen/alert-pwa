@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-06T06:32:33Z",
-  "dataGeneratedAt": "2026-12-06T06:32:33Z",
+  "dataVersion": "hourly-2026-12-07T03:18:58Z",
+  "dataGeneratedAt": "2026-12-07T03:18:58Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "61df41603312728c733b0ea5cfd386674a61afb2188f679680a557aa8472519e",
+  "inputSha256": "2ad1b313188a6f0421d937ac305e90eff0fd5f0e06a8376413e3964bb02ed30d",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all-alerts.ics",
-      "count": 66,
+      "count": 71,
       "omittedUnknownDate": 0,
-      "sha256": "183fd8789a2fd9ea01270fbe56ba958f884225c830d9f22e0fc152fe7dc59dbf"
+      "sha256": "7ed28c753ac937b2ccb1c5bb27d1e873e72d93a07444a27141cfec25c8870ebf"
     },
     {
       "id": "tohokusan-live",
@@ -226,9 +226,9 @@
       "category": "live",
       "label": "いぎなり東北産 / ライブ・イベント",
       "path": "calendar-feeds/tohokusan-live-alerts.ics",
-      "count": 24,
+      "count": 25,
       "omittedUnknownDate": 0,
-      "sha256": "8fee9a1827777b29af6bb1c9ed216dd891c933a278aa5489d9f3cdf161fc8844"
+      "sha256": "3d1862b9a49da9b6d61a94b048f357d5137cd5dadf265661a7d7b383beb66bfe"
     },
     {
       "id": "tohokusan-benefit",
@@ -236,9 +236,9 @@
       "category": "benefit",
       "label": "いぎなり東北産 / 特典会・応募",
       "path": "calendar-feeds/tohokusan-benefit-alerts.ics",
-      "count": 16,
+      "count": 20,
       "omittedUnknownDate": 0,
-      "sha256": "99aa35eee576d4c0708ab56e88d72c967d47c182fcfdc106c92a7f3f4c71adfd"
+      "sha256": "0beb26ff0f671977424c00a34364924ce2c7cab81724e5313918a7c2337d8573"
     },
     {
       "id": "tohokusan-media",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all-alerts.ics",
-      "count": 90,
+      "count": 93,
       "omittedUnknownDate": 0,
-      "sha256": "201c9b3844b26ab14a1b319feb67d408b558572006db6ddbccbc5068c10ee4f5"
+      "sha256": "b429ec7a49f5493cb48af3e2178056aa32e445ef7de547202b3a069810d185e3"
     },
     {
       "id": "batten-live",
@@ -326,9 +326,9 @@
       "category": "live",
       "label": "ばってん少女隊 / ライブ・イベント",
       "path": "calendar-feeds/batten-live-alerts.ics",
-      "count": 26,
+      "count": 28,
       "omittedUnknownDate": 0,
-      "sha256": "9464e2d9a95608f01ae9d32587cf0614645d43e4eafac1d2b29e2cc7cc2c821f"
+      "sha256": "19df7ab07fd30e7966de53bf152cd486df43d857361ad708dcc9347908050161"
     },
     {
       "id": "batten-benefit",
@@ -336,9 +336,9 @@
       "category": "benefit",
       "label": "ばってん少女隊 / 特典会・応募",
       "path": "calendar-feeds/batten-benefit-alerts.ics",
-      "count": 36,
+      "count": 37,
       "omittedUnknownDate": 0,
-      "sha256": "9fbe91c2c56852b8b90c05e6398de5411c2a9e6e33acc26e298430204859be4f"
+      "sha256": "3b9093f0548addc18d0f530dd1ae14e8c7308d28e22a5ec0903a7f7f6ca5175c"
     },
     {
       "id": "batten-media",

@@ -143,6 +143,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-430284bff390f688059055f9da64b1f97adb557f9f592961e5a4357678b48
+ 3ba@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261207T031858Z
+CREATED:20261207T031858Z
+LAST-MODIFIED:20261207T031858Z
+SEQUENCE:0
+DTSTART:20261207T110000Z
+SUMMARY:「ちゅぴ」オンラインtalkportサイン会 受付開始
+DESCRIPTION:12/9・12/11分。受付詳細 https://talkport.com/a/battengir
+ ls/438\n本人公式の告知で確認。終了時刻は未発表のため
+ 補完していません。\nhttps://battengirls.com/contents/1135350
+LOCATION:talkport（オンライン）
+URL:https://battengirls.com/contents/1135350
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-5019bf9702d1b4ab7ea1e9d1e8beaf98ff76b4bc66759c6a534b74c10005b
  761@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261202T132311Z

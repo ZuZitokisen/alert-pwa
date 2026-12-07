@@ -1271,18 +1271,107 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-cbe9d236f74577e33a79cc03f2466aec94a863945d8db67a3050bb45a9a1c
  c1d@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261119T094635Z
+DTSTAMP:20261207T031858Z
 CREATED:20261119T094635Z
-LAST-MODIFIED:20261119T094635Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261212
-SUMMARY:いぎなり年末大特典会2026（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n生誕祭衣装でのABランダムツーショット会。ライブ
- ・トークなし。開始時刻など追加詳細は未発表。\n本人
- 公式の告知で開催日・受付情報を確認。未発表の時刻
- は補完していません。\nhttps://madeintohoku.com/contents/1127435
+LAST-MODIFIED:20261207T031858Z
+SEQUENCE:1
+DTSTART:20261212T073000Z
+SUMMARY:いぎなり年末大特典会2026 Aグループ
+DESCRIPTION:生誕祭衣装でのランダムツーショット会。律月
+ ひかる、北美梨寧、安杜羽加、吉瀬真珠。ライブ・ト
+ ークなし。購入整理券は12/11 19:00〜12/12 13:00先着。\n本
+ 人公式の更新詳細で開始時刻確認。終了未発表。\nhttps:
+ //madeintohoku.com/contents/1127435
 LOCATION:錦糸町マルイ8F すみだ産業会館
+URL:https://madeintohoku.com/contents/1127435
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-0b79ef2d2bd42fd1e7801cfff8372d539d710245c88583c57e07d2671623c
+ 334@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261207T031858Z
+CREATED:20261207T031858Z
+LAST-MODIFIED:20261207T031858Z
+SEQUENCE:0
+DTSTART:20261212T090000Z
+SUMMARY:いぎなり年末大特典会2026 Bグループ
+DESCRIPTION:葉月結菜、橘花怜、桜ひなの、伊達花彩、藤谷
+ 美海（18:30から参加）。ランダムツーショット会、ライ
+ ブ・トークなし。\n本人公式の告知で確認。終了時刻は
+ 未発表のため補完していません。\nhttps://madeintohoku.com/co
+ ntents/1127435
+LOCATION:錦糸町マルイ8F すみだ産業会館
+URL:https://madeintohoku.com/contents/1127435
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-8d7bdceec5f9e3bf9147ca0e8a96031e1dce9614107bc4d5bb918ba783d85
+ e55@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261207T031858Z
+CREATED:20261207T031858Z
+LAST-MODIFIED:20261207T031858Z
+SEQUENCE:0
+DTSTART:20261212T040000Z
+SUMMARY:年末大特典会 購入整理券先着受付締切
+DESCRIPTION:上限に達し次第終了。https://livepocket.jp/e/mq8px\n
+ 本人公式の告知で確認。終了時刻は未発表のため補完
+ していません。\nhttps://madeintohoku.com/contents/1127435
+LOCATION:LivePocket
+URL:https://madeintohoku.com/contents/1127435
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-378f7c2989f18773e101bd681bfb4ea303c0ec3f0626e1a6c7103f408061b
+ 882@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261207T031858Z
+CREATED:20261207T031858Z
+LAST-MODIFIED:20261207T031858Z
+SEQUENCE:0
+DTSTART:20261211T100000Z
+SUMMARY:年末大特典会 購入整理券先着受付開始
+DESCRIPTION:無料・先着。上限に達し次第終了。12/12 13:00締
+ 切。https://livepocket.jp/e/mq8px\n本人公式の告知で確認。終
+ 了時刻は未発表のため補完していません。\nhttps://madeint
+ ohoku.com/contents/1127435
+LOCATION:LivePocket
+URL:https://madeintohoku.com/contents/1127435
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b950b5400d7a0917a68158dddf559a0be90dc8a40e8f27fecfe016cc85bb7
+ 88c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261207T031858Z
+CREATED:20261207T031858Z
+LAST-MODIFIED:20261207T031858Z
+SEQUENCE:0
+DTSTART:20261212T050000Z
+SUMMARY:年末大特典会 対象商品販売開始
+DESCRIPTION:特設カウンターで特典券配布。整理番号1〜100
+ は13:50集合。整理券なし/追加購入は16:00予定、状況によ
+ る。\n本人公式の告知で確認。終了時刻は未発表のため
+ 補完していません。\nhttps://madeintohoku.com/contents/1127435
+LOCATION:錦糸町マルイ8F すみだ産業会館
+URL:https://madeintohoku.com/contents/1127435
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-c0e1fa0075354d0bf5faa829d6c8a957ef82cb183a007a3086b5e8c469eb5
+ d9f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261207T031858Z
+CREATED:20261207T031858Z
+LAST-MODIFIED:20261207T031858Z
+SEQUENCE:0
+DTSTART:20261210T100000Z
+SUMMARY:年末大特典会 購入整理券ページ公開
+DESCRIPTION:閲覧開始。受付は翌11日19:00。https://livepocket.jp/e
+ /mq8px\n本人公式の告知で確認。終了時刻は未発表のため
+ 補完していません。\nhttps://madeintohoku.com/contents/1127435
+LOCATION:LivePocket
 URL:https://madeintohoku.com/contents/1127435
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
