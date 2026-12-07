@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-07T05:21:16Z",
-  "generatedAt": "2026-12-07T05:21:16Z",
+  "version": "hourly-2026-12-07T11:25:22Z",
+  "generatedAt": "2026-12-07T11:25:22Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -23753,6 +23753,62 @@
       "revision": 1,
       "present": true,
       "groupId": "tohokusan-yearend-benefit-20261212"
+    },
+    {
+      "id": "tohokusan-idol-file-fashion-card-20261208-open",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "北美梨寧 IDOL FILE FASHION CARD 販売開始",
+      "start": "2026-12-08T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "オンライン",
+      "note": "公式トレカ。ガチャ1回2,000円（税込）、はずれなし。販売期間12/8 20:00〜1/5 23:59。販売先 https://oshicolle.app/c/2aYu",
+      "evidence": "本人公式告知で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1135286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1135286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-07T11:25:22Z"
+        }
+      ],
+      "checkedAt": "2026-12-07T11:25:22Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-idol-file-fashion-card-20261208"
+    },
+    {
+      "id": "tohokusan-idol-file-fashion-card-20261208-close",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "北美梨寧 IDOL FILE FASHION CARD 販売締切",
+      "start": "2027-01-05T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "オンライン",
+      "note": "公式トレカ。ガチャ1回2,000円（税込）、はずれなし。販売期間12/8 20:00〜1/5 23:59。販売先 https://oshicolle.app/c/2aYu",
+      "evidence": "本人公式告知で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1135286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1135286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-07T11:25:22Z"
+        }
+      ],
+      "checkedAt": "2026-12-07T11:25:22Z",
+      "timings": [],
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-idol-file-fashion-card-20261208"
     }
   ],
   "notes": [
