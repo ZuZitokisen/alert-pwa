@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-06T06:32:33Z",
-  "generatedAt": "2026-12-06T06:32:33Z",
+  "version": "hourly-2026-12-07T03:18:58Z",
+  "generatedAt": "2026-12-07T03:18:58Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -13811,24 +13811,24 @@
       "id": "tohokusan-yearend-benefit-20261212",
       "source": "curated-calendar",
       "artistId": "tohokusan",
-      "title": "いぎなり年末大特典会2026",
-      "start": "2026-12-12",
+      "title": "いぎなり年末大特典会2026 Aグループ",
+      "start": "2026-12-12T16:30:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
       "location": "錦糸町マルイ8F すみだ産業会館",
-      "note": "生誕祭衣装でのABランダムツーショット会。ライブ・トークなし。開始時刻など追加詳細は未発表。",
-      "evidence": "本人公式の告知で開催日・受付情報を確認。未発表の時刻は補完していません。",
+      "note": "生誕祭衣装でのランダムツーショット会。律月ひかる、北美梨寧、安杜羽加、吉瀬真珠。ライブ・トークなし。購入整理券は12/11 19:00〜12/12 13:00先着。",
+      "evidence": "本人公式の更新詳細で開始時刻確認。終了未発表。",
       "sourceUrl": "https://madeintohoku.com/contents/1127435",
       "sources": [
         {
           "url": "https://madeintohoku.com/contents/1127435",
           "type": "artist_official",
-          "checkedAt": "2026-11-19T09:46:35.640Z"
+          "checkedAt": "2026-12-07T03:18:58Z"
         }
       ],
-      "checkedAt": "2026-11-19T09:46:35.640Z",
+      "checkedAt": "2026-12-07T03:18:58Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -23598,6 +23598,146 @@
       "revision": 1,
       "present": true,
       "dateLabel": "開催日確定・開演／終演時刻仮設定"
+    },
+    {
+      "id": "tohokusan-yearend-benefit-20261212-b",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "いぎなり年末大特典会2026 Bグループ",
+      "start": "2026-12-12T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "錦糸町マルイ8F すみだ産業会館",
+      "note": "葉月結菜、橘花怜、桜ひなの、伊達花彩、藤谷美海（18:30から参加）。ランダムツーショット会、ライブ・トークなし。",
+      "evidence": "本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+      "sourceUrl": "https://madeintohoku.com/contents/1127435",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1127435",
+          "type": "artist_official",
+          "checkedAt": "2026-12-07T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-07T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-yearend-benefit-20261212"
+    },
+    {
+      "id": "tohokusan-yearend-benefit-20261212-view",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "年末大特典会 購入整理券ページ公開",
+      "start": "2026-12-10T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "LivePocket",
+      "note": "閲覧開始。受付は翌11日19:00。https://livepocket.jp/e/mq8px",
+      "evidence": "本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+      "sourceUrl": "https://madeintohoku.com/contents/1127435",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1127435",
+          "type": "artist_official",
+          "checkedAt": "2026-12-07T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-07T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-yearend-benefit-20261212"
+    },
+    {
+      "id": "tohokusan-yearend-benefit-20261212-open",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "年末大特典会 購入整理券先着受付開始",
+      "start": "2026-12-11T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "LivePocket",
+      "note": "無料・先着。上限に達し次第終了。12/12 13:00締切。https://livepocket.jp/e/mq8px",
+      "evidence": "本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+      "sourceUrl": "https://madeintohoku.com/contents/1127435",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1127435",
+          "type": "artist_official",
+          "checkedAt": "2026-12-07T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-07T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-yearend-benefit-20261212"
+    },
+    {
+      "id": "tohokusan-yearend-benefit-20261212-close",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "年末大特典会 購入整理券先着受付締切",
+      "start": "2026-12-12T13:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "LivePocket",
+      "note": "上限に達し次第終了。https://livepocket.jp/e/mq8px",
+      "evidence": "本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+      "sourceUrl": "https://madeintohoku.com/contents/1127435",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1127435",
+          "type": "artist_official",
+          "checkedAt": "2026-12-07T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-07T03:18:58Z",
+      "timings": [],
+      "deadline": "2026-12-12T13:00:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-yearend-benefit-20261212"
+    },
+    {
+      "id": "tohokusan-yearend-benefit-20261212-sale",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "年末大特典会 対象商品販売開始",
+      "start": "2026-12-12T14:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "錦糸町マルイ8F すみだ産業会館",
+      "note": "特設カウンターで特典券配布。整理番号1〜100は13:50集合。整理券なし/追加購入は16:00予定、状況による。",
+      "evidence": "本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+      "sourceUrl": "https://madeintohoku.com/contents/1127435",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1127435",
+          "type": "artist_official",
+          "checkedAt": "2026-12-07T03:18:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-07T03:18:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-yearend-benefit-20261212"
     }
   ],
   "notes": [
