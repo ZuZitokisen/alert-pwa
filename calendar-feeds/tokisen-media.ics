@@ -124,18 +124,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-98c49a1df5191a89706ce51b9172f2be8959cabbe143ea8110d88918e3b86
  d51@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261128T191532Z
+DTSTAMP:20261207T234422Z
 CREATED:20261128T191532Z
-LAST-MODIFIED:20261128T191532Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261208
-SUMMARY:吉川ひより TOKYO FM「コレサワLOCKS!」（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n個別回の開始・終了時刻は未確認。\n本人公式X（11/
- 28）と番組公式X（11/26）の両投稿内容を公開検索索引で
- 照合。X原ページ直接取得は403。\nhttps://x.com/sendenbu_staff/
- status/2126510453585334285\nhttps://x.com/sol_info/status/2125960644243652
- 682
+LAST-MODIFIED:20261207T234422Z
+SEQUENCE:1
+DTSTART:20261208T131500Z
+DTEND:20261208T133000Z
+SUMMARY:吉川ひより TOKYO FM「コレサワLOCKS!」
+DESCRIPTION:番組公式の当日放送枠22:15〜22:30。吉川ひより
+ がゲスト出演。\n放送局公式の当日番組案内と番組公式
+ 告知（12/7に両日出演を明記）を確認。既存本人公式Xも
+ 維持。\nhttps://www.tfm.co.jp/lock/koresawa/106427\nhttps://www.tfm.co.
+ jp/lock/staff_renew/106519\nhttps://x.com/sendenbu_staff/status/2126510453
+ 585334285\nhttps://x.com/sol_info/status/2125960644243652682
 LOCATION:TOKYO FM／JFN
 URL:https://x.com/sendenbu_staff/status/2126510453585334285
 STATUS:CONFIRMED
@@ -144,18 +145,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-7adac44594fa578d07d249991baf01988e80369f30748d8a2e2ed7350fa2e
  4a1@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261128T191532Z
+DTSTAMP:20261207T234422Z
 CREATED:20261128T191532Z
-LAST-MODIFIED:20261128T191532Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-SUMMARY:吉川ひより TOKYO FM「コレサワLOCKS!」（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n個別回の開始・終了時刻は未確認。\n本人公式X（11/
- 28）と番組公式X（11/26）の両投稿内容を公開検索索引で
- 照合。X原ページ直接取得は403。\nhttps://x.com/sendenbu_staff/
- status/2126510453585334285\nhttps://x.com/sol_info/status/2125960644243652
- 682
+LAST-MODIFIED:20261207T234422Z
+SEQUENCE:1
+DTSTART:20261209T131500Z
+SUMMARY:吉川ひより TOKYO FM「コレサワLOCKS!」
+DESCRIPTION:番組公式番組表で22:15開始を確認。吉川ひより
+ が前日に続きゲスト出演。弾き語りへの参加は可能性
+ のみ。終了時刻は当日番組表に明記なし。\n放送局公式
+ の当日番組案内と番組公式告知（12/7に両日出演を明記
+ ）を確認。既存本人公式Xも維持。\nhttps://prod-cdn-web.t-web
+ -replace-2020.tfm.co.jp/timetable/?date=20261209\nhttps://www.tfm.co.jp/lo
+ ck/koresawa/106427\nhttps://x.com/sendenbu_staff/status/212651045358533428
+ 5\nhttps://x.com/sol_info/status/2125960644243652682
 LOCATION:TOKYO FM／JFN
 URL:https://x.com/sendenbu_staff/status/2126510453585334285
 STATUS:CONFIRMED
