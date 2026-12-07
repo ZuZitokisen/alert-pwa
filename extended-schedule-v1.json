@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T05:21:16Z",
+  "generatedAt": "2026-12-07T09:16:06Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -986,9 +986,9 @@
       "category": "EVENT",
       "status": "confirmed",
       "location": "全国の映画館",
-      "note": "",
-      "sourceUrl": "https://helloproject.com/morningmusume/news/21261/",
-      "checkedAt": "2026-11-30T13:12:04Z"
+      "note": "12/7公式：109シネマズ川崎・湘南・名古屋・佐賀は劇場でのチケット販売を見合わせる可能性。一般先着は12/9 18:00まで、予定枚数に達し次第終了。購入済みチケットは有効、上映中止とは発表されていない。 https://eplus.jp/1211morningmusume-lv/ 当初告知 https://helloproject.com/morningmusume/news/21261/",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21377/",
+      "checkedAt": "2026-12-07T09:16:06Z"
     },
     {
       "id": "morningmusume-cosmos-lv-general-2026-12-05-1200",
@@ -999,9 +999,9 @@
       "category": "REMIND",
       "status": "confirmed",
       "location": "イープラス",
-      "note": "先着順。",
-      "sourceUrl": "https://helloproject.com/morningmusume/news/21261/",
-      "checkedAt": "2026-11-30T13:12:04Z"
+      "note": "12/7公式：109シネマズ川崎・湘南・名古屋・佐賀は劇場でのチケット販売を見合わせる可能性。一般先着は12/9 18:00まで、予定枚数に達し次第終了。購入済みチケットは有効、上映中止とは発表されていない。 https://eplus.jp/1211morningmusume-lv/ 当初告知 https://helloproject.com/morningmusume/news/21261/",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21377/",
+      "checkedAt": "2026-12-07T09:16:06Z"
     },
     {
       "id": "morningmusume-crossroads-2027-01-02-1800",
@@ -3264,6 +3264,45 @@
       "note": "モナキ出演。空港税関1時間SP。終了時刻は公式出演告知で未記載。",
       "sourceUrl": "https://monaki.jp/news/detail/98756",
       "checkedAt": "2026-12-07T05:21:16Z"
+    },
+    {
+      "id": "akb48-ito-momoka-qj187-panel-20261218",
+      "artistId": "akb48",
+      "title": "伊藤百花 クイック・ジャパン vol.187 発売記念パネル展",
+      "start": "2026-12-18",
+      "end": "2026-12-31",
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "HMV&BOOKS SHIBUYA 5F",
+      "note": "開催は店舗営業時間内。対象誌購入で展示パネルプレゼント企画の抽選券配布（期間内でも商品がなくなり次第終了）。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500983789",
+      "checkedAt": "2026-12-07T09:16:06Z"
+    },
+    {
+      "id": "akb48-ito-momoka-qj187-panel-result-20270102",
+      "artistId": "akb48",
+      "title": "伊藤百花 パネルプレゼント当選番号発表",
+      "start": "2027-01-02T17:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "HMV&BOOKS SHIBUYA 5F",
+      "note": "17:00以降、HMV&BOOKS SHIBUYA公式Xで当選番号発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500983789",
+      "checkedAt": "2026-12-07T09:16:06Z"
+    },
+    {
+      "id": "akb48-ito-momoka-qj187-panel-pickup-20270103",
+      "artistId": "akb48",
+      "title": "伊藤百花 パネル当選品引換期間",
+      "start": "2027-01-03",
+      "end": "2027-01-17",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "HMV&BOOKS SHIBUYA 5F",
+      "note": "対象店舗5階レジで当選番号記載の抽選券と引換。発送対応なし。営業時間内。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500983789",
+      "checkedAt": "2026-12-07T09:16:06Z"
     }
   ]
 }
