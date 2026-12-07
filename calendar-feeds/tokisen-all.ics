@@ -200,19 +200,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-21ffc304e19d16afa2ff0f8f89ea4d4f139f28ab80eae2980c724b3dd4efb
  2b0@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261124T111647Z
+DTSTAMP:20261207T052116Z
 CREATED:20261111T093246Z
-LAST-MODIFIED:20261124T111647Z
-SEQUENCE:2
+LAST-MODIFIED:20261207T052116Z
+SEQUENCE:3
 DTSTART:20261212T080000Z
 SUMMARY:どきどきクリスマスパーティー2026
-DESCRIPTION:終了時刻は未発表。 12/12・13公演の通常指定席
- は完売。注釈付き指定席は11/26 18:00からチケットぴあで
- 先着販売、10\,800円（税込）。数量限定で売り切れ次第
- 終了。着席指定の販売なし。席番号は各公演当日に表
- 示。見えにくい・聴き取りづらい場合があります。\n本
- 人側の公式発表で確認。\nhttps://toki-sen.com/contents/1124898\n
- https://toki-sen.com/contents/1130907?tag=all
+DESCRIPTION:12/7公式告知：通常指定席・注釈付き指定席を
+ 含む全席種完売。12/13公演はテラサ独占生配信（https://n
+ avi.telasa.jp/tokikuri2026/）。開演は17:00、終演時刻未発表。
+ 席番号は公演当日の表示。\n12/7本人公式告知で全席種
+ 完売・両日開演日時確認。\nhttps://toki-sen.com/contents/112489
+ 8\nhttps://toki-sen.com/contents/1130907?tag=all\nhttps://toki-sen.com/con
+ tents/1135432
 LOCATION:京王アリーナTOKYO
 URL:https://toki-sen.com/contents/1124898
 STATUS:CONFIRMED
@@ -221,19 +221,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-42973db43d298a736833bb992696073192b0ee36cacf24e3e49556b10d218
  f1b@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261124T111647Z
+DTSTAMP:20261207T052116Z
 CREATED:20261111T093246Z
-LAST-MODIFIED:20261124T111647Z
-SEQUENCE:2
+LAST-MODIFIED:20261207T052116Z
+SEQUENCE:3
 DTSTART:20261213T060000Z
 SUMMARY:どきどきクリスマスパーティー2026
-DESCRIPTION:終了時刻は未発表。 12/12・13公演の通常指定席
- は完売。注釈付き指定席は11/26 18:00からチケットぴあで
- 先着販売、10\,800円（税込）。数量限定で売り切れ次第
- 終了。着席指定の販売なし。席番号は各公演当日に表
- 示。見えにくい・聴き取りづらい場合があります。\n本
- 人側の公式発表で確認。\nhttps://toki-sen.com/contents/1124898\n
- https://toki-sen.com/contents/1130907?tag=all
+DESCRIPTION:12/7公式告知：通常指定席・注釈付き指定席を
+ 含む全席種完売。12/13公演はテラサ独占生配信（https://n
+ avi.telasa.jp/tokikuri2026/）。開演は15:00、終演時刻未発表。
+ 席番号は公演当日の表示。\n12/7本人公式告知で全席種
+ 完売・両日開演日時確認。\nhttps://toki-sen.com/contents/112489
+ 8\nhttps://toki-sen.com/contents/1130907?tag=all\nhttps://toki-sen.com/con
+ tents/1135432
 LOCATION:京王アリーナTOKYO
 URL:https://toki-sen.com/contents/1124898
 STATUS:CONFIRMED
@@ -294,19 +294,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-406432ece698f32b0d86ad34de15ce88e6e2016dbff647559651fd193b74d
  8bf@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261124T111647Z
+DTSTAMP:20261207T052116Z
 CREATED:20261124T111647Z
-LAST-MODIFIED:20261124T111647Z
-SEQUENCE:0
+LAST-MODIFIED:20261207T052116Z
+SEQUENCE:1
 DTSTART:20261126T090000Z
 SUMMARY:どきどきクリスマスパーティー2026 注釈付き指定
  席 先着販売開始
-DESCRIPTION:12/12・13公演の通常指定席は完売。注釈付き指
- 定席は11/26 18:00からチケットぴあで先着販売、10\,800円
- （税込）。数量限定で売り切れ次第終了。着席指定の
- 販売なし。席番号は各公演当日に表示。見えにくい・
- 聴き取りづらい場合があります。\n本人公式の個別告知
- で確認。\nhttps://toki-sen.com/contents/1130907?tag=all
+DESCRIPTION:12/7公式告知：通常指定席・注釈付き指定席を
+ 含む全席種完売。12/13公演はテラサ独占生配信（https://n
+ avi.telasa.jp/tokikuri2026/）。注釈付き指定席は11/26 18:00から
+ 先着販売された。\n12/7本人公式告知で全席種完売・両
+ 日開演日時確認。\nhttps://toki-sen.com/contents/1130907?tag=all\nh
+ ttps://toki-sen.com/contents/1135432
 LOCATION:チケットぴあ（オンライン）
 URL:https://toki-sen.com/contents/1130907?tag=all
 STATUS:CONFIRMED
