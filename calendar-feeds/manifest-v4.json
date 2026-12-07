@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-06T06:32:33Z",
-  "dataGeneratedAt": "2026-12-06T06:32:33Z",
+  "dataVersion": "hourly-2026-12-07T03:18:58Z",
+  "dataGeneratedAt": "2026-12-07T03:18:58Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "9c8ce951a7a202c7a2f99892de25fc1e1d57999a9c9d5504f117f9ff009b52b3",
+  "inputSha256": "9b11b1f537a9b13ed91aebfeb1279c9f3b7c281be712522a7eef26be60e5b8a3",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all.ics",
-      "count": 66,
+      "count": 71,
       "omittedUnknownDate": 0,
-      "sha256": "1a72e89051bf23094536a0fa3b4980bf92f6c2cae6682c7ac163b611b497e1d7"
+      "sha256": "78e6de9cd637a9ca5929a1d1e16fee569f414ba1a22e0beaf0f4558c817d2d6a"
     },
     {
       "id": "tohokusan-live",
@@ -226,9 +226,9 @@
       "category": "live",
       "label": "いぎなり東北産 / ライブ・イベント",
       "path": "calendar-feeds/tohokusan-live.ics",
-      "count": 24,
+      "count": 25,
       "omittedUnknownDate": 0,
-      "sha256": "f818507a85aad7842ff442fe4d623aaa5daf3c3fe51d60f818a02343a12bff01"
+      "sha256": "88cb470ffba58d07a947fc782f04884bc96e1e1cd77c33c5e6dd9f3154189aff"
     },
     {
       "id": "tohokusan-benefit",
@@ -236,9 +236,9 @@
       "category": "benefit",
       "label": "いぎなり東北産 / 特典会・応募",
       "path": "calendar-feeds/tohokusan-benefit.ics",
-      "count": 16,
+      "count": 20,
       "omittedUnknownDate": 0,
-      "sha256": "9dbc11130034a5cc9fbfd2c37b4698bea85bbde6ade8f0f3cce1655946c93830"
+      "sha256": "d8b3e1b59876af2c192cdc929edfc2adba680a06dca1f37a506f4397f3cef7b8"
     },
     {
       "id": "tohokusan-media",

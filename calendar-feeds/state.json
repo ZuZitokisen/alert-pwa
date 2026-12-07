@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-06T06:32:33Z",
-  "dataGeneratedAt": "2026-12-06T06:32:33Z",
-  "inputSha256": "61df41603312728c733b0ea5cfd386674a61afb2188f679680a557aa8472519e",
+  "dataVersion": "hourly-2026-12-07T03:18:58Z",
+  "dataGeneratedAt": "2026-12-07T03:18:58Z",
+  "inputSha256": "2ad1b313188a6f0421d937ac305e90eff0fd5f0e06a8376413e3964bb02ed30d",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -492,6 +492,102 @@
       "memberships": [
         "batten-all",
         "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-chupi-talkport-202612-open\"]",
+      "uid": "public-v1-430284bff390f688059055f9da64b1f97adb557f9f592961e5a4357678b483ba@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-chupi-talkport-202612-open",
+        "category": "benefit",
+        "title": "「ちゅぴ」オンラインtalkportサイン会 受付開始",
+        "start": "2026-12-07T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "talkport（オンライン）",
+        "publicNote": "12/9・12/11分。受付詳細 https://talkport.com/a/battengirls/438\n本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1135350"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-07T03:18:58Z",
+      "modified": "2026-12-07T03:18:58Z",
+      "lastTiming": {
+        "start": "2026-12-07T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-chupi-talkport-20261209\"]",
+      "uid": "public-v1-ac3230cd1bdb1f38474190026873eb2375c02f5f115f37f753e829cb916bf4d8@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-chupi-talkport-20261209",
+        "category": "live",
+        "title": "「ちゅぴ」オンラインtalkportサイン会",
+        "start": "2026-12-09T18:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "talkport（オンライン）",
+        "publicNote": "蒼井りるあ・柳美舞・逢里みう・日南心那。12/7 20:00受付開始。\n本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1135350"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-07T03:18:58Z",
+      "modified": "2026-12-07T03:18:58Z",
+      "lastTiming": {
+        "start": "2026-12-09T18:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-live"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-chupi-talkport-20261211\"]",
+      "uid": "public-v1-c6e7c9f6897a1df728b5852d8d15599557c1d49db465f3fb26aca397a977b6a7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-chupi-talkport-20261211",
+        "category": "live",
+        "title": "「ちゅぴ」オンラインtalkportサイン会",
+        "start": "2026-12-11T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "talkport（オンライン）",
+        "publicNote": "希山愛・上田理子・春乃きいな。12/7 20:00受付開始。\n本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1135350"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-07T03:18:58Z",
+      "modified": "2026-12-07T03:18:58Z",
+      "lastTiming": {
+        "start": "2026-12-11T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-live"
       ]
     },
     {
@@ -16159,28 +16255,188 @@
         "source": "curated-calendar",
         "id": "tohokusan-yearend-benefit-20261212",
         "category": "live",
-        "title": "いぎなり年末大特典会2026",
-        "start": "2026-12-12",
+        "title": "いぎなり年末大特典会2026 Aグループ",
+        "start": "2026-12-12T16:30:00+09:00",
         "end": null,
         "allDay": false,
         "location": "錦糸町マルイ8F すみだ産業会館",
-        "publicNote": "生誕祭衣装でのABランダムツーショット会。ライブ・トークなし。開始時刻など追加詳細は未発表。\n本人公式の告知で開催日・受付情報を確認。未発表の時刻は補完していません。",
+        "publicNote": "生誕祭衣装でのランダムツーショット会。律月ひかる、北美梨寧、安杜羽加、吉瀬真珠。ライブ・トークなし。購入整理券は12/11 19:00〜12/12 13:00先着。\n本人公式の更新詳細で開始時刻確認。終了未発表。",
         "status": "confirmed",
         "sourceUrls": [
           "https://madeintohoku.com/contents/1127435"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-19T09:46:35.640Z",
-      "modified": "2026-11-19T09:46:35.640Z",
+      "modified": "2026-12-07T03:18:58Z",
       "lastTiming": {
-        "start": "2026-12-12",
+        "start": "2026-12-12T16:30:00+09:00",
         "end": null,
         "allDay": false
       },
       "memberships": [
         "tohokusan-all",
         "tohokusan-live"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-yearend-benefit-20261212-b\"]",
+      "uid": "public-v1-0b79ef2d2bd42fd1e7801cfff8372d539d710245c88583c57e07d2671623c334@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-yearend-benefit-20261212-b",
+        "category": "live",
+        "title": "いぎなり年末大特典会2026 Bグループ",
+        "start": "2026-12-12T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "錦糸町マルイ8F すみだ産業会館",
+        "publicNote": "葉月結菜、橘花怜、桜ひなの、伊達花彩、藤谷美海（18:30から参加）。ランダムツーショット会、ライブ・トークなし。\n本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1127435"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-07T03:18:58Z",
+      "modified": "2026-12-07T03:18:58Z",
+      "lastTiming": {
+        "start": "2026-12-12T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-yearend-benefit-20261212-close\"]",
+      "uid": "public-v1-8d7bdceec5f9e3bf9147ca0e8a96031e1dce9614107bc4d5bb918ba783d85e55@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-yearend-benefit-20261212-close",
+        "category": "benefit",
+        "title": "年末大特典会 購入整理券先着受付締切",
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "LivePocket",
+        "publicNote": "上限に達し次第終了。https://livepocket.jp/e/mq8px\n本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1127435"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-07T03:18:58Z",
+      "modified": "2026-12-07T03:18:58Z",
+      "lastTiming": {
+        "start": "2026-12-12T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-yearend-benefit-20261212-open\"]",
+      "uid": "public-v1-378f7c2989f18773e101bd681bfb4ea303c0ec3f0626e1a6c7103f408061b882@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-yearend-benefit-20261212-open",
+        "category": "benefit",
+        "title": "年末大特典会 購入整理券先着受付開始",
+        "start": "2026-12-11T19:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "LivePocket",
+        "publicNote": "無料・先着。上限に達し次第終了。12/12 13:00締切。https://livepocket.jp/e/mq8px\n本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1127435"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-07T03:18:58Z",
+      "modified": "2026-12-07T03:18:58Z",
+      "lastTiming": {
+        "start": "2026-12-11T19:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-yearend-benefit-20261212-sale\"]",
+      "uid": "public-v1-b950b5400d7a0917a68158dddf559a0be90dc8a40e8f27fecfe016cc85bb788c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-yearend-benefit-20261212-sale",
+        "category": "benefit",
+        "title": "年末大特典会 対象商品販売開始",
+        "start": "2026-12-12T14:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "錦糸町マルイ8F すみだ産業会館",
+        "publicNote": "特設カウンターで特典券配布。整理番号1〜100は13:50集合。整理券なし/追加購入は16:00予定、状況による。\n本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1127435"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-07T03:18:58Z",
+      "modified": "2026-12-07T03:18:58Z",
+      "lastTiming": {
+        "start": "2026-12-12T14:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-yearend-benefit-20261212-view\"]",
+      "uid": "public-v1-c0e1fa0075354d0bf5faa829d6c8a957ef82cb183a007a3086b5e8c469eb5d9f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-yearend-benefit-20261212-view",
+        "category": "benefit",
+        "title": "年末大特典会 購入整理券ページ公開",
+        "start": "2026-12-10T19:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "LivePocket",
+        "publicNote": "閲覧開始。受付は翌11日19:00。https://livepocket.jp/e/mq8px\n本人公式の告知で確認。終了時刻は未発表のため補完していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1127435"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-07T03:18:58Z",
+      "modified": "2026-12-07T03:18:58Z",
+      "lastTiming": {
+        "start": "2026-12-10T19:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
       ]
     },
     {
@@ -24257,5 +24513,5 @@
       ]
     }
   ],
-  "integritySha256": "65c145a139f45876695c8c25d24a0d450b42ad10466d83828921aab5b08311b2"
+  "integritySha256": "12d4c4910ab20bdb7c35a969bb5d569ae3fd57305244ea6f827508b351ffc75f"
 }
