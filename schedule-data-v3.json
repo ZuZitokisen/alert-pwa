@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-07T03:18:58Z",
-  "generatedAt": "2026-12-07T03:18:58Z",
+  "version": "hourly-2026-12-07T05:21:16Z",
+  "generatedAt": "2026-12-07T05:21:16Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -5382,8 +5382,8 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "京王アリーナTOKYO",
-      "note": "終了時刻は未発表。 12/12・13公演の通常指定席は完売。注釈付き指定席は11/26 18:00からチケットぴあで先着販売、10,800円（税込）。数量限定で売り切れ次第終了。着席指定の販売なし。席番号は各公演当日に表示。見えにくい・聴き取りづらい場合があります。",
-      "evidence": "本人側の公式発表で確認。",
+      "note": "12/7公式告知：通常指定席・注釈付き指定席を含む全席種完売。12/13公演はテラサ独占生配信（https://navi.telasa.jp/tokikuri2026/）。開演は17:00、終演時刻未発表。席番号は公演当日の表示。",
+      "evidence": "12/7本人公式告知で全席種完売・両日開演日時確認。",
       "sourceUrl": "https://toki-sen.com/contents/1124898",
       "sources": [
         {
@@ -5395,9 +5395,14 @@
           "url": "https://toki-sen.com/contents/1130907?tag=all",
           "type": "artist_official",
           "checkedAt": "2026-11-24T11:16:47Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1135432",
+          "type": "artist_official",
+          "checkedAt": "2026-12-07T05:21:16Z"
         }
       ],
-      "checkedAt": "2026-11-24T11:16:47Z",
+      "checkedAt": "2026-12-07T05:21:16Z",
       "timings": [
         {
           "label": "イベント開場",
@@ -5487,8 +5492,8 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "京王アリーナTOKYO",
-      "note": "終了時刻は未発表。 12/12・13公演の通常指定席は完売。注釈付き指定席は11/26 18:00からチケットぴあで先着販売、10,800円（税込）。数量限定で売り切れ次第終了。着席指定の販売なし。席番号は各公演当日に表示。見えにくい・聴き取りづらい場合があります。",
-      "evidence": "本人側の公式発表で確認。",
+      "note": "12/7公式告知：通常指定席・注釈付き指定席を含む全席種完売。12/13公演はテラサ独占生配信（https://navi.telasa.jp/tokikuri2026/）。開演は15:00、終演時刻未発表。席番号は公演当日の表示。",
+      "evidence": "12/7本人公式告知で全席種完売・両日開演日時確認。",
       "sourceUrl": "https://toki-sen.com/contents/1124898",
       "sources": [
         {
@@ -5500,9 +5505,14 @@
           "url": "https://toki-sen.com/contents/1130907?tag=all",
           "type": "artist_official",
           "checkedAt": "2026-11-24T11:16:47Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1135432",
+          "type": "artist_official",
+          "checkedAt": "2026-12-07T05:21:16Z"
         }
       ],
-      "checkedAt": "2026-11-24T11:16:47Z",
+      "checkedAt": "2026-12-07T05:21:16Z",
       "timings": [
         {
           "label": "イベント開場",
@@ -13728,17 +13738,22 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "チケットぴあ（オンライン）",
-      "note": "12/12・13公演の通常指定席は完売。注釈付き指定席は11/26 18:00からチケットぴあで先着販売、10,800円（税込）。数量限定で売り切れ次第終了。着席指定の販売なし。席番号は各公演当日に表示。見えにくい・聴き取りづらい場合があります。",
-      "evidence": "本人公式の個別告知で確認。",
+      "note": "12/7公式告知：通常指定席・注釈付き指定席を含む全席種完売。12/13公演はテラサ独占生配信（https://navi.telasa.jp/tokikuri2026/）。注釈付き指定席は11/26 18:00から先着販売された。",
+      "evidence": "12/7本人公式告知で全席種完売・両日開演日時確認。",
       "sourceUrl": "https://toki-sen.com/contents/1130907?tag=all",
       "sources": [
         {
           "url": "https://toki-sen.com/contents/1130907?tag=all",
           "type": "artist_official",
           "checkedAt": "2026-11-24T11:16:47Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1135432",
+          "type": "artist_official",
+          "checkedAt": "2026-12-07T05:21:16Z"
         }
       ],
-      "checkedAt": "2026-11-24T11:16:47Z",
+      "checkedAt": "2026-12-07T05:21:16Z",
       "timings": [
         {
           "label": "注釈付き指定席販売開始",
