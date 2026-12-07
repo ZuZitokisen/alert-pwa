@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T11:25:22Z",
+  "generatedAt": "2026-12-07T13:22:01Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3407,6 +3407,19 @@
       "note": "入場無料。ステージ前エリア入場16:30。17:00〜19:00はイベント全体の時間で、モナキ個別出演時刻は未発表。公式主催 https://tokyo-nighttime-project.jp/tbr/",
       "sourceUrl": "https://monaki.jp/news/detail/98810",
       "checkedAt": "2026-12-07T11:25:22Z"
+    },
+    {
+      "id": "monaki-netflix-depachoco-20261207",
+      "artistId": "monaki",
+      "title": "Netflix「デパチョコ」第7話 悪い顔選手権ビヨンド 配信",
+      "start": "2026-12-07",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "Netflix",
+      "note": "モナキ・モナキP酒井一圭出演。Netflix公式第7話（24分）、12/7配信開始。個別エピソードの正確な配信時刻・終了期限は未確認。https://www.netflix.com/jp/title/83338523",
+      "sourceUrl": "https://monaki.jp/news/detail/98815",
+      "checkedAt": "2026-12-07T13:22:01Z"
     }
   ]
 }
