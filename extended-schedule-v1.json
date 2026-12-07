@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T15:25:07Z",
+  "generatedAt": "2026-12-07T05:21:16Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3251,6 +3251,19 @@
       "note": "12/6 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26120602/",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/500815745",
       "checkedAt": "2026-12-06T15:25:07Z"
+    },
+    {
+      "id": "monaki-toppa-20261210",
+      "artistId": "monaki",
+      "title": "日本テレビ「THE突破ファイル」",
+      "start": "2026-12-10T19:00:00+09:00",
+      "end": null,
+      "category": "TV",
+      "status": "confirmed",
+      "location": "日本テレビ",
+      "note": "モナキ出演。空港税関1時間SP。終了時刻は公式出演告知で未記載。",
+      "sourceUrl": "https://monaki.jp/news/detail/98756",
+      "checkedAt": "2026-12-07T05:21:16Z"
     }
   ]
 }
