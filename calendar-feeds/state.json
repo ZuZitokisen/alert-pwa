@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-07T11:25:22Z",
-  "dataGeneratedAt": "2026-12-07T11:25:22Z",
-  "inputSha256": "e259527a7e44bad378e956d8c9e3f3a8cb74836018d324b33d47e3ff6f4f7b9f",
+  "dataVersion": "hourly-2026-12-07T23:44:22Z",
+  "dataGeneratedAt": "2026-12-07T23:44:22Z",
+  "inputSha256": "7b114a6a8239f530a55d42f2d6edb71f18394e5ed82b75c7da8310ec7f089c3f",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -17568,23 +17568,26 @@
         "id": "tokisen-hiyori-koresawa-locks-20261208",
         "category": "media",
         "title": "吉川ひより TOKYO FM「コレサワLOCKS!」",
-        "start": "2026-12-08",
-        "end": null,
+        "start": "2026-12-08T22:15:00+09:00",
+        "end": "2026-12-08T22:30:00+09:00",
         "allDay": false,
         "location": "TOKYO FM／JFN",
-        "publicNote": "個別回の開始・終了時刻は未確認。\n本人公式X（11/28）と番組公式X（11/26）の両投稿内容を公開検索索引で照合。X原ページ直接取得は403。",
+        "publicNote": "番組公式の当日放送枠22:15〜22:30。吉川ひよりがゲスト出演。\n放送局公式の当日番組案内と番組公式告知（12/7に両日出演を明記）を確認。既存本人公式Xも維持。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://www.tfm.co.jp/lock/koresawa/106427",
+          "https://www.tfm.co.jp/lock/staff_renew/106519",
           "https://x.com/sendenbu_staff/status/2126510453585334285",
           "https://x.com/sol_info/status/2125960644243652682"
-        ]
+        ],
+        "sourceUrl": "https://x.com/sendenbu_staff/status/2126510453585334285"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-28T19:15:32Z",
-      "modified": "2026-11-28T19:15:32Z",
+      "modified": "2026-12-07T23:44:22Z",
       "lastTiming": {
-        "start": "2026-12-08",
-        "end": null,
+        "start": "2026-12-08T22:15:00+09:00",
+        "end": "2026-12-08T22:30:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -17601,22 +17604,25 @@
         "id": "tokisen-hiyori-koresawa-locks-20261209",
         "category": "media",
         "title": "吉川ひより TOKYO FM「コレサワLOCKS!」",
-        "start": "2026-12-09",
+        "start": "2026-12-09T22:15:00+09:00",
         "end": null,
         "allDay": false,
         "location": "TOKYO FM／JFN",
-        "publicNote": "個別回の開始・終了時刻は未確認。\n本人公式X（11/28）と番組公式X（11/26）の両投稿内容を公開検索索引で照合。X原ページ直接取得は403。",
+        "publicNote": "番組公式番組表で22:15開始を確認。吉川ひよりが前日に続きゲスト出演。弾き語りへの参加は可能性のみ。終了時刻は当日番組表に明記なし。\n放送局公式の当日番組案内と番組公式告知（12/7に両日出演を明記）を確認。既存本人公式Xも維持。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://prod-cdn-web.t-web-replace-2020.tfm.co.jp/timetable/?date=20261209",
+          "https://www.tfm.co.jp/lock/koresawa/106427",
           "https://x.com/sendenbu_staff/status/2126510453585334285",
           "https://x.com/sol_info/status/2125960644243652682"
-        ]
+        ],
+        "sourceUrl": "https://x.com/sendenbu_staff/status/2126510453585334285"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-28T19:15:32Z",
-      "modified": "2026-11-28T19:15:32Z",
+      "modified": "2026-12-07T23:44:22Z",
       "lastTiming": {
-        "start": "2026-12-09",
+        "start": "2026-12-09T22:15:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -24580,5 +24586,5 @@
       ]
     }
   ],
-  "integritySha256": "cb6b23406b4ddeac84e292498899b1142c79c190785f9fe8baa22daee8d82c74"
+  "integritySha256": "72f5561b5d2cec9c948c24eb796a21267de76682ca6c6ed38edc541afedf75f7"
 }
