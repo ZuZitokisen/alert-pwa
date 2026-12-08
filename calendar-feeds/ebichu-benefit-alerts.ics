@@ -980,10 +980,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-cb0b7717061b53992a8d1b9f46137290d8c5c6b93ca241770e256f6a912d4
  9a0@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261125T052005Z
+DTSTAMP:20261208T091544Z
 CREATED:20261125T052005Z
-LAST-MODIFIED:20261125T052005Z
-SEQUENCE:0
+LAST-MODIFIED:20261208T091544Z
+SEQUENCE:1
 DTSTART:20270110T010000Z
 DTEND:20270110T110000Z
 SUMMARY:「スーパーブルー」個別握手会・2ショット会
@@ -991,8 +991,12 @@ DESCRIPTION:第1部10:00〜11:00握手、第2部11:30〜12:30・第3部13:0
  0〜14:00・第4部14:30〜15:30は2ショット、第5部16:00〜17:00握
  手、第6部17:30〜18:30・第7部19:00〜20:00は2ショット。中山
  莉子欠席。forTUNE music抽選購入対象。各部受付は開始20
- 分前から終了30分前まで。\n私立恵比寿中学公式ニュー
- スで確認。\nhttps://www.shiritsuebichu.jp/news/16252/
+ 分前から終了30分前まで。 12/8公式：第2部Chooseみー！、
+ 第3部うさ耳、第4部釣り、第6部えびチリハート、第7部
+ 強火でファイヤー！の指定ポーズを公開。 https://www.shir
+ itsuebichu.jp/news/16322/\n私立恵比寿中学公式ニュースで確
+ 認。\nhttps://www.shiritsuebichu.jp/news/16252/\nhttps://www.shiritsuebi
+ chu.jp/news/16322/
 LOCATION:ニューピアホール
 URL:https://www.shiritsuebichu.jp/news/16252/
 STATUS:CONFIRMED
@@ -1011,10 +1015,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-9124d05165d038cc5cc48c6f261d32a0487d902bdfdaa729af9bada6589a2
  155@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261125T052005Z
+DTSTAMP:20261208T091544Z
 CREATED:20261125T052005Z
-LAST-MODIFIED:20261125T052005Z
-SEQUENCE:0
+LAST-MODIFIED:20261208T091544Z
+SEQUENCE:1
 DTSTART:20270221T010000Z
 DTEND:20270221T110000Z
 SUMMARY:「スーパーブルー」個別握手会・2ショット会
@@ -1022,8 +1026,13 @@ DESCRIPTION:第1部10:00〜11:00握手、第2部11:30〜12:30・第3部13:0
  0〜14:00・第4部14:30〜15:30は2ショット、第5部16:00〜17:00握
  手、第6部17:30〜18:30・第7部19:00〜20:00は2ショット。中山
  莉子欠席。forTUNE music抽選購入対象。各部受付は開始20
- 分前から終了30分前まで。\n私立恵比寿中学公式ニュー
- スで確認。\nhttps://www.shiritsuebichu.jp/news/16252/
+ 分前から終了30分前まで。 12/8公式：第2部ハート、第3
+ 部アーティスト写真あるある、第4部野鳥、第6部焚火、
+ 第7部トンチキ☆大笑顔の指定ポーズを公開。第7部衣装
+ は予定のSOEからトンチキ☆クリスマス！衣装に変更。 h
+ ttps://www.shiritsuebichu.jp/news/16322/\n私立恵比寿中学公式ニ
+ ュースで確認。\nhttps://www.shiritsuebichu.jp/news/16252/\nhttps://
+ www.shiritsuebichu.jp/news/16322/
 LOCATION:ニューピアホール
 URL:https://www.shiritsuebichu.jp/news/16252/
 STATUS:CONFIRMED
@@ -1121,6 +1130,65 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:「スーパーブルー」特典会 第6次抽選締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-2ef577442ea3721dda2eb703e33e51bfa1d7984e7b8c4830fe8e4e6d752ac
+ e39@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261208T091544Z
+CREATED:20261208T091544Z
+LAST-MODIFIED:20261208T091544Z
+SEQUENCE:0
+DTSTART:20261208T090000Z
+SUMMARY:「スーパーブルー」特典会 第6次抽選受付開始
+DESCRIPTION:1/10・2/21特典会の第6次抽選。受付12/8 18:00〜12/10
+  14:00、結果連絡12/10 18:00以降順次。申込先 https://fortunemu
+ sic.jp/\n私立恵比寿中学公式ニュースで確認。\nhttps://www.
+ shiritsuebichu.jp/news/16252/
+LOCATION:forTUNE music
+URL:https://www.shiritsuebichu.jp/news/16252/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10H
+DESCRIPTION:「スーパーブルー」特典会 第6次抽選受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「スーパーブルー」特典会 第6次抽選受付開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-463ba87c9f5fa3dac7d736b189da967e83575c993eaa798a3f5bb25655f9a
+ e37@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261208T091544Z
+CREATED:20261208T091544Z
+LAST-MODIFIED:20261208T091544Z
+SEQUENCE:0
+DTSTART:20261210T090000Z
+SUMMARY:「スーパーブルー」特典会 第6次抽選結果連絡予
+ 定
+DESCRIPTION:1/10・2/21特典会の第6次抽選。受付12/8 18:00〜12/10
+  14:00、結果連絡12/10 18:00以降順次。申込先 https://fortunemu
+ sic.jp/\n私立恵比寿中学公式ニュースで確認。\nhttps://www.
+ shiritsuebichu.jp/news/16252/
+LOCATION:forTUNE music
+URL:https://www.shiritsuebichu.jp/news/16252/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10H
+DESCRIPTION:「スーパーブルー」特典会 第6次抽選結果連絡
+ 予定
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「スーパーブルー」特典会 第6次抽選結果連絡
+ 予定
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

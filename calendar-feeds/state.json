@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-08T07:18:29Z",
-  "dataGeneratedAt": "2026-12-08T07:18:29Z",
-  "inputSha256": "5ed1e813eb1b95c6154fb10654e0b92f3efede0cb547fc7fabf4752337b5c76c",
+  "dataVersion": "hourly-2026-12-08T09:15:44Z",
+  "dataGeneratedAt": "2026-12-08T09:15:44Z",
+  "inputSha256": "2cdde79c1d9b00ba34bc1a7a4e83cfb4fda444150c633b82b426e34f8a195649",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -7573,15 +7573,16 @@
         "end": "2027-01-10T20:00:00+09:00",
         "allDay": false,
         "location": "ニューピアホール",
-        "publicNote": "第1部10:00〜11:00握手、第2部11:30〜12:30・第3部13:00〜14:00・第4部14:30〜15:30は2ショット、第5部16:00〜17:00握手、第6部17:30〜18:30・第7部19:00〜20:00は2ショット。中山莉子欠席。forTUNE music抽選購入対象。各部受付は開始20分前から終了30分前まで。\n私立恵比寿中学公式ニュースで確認。",
+        "publicNote": "第1部10:00〜11:00握手、第2部11:30〜12:30・第3部13:00〜14:00・第4部14:30〜15:30は2ショット、第5部16:00〜17:00握手、第6部17:30〜18:30・第7部19:00〜20:00は2ショット。中山莉子欠席。forTUNE music抽選購入対象。各部受付は開始20分前から終了30分前まで。 12/8公式：第2部Chooseみー！、第3部うさ耳、第4部釣り、第6部えびチリハート、第7部強火でファイヤー！の指定ポーズを公開。 https://www.shiritsuebichu.jp/news/16322/\n私立恵比寿中学公式ニュースで確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://www.shiritsuebichu.jp/news/16252/"
+          "https://www.shiritsuebichu.jp/news/16252/",
+          "https://www.shiritsuebichu.jp/news/16322/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-25T05:20:05Z",
-      "modified": "2026-11-25T05:20:05Z",
+      "modified": "2026-12-08T09:15:44Z",
       "lastTiming": {
         "start": "2027-01-10T10:00:00+09:00",
         "end": "2027-01-10T20:00:00+09:00",
@@ -7605,15 +7606,16 @@
         "end": "2027-02-21T20:00:00+09:00",
         "allDay": false,
         "location": "ニューピアホール",
-        "publicNote": "第1部10:00〜11:00握手、第2部11:30〜12:30・第3部13:00〜14:00・第4部14:30〜15:30は2ショット、第5部16:00〜17:00握手、第6部17:30〜18:30・第7部19:00〜20:00は2ショット。中山莉子欠席。forTUNE music抽選購入対象。各部受付は開始20分前から終了30分前まで。\n私立恵比寿中学公式ニュースで確認。",
+        "publicNote": "第1部10:00〜11:00握手、第2部11:30〜12:30・第3部13:00〜14:00・第4部14:30〜15:30は2ショット、第5部16:00〜17:00握手、第6部17:30〜18:30・第7部19:00〜20:00は2ショット。中山莉子欠席。forTUNE music抽選購入対象。各部受付は開始20分前から終了30分前まで。 12/8公式：第2部ハート、第3部アーティスト写真あるある、第4部野鳥、第6部焚火、第7部トンチキ☆大笑顔の指定ポーズを公開。第7部衣装は予定のSOEからトンチキ☆クリスマス！衣装に変更。 https://www.shiritsuebichu.jp/news/16322/\n私立恵比寿中学公式ニュースで確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://www.shiritsuebichu.jp/news/16252/"
+          "https://www.shiritsuebichu.jp/news/16252/",
+          "https://www.shiritsuebichu.jp/news/16322/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-25T05:20:05Z",
-      "modified": "2026-11-25T05:20:05Z",
+      "modified": "2026-12-08T09:15:44Z",
       "lastTiming": {
         "start": "2027-02-21T10:00:00+09:00",
         "end": "2027-02-21T20:00:00+09:00",
@@ -7712,6 +7714,70 @@
       "modified": "2026-11-25T05:20:05Z",
       "lastTiming": {
         "start": "2026-12-10T14:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-superblue-fortune-round6-open\"]",
+      "uid": "public-v1-2ef577442ea3721dda2eb703e33e51bfa1d7984e7b8c4830fe8e4e6d752ace39@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-superblue-fortune-round6-open",
+        "category": "benefit",
+        "title": "「スーパーブルー」特典会 第6次抽選受付開始",
+        "start": "2026-12-08T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "forTUNE music",
+        "publicNote": "1/10・2/21特典会の第6次抽選。受付12/8 18:00〜12/10 14:00、結果連絡12/10 18:00以降順次。申込先 https://fortunemusic.jp/\n私立恵比寿中学公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16252/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-08T09:15:44Z",
+      "modified": "2026-12-08T09:15:44Z",
+      "lastTiming": {
+        "start": "2026-12-08T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-superblue-fortune-round6-result\"]",
+      "uid": "public-v1-463ba87c9f5fa3dac7d736b189da967e83575c993eaa798a3f5bb25655f9ae37@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-superblue-fortune-round6-result",
+        "category": "benefit",
+        "title": "「スーパーブルー」特典会 第6次抽選結果連絡予定",
+        "start": "2026-12-10T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "forTUNE music",
+        "publicNote": "1/10・2/21特典会の第6次抽選。受付12/8 18:00〜12/10 14:00、結果連絡12/10 18:00以降順次。申込先 https://fortunemusic.jp/\n私立恵比寿中学公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16252/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-08T09:15:44Z",
+      "modified": "2026-12-08T09:15:44Z",
+      "lastTiming": {
+        "start": "2026-12-10T18:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -24816,5 +24882,5 @@
       ]
     }
   ],
-  "integritySha256": "83d03977e45af774c52f34fe9448a5a7f1ba35073c67aced5f72b0c09cb0a47d"
+  "integritySha256": "2c4e25aa87dfaa29ea34e556cf57434bbd2a196b08cfbd17af8e28241bfc46da"
 }
