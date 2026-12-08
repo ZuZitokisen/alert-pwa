@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-08T09:15:44Z",
-  "dataGeneratedAt": "2026-12-08T09:15:44Z",
-  "inputSha256": "2cdde79c1d9b00ba34bc1a7a4e83cfb4fda444150c633b82b426e34f8a195649",
+  "dataVersion": "hourly-2026-12-08T11:19:36Z",
+  "dataGeneratedAt": "2026-12-08T11:19:36Z",
+  "inputSha256": "f64fea46c2ed2b653fc4faeb89d82799da2b8b2a8699bad805af6e30011bf63d",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -13316,6 +13316,39 @@
       ]
     },
     {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-1391-sales\"]",
+      "uid": "public-v1-62e83df0e62b9b6168ca79d3d048917f0a36108e76db120e1cfecc14edd325a6@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-1391-sales",
+        "category": "benefit",
+        "title": "メジャーデビュー記念！全国ごあいさつフリーライブツアー 池袋 対象商品販売・配券開始",
+        "start": "2026-12-20T10:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "animate hall BLACK（アニメイト池袋本店 北館9F）",
+        "publicNote": "対象PHOTO SET vol.7/8、各1,000円。購入1,000円毎に特典券1枚、または4,000円毎にサイン会参加券1枚。優先入場券・特典券はなくなり次第。サイン対象のOFFICIAL GOODS当日販売なし。\n本人公式12/8詳細発表で開演、販売、入場時刻を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://straight-angeli.com/news/item-1391/",
+          "https://straight-angeli.com/schedule/item-1370/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-08T11:19:36Z",
+      "modified": "2026-12-08T11:19:36Z",
+      "lastTiming": {
+        "start": "2026-12-20T10:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-benefit"
+      ]
+    },
+    {
       "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-hourly-official-item-1345\"]",
       "uid": "public-v1-b6f07de538ca39cfc8635007275c8d3f13e8adc2ee9a76c94f2de421d759454f@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -13354,28 +13387,30 @@
         "artistId": "straightangeli",
         "source": "curated-calendar",
         "id": "straightangeli-hourly-official-item-1370",
-        "category": "live",
-        "title": "「メジャーデビュー記念！全国ごあいさつフリーライブツアー」＠animate hall BLACK（アニメイト池袋本店 北館9F）",
-        "start": "2026-12-20",
+        "category": "benefit",
+        "title": "メジャーデビュー記念！全国ごあいさつフリーライブツアー 池袋（ミニライブ・特典会）",
+        "start": "2026-12-20T13:00:00+09:00",
         "end": null,
         "allDay": false,
         "location": "animate hall BLACK（アニメイト池袋本店 北館9F）",
-        "publicNote": "開催日と会場を本人公式で確認。開始・終了時刻や参加方法などの詳細は後日発表。\n本人公式スケジュール詳細の日程・会場欄を確認。",
+        "publicNote": "10:30対象商品販売、12:40優先入場、12:50フリー入場。13:00開演。ミニライブ＋お見送り・2ショット・集合撮影・動画お見送り・OFFICIAL GOODSサイン会。特典会単独の開始・終了時刻は未発表。\n本人公式12/8詳細発表で開演、販売、入場時刻を確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://straight-angeli.com/news/item-1391/",
           "https://straight-angeli.com/schedule/item-1370/"
         ]
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-11-19T14:43:07.722Z",
-      "modified": "2026-11-22T11:16:44Z",
+      "modified": "2026-12-08T11:19:36Z",
       "lastTiming": {
-        "start": "2026-12-20",
+        "start": "2026-12-20T13:00:00+09:00",
         "end": null,
         "allDay": false
       },
       "memberships": [
         "straightangeli-all",
+        "straightangeli-benefit",
         "straightangeli-live"
       ]
     },
@@ -24882,5 +24917,5 @@
       ]
     }
   ],
-  "integritySha256": "2c4e25aa87dfaa29ea34e556cf57434bbd2a196b08cfbd17af8e28241bfc46da"
+  "integritySha256": "23f18885408217ab73bd46cb8e333071a007df5a6a62de2780ac94fee620a835"
 }

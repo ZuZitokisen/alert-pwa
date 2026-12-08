@@ -155,22 +155,25 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-42381de63e0ecfdacbec7c686e6411fbce8a5b155b8cfd37c19c773cedf53
  613@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261122T111644Z
+DTSTAMP:20261208T111936Z
 CREATED:20261119T144307Z
-LAST-MODIFIED:20261122T111644Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261220
-SUMMARY:「メジャーデビュー記念！全国ごあいさつフリー
- ライブツアー」＠animate hall BLACK（アニメイト池袋本店 
- 北館9F）（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n開催日と会場を本人公式で確認。開始・終了時刻や
- 参加方法などの詳細は後日発表。\n本人公式スケジュー
- ル詳細の日程・会場欄を確認。\nhttps://straight-angeli.com/sc
- hedule/item-1370/
+LAST-MODIFIED:20261208T111936Z
+SEQUENCE:2
+DTSTART:20261220T040000Z
+SUMMARY:メジャーデビュー記念！全国ごあいさつフリーラ
+ イブツアー 池袋（ミニライブ・特典会）（旧掲載取り
+ 下げ）
+DESCRIPTION:区分変更のためこの購読から取り下げ。予定自
+ 体の中止ではありません。\n10:30対象商品販売、12:40優
+ 先入場、12:50フリー入場。13:00開演。ミニライブ＋お見
+ 送り・2ショット・集合撮影・動画お見送り・OFFICIAL GOOD
+ Sサイン会。特典会単独の開始・終了時刻は未発表。\n
+ 本人公式12/8詳細発表で開演、販売、入場時刻を確認。\
+ nhttps://straight-angeli.com/news/item-1391/\nhttps://straight-angeli.com/
+ schedule/item-1370/
 LOCATION:animate hall BLACK（アニメイト池袋本店 北館9F）
-URL:https://straight-angeli.com/schedule/item-1370/
-STATUS:CONFIRMED
+URL:https://straight-angeli.com/news/item-1391/
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

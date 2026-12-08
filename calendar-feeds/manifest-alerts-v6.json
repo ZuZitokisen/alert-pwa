@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-08T09:15:44Z",
-  "dataGeneratedAt": "2026-12-08T09:15:44Z",
+  "dataVersion": "hourly-2026-12-08T11:19:36Z",
+  "dataGeneratedAt": "2026-12-08T11:19:36Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "2cdde79c1d9b00ba34bc1a7a4e83cfb4fda444150c633b82b426e34f8a195649",
+  "inputSha256": "f64fea46c2ed2b653fc4faeb89d82799da2b8b2a8699bad805af6e30011bf63d",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all-alerts.ics",
-      "count": 52,
+      "count": 53,
       "omittedUnknownDate": 0,
-      "sha256": "0b29e4fd319e8df417852cf5074b78ba9c69a20d81a91c80a351e9a7637f2167"
+      "sha256": "e197aae78b44499048374b26ebd8124a3461eb0b4dc936f598904defdda6e658"
     },
     {
       "id": "straightangeli-live",
@@ -128,7 +128,7 @@
       "path": "calendar-feeds/straightangeli-live-alerts.ics",
       "count": 11,
       "omittedUnknownDate": 0,
-      "sha256": "a70b435c47f4d70d2539e892fb6c4449b6a6ea55cd93b33e3106fbd1741b4813"
+      "sha256": "4c140f6dbe426dd1979034fd27ddb102857f3c07b01563ef1c36c8c56122a44d"
     },
     {
       "id": "straightangeli-benefit",
@@ -136,9 +136,9 @@
       "category": "benefit",
       "label": "Straight Angeli / 特典会・応募",
       "path": "calendar-feeds/straightangeli-benefit-alerts.ics",
-      "count": 14,
+      "count": 16,
       "omittedUnknownDate": 0,
-      "sha256": "8234cc7d0fcc791da52ed9c39336364d77f42e364215428ff01691efb9743269"
+      "sha256": "d95f4068be426c0e0f3f458d4387f326ad9e2efd76584d88b1139612f5863b49"
     },
     {
       "id": "straightangeli-media",

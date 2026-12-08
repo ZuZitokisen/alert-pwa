@@ -436,6 +436,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-62e83df0e62b9b6168ca79d3d048917f0a36108e76db120e1cfecc14edd32
+ 5a6@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261208T111936Z
+CREATED:20261208T111936Z
+LAST-MODIFIED:20261208T111936Z
+SEQUENCE:0
+DTSTART:20261220T013000Z
+SUMMARY:メジャーデビュー記念！全国ごあいさつフリーラ
+ イブツアー 池袋 対象商品販売・配券開始
+DESCRIPTION:対象PHOTO SET vol.7/8、各1\,000円。購入1\,000円毎に
+ 特典券1枚、または4\,000円毎にサイン会参加券1枚。優先
+ 入場券・特典券はなくなり次第。サイン対象のOFFICIAL GO
+ ODS当日販売なし。\n本人公式12/8詳細発表で開演、販売
+ 、入場時刻を確認。\nhttps://straight-angeli.com/news/item-1391/\n
+ https://straight-angeli.com/schedule/item-1370/
+LOCATION:animate hall BLACK（アニメイト池袋本店 北館9F）
+URL:https://straight-angeli.com/news/item-1391/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b6f07de538ca39cfc8635007275c8d3f13e8adc2ee9a76c94f2de421d7594
  54f@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261118T072647Z
@@ -459,21 +480,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-42381de63e0ecfdacbec7c686e6411fbce8a5b155b8cfd37c19c773cedf53
  613@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261122T111644Z
+DTSTAMP:20261208T111936Z
 CREATED:20261119T144307Z
-LAST-MODIFIED:20261122T111644Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261220
-SUMMARY:「メジャーデビュー記念！全国ごあいさつフリー
- ライブツアー」＠animate hall BLACK（アニメイト池袋本店 
- 北館9F）（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n開催日と会場を本人公式で確認。開始・終了時刻や
- 参加方法などの詳細は後日発表。\n本人公式スケジュー
- ル詳細の日程・会場欄を確認。\nhttps://straight-angeli.com/sc
- hedule/item-1370/
+LAST-MODIFIED:20261208T111936Z
+SEQUENCE:2
+DTSTART:20261220T040000Z
+SUMMARY:メジャーデビュー記念！全国ごあいさつフリーラ
+ イブツアー 池袋（ミニライブ・特典会）
+DESCRIPTION:10:30対象商品販売、12:40優先入場、12:50フリー入
+ 場。13:00開演。ミニライブ＋お見送り・2ショット・集
+ 合撮影・動画お見送り・OFFICIAL GOODSサイン会。特典会単
+ 独の開始・終了時刻は未発表。\n本人公式12/8詳細発表
+ で開演、販売、入場時刻を確認。\nhttps://straight-angeli.com
+ /news/item-1391/\nhttps://straight-angeli.com/schedule/item-1370/
 LOCATION:animate hall BLACK（アニメイト池袋本店 北館9F）
-URL:https://straight-angeli.com/schedule/item-1370/
+URL:https://straight-angeli.com/news/item-1391/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
