@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-08T13:25:16Z",
-  "dataGeneratedAt": "2026-12-08T13:25:16Z",
+  "dataVersion": "hourly-2026-12-08T23:23:20Z",
+  "dataGeneratedAt": "2026-12-08T23:23:20Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "0a1f63f1563131320f3738511b16c42d9000a211cfdcbf865363f34e8cafae55",
+  "inputSha256": "d424dfe8ba590ccd41e529b1e6753b03d7e2a34494dbdce9003fdc918313d2d5",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all-alerts.ics",
-      "count": 73,
+      "count": 74,
       "omittedUnknownDate": 0,
-      "sha256": "cda4a7766c25333886d48c605d3f2f2cdfd3a8bafae576cff154ef1580141b9a"
+      "sha256": "865c888a84730b2856cd5d550eb8129449e2b7efff228fdc3bd7015b637bbaa0"
     },
     {
       "id": "tohokusan-live",
@@ -246,9 +246,9 @@
       "category": "media",
       "label": "いぎなり東北産 / メディア",
       "path": "calendar-feeds/tohokusan-media-alerts.ics",
-      "count": 25,
+      "count": 26,
       "omittedUnknownDate": 0,
-      "sha256": "00d2e7bb32699ced568c72a784303fe0ca9183a72f1e7940480cc7c2d0b22c2a"
+      "sha256": "8556269789cb208622d013aaa150dd262b56f2822ad264620d6c0d0641d4d557"
     },
     {
       "id": "tohokusan-other",

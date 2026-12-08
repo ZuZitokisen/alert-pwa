@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-08T13:25:16Z",
-  "dataGeneratedAt": "2026-12-08T13:25:16Z",
-  "inputSha256": "a0cc7dbabee881881cee334977df8b68418332dc68a0f3ee4c53b563e9bff0e7",
+  "dataVersion": "hourly-2026-12-08T23:23:20Z",
+  "dataGeneratedAt": "2026-12-08T23:23:20Z",
+  "inputSha256": "416075056d14fd21b4616948aecc866ccaf079e5010aee566443f73dea30b966",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -15482,6 +15482,38 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-karen-radio-ishinomaki-20261209\"]",
+      "uid": "public-v1-971b2216fcec58c1a02c4b794f0e0b80065da04bd0eefeabf5d5504c8d8dc09d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-karen-radio-ishinomaki-20261209",
+        "category": "media",
+        "title": "橘花怜 ラジオ石巻「らじいしワイド764水曜日～水曜アイドル石巻～」",
+        "start": "2026-12-09T11:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ラジオ石巻",
+        "publicNote": "橘花怜が事前収録インタビュー出演。本人出演は11時から、終了未発表（番組全体9:30〜12:00）。サイマルラジオ・ListenRadioで視聴可。放送局 http://www.fm764.jp/\n本人公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1136067"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-08T23:23:20Z",
+      "modified": "2026-12-08T23:23:20Z",
+      "lastTiming": {
+        "start": "2026-12-09T11:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-kfb-20261123\"]",
       "uid": "public-v1-6c1f9ad313d93e777c4e6bc43269bf309f4ee91d9b2ad9243afc10a0d8307fee@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -24917,5 +24949,5 @@
       ]
     }
   ],
-  "integritySha256": "beb2500642f88fb1f195ca31ccbd58bcaa25e0220831b0baef23bc4ab4246de3"
+  "integritySha256": "ab957093a90b8fd9535f0542c12d1824610be3338a97172ad840bc5d377a07f5"
 }
