@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T09:15:44Z",
+  "generatedAt": "2026-12-08T11:19:36Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3511,6 +3511,19 @@
       "note": "1/9・1/10個別握手会の最終販売。抽選結果は締切日12/2116時頃予定、遅れる場合あり。個別握手会・オンラインお話し会共通。https://official-cd.akb48.co.jp/akb48-69th/",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501217069",
       "checkedAt": "2026-12-08T09:15:44Z"
+    },
+    {
+      "id": "akb48-ex-taishu-20261215",
+      "artistId": "akb48",
+      "title": "行天優莉奈・黒須遥香・八木愛月・山根涼羽掲載「EX大衆」発売",
+      "start": "2026-12-15",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "",
+      "note": "八木の連載「美log」、行天グラビア、黒須×山根対談。出版社 https://www.futabasha.co.jp/magazine/ex_taishu.html 。発売時刻未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501226385",
+      "checkedAt": "2026-12-08T11:19:36Z"
     }
   ]
 }
