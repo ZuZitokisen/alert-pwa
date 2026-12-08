@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-08T11:19:36Z",
-  "dataGeneratedAt": "2026-12-08T11:19:36Z",
-  "inputSha256": "f64fea46c2ed2b653fc4faeb89d82799da2b8b2a8699bad805af6e30011bf63d",
+  "dataVersion": "hourly-2026-12-08T13:25:16Z",
+  "dataGeneratedAt": "2026-12-08T13:25:16Z",
+  "inputSha256": "a0cc7dbabee881881cee334977df8b68418332dc68a0f3ee4c53b563e9bff0e7",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -17903,19 +17903,19 @@
         "end": "2026-12-08T22:30:00+09:00",
         "allDay": false,
         "location": "TOKYO FM／JFN",
-        "publicNote": "番組公式の当日放送枠22:15〜22:30。吉川ひよりがゲスト出演。\n放送局公式の当日番組案内と番組公式告知（12/7に両日出演を明記）を確認。既存本人公式Xも維持。",
+        "publicNote": "番組公式の当日放送枠22:15〜22:30。吉川ひよりがゲスト出演。 本人公式サイトにも22:15出演を掲載。radiko https://radiko.jp/mobile/events/14282447\n放送局公式の当日番組案内と番組公式告知（12/7に両日出演を明記）を確認。既存本人公式Xも維持。 12/8本人公式サイトで開始時刻を再確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://toki-sen.com/contents/1136023",
           "https://www.tfm.co.jp/lock/koresawa/106427",
           "https://www.tfm.co.jp/lock/staff_renew/106519",
           "https://x.com/sendenbu_staff/status/2126510453585334285",
           "https://x.com/sol_info/status/2125960644243652682"
-        ],
-        "sourceUrl": "https://x.com/sendenbu_staff/status/2126510453585334285"
+        ]
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-11-28T19:15:32Z",
-      "modified": "2026-12-07T23:44:22Z",
+      "modified": "2026-12-08T13:25:16Z",
       "lastTiming": {
         "start": "2026-12-08T22:15:00+09:00",
         "end": "2026-12-08T22:30:00+09:00",
@@ -24917,5 +24917,5 @@
       ]
     }
   ],
-  "integritySha256": "23f18885408217ab73bd46cb8e333071a007df5a6a62de2780ac94fee620a835"
+  "integritySha256": "beb2500642f88fb1f195ca31ccbd58bcaa25e0220831b0baef23bc4ab4246de3"
 }
