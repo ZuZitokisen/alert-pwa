@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T03:20:36Z",
+  "generatedAt": "2026-12-08T05:18:38Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -102,9 +102,9 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "AKB48劇場",
-      "note": "",
+      "note": "12/8公式：大西ゆなは休演。公演中止ではない。 https://www.akb48.co.jp/news/detailpage/501187663",
       "sourceUrl": "https://www.akb48.co.jp/",
-      "checkedAt": "2026-11-30T12:51:03Z"
+      "checkedAt": "2026-12-08T05:18:38Z"
     },
     {
       "id": "akb48-theater-2026-12-09-1830",
@@ -219,9 +219,9 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "横浜アリーナ",
-      "note": "開場17:00",
+      "note": "開場17:00 12/8公式：会場限定グッズを公開。販売時刻は未発表。 https://helloproject.com/morningmusume/news/21379/",
       "sourceUrl": "https://helloproject.com/event/57f5f6309ba8fc283f7a87a46b6b3afc4f889b30973fb5789e340397780b9ed7/",
-      "checkedAt": "2026-11-30T12:51:03Z"
+      "checkedAt": "2026-12-08T05:18:38Z"
     },
     {
       "id": "juicejuice-cdj-20261226",
