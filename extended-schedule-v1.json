@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T13:25:16Z",
+  "generatedAt": "2026-12-08T17:17:30Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3537,6 +3537,19 @@
       "note": "愛の川、美しい狩り、哲学の森、ほっぺ、ツネル、ヘビーローテーション(100人ver.)。配信案内 https://akb48.lnk.to/261209-Haishin 。同内容の公式告知 https://www.akb48.co.jp/news/detailpage/501245696",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501247531",
       "checkedAt": "2026-12-08T13:25:16Z"
+    },
+    {
+      "id": "akb48-theater-21st-20261208-archive",
+      "artistId": "akb48",
+      "title": "12/8 AKB48劇場21周年特別記念公演 アーカイブ配信開始",
+      "start": "2026-12-09T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/8 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26120801/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501280502",
+      "checkedAt": "2026-12-08T17:17:30Z"
     }
   ]
 }
