@@ -593,6 +593,39 @@ DESCRIPTION:蒼井りるあ・逢里みう出演 · NATSLIVE 九州モリ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-a894ecd6b99627fc27f77101ffb5c9f7fac0b88a4174a342505eb18bdefd1
+ ed7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261208T071829Z
+CREATED:20261208T071829Z
+LAST-MODIFIED:20261208T071829Z
+SEQUENCE:0
+DTSTART:20261221T100000Z
+DTEND:20261221T110000Z
+SUMMARY:希山愛・上田理子出演 · NATSLIVE 九州モリモリ！ば
+ ってんうまか隊 #11
+DESCRIPTION:配信は希山愛・上田理子、#11 椎茸蓮根ビーフ
+ ストロガノフ。ライブ観覧抽選：プラチナ会員先行12/8 
+ 15:00〜12/10、一般12/11 15:00〜12/17。両締切の時刻は未発表
+ 。\n本人公式と配信元公式で確認。\nhttps://battengirls.com/c
+ ontents/1135367\nhttps://natslive.jp/programs/10609
+LOCATION:NATSLIVE
+URL:https://battengirls.com/contents/1135367
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT11H
+DESCRIPTION:希山愛・上田理子出演 · NATSLIVE 九州モリモリ
+ ！ばってんうまか隊 #11
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:希山愛・上田理子出演 · NATSLIVE 九州モリモリ
+ ！ばってんうまか隊 #11
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-4ef85ddc0f6842e2df1bf2e066481b0d910685ca4a7e883a4782cc9e688d1
  6ce@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T173209Z

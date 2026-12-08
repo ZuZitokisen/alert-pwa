@@ -848,6 +848,111 @@ DESCRIPTION:第10回 ももいろ歌合戦 プレオーダー抽選結果
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-db14d2fb80b7722323c14b2b450aad8274392f74c4c2e76c26f63718347bc
+ 243@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261208T071829Z
+CREATED:20261208T071829Z
+LAST-MODIFIED:20261208T071829Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261217
+SUMMARY:NATSLIVE ばってんうまか隊 観覧一般抽選受付締切（
+ 時刻未発表）（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n配信は希山愛・上田理子、#11 椎茸蓮根ビーフスト
+ ロガノフ。ライブ観覧抽選：プラチナ会員先行12/8 15:00
+ 〜12/10、一般12/11 15:00〜12/17。両締切の時刻は未発表。\n
+ 本人公式と配信元公式で確認。\nhttps://battengirls.com/conten
+ ts/1135367\nhttps://natslive.jp/programs/10609
+LOCATION:NATSLIVE
+URL:https://battengirls.com/contents/1135367
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-80e06e2e658a3d50517efb5fd395f7830c4cbd7366b8bdf0c0109cc2baf1c
+ b4a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261208T071829Z
+CREATED:20261208T071829Z
+LAST-MODIFIED:20261208T071829Z
+SEQUENCE:0
+DTSTART:20261211T060000Z
+SUMMARY:NATSLIVE ばってんうまか隊 観覧一般抽選受付開始
+DESCRIPTION:配信は希山愛・上田理子、#11 椎茸蓮根ビーフ
+ ストロガノフ。ライブ観覧抽選：プラチナ会員先行12/8 
+ 15:00〜12/10、一般12/11 15:00〜12/17。両締切の時刻は未発表
+ 。\n本人公式と配信元公式で確認。\nhttps://battengirls.com/c
+ ontents/1135367\nhttps://natslive.jp/programs/10609
+LOCATION:NATSLIVE
+URL:https://battengirls.com/contents/1135367
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:NATSLIVE ばってんうまか隊 観覧一般抽選受付開
+ 始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:NATSLIVE ばってんうまか隊 観覧一般抽選受付開
+ 始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9f7a7bd5581f988198dd17aeb43be09655ed0b85f175286c23b4967441d56
+ 669@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261208T071829Z
+CREATED:20261208T071829Z
+LAST-MODIFIED:20261208T071829Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261210
+SUMMARY:NATSLIVE ばってんうまか隊 観覧プラチナ会員先行抽
+ 選受付締切（時刻未発表）（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n配信は希山愛・上田理子、#11 椎茸蓮根ビーフスト
+ ロガノフ。ライブ観覧抽選：プラチナ会員先行12/8 15:00
+ 〜12/10、一般12/11 15:00〜12/17。両締切の時刻は未発表。\n
+ 本人公式と配信元公式で確認。\nhttps://battengirls.com/conten
+ ts/1135367\nhttps://natslive.jp/programs/10609
+LOCATION:NATSLIVE
+URL:https://battengirls.com/contents/1135367
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-3c62001bcbdb8d00b47aa1823f61812d98529ad23b2b79520c8bc635fe85e
+ eec@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261208T071829Z
+CREATED:20261208T071829Z
+LAST-MODIFIED:20261208T071829Z
+SEQUENCE:0
+DTSTART:20261208T060000Z
+SUMMARY:NATSLIVE ばってんうまか隊 観覧プラチナ会員先行抽
+ 選受付開始
+DESCRIPTION:配信は希山愛・上田理子、#11 椎茸蓮根ビーフ
+ ストロガノフ。ライブ観覧抽選：プラチナ会員先行12/8 
+ 15:00〜12/10、一般12/11 15:00〜12/17。両締切の時刻は未発表
+ 。\n本人公式と配信元公式で確認。\nhttps://battengirls.com/c
+ ontents/1135367\nhttps://natslive.jp/programs/10609
+LOCATION:NATSLIVE
+URL:https://battengirls.com/contents/1135367
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:NATSLIVE ばってんうまか隊 観覧プラチナ会員先
+ 行抽選受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:NATSLIVE ばってんうまか隊 観覧プラチナ会員先
+ 行抽選受付開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-450eed552afbcc472eb34efc0f0c42402b5139f7282aab593f9946044ef74
  3c0@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T211740Z
