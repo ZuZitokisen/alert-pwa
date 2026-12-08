@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-08T03:20:36Z",
-  "generatedAt": "2026-12-08T03:20:36Z",
+  "version": "hourly-2026-12-08T07:18:29Z",
+  "generatedAt": "2026-12-08T07:18:29Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -26766,6 +26766,171 @@
       "revision": 1,
       "present": true,
       "groupId": "ebichu-mayamania-level11-20261216"
+    },
+    {
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "location": "NATSLIVE",
+      "evidence": "本人公式と配信元公式で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1135367",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1135367",
+          "type": "artist_official",
+          "checkedAt": "2026-12-08T07:18:29Z"
+        },
+        {
+          "url": "https://natslive.jp/programs/10609",
+          "type": "配信元の公式案内",
+          "checkedAt": "2026-12-08T07:18:29Z"
+        }
+      ],
+      "checkedAt": "2026-12-08T07:18:29Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-natslive-umaka-20261221",
+      "id": "batten-natslive-umaka-20261221",
+      "title": "希山愛・上田理子出演 · NATSLIVE 九州モリモリ！ばってんうまか隊 #11",
+      "start": "2026-12-21T19:00:00+09:00",
+      "end": "2026-12-21T20:00:00+09:00",
+      "category": "STREAM",
+      "note": "配信は希山愛・上田理子、#11 椎茸蓮根ビーフストロガノフ。ライブ観覧抽選：プラチナ会員先行12/8 15:00〜12/10、一般12/11 15:00〜12/17。両締切の時刻は未発表。"
+    },
+    {
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "location": "NATSLIVE",
+      "evidence": "本人公式と配信元公式で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1135367",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1135367",
+          "type": "artist_official",
+          "checkedAt": "2026-12-08T07:18:29Z"
+        },
+        {
+          "url": "https://natslive.jp/programs/10609",
+          "type": "配信元の公式案内",
+          "checkedAt": "2026-12-08T07:18:29Z"
+        }
+      ],
+      "checkedAt": "2026-12-08T07:18:29Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-natslive-umaka-20261221",
+      "id": "batten-natslive-umaka-20261221-platinum-open",
+      "title": "NATSLIVE ばってんうまか隊 観覧プラチナ会員先行抽選受付開始",
+      "start": "2026-12-08T15:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "note": "配信は希山愛・上田理子、#11 椎茸蓮根ビーフストロガノフ。ライブ観覧抽選：プラチナ会員先行12/8 15:00〜12/10、一般12/11 15:00〜12/17。両締切の時刻は未発表。"
+    },
+    {
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "location": "NATSLIVE",
+      "evidence": "本人公式と配信元公式で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1135367",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1135367",
+          "type": "artist_official",
+          "checkedAt": "2026-12-08T07:18:29Z"
+        },
+        {
+          "url": "https://natslive.jp/programs/10609",
+          "type": "配信元の公式案内",
+          "checkedAt": "2026-12-08T07:18:29Z"
+        }
+      ],
+      "checkedAt": "2026-12-08T07:18:29Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-natslive-umaka-20261221",
+      "id": "batten-natslive-umaka-20261221-platinum-close",
+      "title": "NATSLIVE ばってんうまか隊 観覧プラチナ会員先行抽選受付締切（時刻未発表）",
+      "start": "2026-12-10",
+      "end": null,
+      "category": "REMIND",
+      "note": "配信は希山愛・上田理子、#11 椎茸蓮根ビーフストロガノフ。ライブ観覧抽選：プラチナ会員先行12/8 15:00〜12/10、一般12/11 15:00〜12/17。両締切の時刻は未発表。"
+    },
+    {
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "location": "NATSLIVE",
+      "evidence": "本人公式と配信元公式で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1135367",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1135367",
+          "type": "artist_official",
+          "checkedAt": "2026-12-08T07:18:29Z"
+        },
+        {
+          "url": "https://natslive.jp/programs/10609",
+          "type": "配信元の公式案内",
+          "checkedAt": "2026-12-08T07:18:29Z"
+        }
+      ],
+      "checkedAt": "2026-12-08T07:18:29Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-natslive-umaka-20261221",
+      "id": "batten-natslive-umaka-20261221-general-open",
+      "title": "NATSLIVE ばってんうまか隊 観覧一般抽選受付開始",
+      "start": "2026-12-11T15:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "note": "配信は希山愛・上田理子、#11 椎茸蓮根ビーフストロガノフ。ライブ観覧抽選：プラチナ会員先行12/8 15:00〜12/10、一般12/11 15:00〜12/17。両締切の時刻は未発表。"
+    },
+    {
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "allDay": false,
+      "status": "confirmed",
+      "location": "NATSLIVE",
+      "evidence": "本人公式と配信元公式で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1135367",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1135367",
+          "type": "artist_official",
+          "checkedAt": "2026-12-08T07:18:29Z"
+        },
+        {
+          "url": "https://natslive.jp/programs/10609",
+          "type": "配信元の公式案内",
+          "checkedAt": "2026-12-08T07:18:29Z"
+        }
+      ],
+      "checkedAt": "2026-12-08T07:18:29Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-natslive-umaka-20261221",
+      "id": "batten-natslive-umaka-20261221-general-close",
+      "title": "NATSLIVE ばってんうまか隊 観覧一般抽選受付締切（時刻未発表）",
+      "start": "2026-12-17",
+      "end": null,
+      "category": "REMIND",
+      "note": "配信は希山愛・上田理子、#11 椎茸蓮根ビーフストロガノフ。ライブ観覧抽選：プラチナ会員先行12/8 15:00〜12/10、一般12/11 15:00〜12/17。両締切の時刻は未発表。"
     }
   ],
   "notes": [
