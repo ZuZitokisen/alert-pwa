@@ -497,6 +497,44 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-7bfa0d2eed18a6dae029c4760e28245e54aa34d66405eb55d5b8ce2c6e590
+ 676@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261208T032036Z
+CREATED:20261208T032036Z
+LAST-MODIFIED:20261208T032036Z
+SEQUENCE:0
+DTSTART:20261216T070000Z
+DTEND:20261216T083000Z
+SUMMARY:真山りか「まやまにあ-Level.11-」先行物販
+DESCRIPTION:公演チケット所持者対象。新商品：30th記念タ
+ ンブラー＋ステッカー3\,800円、ステッカー1\,200円、生
+ 写真1\,000円。数量限定。\n本人公式物販告知で確認。\nh
+ ttps://www.shiritsuebichu.jp/news/16320/
+LOCATION:Zepp DiverCity (TOKYO)
+URL:https://www.shiritsuebichu.jp/news/16320/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-91a55d1a08ece358d09f1ec8a794c1bcebd580be7bedbcc8299af6549eb7e
+ 95b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261208T032036Z
+CREATED:20261208T032036Z
+LAST-MODIFIED:20261208T032036Z
+SEQUENCE:0
+DTSTART:20261216T091500Z
+SUMMARY:真山りか「まやまにあ-Level.11-」開場時・終演後物
+ 販
+DESCRIPTION:チケット所持者対象、チケットなしは開演後19:
+ 00から購入可。終演後は列が途切れ次第終了。終了時刻
+ 未発表・在庫終了あり。\n本人公式物販告知で確認。\nh
+ ttps://www.shiritsuebichu.jp/news/16320/
+LOCATION:Zepp DiverCity (TOKYO)
+URL:https://www.shiritsuebichu.jp/news/16320/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b8fb22571611af3b9cc7d44862c73739032ea4b1721d45cd29878c005f9ea
  edb@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261204T072054Z

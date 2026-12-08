@@ -643,15 +643,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-1d01a61a5dd36d8a96d91012d57873101dca8c2b3261d923265fb7d427159
  4d0@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261121T131516Z
+DTSTAMP:20261208T032036Z
 CREATED:20261121T131516Z
-LAST-MODIFIED:20261121T131516Z
-SEQUENCE:0
+LAST-MODIFIED:20261208T032036Z
+SEQUENCE:1
 DTSTART:20261216T100000Z
 SUMMARY:真山りか 生誕ソロライブ「まやまにあ-Level.11-」
-DESCRIPTION:一般発売の販売状況はプレイガイドで確認。\n
+DESCRIPTION:一般発売の販売状況はプレイガイドで確認。 
+ 先行物販16:00〜17:30、開場18:15、開演19:00。チケットなし
+ は開演後から購入可、終演後は列が途切れ次第終了。\n
  私立恵比寿中学公式スケジュールで確認。\nhttps://www.shi
- ritsuebichu.jp/media/15620/
+ ritsuebichu.jp/media/15620/\nhttps://www.shiritsuebichu.jp/news/16320/
 LOCATION:Zepp DiverCity (TOKYO)
 URL:https://www.shiritsuebichu.jp/media/15620/
 STATUS:CONFIRMED
