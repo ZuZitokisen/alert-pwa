@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-08T11:19:36Z",
-  "generatedAt": "2026-12-08T11:19:36Z",
+  "version": "hourly-2026-12-08T13:25:16Z",
+  "generatedAt": "2026-12-08T13:25:16Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -12834,9 +12834,9 @@
       "status": "confirmed",
       "category": "RADIO",
       "location": "TOKYO FM／JFN",
-      "note": "番組公式の当日放送枠22:15〜22:30。吉川ひよりがゲスト出演。",
-      "evidence": "放送局公式の当日番組案内と番組公式告知（12/7に両日出演を明記）を確認。既存本人公式Xも維持。",
-      "sourceUrl": "https://x.com/sendenbu_staff/status/2126510453585334285",
+      "note": "番組公式の当日放送枠22:15〜22:30。吉川ひよりがゲスト出演。 本人公式サイトにも22:15出演を掲載。radiko https://radiko.jp/mobile/events/14282447",
+      "evidence": "放送局公式の当日番組案内と番組公式告知（12/7に両日出演を明記）を確認。既存本人公式Xも維持。 12/8本人公式サイトで開始時刻を再確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1136023",
       "sources": [
         {
           "url": "https://x.com/sendenbu_staff/status/2126510453585334285",
@@ -12857,9 +12857,14 @@
           "url": "https://www.tfm.co.jp/lock/koresawa/106427",
           "type": "broadcaster_official",
           "checkedAt": "2026-12-07T23:44:22Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1136023",
+          "type": "artist_official",
+          "checkedAt": "2026-12-08T13:25:16Z"
         }
       ],
-      "checkedAt": "2026-12-07T23:44:22Z",
+      "checkedAt": "2026-12-08T13:25:16Z",
       "timings": [],
       "deadline": null,
       "revision": 1,

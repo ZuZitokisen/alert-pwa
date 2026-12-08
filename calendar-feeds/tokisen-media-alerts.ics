@@ -168,21 +168,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-98c49a1df5191a89706ce51b9172f2be8959cabbe143ea8110d88918e3b86
  d51@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261207T234422Z
+DTSTAMP:20261208T132516Z
 CREATED:20261128T191532Z
-LAST-MODIFIED:20261207T234422Z
-SEQUENCE:1
+LAST-MODIFIED:20261208T132516Z
+SEQUENCE:2
 DTSTART:20261208T131500Z
 DTEND:20261208T133000Z
 SUMMARY:吉川ひより TOKYO FM「コレサワLOCKS!」
 DESCRIPTION:番組公式の当日放送枠22:15〜22:30。吉川ひより
- がゲスト出演。\n放送局公式の当日番組案内と番組公式
- 告知（12/7に両日出演を明記）を確認。既存本人公式Xも
- 維持。\nhttps://www.tfm.co.jp/lock/koresawa/106427\nhttps://www.tfm.co.
- jp/lock/staff_renew/106519\nhttps://x.com/sendenbu_staff/status/2126510453
- 585334285\nhttps://x.com/sol_info/status/2125960644243652682
+ がゲスト出演。 本人公式サイトにも22:15出演を掲載。ra
+ diko https://radiko.jp/mobile/events/14282447\n放送局公式の当日番
+ 組案内と番組公式告知（12/7に両日出演を明記）を確認
+ 。既存本人公式Xも維持。 12/8本人公式サイトで開始時
+ 刻を再確認。\nhttps://toki-sen.com/contents/1136023\nhttps://www.tfm
+ .co.jp/lock/koresawa/106427\nhttps://www.tfm.co.jp/lock/staff_renew/106519
+ \nhttps://x.com/sendenbu_staff/status/2126510453585334285\nhttps://x.com/s
+ ol_info/status/2125960644243652682
 LOCATION:TOKYO FM／JFN
-URL:https://x.com/sendenbu_staff/status/2126510453585334285
+URL:https://toki-sen.com/contents/1136023
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T11:19:36Z",
+  "generatedAt": "2026-12-08T13:25:16Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3524,6 +3524,19 @@
       "note": "八木の連載「美log」、行天グラビア、黒須×山根対談。出版社 https://www.futabasha.co.jp/magazine/ex_taishu.html 。発売時刻未発表。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501226385",
       "checkedAt": "2026-12-08T11:19:36Z"
+    },
+    {
+      "id": "akb48-baranogishiki-hokorino-oka-digital-20261209",
+      "artistId": "akb48",
+      "title": "「バラの儀式」「誇りの丘」未配信5曲 デジタル配信開始",
+      "start": "2026-12-09T00:00:00+09:00",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "各種音楽配信サービス",
+      "note": "愛の川、美しい狩り、哲学の森、ほっぺ、ツネル、ヘビーローテーション(100人ver.)。配信案内 https://akb48.lnk.to/261209-Haishin 。同内容の公式告知 https://www.akb48.co.jp/news/detailpage/501245696",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501247531",
+      "checkedAt": "2026-12-08T13:25:16Z"
     }
   ]
 }
