@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-07T23:44:22Z",
-  "dataGeneratedAt": "2026-12-07T23:44:22Z",
-  "inputSha256": "7b114a6a8239f530a55d42f2d6edb71f18394e5ed82b75c7da8310ec7f089c3f",
+  "dataVersion": "hourly-2026-12-08T03:20:36Z",
+  "dataGeneratedAt": "2026-12-08T03:20:36Z",
+  "inputSha256": "4ce28da391099095352dffc3baeea734b0c3e195d02f6216f6129d0831c5f00c",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -6071,15 +6071,16 @@
         "end": null,
         "allDay": false,
         "location": "Zepp DiverCity (TOKYO)",
-        "publicNote": "一般発売の販売状況はプレイガイドで確認。\n私立恵比寿中学公式スケジュールで確認。",
+        "publicNote": "一般発売の販売状況はプレイガイドで確認。 先行物販16:00〜17:30、開場18:15、開演19:00。チケットなしは開演後から購入可、終演後は列が途切れ次第終了。\n私立恵比寿中学公式スケジュールで確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://www.shiritsuebichu.jp/media/15620/"
+          "https://www.shiritsuebichu.jp/media/15620/",
+          "https://www.shiritsuebichu.jp/news/16320/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-21T13:15:16.638Z",
-      "modified": "2026-11-21T13:15:16.638Z",
+      "modified": "2026-12-08T03:20:36Z",
       "lastTiming": {
         "start": "2026-12-16T19:00:00+09:00",
         "end": null,
@@ -6088,6 +6089,70 @@
       "memberships": [
         "ebichu-all",
         "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayamania-level11-20261216-goods-advance\"]",
+      "uid": "public-v1-7bfa0d2eed18a6dae029c4760e28245e54aa34d66405eb55d5b8ce2c6e590676@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayamania-level11-20261216-goods-advance",
+        "category": "benefit",
+        "title": "真山りか「まやまにあ-Level.11-」先行物販",
+        "start": "2026-12-16T16:00:00+09:00",
+        "end": "2026-12-16T17:30:00+09:00",
+        "allDay": false,
+        "location": "Zepp DiverCity (TOKYO)",
+        "publicNote": "公演チケット所持者対象。新商品：30th記念タンブラー＋ステッカー3,800円、ステッカー1,200円、生写真1,000円。数量限定。\n本人公式物販告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16320/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-08T03:20:36Z",
+      "modified": "2026-12-08T03:20:36Z",
+      "lastTiming": {
+        "start": "2026-12-16T16:00:00+09:00",
+        "end": "2026-12-16T17:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayamania-level11-20261216-goods-doors\"]",
+      "uid": "public-v1-91a55d1a08ece358d09f1ec8a794c1bcebd580be7bedbcc8299af6549eb7e95b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayamania-level11-20261216-goods-doors",
+        "category": "benefit",
+        "title": "真山りか「まやまにあ-Level.11-」開場時・終演後物販",
+        "start": "2026-12-16T18:15:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "Zepp DiverCity (TOKYO)",
+        "publicNote": "チケット所持者対象、チケットなしは開演後19:00から購入可。終演後は列が途切れ次第終了。終了時刻未発表・在庫終了あり。\n本人公式物販告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16320/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-08T03:20:36Z",
+      "modified": "2026-12-08T03:20:36Z",
+      "lastTiming": {
+        "start": "2026-12-16T18:15:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
       ]
     },
     {
@@ -24586,5 +24651,5 @@
       ]
     }
   ],
-  "integritySha256": "72f5561b5d2cec9c948c24eb796a21267de76682ca6c6ed38edc541afedf75f7"
+  "integritySha256": "cbc7822b22117fcf4002e12644236549ea1f2ddf1eecafc57465074ad8eab17f"
 }
