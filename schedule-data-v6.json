@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-09T15:17:12Z",
-  "generatedAt": "2026-12-09T15:17:12Z",
+  "version": "hourly-2026-12-09T19:23:20Z",
+  "generatedAt": "2026-12-09T19:23:20Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -29274,6 +29274,68 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-christmas-cd-2026-12-13"
+    },
+    {
+      "id": "batten-random-cheki-xmas-2026-open",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "ランダムチェキ ver.Xmas2026 販売開始",
+      "start": "2026-12-02T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "BATTEN Store",
+      "note": "3,000円。MATSURI-10 BATTEN DANCE衣装＋クリスマス小物。先着販売・予定数到達時早期終了、在庫未確認。オンラインサイン会ではない。締切時刻変更の場合あり。",
+      "evidence": "本人公式NEWSで販売期間を確認。",
+      "sourceUrl": "https://battengirls.com/contents/1133713",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1133713",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T19:23:20Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T19:23:20Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-random-cheki-xmas-2026"
+    },
+    {
+      "id": "batten-random-cheki-xmas-2026-close",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "ランダムチェキ ver.Xmas2026 販売締切",
+      "start": "2026-12-10T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "BATTEN Store",
+      "note": "3,000円。MATSURI-10 BATTEN DANCE衣装＋クリスマス小物。先着販売・予定数到達時早期終了、在庫未確認。オンラインサイン会ではない。締切時刻変更の場合あり。",
+      "evidence": "本人公式NEWSで販売期間を確認。",
+      "sourceUrl": "https://battengirls.com/contents/1133713",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1133713",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T19:23:20Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T19:23:20Z",
+      "timings": [
+        {
+          "label": "締切",
+          "kind": "application_deadline",
+          "at": "2026-12-10T21:00:00+09:00"
+        }
+      ],
+      "deadline": "2026-12-10T21:00:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-random-cheki-xmas-2026"
     }
   ],
   "notes": [
