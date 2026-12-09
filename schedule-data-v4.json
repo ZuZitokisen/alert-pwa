@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-09T13:23:53Z",
-  "generatedAt": "2026-12-09T13:23:53Z",
+  "version": "hourly-2026-12-09T15:17:12Z",
+  "generatedAt": "2026-12-09T15:17:12Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -15958,8 +15958,8 @@
       "status": "confirmed",
       "category": "RADIO",
       "location": "TOKYO FM／JFN",
-      "note": "番組公式番組表で22:15開始を確認。吉川ひよりが前日に続きゲスト出演。弾き語りへの参加は可能性のみ。終了時刻は当日番組表に明記なし。",
-      "evidence": "放送局公式の当日番組案内と番組公式告知（12/7に両日出演を明記）を確認。既存本人公式Xも維持。",
+      "note": "番組公式番組表で22:15開始を確認。吉川ひよりが前日に続きゲスト出演。放送後の局公式記事でコレサワと「最上級にかわいいの！」を弾き語りしたことを確認。聴取期限12/16 22:00（局公式）。終了時刻は当日番組表に明記なし。",
+      "evidence": "本人公式および放送局公式の番組表・放送後記事で確認。",
       "sourceUrl": "https://x.com/sendenbu_staff/status/2126510453585334285",
       "sources": [
         {
@@ -15981,9 +15981,14 @@
           "url": "https://www.tfm.co.jp/lock/koresawa/106427",
           "type": "broadcaster_official",
           "checkedAt": "2026-12-07T23:44:22Z"
+        },
+        {
+          "url": "https://www.tfm.co.jp/lock/koresawa/106663",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-09T15:17:12Z"
         }
       ],
-      "checkedAt": "2026-12-07T23:44:22Z",
+      "checkedAt": "2026-12-09T15:17:12Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
