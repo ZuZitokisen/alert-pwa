@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-09T07:22:05Z",
-  "generatedAt": "2026-12-09T07:22:05Z",
+  "version": "hourly-2026-12-09T09:16:10Z",
+  "generatedAt": "2026-12-09T09:16:10Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -16444,6 +16444,68 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-mirai-real-2027"
+    },
+    {
+      "id": "tokisen-fc-point-benefits-202612-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときめき♡ポイント特典応募開始",
+      "start": "2026-12-09",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "FCマイページ",
+      "note": "有料会員対象。オフショットチェキ5000pt、フレームファイル5枚セット3000pt。当選者のみ消費。応募開始時刻未発表。",
+      "evidence": "本人公式NEWS確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1131623?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1131623?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T09:16:10Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T09:16:10Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-fc-point-benefits-202612"
+    },
+    {
+      "id": "tokisen-fc-point-benefits-202612-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときめき♡ポイント特典応募締切",
+      "start": "2026-12-16T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "FCマイページ",
+      "note": "有料会員対象。オフショットチェキ5000pt、フレームファイル5枚セット3000pt。当選者のみ消費。",
+      "evidence": "本人公式NEWS確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1131623?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1131623?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T09:16:10Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T09:16:10Z",
+      "timings": [
+        {
+          "label": "締切",
+          "kind": "application_deadline",
+          "at": "2026-12-16T23:59:00+09:00"
+        }
+      ],
+      "deadline": "2026-12-16T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-fc-point-benefits-202612"
     }
   ],
   "notes": [
