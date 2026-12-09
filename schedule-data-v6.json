@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-09T19:23:20Z",
-  "generatedAt": "2026-12-09T19:23:20Z",
+  "version": "hourly-2026-12-09T23:23:20Z",
+  "generatedAt": "2026-12-09T23:23:20Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -29336,6 +29336,34 @@
       "revision": 1,
       "present": true,
       "groupId": "batten-random-cheki-xmas-2026"
+    },
+    {
+      "id": "straightangeli-aquaman-premiere-20261225",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "日韓共同ドラマ『アクアマン』1・2話配信開始（主題歌：何十億分の一の奇跡）",
+      "start": "2026-12-25T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "FOD／Wavve（韓国）",
+      "note": "新曲「何十億分の一の奇跡」が主題歌。12月25日20時に第1・2話の日韓同時配信開始。以降は金曜20時更新（終了日未発表）。本人出演・楽曲発売日を意味しません。",
+      "evidence": "アーティスト公式告知により確認。",
+      "sourceUrl": "https://straight-angeli.com/news/item-1395/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/news/item-1395/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T23:23:20Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T23:23:20Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-aquaman"
     }
   ],
   "notes": [
