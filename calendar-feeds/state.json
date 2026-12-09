@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-09T15:17:12Z",
-  "dataGeneratedAt": "2026-12-09T15:17:12Z",
-  "inputSha256": "ada2192d3db27ad90ea319613fbf4b511bc2af6e97387df67fb3897f466b56c0",
+  "dataVersion": "hourly-2026-12-09T19:23:20Z",
+  "dataGeneratedAt": "2026-12-09T19:23:20Z",
+  "inputSha256": "c032eb773a18b7e04938c55197a136e97deea1b117f38b37dc2c1aa2004a693b",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -2688,6 +2688,70 @@
       "modified": "2026-11-21T21:17:40.778Z",
       "lastTiming": {
         "start": "2026-11-22",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-random-cheki-xmas-2026-close\"]",
+      "uid": "public-v1-7982e52123653761ad35e23472089859e97f4c0f28e8ed62a5245ecd5ad46f9c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-random-cheki-xmas-2026-close",
+        "category": "benefit",
+        "title": "ランダムチェキ ver.Xmas2026 販売締切",
+        "start": "2026-12-10T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "BATTEN Store",
+        "publicNote": "3,000円。MATSURI-10 BATTEN DANCE衣装＋クリスマス小物。先着販売・予定数到達時早期終了、在庫未確認。オンラインサイン会ではない。締切時刻変更の場合あり。\n本人公式NEWSで販売期間を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1133713"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T19:23:20Z",
+      "modified": "2026-12-09T19:23:20Z",
+      "lastTiming": {
+        "start": "2026-12-10T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-random-cheki-xmas-2026-open\"]",
+      "uid": "public-v1-12af2c745e3dfe18390e04d18e30a49d2e449ce6ce0d58a706403dc1058e54f3@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-random-cheki-xmas-2026-open",
+        "category": "benefit",
+        "title": "ランダムチェキ ver.Xmas2026 販売開始",
+        "start": "2026-12-02T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "BATTEN Store",
+        "publicNote": "3,000円。MATSURI-10 BATTEN DANCE衣装＋クリスマス小物。先着販売・予定数到達時早期終了、在庫未確認。オンラインサイン会ではない。締切時刻変更の場合あり。\n本人公式NEWSで販売期間を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1133713"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T19:23:20Z",
+      "modified": "2026-12-09T19:23:20Z",
+      "lastTiming": {
+        "start": "2026-12-02T20:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -26721,5 +26785,5 @@
       ]
     }
   ],
-  "integritySha256": "ec8ca79a6ce58b63e5929483f02a253c7ecd6d67390609cf5e12d64f7d338b75"
+  "integritySha256": "02127d952d4cc9553c473315a6ab27119fd02ff88bb3414c3cac6aba679b9bfc"
 }
