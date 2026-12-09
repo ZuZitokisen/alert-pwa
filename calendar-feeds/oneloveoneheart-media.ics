@@ -115,6 +115,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-682911ee3e2d686717a012c31dca093e330a09149520e3bbc44c176df0b3f
+ 0b1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T125258Z
+CREATED:20261209T125258Z
+LAST-MODIFIED:20261209T125258Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261211
+SUMMARY:TBS「ハマダ歌謡祭★オオカミ少年」（藤咲）（時
+ 刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
+ 場詳細は未確認。一覧内部時刻は管理用の場合がある
+ ため採用していません。\n本人公式FCの一般公開カレン
+ ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
+ alfc.jp/calendars/2026/12\nhttps://oneloveoneheart.officialfc.jp/schedules
+ /96c097b8-9c48-42b7-b589-99bd239b907d
+LOCATION:
+URL:https://oneloveoneheart.officialfc.jp/schedules/96c097b8-9c48-42b7-b589
+ -99bd239b907d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-90e2230b85932583c2174de7e8d4027645f02cb350e354840a9214045d732
  b2c@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261125T152147Z

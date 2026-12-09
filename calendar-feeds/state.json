@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-09T09:16:10Z",
-  "dataGeneratedAt": "2026-12-09T09:16:10Z",
-  "inputSha256": "d026cc961eea1b41ccbc691e6bf33e93ef926894a42396b8834f74f57647719f",
+  "dataVersion": "hourly-2026-12-09T12:52:58.119Z",
+  "dataGeneratedAt": "2026-12-09T12:52:58.119Z",
+  "inputSha256": "c2776d630dbbc5d83101cd2d63c488dd9bf2cc448e5140d8b65948e9504d61dd",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -8603,6 +8603,40 @@
       "modified": "2026-12-05T10:50:59.430Z",
       "lastTiming": {
         "start": "2026-12-05",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-media"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-hourly-fc-96c097b8-9c48-42b7-b589-99bd239b907d\"]",
+      "uid": "public-v1-682911ee3e2d686717a012c31dca093e330a09149520e3bbc44c176df0b3f0b1@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-hourly-fc-96c097b8-9c48-42b7-b589-99bd239b907d",
+        "category": "media",
+        "title": "TBS「ハマダ歌謡祭★オオカミ少年」（藤咲）",
+        "start": "2026-12-11",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。\n本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "https://oneloveoneheart.officialfc.jp/schedules/96c097b8-9c48-42b7-b589-99bd239b907d"
+        ],
+        "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/96c097b8-9c48-42b7-b589-99bd239b907d"
+      },
+      "sequence": 0,
+      "created": "2026-12-09T12:52:58.119Z",
+      "modified": "2026-12-09T12:52:58.119Z",
+      "lastTiming": {
+        "start": "2026-12-11",
         "end": null,
         "allDay": false
       },
@@ -26490,5 +26524,5 @@
       ]
     }
   ],
-  "integritySha256": "7d007d7070f984042cf3b6539cdb46ae74702fbe703373dccaf8aaabc3426aa6"
+  "integritySha256": "a70dfa72a7a4730d83a58be10c047003e1c25a7df44307aed15733a5853b38c8"
 }
