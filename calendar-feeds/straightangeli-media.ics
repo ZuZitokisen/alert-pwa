@@ -76,6 +76,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-dfa50f889503b303d493a8b3f2afdb9a6435cef947a66392a3c0737ec79be
+ 534@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T232320Z
+CREATED:20261209T232320Z
+LAST-MODIFIED:20261209T232320Z
+SEQUENCE:0
+DTSTART:20261225T110000Z
+SUMMARY:日韓共同ドラマ『アクアマン』1・2話配信開始（
+ 主題歌：何十億分の一の奇跡）
+DESCRIPTION:新曲「何十億分の一の奇跡」が主題歌。12月25
+ 日20時に第1・2話の日韓同時配信開始。以降は金曜20時
+ 更新（終了日未発表）。本人出演・楽曲発売日を意味
+ しません。\nアーティスト公式告知により確認。\nhttps:/
+ /straight-angeli.com/news/item-1395/
+LOCATION:FOD／Wavve（韓国）
+URL:https://straight-angeli.com/news/item-1395/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-2fc626f33c0de5df03a615cd0e65813052a58aa934be5e1e1c1b0e4ccd103
  fc2@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261128T021304Z
