@@ -410,6 +410,42 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-407af77442cd754fee9ce3f7c75097a52a680743c1cadbb699fcbc7b8f813
+ 331@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T091610Z
+CREATED:20261209T091610Z
+LAST-MODIFIED:20261209T091610Z
+SEQUENCE:0
+DTSTART:20261216T145900Z
+SUMMARY:ときめき♡ポイント特典応募締切
+DESCRIPTION:有料会員対象。オフショットチェキ5000pt、フレ
+ ームファイル5枚セット3000pt。当選者のみ消費。\n本人
+ 公式NEWS確認。\nhttps://toki-sen.com/contents/1131623?tag=all
+LOCATION:FCマイページ
+URL:https://toki-sen.com/contents/1131623?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b8eafb741eacb78b13c114d9a3e51c8ad47336e63843c0453f53d073d5fa7
+ b87@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T091610Z
+CREATED:20261209T091610Z
+LAST-MODIFIED:20261209T091610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261209
+SUMMARY:ときめき♡ポイント特典応募開始（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n有料会員対象。オフショットチェキ5000pt、フレーム
+ ファイル5枚セット3000pt。当選者のみ消費。応募開始時
+ 刻未発表。\n本人公式NEWS確認。\nhttps://toki-sen.com/contents/
+ 1131623?tag=all
+LOCATION:FCマイページ
+URL:https://toki-sen.com/contents/1131623?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-50963e7f2d766ed12b272a60b26ae07d3a14a420866bd1d8945858c7e696b
  ddb@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261120T164214Z

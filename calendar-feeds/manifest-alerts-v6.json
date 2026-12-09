@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-09T07:22:05Z",
-  "dataGeneratedAt": "2026-12-09T07:22:05Z",
+  "dataVersion": "hourly-2026-12-09T09:16:10Z",
+  "dataGeneratedAt": "2026-12-09T09:16:10Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "7dec4c344565a817eea8f76523a11973a2e937f18f1ed6ea625fdd785bdc6211",
+  "inputSha256": "d026cc961eea1b41ccbc691e6bf33e93ef926894a42396b8834f74f57647719f",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 282,
+      "count": 284,
       "omittedUnknownDate": 10,
-      "sha256": "39b748f3e879df458673bd216d89595baed8b517efbf9c4ab9cd878d3c6eb770"
+      "sha256": "145fed109457891a3dcdf4c8f9208bfe78d81749757e84c0c12e39ff6d5a32a2"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit-alerts.ics",
-      "count": 115,
+      "count": 117,
       "omittedUnknownDate": 5,
-      "sha256": "e79dc3d001752057c98291f7f5c37ea550abc40132b73c96f06e37050a96d83a"
+      "sha256": "dcff86651bcfdfcace06e57ba8f79222bc8215bcbcc243e6ab096f65093f3462"
     },
     {
       "id": "tokisen-media",
