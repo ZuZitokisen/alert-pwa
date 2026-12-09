@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-09T15:17:12Z",
-  "dataGeneratedAt": "2026-12-09T15:17:12Z",
+  "dataVersion": "hourly-2026-12-09T19:23:20Z",
+  "dataGeneratedAt": "2026-12-09T19:23:20Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "c54324e050469951ced93b16390ff24ccdf385ba96b54a76dd86b59ba3fe552e",
+  "inputSha256": "86586d7f40ee37e06ab256f97425624d84f14b6a68b40e3c90383e021ee53932",
   "feeds": [
     {
       "id": "tokisen-all",
