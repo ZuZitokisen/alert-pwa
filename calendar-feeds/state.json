@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-09T13:23:53Z",
-  "dataGeneratedAt": "2026-12-09T13:23:53Z",
-  "inputSha256": "4ae36b70644872560f718c8ab35756d64c58ce972731455e743bb130708e87b6",
+  "dataVersion": "hourly-2026-12-09T15:17:12Z",
+  "dataGeneratedAt": "2026-12-09T15:17:12Z",
+  "inputSha256": "ada2192d3db27ad90ea319613fbf4b511bc2af6e97387df67fb3897f466b56c0",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -18366,19 +18366,20 @@
         "end": null,
         "allDay": false,
         "location": "TOKYO FM／JFN",
-        "publicNote": "番組公式番組表で22:15開始を確認。吉川ひよりが前日に続きゲスト出演。弾き語りへの参加は可能性のみ。終了時刻は当日番組表に明記なし。\n放送局公式の当日番組案内と番組公式告知（12/7に両日出演を明記）を確認。既存本人公式Xも維持。",
+        "publicNote": "番組公式番組表で22:15開始を確認。吉川ひよりが前日に続きゲスト出演。放送後の局公式記事でコレサワと「最上級にかわいいの！」を弾き語りしたことを確認。聴取期限12/16 22:00（局公式）。終了時刻は当日番組表に明記なし。\n本人公式および放送局公式の番組表・放送後記事で確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://prod-cdn-web.t-web-replace-2020.tfm.co.jp/timetable/?date=20261209",
           "https://www.tfm.co.jp/lock/koresawa/106427",
+          "https://www.tfm.co.jp/lock/koresawa/106663",
           "https://x.com/sendenbu_staff/status/2126510453585334285",
           "https://x.com/sol_info/status/2125960644243652682"
         ],
         "sourceUrl": "https://x.com/sendenbu_staff/status/2126510453585334285"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-11-28T19:15:32Z",
-      "modified": "2026-12-07T23:44:22Z",
+      "modified": "2026-12-09T15:17:12Z",
       "lastTiming": {
         "start": "2026-12-09T22:15:00+09:00",
         "end": null,
@@ -26720,5 +26721,5 @@
       ]
     }
   ],
-  "integritySha256": "44afc2803cb7df992de6ad939ed0b45217e59e6c33c2098cb2edad2281ed16d7"
+  "integritySha256": "ec8ca79a6ce58b63e5929483f02a253c7ecd6d67390609cf5e12d64f7d338b75"
 }
