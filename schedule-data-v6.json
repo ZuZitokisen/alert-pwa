@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-09T12:52:58.119Z",
-  "generatedAt": "2026-12-09T12:52:58.119Z",
+  "version": "hourly-2026-12-09T13:23:53Z",
+  "generatedAt": "2026-12-09T13:23:53Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -5415,7 +5415,7 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "京王アリーナTOKYO",
-      "note": "12/7公式告知：通常指定席・注釈付き指定席を含む全席種完売。12/13公演はテラサ独占生配信（https://navi.telasa.jp/tokikuri2026/）。開演は17:00、終演時刻未発表。席番号は公演当日の表示。",
+      "note": "12/7公式告知：通常指定席・注釈付き指定席を含む全席種完売。12/13公演はテラサ独占生配信（https://navi.telasa.jp/tokikuri2026/）。開演は17:00、終演時刻未発表。席番号は公演当日の表示。 CD予約購入特典：抽選で終演後お見送り会。終演後実施、開始・終了時刻未発表。当選券引換16:50締切。",
       "evidence": "12/7本人公式告知で全席種完売・両日開演日時確認。",
       "sourceUrl": "https://toki-sen.com/contents/1124898",
       "sources": [
@@ -5433,9 +5433,14 @@
           "url": "https://toki-sen.com/contents/1135432",
           "type": "artist_official",
           "checkedAt": "2026-12-07T05:21:16Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1136252?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T13:23:53Z"
         }
       ],
-      "checkedAt": "2026-12-07T05:21:16Z",
+      "checkedAt": "2026-12-09T13:23:53Z",
       "timings": [
         {
           "label": "イベント開場",
@@ -5525,7 +5530,7 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "京王アリーナTOKYO",
-      "note": "12/7公式告知：通常指定席・注釈付き指定席を含む全席種完売。12/13公演はテラサ独占生配信（https://navi.telasa.jp/tokikuri2026/）。開演は15:00、終演時刻未発表。席番号は公演当日の表示。",
+      "note": "12/7公式告知：通常指定席・注釈付き指定席を含む全席種完売。12/13公演はテラサ独占生配信（https://navi.telasa.jp/tokikuri2026/）。開演は15:00、終演時刻未発表。席番号は公演当日の表示。 CD予約購入特典：抽選で終演後お見送り会。終演後実施、開始・終了時刻未発表。当選券引換14:50締切。",
       "evidence": "12/7本人公式告知で全席種完売・両日開演日時確認。",
       "sourceUrl": "https://toki-sen.com/contents/1124898",
       "sources": [
@@ -5543,9 +5548,14 @@
           "url": "https://toki-sen.com/contents/1135432",
           "type": "artist_official",
           "checkedAt": "2026-12-07T05:21:16Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1136252?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T13:23:53Z"
         }
       ],
-      "checkedAt": "2026-12-07T05:21:16Z",
+      "checkedAt": "2026-12-09T13:23:53Z",
       "timings": [
         {
           "label": "イベント開場",
@@ -29017,14 +29027,14 @@
       "id": "oneloveoneheart-hourly-fc-96c097b8-9c48-42b7-b589-99bd239b907d",
       "source": "curated-calendar",
       "artistId": "oneloveoneheart",
-      "title": "TBS「ハマダ歌謡祭★オオカミ少年」（藤咲）",
-      "start": "2026-12-11",
-      "end": null,
+      "title": "藤咲碧羽 TBS「ハマダ歌謡祭クリスマスSP」",
+      "start": "2026-12-11T19:00:00+09:00",
+      "end": "2026-12-11T20:55:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "TV",
       "location": "",
-      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "note": "公式FCとTBS番組表で確認。藤咲碧羽が出演、BoA「メリクリ」歌唱予定。放送時刻は地域・編成により変更の場合あり。",
       "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
       "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/96c097b8-9c48-42b7-b589-99bd239b907d",
       "sources": [
@@ -29037,14 +29047,228 @@
           "url": "https://oneloveoneheart.officialfc.jp/schedules/96c097b8-9c48-42b7-b589-99bd239b907d",
           "type": "artist_official",
           "checkedAt": "2026-12-09T12:52:58.119Z"
+        },
+        {
+          "url": "https://www.tbs.co.jp/tv/20261211_C8EB.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-09T13:23:53Z"
+        },
+        {
+          "url": "https://www.xc-gslb.tbs.co.jp/tv/nextweek.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-09T13:23:53Z"
         }
       ],
-      "checkedAt": "2026-12-09T12:52:58.119Z",
+      "checkedAt": "2026-12-09T13:23:53Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
       "present": true,
       "groupId": "oneloveoneheart-hourly-fc-96c097b8-9c48-42b7-b589-99bd239b907d"
+    },
+    {
+      "id": "tokisen-christmas-cd-2026-12-12-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 CD予約販売開始",
+      "start": "2026-12-12T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "京王アリーナTOKYO",
+      "note": "整列11:45から。1会計5枚まで、メンバー指定ランダムトレカ。サイン入り日最大144名、お見送り日最大100名。当選確認後すぐ引換。開場前一時中断・終演後トレカ対象商品の販売予定。",
+      "evidence": "本人公式NEWSにて公表。",
+      "sourceUrl": "https://toki-sen.com/contents/1136252?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1136252?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T13:23:53Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T13:23:53Z",
+      "timings": [
+        {
+          "label": "整列開始",
+          "kind": "checkin_open",
+          "at": "2026-12-12T11:45:00+09:00"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-christmas-cd-2026-12-12"
+    },
+    {
+      "id": "tokisen-christmas-cd-2026-12-12-exchange",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 お見送り会当選券引換締切",
+      "start": "2026-12-12T16:50:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "京王アリーナTOKYO",
+      "note": "当選者本人が当選券原本と身分証明書を提示。開演10分前に受付終了。購入抽選締切とは別。",
+      "evidence": "本人公式NEWSにて公表。",
+      "sourceUrl": "https://toki-sen.com/contents/1136252?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1136252?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T13:23:53Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T13:23:53Z",
+      "timings": [
+        {
+          "label": "締切",
+          "kind": "application_deadline",
+          "at": "2026-12-12T16:50:00+09:00"
+        }
+      ],
+      "deadline": "2026-12-12T16:50:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-christmas-cd-2026-12-12"
+    },
+    {
+      "id": "tokisen-christmas-cd-2026-12-12-lottery-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 CDお見送り会抽選対象販売締切",
+      "start": "2026-12-12T17:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "京王アリーナTOKYO",
+      "note": "当日開演時刻までの購入が対象。参加券引換は開演10分前までのため、当選後すぐ引換。終演後はトレカ対象商品販売予定。",
+      "evidence": "本人公式NEWSにて公表。",
+      "sourceUrl": "https://toki-sen.com/contents/1136252?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1136252?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T13:23:53Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T13:23:53Z",
+      "timings": [
+        {
+          "label": "締切",
+          "kind": "application_deadline",
+          "at": "2026-12-12T17:00:00+09:00"
+        }
+      ],
+      "deadline": "2026-12-12T17:00:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-christmas-cd-2026-12-12"
+    },
+    {
+      "id": "tokisen-christmas-cd-2026-12-13-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 CD予約販売開始",
+      "start": "2026-12-13T10:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "京王アリーナTOKYO",
+      "note": "整列10:15から。1会計5枚まで、メンバー指定ランダムトレカ。サイン入り日最大144名、お見送り日最大100名。当選確認後すぐ引換。開場前一時中断・終演後トレカ対象商品の販売予定。",
+      "evidence": "本人公式NEWSにて公表。",
+      "sourceUrl": "https://toki-sen.com/contents/1136252?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1136252?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T13:23:53Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T13:23:53Z",
+      "timings": [
+        {
+          "label": "整列開始",
+          "kind": "checkin_open",
+          "at": "2026-12-13T10:15:00+09:00"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-christmas-cd-2026-12-13"
+    },
+    {
+      "id": "tokisen-christmas-cd-2026-12-13-exchange",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 お見送り会当選券引換締切",
+      "start": "2026-12-13T14:50:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "京王アリーナTOKYO",
+      "note": "当選者本人が当選券原本と身分証明書を提示。開演10分前に受付終了。購入抽選締切とは別。",
+      "evidence": "本人公式NEWSにて公表。",
+      "sourceUrl": "https://toki-sen.com/contents/1136252?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1136252?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T13:23:53Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T13:23:53Z",
+      "timings": [
+        {
+          "label": "締切",
+          "kind": "application_deadline",
+          "at": "2026-12-13T14:50:00+09:00"
+        }
+      ],
+      "deadline": "2026-12-13T14:50:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-christmas-cd-2026-12-13"
+    },
+    {
+      "id": "tokisen-christmas-cd-2026-12-13-lottery-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 CDお見送り会抽選対象販売締切",
+      "start": "2026-12-13T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "京王アリーナTOKYO",
+      "note": "当日開演時刻までの購入が対象。参加券引換は開演10分前までのため、当選後すぐ引換。終演後はトレカ対象商品販売予定。",
+      "evidence": "本人公式NEWSにて公表。",
+      "sourceUrl": "https://toki-sen.com/contents/1136252?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1136252?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T13:23:53Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T13:23:53Z",
+      "timings": [
+        {
+          "label": "締切",
+          "kind": "application_deadline",
+          "at": "2026-12-13T15:00:00+09:00"
+        }
+      ],
+      "deadline": "2026-12-13T15:00:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-christmas-cd-2026-12-13"
     }
   ],
   "notes": [
