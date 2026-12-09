@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T15:17:12Z",
+  "generatedAt": "2026-12-09T17:16:55Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3810,6 +3810,19 @@
       "note": "9/11公演DAY1（Juice=Juice、NiziU、FRUITS ZIPPER）の再放送。新規実演ではない。番組公式 https://www.tbs.co.jp/tbs-ch/item/o3062/",
       "sourceUrl": "https://helloproject.com/juicejuice/",
       "checkedAt": "2026-12-09T15:17:12Z"
+    },
+    {
+      "id": "akb48-kokokarada-20261209-1830-archive",
+      "artistId": "akb48",
+      "title": "12/9「ここからだ」公演 アーカイブ配信開始",
+      "start": "2026-12-10T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/9 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26120901/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501506946",
+      "checkedAt": "2026-12-09T17:16:55Z"
     }
   ]
 }
