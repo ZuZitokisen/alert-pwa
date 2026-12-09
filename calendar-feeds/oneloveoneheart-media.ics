@@ -117,20 +117,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-682911ee3e2d686717a012c31dca093e330a09149520e3bbc44c176df0b3f
  0b1@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261209T125258Z
+DTSTAMP:20261209T132353Z
 CREATED:20261209T125258Z
-LAST-MODIFIED:20261209T125258Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261211
-SUMMARY:TBS「ハマダ歌謡祭★オオカミ少年」（藤咲）（時
- 刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
- 場詳細は未確認。一覧内部時刻は管理用の場合がある
- ため採用していません。\n本人公式FCの一般公開カレン
- ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
- alfc.jp/calendars/2026/12\nhttps://oneloveoneheart.officialfc.jp/schedules
- /96c097b8-9c48-42b7-b589-99bd239b907d
+LAST-MODIFIED:20261209T132353Z
+SEQUENCE:1
+DTSTART:20261211T100000Z
+DTEND:20261211T115500Z
+SUMMARY:藤咲碧羽 TBS「ハマダ歌謡祭クリスマスSP」
+DESCRIPTION:公式FCとTBS番組表で確認。藤咲碧羽が出演、BoA
+ 「メリクリ」歌唱予定。放送時刻は地域・編成により
+ 変更の場合あり。\n本人公式FCの一般公開カレンダーで
+ 日付・タイトルを確認。\nhttps://oneloveoneheart.officialfc.jp/c
+ alendars/2026/12\nhttps://oneloveoneheart.officialfc.jp/schedules/96c097b8
+ -9c48-42b7-b589-99bd239b907d\nhttps://www.tbs.co.jp/tv/20261211_C8EB.html\
+ nhttps://www.xc-gslb.tbs.co.jp/tv/nextweek.html
 LOCATION:
 URL:https://oneloveoneheart.officialfc.jp/schedules/96c097b8-9c48-42b7-b589
  -99bd239b907d
