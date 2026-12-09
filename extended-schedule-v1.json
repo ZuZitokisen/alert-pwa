@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T03:21:07Z",
+  "generatedAt": "2026-12-09T05:18:20Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -219,9 +219,9 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "横浜アリーナ",
-      "note": "開場17:00 12/8公式：会場限定グッズを公開。販売時刻は未発表。 https://helloproject.com/morningmusume/news/21379/",
+      "note": "開場17:00 12/8公式：会場限定グッズを公開。販売時刻は未発表。 https://helloproject.com/morningmusume/news/21379/ 12/9発表：開場後CD売場で77thシングル購入者に直筆ソロサインB2ポスターを先着配布。チケットなしは開演後。 https://helloproject.com/morningmusume/news/21378/",
       "sourceUrl": "https://helloproject.com/event/57f5f6309ba8fc283f7a87a46b6b3afc4f889b30973fb5789e340397780b9ed7/",
-      "checkedAt": "2026-12-08T05:18:38Z"
+      "checkedAt": "2026-12-09T05:18:20Z"
     },
     {
       "id": "juicejuice-cdj-20261226",
@@ -3563,6 +3563,58 @@
       "note": "公式週間スケジュールのMAGAZINE欄で工藤由愛掲載を確認。時刻未発表。",
       "sourceUrl": "https://helloproject.com/juicejuice/",
       "checkedAt": "2026-12-09T03:21:07Z"
+    },
+    {
+      "id": "akb48-music-station-super-live-20261225",
+      "artistId": "akb48",
+      "title": "テレビ朝日「ミュージックステーション SUPER LIVE 2026」",
+      "start": "2026-12-25T16:30:00+09:00",
+      "end": "2026-12-25T23:10:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "幕張メッセ イベントホール",
+      "note": "AKB48出演。番組全体の観覧時間、個別出演時刻は未発表。FC当選者は座席引換11:30〜14:30、開場15:00予定、途中退場不可。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501380200",
+      "checkedAt": "2026-12-09T05:18:20Z"
+    },
+    {
+      "id": "akb48-music-station-super-live-20261213-fc-close",
+      "artistId": "akb48",
+      "title": "Mステ SUPER LIVE 2026 柱の会会員 観覧応募締切",
+      "start": "2026-12-13T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "柱の会 会員限定応募フォーム",
+      "note": "FC抽選で招待。18歳未満不可。応募期日12/13 23:59、当選者のみ12/15詳細メール。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501380200",
+      "checkedAt": "2026-12-09T05:18:20Z"
+    },
+    {
+      "id": "akb48-music-station-super-live-20261215-fc-result",
+      "artistId": "akb48",
+      "title": "Mステ SUPER LIVE 2026 柱の会会員 観覧当選案内",
+      "start": "2026-12-15",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "当選者のみメール",
+      "note": "当選者に当日の詳細をメール送付。時刻未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501380200",
+      "checkedAt": "2026-12-09T05:18:20Z"
+    },
+    {
+      "id": "morningmusume-cosmos-cd-poster-20261211",
+      "artistId": "morningmusume",
+      "title": "小田さくら FINAL 会場CD購入・直筆サインポスター特典",
+      "start": "2026-12-11T17:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "横浜アリーナ 1階ロビーCD売場",
+      "note": "開場17:00から販売予定（公演公式時刻）。対象77thシングル1点につき、現メンバー11名のランダムソロサイン入りB2ポスター1枚を先着。チケットなしは開演18:00後、終演後は列が途切れ次第終了・在庫限り。",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21378/",
+      "checkedAt": "2026-12-09T05:18:20Z"
     }
   ]
 }
