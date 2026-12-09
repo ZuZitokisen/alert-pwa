@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-09T03:21:07Z",
-  "dataGeneratedAt": "2026-12-09T03:21:07Z",
-  "inputSha256": "eb5e1f1841b71d4c6453721c3ce64fdfea0fd1bc64b2d47ca490094dd7b21c0a",
+  "dataVersion": "hourly-2026-12-09T07:22:05Z",
+  "dataGeneratedAt": "2026-12-09T07:22:05Z",
+  "inputSha256": "7dec4c344565a817eea8f76523a11973a2e937f18f1ed6ea625fdd785bdc6211",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -22189,6 +22189,582 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-0111-close\"]",
+      "uid": "public-v1-5bf12f9c9bb693b27c243a2f29b9c9edc0a707388a8caaaefd28eb753c190216@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-0111-close",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1/11 冬まつり・チェキ応募締切",
+        "start": "2026-12-20T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "入金後抽選。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-20T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-0111-result\"]",
+      "uid": "public-v1-0c11331739264f3135261871d184c24caf494d46a083dbce5e57c6c578844c62@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-0111-result",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1/11 冬まつり・チェキ当選発表予定",
+        "start": "2026-12-22",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "予定日・時刻未発表。当選者のみ通知。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-22",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-0116-17-close\"]",
+      "uid": "public-v1-4aa002a23b911b56f36379c509921a07b1e74566ea44a7e07a71bdb9d8c9e52b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-0116-17-close",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1/16・17 冬まつり・チェキ応募締切",
+        "start": "2026-12-27T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "入金後抽選。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-27T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-0116-17-result\"]",
+      "uid": "public-v1-df3b0a881993f1f55dcba7ac758665adad16949336e0bacff5be8e91d2936e09@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-0116-17-result",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1/16・17 冬まつり・チェキ当選発表予定",
+        "start": "2027-01-05",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "予定日・時刻未発表。当選者のみ通知。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-05",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-0131-close\"]",
+      "uid": "public-v1-fc435ec040afc772cbb6986d9f3e96516d72b46dd13441a9cf9c780c5d430225@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-0131-close",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1/31 冬まつり・チェキ応募締切",
+        "start": "2027-01-17T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "入金後抽選。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-17T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-0131-result\"]",
+      "uid": "public-v1-6d78971218fb1bdb8d481a7420303113fac8411cd7c5f641fb7d6a675a9f4459@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-0131-result",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1/31 冬まつり・チェキ当選発表予定",
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "予定日・時刻未発表。当選者のみ通知。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-0206-close\"]",
+      "uid": "public-v1-ac327e8d301d3e506cc3646064af16c840ae60a67023221866ba06239e158b46@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-0206-close",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 2/6 冬まつり・チェキ応募締切",
+        "start": "2027-01-24",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "入金後抽選。締切時刻未発表。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-24",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-0206-result\"]",
+      "uid": "public-v1-2a22b25d4bbdffdadddd2e1625b61a6cb9cf05b09bb9742b130324e4dd89e28e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-0206-result",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 2/6 冬まつり・チェキ当選発表予定",
+        "start": "2027-01-26",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "予定日・時刻未発表。当選者のみ通知。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-26",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-firstcome\"]",
+      "uid": "public-v1-4b0e976662843cd3367733e46edee538ef3b647e507137ff8f571cb96f1c9b2b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-firstcome",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 先着販売開始",
+        "start": "2026-12-16T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "先着販売は枠が完売する場合あり。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-16T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-payment-close\"]",
+      "uid": "public-v1-cb77f765ed1c79d7968607cc95443fcf5e9be4c2c743cef2ef9bca558de93b18@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-payment-close",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1・2次抽選決済締切",
+        "start": "2026-12-14T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1・2次当選分はまとめて決済。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-14T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-payment-open\"]",
+      "uid": "public-v1-1fb5447bb2521f60c4e43226d0c1fbe49ac6dc7da26debec0b07c35b1954ee25@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-payment-open",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1・2次抽選決済開始",
+        "start": "2026-12-11T14:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1・2次当選分はまとめて決済。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-11T14:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-r1-close\"]",
+      "uid": "public-v1-8b62cb201e06389c420f7b4287f7779a26b1e86dc670256c253f62edf2ba3e6e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-r1-close",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1次抽選締切",
+        "start": "2026-12-09T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1・2次当選分はまとめて決済。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-09T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-r1-open\"]",
+      "uid": "public-v1-ef4348eceb74ed5752ad63ed37e8079f01d02ec18747dc6b612cda4c056641dd@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-r1-open",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1次抽選受付開始",
+        "start": "2026-12-09T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1・2次当選分はまとめて決済。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-09T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-r1-result\"]",
+      "uid": "public-v1-a610a0351c1aa6ae3c76d42f88d388617dffcb75d416028545156b1307d9e280@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-r1-result",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1次抽選結果",
+        "start": "2026-12-10T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "結果は順次メール通知。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-10T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-r2-close\"]",
+      "uid": "public-v1-d4277402868e902f2eb59b7460a42216cc31c1ea851f576c8e163c6afac6bfff@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-r2-close",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 2次抽選締切",
+        "start": "2026-12-10T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1・2次当選分はまとめて決済。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-10T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-r2-open\"]",
+      "uid": "public-v1-3aad0e0b3f59e20c583b5f90c0a8c558f470e5652ccb9d51b63ec79d1d4ce5b8@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-r2-open",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 2次抽選受付開始",
+        "start": "2026-12-10T14:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1・2次当選分はまとめて決済。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-10T14:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-r2-result\"]",
+      "uid": "public-v1-5811ef983cdf797eca1a9e4c0db2d868759d6bc521c36823159869fa704105af@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-r2-result",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 2次抽選結果",
+        "start": "2026-12-11T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "結果は順次メール通知。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-11T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-winter-cheki-open\"]",
+      "uid": "public-v1-bb7a36cd18c3e5da382046504d710c9f57dca335b6bdc73d81ee09ae4195f72d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-real-2027-winter-cheki-open",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 冬まつり・チェキ応募開始",
+        "start": "2026-12-09T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "入金後に別途抽選、開催日ごとに締切が異なる。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2026-12-09T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-tour-20270315\"]",
       "uid": "public-v1-45c0cb0a5d88b9d7def3c94412acd4ebfe10694ac6caf882325bc40f29f45902@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -23705,6 +24281,806 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-11-part1\"]",
+      "uid": "public-v1-7a4af747a4412fd3e5618d4b98cab82964a12ba4efb88bff47cd6b994c972489@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-11-part1",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1部・撮影・お見送り",
+        "start": "2027-01-11T12:00:00+09:00",
+        "end": "2027-01-11T13:00:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。各メンバー盤1枚ずつ計5枚で1回。90秒撮影・動画可、フラッシュ不可。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-11T12:00:00+09:00",
+        "end": "2027-01-11T13:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-11-part2\"]",
+      "uid": "public-v1-6a8498350866d0fef2d2195c8e1c173c18d2d06fe2e6274dc4600e661091b5ec@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-11-part2",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 2部・冬まつり",
+        "start": "2027-01-11T13:40:00+09:00",
+        "end": "2027-01-11T14:20:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。集合盤1枚で抽選1口、入金後当選者のみ参加。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-11T13:40:00+09:00",
+        "end": "2027-01-11T14:20:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-11-part3\"]",
+      "uid": "public-v1-8d853a98010acf977253eba3b64fdc86c143ede96936c317e202b51b9beee6e2@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-11-part3",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 3部・個別トーク",
+        "start": "2027-01-11T15:20:00+09:00",
+        "end": "2027-01-11T16:50:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-11T15:20:00+09:00",
+        "end": "2027-01-11T16:50:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-11-part4\"]",
+      "uid": "public-v1-6c65909cf53a9e142b321351f5e9aee47c2c3c4af072952f50061060ab5f3280@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-11-part4",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 4部・個別トーク",
+        "start": "2027-01-11T17:20:00+09:00",
+        "end": "2027-01-11T18:50:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-11T17:20:00+09:00",
+        "end": "2027-01-11T18:50:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-11-part5\"]",
+      "uid": "public-v1-8bee0b604ff554fa469565d5f7a4df9640d379548e118f4a111b5dda745a5c64@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-11-part5",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 5部・ツーショットチェキ",
+        "start": "2027-01-11T19:30:00+09:00",
+        "end": "2027-01-11T20:15:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。集合盤＋対象メンバー盤各1枚で抽選1口、入金後当選者のみ参加。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-11T19:30:00+09:00",
+        "end": "2027-01-11T20:15:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-16-part1\"]",
+      "uid": "public-v1-ae33f433cf86d4214dd1309699f1b0fbf75c85bb608b03e4f3b603a8f960de73@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-16-part1",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1部・撮影・お見送り",
+        "start": "2027-01-16T12:00:00+09:00",
+        "end": "2027-01-16T13:00:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。各メンバー盤1枚ずつ計5枚で1回。90秒撮影・動画可、フラッシュ不可。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-16T12:00:00+09:00",
+        "end": "2027-01-16T13:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-16-part2\"]",
+      "uid": "public-v1-13a21d8c0ad5542986bf6f359f980a13774655e4ff88de263c40e55783f6d987@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-16-part2",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 2部・冬まつり",
+        "start": "2027-01-16T13:40:00+09:00",
+        "end": "2027-01-16T14:20:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。集合盤1枚で抽選1口、入金後当選者のみ参加。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-16T13:40:00+09:00",
+        "end": "2027-01-16T14:20:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-16-part3\"]",
+      "uid": "public-v1-fdb0b1d75c4029443e3b23a7722cef4d47ae04ec6fec4a02e007cab6a1e5ccd4@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-16-part3",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 3部・個別トーク",
+        "start": "2027-01-16T15:20:00+09:00",
+        "end": "2027-01-16T16:50:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-16T15:20:00+09:00",
+        "end": "2027-01-16T16:50:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-16-part4\"]",
+      "uid": "public-v1-8700df74eafe2a6f6c06327db4275199cac4ed76c9d23d91ec7929048dd00f8f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-16-part4",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 4部・個別トーク",
+        "start": "2027-01-16T17:20:00+09:00",
+        "end": "2027-01-16T18:50:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-16T17:20:00+09:00",
+        "end": "2027-01-16T18:50:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-16-part5\"]",
+      "uid": "public-v1-20806db6f05758aa86b4cc7329c5d3f21a18b41fae49dc3efd04d08958f3ea5a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-16-part5",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 5部・ツーショットチェキ",
+        "start": "2027-01-16T19:30:00+09:00",
+        "end": "2027-01-16T20:15:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。集合盤＋対象メンバー盤各1枚で抽選1口、入金後当選者のみ参加。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-16T19:30:00+09:00",
+        "end": "2027-01-16T20:15:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-17-part1\"]",
+      "uid": "public-v1-bae6ed85dc6e690fc77af84cda977e181c86cdefd62e6cd5f947420882d06ce2@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-17-part1",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1部・撮影・お見送り",
+        "start": "2027-01-17T12:00:00+09:00",
+        "end": "2027-01-17T13:00:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。各メンバー盤1枚ずつ計5枚で1回。90秒撮影・動画可、フラッシュ不可。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-17T12:00:00+09:00",
+        "end": "2027-01-17T13:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-17-part2\"]",
+      "uid": "public-v1-ff86f515fd907d29868e0e6fee3336da812f060bc5c35bfa10961e771d790e59@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-17-part2",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 2部・冬まつり",
+        "start": "2027-01-17T13:40:00+09:00",
+        "end": "2027-01-17T14:20:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。集合盤1枚で抽選1口、入金後当選者のみ参加。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-17T13:40:00+09:00",
+        "end": "2027-01-17T14:20:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-17-part3\"]",
+      "uid": "public-v1-0e25d5a7e8375e4ffd99ac0afefcb0ee6f8f7d305ab3ed4a91c59fbff8ed39e2@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-17-part3",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 3部・個別トーク",
+        "start": "2027-01-17T15:20:00+09:00",
+        "end": "2027-01-17T16:50:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-17T15:20:00+09:00",
+        "end": "2027-01-17T16:50:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-17-part4\"]",
+      "uid": "public-v1-b2854cca90296be96c5e07efcccd32adf19b7f63bd8ff73acb4aa5a53b0c6f7e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-17-part4",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 4部・個別トーク",
+        "start": "2027-01-17T17:20:00+09:00",
+        "end": "2027-01-17T18:50:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-17T17:20:00+09:00",
+        "end": "2027-01-17T18:50:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-17-part5\"]",
+      "uid": "public-v1-fbb5feb7727c7726c89f4e5478fec6e55721432d138a3841aa7836557352fadf@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-17-part5",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 5部・ツーショットチェキ",
+        "start": "2027-01-17T19:30:00+09:00",
+        "end": "2027-01-17T20:15:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "衣装：新衣装。集合盤＋対象メンバー盤各1枚で抽選1口、入金後当選者のみ参加。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-17T19:30:00+09:00",
+        "end": "2027-01-17T20:15:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-31-part1\"]",
+      "uid": "public-v1-bd403524a4485b7251fbc8fde1444e0bcc238dad820a364f38fbb830e50c76b7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-31-part1",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1部・撮影・お見送り",
+        "start": "2027-01-31T11:30:00+09:00",
+        "end": "2027-01-31T12:30:00+09:00",
+        "allDay": false,
+        "location": "サンライズビル大阪 ホールA",
+        "publicNote": "衣装：新衣装。各メンバー盤1枚ずつ計5枚で1回。90秒撮影・動画可、フラッシュ不可。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-31T11:30:00+09:00",
+        "end": "2027-01-31T12:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-31-part2\"]",
+      "uid": "public-v1-ef31ad5db6e8b6fc82e00116b1044f4e4c131576ab403977e9c296bdb6a4c3ab@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-31-part2",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 2部・冬まつり",
+        "start": "2027-01-31T13:10:00+09:00",
+        "end": "2027-01-31T13:50:00+09:00",
+        "allDay": false,
+        "location": "サンライズビル大阪 ホールA",
+        "publicNote": "衣装：新衣装。集合盤1枚で抽選1口、入金後当選者のみ参加。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-31T13:10:00+09:00",
+        "end": "2027-01-31T13:50:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-31-part3\"]",
+      "uid": "public-v1-0005fb7e167c953bfc1767ddbcd73131b9af4eacd64d0628503d8f5284594355@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-31-part3",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 3部・個別トーク",
+        "start": "2027-01-31T14:50:00+09:00",
+        "end": "2027-01-31T16:20:00+09:00",
+        "allDay": false,
+        "location": "サンライズビル大阪 ホールA",
+        "publicNote": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-31T14:50:00+09:00",
+        "end": "2027-01-31T16:20:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-31-part4\"]",
+      "uid": "public-v1-854da8bc31582667408964972ef09016f4f0f931c59cf11f007c68c953abde09@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-31-part4",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 4部・個別トーク",
+        "start": "2027-01-31T16:50:00+09:00",
+        "end": "2027-01-31T18:20:00+09:00",
+        "allDay": false,
+        "location": "サンライズビル大阪 ホールA",
+        "publicNote": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-31T16:50:00+09:00",
+        "end": "2027-01-31T18:20:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-01-31-part5\"]",
+      "uid": "public-v1-28227e69749675040e8070180f22b70bab0986154d8f9401980f029d28b2a84f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-01-31-part5",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 5部・ツーショットチェキ",
+        "start": "2027-01-31T19:00:00+09:00",
+        "end": "2027-01-31T19:45:00+09:00",
+        "allDay": false,
+        "location": "サンライズビル大阪 ホールA",
+        "publicNote": "衣装：新衣装。集合盤＋対象メンバー盤各1枚で抽選1口、入金後当選者のみ参加。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-01-31T19:00:00+09:00",
+        "end": "2027-01-31T19:45:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-02-06-part1\"]",
+      "uid": "public-v1-19755dfaf3091fd92624daa456537f8b9e7ee9014ba8cf12cbb31e333d7187b7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-02-06-part1",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 1部・撮影・お見送り",
+        "start": "2027-02-06T12:00:00+09:00",
+        "end": "2027-02-06T13:00:00+09:00",
+        "allDay": false,
+        "location": "有明セントラルタワーホール",
+        "publicNote": "衣装：ときめき♡制服衣装。各メンバー盤1枚ずつ計5枚で1回。90秒撮影・動画可、フラッシュ不可。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-02-06T12:00:00+09:00",
+        "end": "2027-02-06T13:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-02-06-part2\"]",
+      "uid": "public-v1-2c17d69cd2707afc09d4c3c083bc5ebfefa28be1831e3ff9cc8c8074953b9948@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-02-06-part2",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 2部・冬まつり",
+        "start": "2027-02-06T13:40:00+09:00",
+        "end": "2027-02-06T14:20:00+09:00",
+        "allDay": false,
+        "location": "有明セントラルタワーホール",
+        "publicNote": "衣装：ときめき♡制服衣装。集合盤1枚で抽選1口、入金後当選者のみ参加。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-02-06T13:40:00+09:00",
+        "end": "2027-02-06T14:20:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-02-06-part3\"]",
+      "uid": "public-v1-c97e4b7e142ae975f2b9fc86df60bdbf12dacb93779082bc307e1ced170931c2@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-02-06-part3",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 3部・個別トーク",
+        "start": "2027-02-06T15:20:00+09:00",
+        "end": "2027-02-06T16:50:00+09:00",
+        "allDay": false,
+        "location": "有明セントラルタワーホール",
+        "publicNote": "衣装：ときめき♡制服衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-02-06T15:20:00+09:00",
+        "end": "2027-02-06T16:50:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-02-06-part4\"]",
+      "uid": "public-v1-26b94c9de7a44cf7bf3ff10c20de2d1e91f64fdba9e37c848cec753d0c87e5d6@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-02-06-part4",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 4部・個別トーク",
+        "start": "2027-02-06T17:20:00+09:00",
+        "end": "2027-02-06T18:50:00+09:00",
+        "allDay": false,
+        "location": "有明セントラルタワーホール",
+        "publicNote": "衣装：ときめき♡制服衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-02-06T17:20:00+09:00",
+        "end": "2027-02-06T18:50:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-real-2027-02-06-part5\"]",
+      "uid": "public-v1-251e3ae82872180bbac8d97163c734a33b9bcae4806faa1b8c80b3ac457c7451@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-real-2027-02-06-part5",
+        "category": "benefit",
+        "title": "ときめけみらい 特典会 5部・ツーショットチェキ",
+        "start": "2027-02-06T19:30:00+09:00",
+        "end": "2027-02-06T20:15:00+09:00",
+        "allDay": false,
+        "location": "有明セントラルタワーホール",
+        "publicNote": "衣装：ときめき♡制服衣装。集合盤＋対象メンバー盤各1枚で抽選1口、入金後当選者のみ参加。\n本人公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136209"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-09T07:22:05Z",
+      "lastTiming": {
+        "start": "2027-02-06T19:30:00+09:00",
+        "end": "2027-02-06T20:15:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-rij-day4-stream-20261122\"]",
       "uid": "public-v1-a1d0850d90f8318ecb6129848776a8afeecaa0fc8655439d00c174b92eab6688@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -25050,5 +26426,5 @@
       ]
     }
   ],
-  "integritySha256": "5f5be58048d18d692040bdfddb48ff9fd1cf991d041e0afbccafc7835d50c3e2"
+  "integritySha256": "461e4975e6e2b5278dd493bea90190d5642f477372b8d933c6a104d613b1ea98"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T05:18:20Z",
+  "generatedAt": "2026-12-09T07:22:39Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3615,6 +3615,32 @@
       "note": "開場17:00から販売予定（公演公式時刻）。対象77thシングル1点につき、現メンバー11名のランダムソロサイン入りB2ポスター1枚を先着。チケットなしは開演18:00後、終演後は列が途切れ次第終了・在庫限り。",
       "sourceUrl": "https://helloproject.com/morningmusume/news/21378/",
       "checkedAt": "2026-12-09T05:18:20Z"
+    },
+    {
+      "id": "monaki-kamiwaza-20261215",
+      "artistId": "monaki",
+      "title": "おヨネ TBS「神業チャレンジ」",
+      "start": "2026-12-15T18:30:00+09:00",
+      "end": null,
+      "category": "TV",
+      "status": "confirmed",
+      "location": "",
+      "note": "画面隠し太鼓の達人の年間王者決定戦に参戦。終了時刻未発表。",
+      "sourceUrl": "https://monaki.jp/news/detail/98983",
+      "checkedAt": "2026-12-09T07:22:39Z"
+    },
+    {
+      "id": "monaki-arizemi-20261221",
+      "artistId": "monaki",
+      "title": "じん 日本テレビ「有吉ゼミ」2時間SP",
+      "start": "2026-12-21T19:00:00+09:00",
+      "end": null,
+      "category": "TV",
+      "status": "confirmed",
+      "location": "",
+      "note": "チャレンジグルメ出演。公式は2時間SP表記、終了時刻明記なし。",
+      "sourceUrl": "https://monaki.jp/news/detail/98981",
+      "checkedAt": "2026-12-09T07:22:39Z"
     }
   ]
 }
