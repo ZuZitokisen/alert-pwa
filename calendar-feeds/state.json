@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-09T07:22:05Z",
-  "dataGeneratedAt": "2026-12-09T07:22:05Z",
-  "inputSha256": "7dec4c344565a817eea8f76523a11973a2e937f18f1ed6ea625fdd785bdc6211",
+  "dataVersion": "hourly-2026-12-09T09:16:10Z",
+  "dataGeneratedAt": "2026-12-09T09:16:10Z",
+  "inputSha256": "d026cc961eea1b41ccbc691e6bf33e93ef926894a42396b8834f74f57647719f",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -17619,6 +17619,70 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-fc-point-benefits-202612-close\"]",
+      "uid": "public-v1-407af77442cd754fee9ce3f7c75097a52a680743c1cadbb699fcbc7b8f813331@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-fc-point-benefits-202612-close",
+        "category": "benefit",
+        "title": "ときめき♡ポイント特典応募締切",
+        "start": "2026-12-16T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "FCマイページ",
+        "publicNote": "有料会員対象。オフショットチェキ5000pt、フレームファイル5枚セット3000pt。当選者のみ消費。\n本人公式NEWS確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1131623?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T09:16:10Z",
+      "modified": "2026-12-09T09:16:10Z",
+      "lastTiming": {
+        "start": "2026-12-16T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-fc-point-benefits-202612-open\"]",
+      "uid": "public-v1-b8eafb741eacb78b13c114d9a3e51c8ad47336e63843c0453f53d073d5fa7b87@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-fc-point-benefits-202612-open",
+        "category": "benefit",
+        "title": "ときめき♡ポイント特典応募開始",
+        "start": "2026-12-09",
+        "end": null,
+        "allDay": false,
+        "location": "FCマイページ",
+        "publicNote": "有料会員対象。オフショットチェキ5000pt、フレームファイル5枚セット3000pt。当選者のみ消費。応募開始時刻未発表。\n本人公式NEWS確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1131623?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T09:16:10Z",
+      "modified": "2026-12-09T09:16:10Z",
+      "lastTiming": {
+        "start": "2026-12-09",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-fc-sign-application-1116142\"]",
       "uid": "public-v1-50963e7f2d766ed12b272a60b26ae07d3a14a420866bd1d8945858c7e696bddb@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -26426,5 +26490,5 @@
       ]
     }
   ],
-  "integritySha256": "461e4975e6e2b5278dd493bea90190d5642f477372b8d933c6a104d613b1ea98"
+  "integritySha256": "7d007d7070f984042cf3b6539cdb46ae74702fbe703373dccaf8aaabc3426aa6"
 }
