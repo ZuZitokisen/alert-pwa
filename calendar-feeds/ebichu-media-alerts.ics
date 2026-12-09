@@ -817,6 +817,36 @@ DESCRIPTION:劇場版「恐竜島大冒険」日本語吹替版 第3回
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-997b4be4fd4e4927c5a4c698ba02d41da49910fc89a80b600918824e3868f
+ ed7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T032107Z
+CREATED:20261209T032107Z
+LAST-MODIFIED:20261209T032107Z
+SEQUENCE:0
+DTSTART:20261216T100000Z
+SUMMARY:真山りか「まやまにあ-Level.11-」ニコ生独占生中継
+DESCRIPTION:配信サイトに19:00開始の明記あり。終了時刻未
+ 発表、12/30 23:59までアーカイブ配信。https://live.nicovideo.j
+ p/watch/lv351879043\n本人公式告知で確認。\nhttps://live.nicovide
+ o.jp/watch/lv351879043\nhttps://www.shiritsuebichu.jp/news/16169/
+LOCATION:ニコニコ生放送・ニコドル
+URL:https://www.shiritsuebichu.jp/news/16169/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT11H
+DESCRIPTION:真山りか「まやまにあ-Level.11-」ニコ生独占生
+ 中継
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:真山りか「まやまにあ-Level.11-」ニコ生独占生
+ 中継
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-7b93c7e6a899f136744f6b46958010d29b8292d185a59c7bff1b996a5f21e
  975@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261204T231653Z

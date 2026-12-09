@@ -1677,17 +1677,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-1d01a61a5dd36d8a96d91012d57873101dca8c2b3261d923265fb7d427159
  4d0@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261208T032036Z
+DTSTAMP:20261209T032107Z
 CREATED:20261121T131516Z
-LAST-MODIFIED:20261208T032036Z
-SEQUENCE:1
+LAST-MODIFIED:20261209T032107Z
+SEQUENCE:2
 DTSTART:20261216T100000Z
 SUMMARY:真山りか 生誕ソロライブ「まやまにあ-Level.11-」
 DESCRIPTION:一般発売の販売状況はプレイガイドで確認。 
  先行物販16:00〜17:30、開場18:15、開演19:00。チケットなし
- は開演後から購入可、終演後は列が途切れ次第終了。\n
- 私立恵比寿中学公式スケジュールで確認。\nhttps://www.shi
- ritsuebichu.jp/media/15620/\nhttps://www.shiritsuebichu.jp/news/16320/
+ は開演後から購入可、終演後は列が途切れ次第終了。 1
+ 2/9発表：ニコドル独占生中継、12/30 23:59までアーカイブ
+ 。https://live.nicovideo.jp/watch/lv351879043\n私立恵比寿中学公
+ 式スケジュールで確認。\nhttps://www.shiritsuebichu.jp/media/156
+ 20/\nhttps://www.shiritsuebichu.jp/news/16169/\nhttps://www.shiritsuebichu
+ .jp/news/16320/
 LOCATION:Zepp DiverCity (TOKYO)
 URL:https://www.shiritsuebichu.jp/media/15620/
 STATUS:CONFIRMED
@@ -1728,6 +1731,42 @@ DESCRIPTION:チケット所持者対象、チケットなしは開演後19:
  ttps://www.shiritsuebichu.jp/news/16320/
 LOCATION:Zepp DiverCity (TOKYO)
 URL:https://www.shiritsuebichu.jp/news/16320/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-997b4be4fd4e4927c5a4c698ba02d41da49910fc89a80b600918824e3868f
+ ed7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T032107Z
+CREATED:20261209T032107Z
+LAST-MODIFIED:20261209T032107Z
+SEQUENCE:0
+DTSTART:20261216T100000Z
+SUMMARY:真山りか「まやまにあ-Level.11-」ニコ生独占生中継
+DESCRIPTION:配信サイトに19:00開始の明記あり。終了時刻未
+ 発表、12/30 23:59までアーカイブ配信。https://live.nicovideo.j
+ p/watch/lv351879043\n本人公式告知で確認。\nhttps://live.nicovide
+ o.jp/watch/lv351879043\nhttps://www.shiritsuebichu.jp/news/16169/
+LOCATION:ニコニコ生放送・ニコドル
+URL:https://www.shiritsuebichu.jp/news/16169/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-69274ddbd8628cb7f5eb31e5755271187c181b7322d3e9a5196e3ce2f55a2
+ a6f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T032107Z
+CREATED:20261209T032107Z
+LAST-MODIFIED:20261209T032107Z
+SEQUENCE:0
+DTSTART:20261230T145900Z
+SUMMARY:真山りか「まやまにあ-Level.11-」アーカイブ配信終
+ 了
+DESCRIPTION:12/16独占生中継のアーカイブ期限。https://live.nic
+ ovideo.jp/watch/lv351879043\n本人公式告知で確認。\nhttps://live.
+ nicovideo.jp/watch/lv351879043\nhttps://www.shiritsuebichu.jp/news/16169/
+LOCATION:ニコニコ生放送・ニコドル
+URL:https://www.shiritsuebichu.jp/news/16169/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

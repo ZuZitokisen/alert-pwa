@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-08T23:23:20Z",
-  "dataGeneratedAt": "2026-12-08T23:23:20Z",
+  "dataVersion": "hourly-2026-12-09T03:21:07Z",
+  "dataGeneratedAt": "2026-12-09T03:21:07Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "d424dfe8ba590ccd41e529b1e6753b03d7e2a34494dbdce9003fdc918313d2d5",
+  "inputSha256": "9b737108fd02bc454fca5da52be71079fd794bf59b94396bd8ecf6727732bca9",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all-alerts.ics",
-      "count": 153,
+      "count": 155,
       "omittedUnknownDate": 0,
-      "sha256": "8e598265a9b4820042909e6c9742f0b23751d64b83c6fd82d278d0cd61ae78e3"
+      "sha256": "e27ec819606f84b6cb1076cb26446213ce78349d9e2b8ccef2e132361eca9e23"
     },
     {
       "id": "ebichu-live",
@@ -278,7 +278,7 @@
       "path": "calendar-feeds/ebichu-live-alerts.ics",
       "count": 51,
       "omittedUnknownDate": 0,
-      "sha256": "b7b10be16367fe0269942ebbaf3c4f29752e4a64b16aa3d2af1e1f6de545163c"
+      "sha256": "82fc779738ef5a11d6b3bdff51f4f989c9a6b1d680860dd5377514832c3ae5fa"
     },
     {
       "id": "ebichu-benefit",
@@ -286,9 +286,9 @@
       "category": "benefit",
       "label": "私立恵比寿中学 / 特典会・応募",
       "path": "calendar-feeds/ebichu-benefit-alerts.ics",
-      "count": 46,
+      "count": 47,
       "omittedUnknownDate": 0,
-      "sha256": "2abfa1f24599ed3cf8fff16a01706db651ddfa833e8e62d2ce4ba34022e65dce"
+      "sha256": "8e1ad0dc442c19f55cfae8db77348175eaf09d50033cbfc723d0f81c29cf26c6"
     },
     {
       "id": "ebichu-media",
@@ -296,9 +296,9 @@
       "category": "media",
       "label": "私立恵比寿中学 / メディア",
       "path": "calendar-feeds/ebichu-media-alerts.ics",
-      "count": 54,
+      "count": 55,
       "omittedUnknownDate": 0,
-      "sha256": "22928ad464d752c676685ac759342c8278c01132f4ef00405137ef291160c4aa"
+      "sha256": "acd87463135fa663ccf20a087e1ea1cc614e8305ea2b463e3327be2559131de7"
     },
     {
       "id": "ebichu-other",
