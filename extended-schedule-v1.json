@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T17:17:30Z",
+  "generatedAt": "2026-12-09T03:21:07Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3550,6 +3550,19 @@
       "note": "12/8 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26120801/",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501280502",
       "checkedAt": "2026-12-08T17:17:30Z"
+    },
+    {
+      "id": "juicejuice-kudo-manga-ga-sugoi-20261211",
+      "artistId": "juicejuice",
+      "title": "工藤由愛「このマンガがすごい！2027」掲載",
+      "start": "2026-12-11",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "",
+      "note": "公式週間スケジュールのMAGAZINE欄で工藤由愛掲載を確認。時刻未発表。",
+      "sourceUrl": "https://helloproject.com/juicejuice/",
+      "checkedAt": "2026-12-09T03:21:07Z"
     }
   ]
 }

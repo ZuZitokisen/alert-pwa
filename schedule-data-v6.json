@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-08T23:23:20Z",
-  "generatedAt": "2026-12-08T23:23:20Z",
+  "version": "hourly-2026-12-09T03:21:07Z",
+  "generatedAt": "2026-12-09T03:21:07Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -16026,7 +16026,7 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "Zepp DiverCity (TOKYO)",
-      "note": "一般発売の販売状況はプレイガイドで確認。 先行物販16:00〜17:30、開場18:15、開演19:00。チケットなしは開演後から購入可、終演後は列が途切れ次第終了。",
+      "note": "一般発売の販売状況はプレイガイドで確認。 先行物販16:00〜17:30、開場18:15、開演19:00。チケットなしは開演後から購入可、終演後は列が途切れ次第終了。 12/9発表：ニコドル独占生中継、12/30 23:59までアーカイブ。https://live.nicovideo.jp/watch/lv351879043",
       "evidence": "私立恵比寿中学公式スケジュールで確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/media/15620/",
       "sources": [
@@ -16039,9 +16039,14 @@
           "url": "https://www.shiritsuebichu.jp/news/16320/",
           "type": "artist_official",
           "checkedAt": "2026-12-08T03:20:36Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16169/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T03:21:07Z"
         }
       ],
-      "checkedAt": "2026-12-08T03:20:36Z",
+      "checkedAt": "2026-12-09T03:21:07Z",
       "timings": [
         {
           "kind": "doors_open",
@@ -27087,6 +27092,97 @@
       "checkedAt": "2026-12-08T23:23:20Z",
       "timings": [],
       "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-myucomi-vr-20261213",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "上田理子・春乃きいな ニッポン放送「ミューコミVR」",
+      "start": "2026-12-13T23:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "ニッポン放送",
+      "note": "GOBOU FES.2026 後夜祭にゲスト出演。終了時刻未発表。番組公式 https://x.com/mc1242",
+      "evidence": "本人公式告知で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1136076",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1136076",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T03:21:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T03:21:07Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "ebichu-mayamania-level11-20261216-nico",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "真山りか「まやまにあ-Level.11-」ニコ生独占生中継",
+      "start": "2026-12-16T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "ニコニコ生放送・ニコドル",
+      "note": "配信サイトに19:00開始の明記あり。終了時刻未発表、12/30 23:59までアーカイブ配信。https://live.nicovideo.jp/watch/lv351879043",
+      "evidence": "本人公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16169/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16169/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T03:21:07Z"
+        },
+        {
+          "url": "https://live.nicovideo.jp/watch/lv351879043",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-09T03:21:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T03:21:07Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "ebichu-mayamania-level11-20261230-archive-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "真山りか「まやまにあ-Level.11-」アーカイブ配信終了",
+      "start": "2026-12-30T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "ニコニコ生放送・ニコドル",
+      "note": "12/16独占生中継のアーカイブ期限。https://live.nicovideo.jp/watch/lv351879043",
+      "evidence": "本人公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16169/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16169/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-09T03:21:07Z"
+        },
+        {
+          "url": "https://live.nicovideo.jp/watch/lv351879043",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-09T03:21:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-09T03:21:07Z",
+      "timings": [],
+      "deadline": "2026-12-30T23:59:00+09:00",
       "revision": 1,
       "present": true
     }
