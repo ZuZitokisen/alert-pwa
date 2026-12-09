@@ -535,6 +535,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-69274ddbd8628cb7f5eb31e5755271187c181b7322d3e9a5196e3ce2f55a2
+ a6f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T032107Z
+CREATED:20261209T032107Z
+LAST-MODIFIED:20261209T032107Z
+SEQUENCE:0
+DTSTART:20261230T145900Z
+SUMMARY:真山りか「まやまにあ-Level.11-」アーカイブ配信終
+ 了
+DESCRIPTION:12/16独占生中継のアーカイブ期限。https://live.nic
+ ovideo.jp/watch/lv351879043\n本人公式告知で確認。\nhttps://live.
+ nicovideo.jp/watch/lv351879043\nhttps://www.shiritsuebichu.jp/news/16169/
+LOCATION:ニコニコ生放送・ニコドル
+URL:https://www.shiritsuebichu.jp/news/16169/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b8fb22571611af3b9cc7d44862c73739032ea4b1721d45cd29878c005f9ea
  edb@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261204T072054Z
