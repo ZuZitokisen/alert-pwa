@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-09T19:23:20Z",
-  "dataGeneratedAt": "2026-12-09T19:23:20Z",
-  "inputSha256": "c032eb773a18b7e04938c55197a136e97deea1b117f38b37dc2c1aa2004a693b",
+  "dataVersion": "hourly-2026-12-09T23:23:20Z",
+  "dataGeneratedAt": "2026-12-09T23:23:20Z",
+  "inputSha256": "d483bdbaa9f3660f8625069dda41f78090641e40609fde38b937daeb40ee66b9",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -13550,6 +13550,38 @@
       ]
     },
     {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-aquaman-premiere-20261225\"]",
+      "uid": "public-v1-dfa50f889503b303d493a8b3f2afdb9a6435cef947a66392a3c0737ec79be534@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-aquaman-premiere-20261225",
+        "category": "media",
+        "title": "日韓共同ドラマ『アクアマン』1・2話配信開始（主題歌：何十億分の一の奇跡）",
+        "start": "2026-12-25T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "FOD／Wavve（韓国）",
+        "publicNote": "新曲「何十億分の一の奇跡」が主題歌。12月25日20時に第1・2話の日韓同時配信開始。以降は金曜20時更新（終了日未発表）。本人出演・楽曲発売日を意味しません。\nアーティスト公式告知により確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://straight-angeli.com/news/item-1395/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-09T23:23:20Z",
+      "modified": "2026-12-09T23:23:20Z",
+      "lastTiming": {
+        "start": "2026-12-25T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-media"
+      ]
+    },
+    {
       "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-hourly-official-item-1345\"]",
       "uid": "public-v1-b6f07de538ca39cfc8635007275c8d3f13e8adc2ee9a76c94f2de421d759454f@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -26785,5 +26817,5 @@
       ]
     }
   ],
-  "integritySha256": "02127d952d4cc9553c473315a6ab27119fd02ff88bb3414c3cac6aba679b9bfc"
+  "integritySha256": "1062c8ea6e413c8719e02735107ccad28083f851135a469e0fd67e7f91677df7"
 }
