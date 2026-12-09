@@ -260,19 +260,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-21ffc304e19d16afa2ff0f8f89ea4d4f139f28ab80eae2980c724b3dd4efb
  2b0@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261207T052116Z
+DTSTAMP:20261209T132353Z
 CREATED:20261111T093246Z
-LAST-MODIFIED:20261207T052116Z
-SEQUENCE:3
+LAST-MODIFIED:20261209T132353Z
+SEQUENCE:4
 DTSTART:20261212T080000Z
 SUMMARY:どきどきクリスマスパーティー2026
 DESCRIPTION:12/7公式告知：通常指定席・注釈付き指定席を
  含む全席種完売。12/13公演はテラサ独占生配信（https://n
  avi.telasa.jp/tokikuri2026/）。開演は17:00、終演時刻未発表。
- 席番号は公演当日の表示。\n12/7本人公式告知で全席種
- 完売・両日開演日時確認。\nhttps://toki-sen.com/contents/112489
- 8\nhttps://toki-sen.com/contents/1130907?tag=all\nhttps://toki-sen.com/con
- tents/1135432
+ 席番号は公演当日の表示。 CD予約購入特典：抽選で終
+ 演後お見送り会。終演後実施、開始・終了時刻未発表
+ 。当選券引換16:50締切。\n12/7本人公式告知で全席種完売
+ ・両日開演日時確認。\nhttps://toki-sen.com/contents/1124898\nhtt
+ ps://toki-sen.com/contents/1130907?tag=all\nhttps://toki-sen.com/contents/
+ 1135432\nhttps://toki-sen.com/contents/1136252?tag=all
 LOCATION:京王アリーナTOKYO
 URL:https://toki-sen.com/contents/1124898
 STATUS:CONFIRMED
@@ -291,19 +293,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-42973db43d298a736833bb992696073192b0ee36cacf24e3e49556b10d218
  f1b@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261207T052116Z
+DTSTAMP:20261209T132353Z
 CREATED:20261111T093246Z
-LAST-MODIFIED:20261207T052116Z
-SEQUENCE:3
+LAST-MODIFIED:20261209T132353Z
+SEQUENCE:4
 DTSTART:20261213T060000Z
 SUMMARY:どきどきクリスマスパーティー2026
 DESCRIPTION:12/7公式告知：通常指定席・注釈付き指定席を
  含む全席種完売。12/13公演はテラサ独占生配信（https://n
  avi.telasa.jp/tokikuri2026/）。開演は15:00、終演時刻未発表。
- 席番号は公演当日の表示。\n12/7本人公式告知で全席種
- 完売・両日開演日時確認。\nhttps://toki-sen.com/contents/112489
- 8\nhttps://toki-sen.com/contents/1130907?tag=all\nhttps://toki-sen.com/con
- tents/1135432
+ 席番号は公演当日の表示。 CD予約購入特典：抽選で終
+ 演後お見送り会。終演後実施、開始・終了時刻未発表
+ 。当選券引換14:50締切。\n12/7本人公式告知で全席種完売
+ ・両日開演日時確認。\nhttps://toki-sen.com/contents/1124898\nhtt
+ ps://toki-sen.com/contents/1130907?tag=all\nhttps://toki-sen.com/contents/
+ 1135432\nhttps://toki-sen.com/contents/1136252?tag=all
 LOCATION:京王アリーナTOKYO
 URL:https://toki-sen.com/contents/1124898
 STATUS:CONFIRMED
@@ -434,6 +438,174 @@ ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:どきどきクリスマスパーティー2026 注釈付き指
  定席 先着販売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-bde06b43febf1713ef1b58eb1d343bf5469ee25b7117647ca46779efa7fa4
+ 5cd@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T132353Z
+CREATED:20261209T132353Z
+LAST-MODIFIED:20261209T132353Z
+SEQUENCE:0
+DTSTART:20261212T075000Z
+SUMMARY:ときクリ2026 お見送り会当選券引換締切
+DESCRIPTION:当選者本人が当選券原本と身分証明書を提示。
+ 開演10分前に受付終了。購入抽選締切とは別。\n本人公
+ 式NEWSにて公表。\nhttps://toki-sen.com/contents/1136252?tag=all
+LOCATION:京王アリーナTOKYO
+URL:https://toki-sen.com/contents/1136252?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT8H50M
+DESCRIPTION:ときクリ2026 お見送り会当選券引換締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:ときクリ2026 お見送り会当選券引換締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ea107011c1bd3b21f0371971311a62d6f91cceec339dbac508adbe4079b29
+ 4fe@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T132353Z
+CREATED:20261209T132353Z
+LAST-MODIFIED:20261209T132353Z
+SEQUENCE:0
+DTSTART:20261212T080000Z
+SUMMARY:ときクリ2026 CDお見送り会抽選対象販売締切
+DESCRIPTION:当日開演時刻までの購入が対象。参加券引換は
+ 開演10分前までのため、当選後すぐ引換。終演後はトレ
+ カ対象商品販売予定。\n本人公式NEWSにて公表。\nhttps://t
+ oki-sen.com/contents/1136252?tag=all
+LOCATION:京王アリーナTOKYO
+URL:https://toki-sen.com/contents/1136252?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT9H
+DESCRIPTION:ときクリ2026 CDお見送り会抽選対象販売締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:ときクリ2026 CDお見送り会抽選対象販売締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-2f1c8858f8b55c9d94098273e7ae71d784c38d024fc0b05283cafd6eb72cf
+ 4c0@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T132353Z
+CREATED:20261209T132353Z
+LAST-MODIFIED:20261209T132353Z
+SEQUENCE:0
+DTSTART:20261212T030000Z
+SUMMARY:ときクリ2026 CD予約販売開始
+DESCRIPTION:整列11:45から。1会計5枚まで、メンバー指定ラ
+ ンダムトレカ。サイン入り日最大144名、お見送り日最
+ 大100名。当選確認後すぐ引換。開場前一時中断・終演
+ 後トレカ対象商品の販売予定。\n本人公式NEWSにて公表
+ 。\nhttps://toki-sen.com/contents/1136252?tag=all
+LOCATION:京王アリーナTOKYO
+URL:https://toki-sen.com/contents/1136252?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT4H
+DESCRIPTION:ときクリ2026 CD予約販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:ときクリ2026 CD予約販売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-32e17ded2cdd1fd87d5769ad3810f8868de0342ad2e9eeea64dcfe2a2d3e4
+ 2a5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T132353Z
+CREATED:20261209T132353Z
+LAST-MODIFIED:20261209T132353Z
+SEQUENCE:0
+DTSTART:20261213T055000Z
+SUMMARY:ときクリ2026 お見送り会当選券引換締切
+DESCRIPTION:当選者本人が当選券原本と身分証明書を提示。
+ 開演10分前に受付終了。購入抽選締切とは別。\n本人公
+ 式NEWSにて公表。\nhttps://toki-sen.com/contents/1136252?tag=all
+LOCATION:京王アリーナTOKYO
+URL:https://toki-sen.com/contents/1136252?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H50M
+DESCRIPTION:ときクリ2026 お見送り会当選券引換締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:ときクリ2026 お見送り会当選券引換締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-42e08fe6beb25cbdc1a467599667f8b91559bd2cba92aecad8ac1274daedf
+ 39b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T132353Z
+CREATED:20261209T132353Z
+LAST-MODIFIED:20261209T132353Z
+SEQUENCE:0
+DTSTART:20261213T060000Z
+SUMMARY:ときクリ2026 CDお見送り会抽選対象販売締切
+DESCRIPTION:当日開演時刻までの購入が対象。参加券引換は
+ 開演10分前までのため、当選後すぐ引換。終演後はトレ
+ カ対象商品販売予定。\n本人公式NEWSにて公表。\nhttps://t
+ oki-sen.com/contents/1136252?tag=all
+LOCATION:京王アリーナTOKYO
+URL:https://toki-sen.com/contents/1136252?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:ときクリ2026 CDお見送り会抽選対象販売締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:ときクリ2026 CDお見送り会抽選対象販売締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-65e7cfb9710a3c29df9acbe9f50f89b53d9cf0b51f24a3cd0c633cdbb98f6
+ dc8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261209T132353Z
+CREATED:20261209T132353Z
+LAST-MODIFIED:20261209T132353Z
+SEQUENCE:0
+DTSTART:20261213T013000Z
+SUMMARY:ときクリ2026 CD予約販売開始
+DESCRIPTION:整列10:15から。1会計5枚まで、メンバー指定ラ
+ ンダムトレカ。サイン入り日最大144名、お見送り日最
+ 大100名。当選確認後すぐ引換。開場前一時中断・終演
+ 後トレカ対象商品の販売予定。\n本人公式NEWSにて公表
+ 。\nhttps://toki-sen.com/contents/1136252?tag=all
+LOCATION:京王アリーナTOKYO
+URL:https://toki-sen.com/contents/1136252?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H30M
+DESCRIPTION:ときクリ2026 CD予約販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:ときクリ2026 CD予約販売開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

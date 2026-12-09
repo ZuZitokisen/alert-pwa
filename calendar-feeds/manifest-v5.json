@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-09T12:52:58.119Z",
-  "dataGeneratedAt": "2026-12-09T12:52:58.119Z",
+  "dataVersion": "hourly-2026-12-09T13:23:53Z",
+  "dataGeneratedAt": "2026-12-09T13:23:53Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "efec20884111566c17de157544584ef3ad570ca8b6ceb311c61bc7d185f86a4f",
+  "inputSha256": "a6c99df776f140e6fecdfa1f526ca5a1e5dd8320cb28e87b68f2a0114fcb9f25",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 284,
+      "count": 290,
       "omittedUnknownDate": 10,
-      "sha256": "51bbe19b4bdcd7711049f579653f2ff9f10d20026fc9836d801886e504809ef9"
+      "sha256": "84efc50ab967ee737cf7fd6116b249afb19f245236170e555a43b593f1caa594"
     },
     {
       "id": "tokisen-live",
@@ -26,9 +26,9 @@
       "category": "live",
       "label": "超ときめき♡宣伝部 / ライブ・イベント",
       "path": "calendar-feeds/tokisen-live.ics",
-      "count": 31,
+      "count": 33,
       "omittedUnknownDate": 3,
-      "sha256": "a59f9e92edbacc3f011e7c385b9625133c4dcf6b2fcce3f79ef8d1e8f7044e1d"
+      "sha256": "993e3b1a9e69e31be6cad832007dd4ea1741a40d63878fc3d14523ef95581387"
     },
     {
       "id": "tokisen-benefit",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit.ics",
-      "count": 117,
+      "count": 121,
       "omittedUnknownDate": 5,
-      "sha256": "a0bff89401fbd499f49489edafa3e306ea20a92e9b83cc104c6036b4ec79ac64"
+      "sha256": "a3db521380d64b73f8779fa98956aea4a9d5002091f008c901c29a0deae4a7cf"
     },
     {
       "id": "tokisen-media",
@@ -168,7 +168,7 @@
       "path": "calendar-feeds/oneloveoneheart-all.ics",
       "count": 52,
       "omittedUnknownDate": 0,
-      "sha256": "43a986bc3ef3e359eb546572958f182f3ddc2e427b8d9664adcc879c41bc2327"
+      "sha256": "6851b32dc0f574ddb73c69147ba7fb747595699ba3897a7262ba39f6d02ef121"
     },
     {
       "id": "oneloveoneheart-live",
@@ -198,7 +198,7 @@
       "path": "calendar-feeds/oneloveoneheart-media.ics",
       "count": 16,
       "omittedUnknownDate": 0,
-      "sha256": "de32dd1f3f803e71e8aa8c6174c56aa8e9289673794b3cc5371bec3c44b1c5ae"
+      "sha256": "4b765abbec64d19a4aec926ea4ceaade6cf805b91b4cab7ce85bd3d492ec2648"
     },
     {
       "id": "oneloveoneheart-other",
