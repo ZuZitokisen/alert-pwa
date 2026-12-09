@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-09T13:23:53Z",
-  "dataGeneratedAt": "2026-12-09T13:23:53Z",
+  "dataVersion": "hourly-2026-12-09T15:17:12Z",
+  "dataGeneratedAt": "2026-12-09T15:17:12Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "d24e6a2172ef16901d86921a28958f3d61fef13aa81be6c176cc5fab8f3437a2",
+  "inputSha256": "9ce7131a0146e1b334f414ef9d9ef9c6358c78ea552e63d9bd7b086ea77bc5d0",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -18,7 +18,7 @@
       "path": "calendar-feeds/tokisen-all.ics",
       "count": 290,
       "omittedUnknownDate": 10,
-      "sha256": "84efc50ab967ee737cf7fd6116b249afb19f245236170e555a43b593f1caa594"
+      "sha256": "b0c54b3fafccb6df201f1753b5c81d7936aa7a3fac3562b6dc60bf8523d08942"
     },
     {
       "id": "tokisen-live",
@@ -48,7 +48,7 @@
       "path": "calendar-feeds/tokisen-media.ics",
       "count": 133,
       "omittedUnknownDate": 2,
-      "sha256": "b4104f11026ac5fa9d7de2a4c98beb2b26d48835a30905ce54d3f8f6f7157e81"
+      "sha256": "adeaf78daf7db6e8182374d764c7e73bfc631ca21030a2b221eddd7d91e258a6"
     },
     {
       "id": "tokisen-other",

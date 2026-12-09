@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T09:16:10Z",
+  "generatedAt": "2026-12-09T15:17:12Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -2286,9 +2286,9 @@
       "category": "EVENT",
       "status": "confirmed",
       "location": "Zepp Haneda",
-      "note": "FC限定、開場 16:00。公式FC詳細：https://www.upfc.jp/helloproject/news_detail.php?@uid=SHDjZtH5fk5YxrVw",
+      "note": "FC限定、開場 16:00。公式FC詳細：https://www.upfc.jp/helloproject/news_detail.php?@uid=SHDjZtH5fk5YxrVw。公式FC追加確認：12/9確認メール配信、顔写真登録は公演前日まで、座席番号は12/16 12:00以降表示、終演後お見送りなし。1部後日配信予定（生中継ではない）。https://www.upfc.jp/helloproject/news_detail.php?@uid=FG2J3J8AZwHAFvxE",
       "sourceUrl": "https://helloproject.com/morningmusume/",
-      "checkedAt": "2026-12-03T13:21:30Z"
+      "checkedAt": "2026-12-09T15:17:12Z"
     },
     {
       "id": "morningmusume-fc-xmas-20261216-2",
@@ -2299,9 +2299,9 @@
       "category": "EVENT",
       "status": "confirmed",
       "location": "Zepp Haneda",
-      "note": "FC限定、開場 18:45。公式FC詳細：https://www.upfc.jp/helloproject/news_detail.php?@uid=SHDjZtH5fk5YxrVw",
+      "note": "FC限定、開場 18:45。公式FC詳細：https://www.upfc.jp/helloproject/news_detail.php?@uid=SHDjZtH5fk5YxrVw。公式FC追加確認：12/9確認メール配信、顔写真登録は公演前日まで、座席番号は12/16 12:00以降表示、終演後お見送りなし。1部後日配信予定（生中継ではない）。https://www.upfc.jp/helloproject/news_detail.php?@uid=FG2J3J8AZwHAFvxE",
       "sourceUrl": "https://helloproject.com/morningmusume/",
-      "checkedAt": "2026-12-03T13:21:30Z"
+      "checkedAt": "2026-12-09T15:17:12Z"
     },
     {
       "id": "morningmusume-fc-xmas-20261216-door-close",
@@ -3797,6 +3797,19 @@
       "note": "対象枠・条件は公式発表参照。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501434981",
       "checkedAt": "2026-12-09T09:16:10Z"
+    },
+    {
+      "id": "juicejuice-cdtv-autumn-rerun-20261216",
+      "artistId": "juicejuice",
+      "title": "CS TBSチャンネル1「CDTVライブ！ライブ！秋の大感謝祭2026」再放送",
+      "start": "2026-12-16T21:00:00+09:00",
+      "end": "2026-12-16T23:50:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "TBSチャンネル1",
+      "note": "9/11公演DAY1（Juice=Juice、NiziU、FRUITS ZIPPER）の再放送。新規実演ではない。番組公式 https://www.tbs.co.jp/tbs-ch/item/o3062/",
+      "sourceUrl": "https://helloproject.com/juicejuice/",
+      "checkedAt": "2026-12-09T15:17:12Z"
     }
   ]
 }
