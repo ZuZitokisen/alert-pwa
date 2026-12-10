@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-10T03:16:58Z",
-  "generatedAt": "2026-12-10T03:16:58Z",
+  "version": "hourly-2026-12-10T09:25:07Z",
+  "generatedAt": "2026-12-10T09:25:07Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -14696,6 +14696,62 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-christmas-cd-2026-12-13"
+    },
+    {
+      "id": "rege-ultragt-benefit-20261211-1",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "ULTRA GT FES 2026 RE-GE 特典会・販売 第1回",
+      "start": "2026-12-11T15:40:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "渋谷ストリームホール 4Fエントランスロビー",
+      "note": "開始時刻は公式の予定。2ショット撮影（1ショットも可）、当日公演チケットと対象生写真3セット購入の参加券が必要。先着、列途切れ次第終了。",
+      "evidence": "アーティスト公式告知で確認。",
+      "sourceUrl": "https://re-ge.com/news/item-856/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-856/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-10T09:25:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-10T09:25:07Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "re-ge-hourly-official-item-819"
+    },
+    {
+      "id": "rege-ultragt-benefit-20261211-2",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "ULTRA GT FES 2026 RE-GE 特典会・販売 第2回",
+      "start": "2026-12-11T20:20:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "渋谷ストリームホール 4Fエントランスロビー",
+      "note": "開始時刻は公式の予定。2ショット撮影（1ショットも可）、当日公演チケットと対象生写真3セット購入の参加券が必要。先着、列途切れ次第終了。森瀬こころは第2回に不参加。",
+      "evidence": "アーティスト公式告知で確認。",
+      "sourceUrl": "https://re-ge.com/news/item-856/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-856/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-10T09:25:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-10T09:25:07Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "re-ge-hourly-official-item-819"
     }
   ],
   "notes": [

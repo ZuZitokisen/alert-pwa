@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-10T03:16:58Z",
-  "dataGeneratedAt": "2026-12-10T03:16:58Z",
+  "dataVersion": "hourly-2026-12-10T09:25:07Z",
+  "dataGeneratedAt": "2026-12-10T09:25:07Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "8e3feba6830e8d0c44bbb19a5c7928d10e8b1a39f86b6d69188f1726a5aeb966",
+  "inputSha256": "4f08b8ff96d9ae2a7c5814df237659e0905d3bc89303e1af2af7c0fe2b619e79",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all.ics",
-      "count": 84,
+      "count": 86,
       "omittedUnknownDate": 0,
-      "sha256": "9c6bf3c98dbb38bab78121204e706bd80d0c9fc0d2c0f23b042ac8a5103963cd"
+      "sha256": "b528cb85cc603d910aa29b4d1bd6c63af1cefaad6220f3715e8a16251e93e26e"
     },
     {
       "id": "re-ge-live",
@@ -76,9 +76,9 @@
       "category": "live",
       "label": "RE-GE / ライブ・イベント",
       "path": "calendar-feeds/re-ge-live.ics",
-      "count": 14,
+      "count": 16,
       "omittedUnknownDate": 0,
-      "sha256": "2e1da1f36ef8076002feb11442b0c9febc7c49ba852251311668b57a36804503"
+      "sha256": "00dc8f566b22c500464a98843518d4b1a3dc6c9810ff8396549b4cd0a5ab39a1"
     },
     {
       "id": "re-ge-benefit",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all.ics",
-      "count": 74,
+      "count": 80,
       "omittedUnknownDate": 0,
-      "sha256": "ff5f8fb2b00d99c2d49a4b6a92dcf1f16b327b2ab9b88c9331ef600d350560cc"
+      "sha256": "26678f8e70a3403c3445f5dd24dbeb84eb875f338438b2400963ee2192e7bb77"
     },
     {
       "id": "tohokusan-live",
@@ -226,9 +226,9 @@
       "category": "live",
       "label": "いぎなり東北産 / ライブ・イベント",
       "path": "calendar-feeds/tohokusan-live.ics",
-      "count": 25,
+      "count": 27,
       "omittedUnknownDate": 0,
-      "sha256": "88cb470ffba58d07a947fc782f04884bc96e1e1cd77c33c5e6dd9f3154189aff"
+      "sha256": "7f41267687cf8bd76bc8425d5912b8ea7981ce55bb4951e32322367ef42565d8"
     },
     {
       "id": "tohokusan-benefit",
@@ -236,9 +236,9 @@
       "category": "benefit",
       "label": "いぎなり東北産 / 特典会・応募",
       "path": "calendar-feeds/tohokusan-benefit.ics",
-      "count": 22,
+      "count": 26,
       "omittedUnknownDate": 0,
-      "sha256": "669a00e7d2d9ff04547a56aabf722bd8215335c7d93b2db01d4476b89c31fd1c"
+      "sha256": "6bf501c5a336c8c99dfed72db11b4de0ca7b8cd2fe598327d0e31d955c672a98"
     },
     {
       "id": "tohokusan-media",
