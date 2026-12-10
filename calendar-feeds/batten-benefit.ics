@@ -4,6 +4,23 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:ばってん少女隊 / 特典会・応募
 BEGIN:VEVENT
+UID:public-v1-b5b0cb0081f75f3c587c7c26077fe00e598ce0d379e2e01cfab3b26b489ab
+ d12@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261210T112318Z
+CREATED:20261210T112318Z
+LAST-MODIFIED:20261210T112318Z
+SEQUENCE:0
+DTSTART:20261212T130000Z
+SUMMARY:蒼井りるあ 20th talkportサイン会 販売開始
+DESCRIPTION:12/18 21:00開催のオンラインサイン会。対象商品
+ ：トレカ。販売終了時刻未発表。\nばってん少女隊公式
+ スケジュールで確認。\nhttps://battengirls.com/contents/1137266
+LOCATION:talkport（オンライン）
+URL:https://battengirls.com/contents/1137266
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-507d186a1ab51af476068ded4a837e967cd5495aa0671244eca7efc70394e
  63e@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T173209Z
