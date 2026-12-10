@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T09:25:07Z",
+  "generatedAt": "2026-12-10T11:23:18Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3966,6 +3966,45 @@
       "note": "12/18 12:30・18:30の公演。ロビー観覧券1800円。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501660452",
       "checkedAt": "2026-12-10T09:25:07Z"
+    },
+    {
+      "id": "morningmusume-heartful11-goods-mailorder-20261211",
+      "artistId": "morningmusume",
+      "title": "超 Heartful 11 グッズ事後通販受付開始",
+      "start": "2026-12-11T12:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "UF Goods Land / e-LineUP!Mall",
+      "note": "11/23追加商品・日付入りソロA5ワイドサイズ生写真。",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21404/",
+      "checkedAt": "2026-12-10T11:23:18Z"
+    },
+    {
+      "id": "morningmusume-heartful11-goods-mailorder-20261223-close",
+      "artistId": "morningmusume",
+      "title": "超 Heartful 11 一部グッズ通販受付締切（前倒し）",
+      "start": "2026-12-23T18:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "UF Goods Land / e-LineUP!Mall",
+      "note": "当初2027/1/6販売終了予定の商品がモール終了に伴い前倒し。対象商品のみ。",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21404/",
+      "checkedAt": "2026-12-10T11:23:18Z"
+    },
+    {
+      "id": "juicejuice-5rooms-royal-suite-goods-mailorder-20261211",
+      "artistId": "juicejuice",
+      "title": "5ROOMS -ROYAL SUITE- グッズ事後通販受付開始",
+      "start": "2026-12-11T12:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "UF Goods Land / e-LineUP!Mall",
+      "note": "公演グッズ全商品。個別の受付終了時刻はこの告知に記載なし。",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21404/",
+      "checkedAt": "2026-12-10T11:23:18Z"
     }
   ]
 }
