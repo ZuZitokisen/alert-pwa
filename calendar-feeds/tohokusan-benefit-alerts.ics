@@ -66,6 +66,66 @@ DESCRIPTION:おねがいアイプリ バズリウムライブ 公式HP一
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-0f5fc9324d076723e282f605ac2135df73eda026b6d73bff3cf445f7f2165
+ 27d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261210T092507Z
+CREATED:20261210T092507Z
+LAST-MODIFIED:20261210T092507Z
+SEQUENCE:0
+DTSTART:20261219T040000Z
+SUMMARY:初！いぎなりアリーナライブ 会場CD販売開始
+DESCRIPTION:終演後約30分まで、在庫限り。対象アルバム1枚
+ または旧譜シングル3600円以上で後日ライブ音源データ
+ を送付予定（2027年2月上旬）。送付日未確定。\nアーテ
+ ィスト公式告知で確認。\nhttps://madeintohoku.com/contents/11365
+ 23
+LOCATION:あすと長町 杜の広場公園（ゼビオアリーナ仙台
+ 隣接） TOHOKU STARS★PARK
+URL:https://madeintohoku.com/contents/1136523
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:初！いぎなりアリーナライブ 会場CD販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:初！いぎなりアリーナライブ 会場CD販売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-cc18522bdccc05b38ea2748207fb18b7605f7cc8dbf7b21e51258ec3384f3
+ 71f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261210T092507Z
+CREATED:20261210T092507Z
+LAST-MODIFIED:20261210T092507Z
+SEQUENCE:0
+DTSTART:20261220T023000Z
+SUMMARY:初！いぎなりアリーナライブ 会場CD販売開始
+DESCRIPTION:終演後約30分まで、在庫限り。対象アルバム1枚
+ または旧譜シングル3600円以上で後日ライブ音源データ
+ を送付予定（2027年2月上旬）。送付日未確定。\nアーテ
+ ィスト公式告知で確認。\nhttps://madeintohoku.com/contents/11365
+ 23
+LOCATION:あすと長町 杜の広場公園（ゼビオアリーナ仙台
+ 隣接） TOHOKU STARS★PARK
+URL:https://madeintohoku.com/contents/1136523
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H30M
+DESCRIPTION:初！いぎなりアリーナライブ 会場CD販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:初！いぎなりアリーナライブ 会場CD販売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-3a7ac5c62cd6089912e58893618dce7ea9549ce0dad2351b4c40e3fce2f5c
  53a@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261119T094635Z
@@ -94,6 +154,68 @@ ACTION:DISPLAY
 TRIGGER:-PT59M
 DESCRIPTION:初！いぎなりアリーナライブ グッズ事前通販
  締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-31cc1b65447ad53875aa4558f814233aa53d0c3da71e5b632e142b5ba645e
+ e28@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261210T092507Z
+CREATED:20261210T092507Z
+LAST-MODIFIED:20261210T092507Z
+SEQUENCE:0
+DTSTART:20261219T040000Z
+SUMMARY:初！いぎなりアリーナライブ 当日物販開始
+DESCRIPTION:開場16:00、開演17:00、終演後列が途切れ次第終
+ 了。公式グッズは開演前は当日のチケット保有者のみ
+ 、開演後はチケットなしでも購入可能。新作生写真・
+ 日別キーホルダーなど。在庫限り、販売時刻変更の場
+ 合あり。\nアーティスト公式告知で確認。\nhttps://madeinto
+ hoku.com/contents/1135811
+LOCATION:あすと長町 杜の広場公園（ゼビオアリーナ仙台
+ 隣接）
+URL:https://madeintohoku.com/contents/1135811
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:初！いぎなりアリーナライブ 当日物販開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:初！いぎなりアリーナライブ 当日物販開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-564fcb6208c287fda4d2821281d0007645b00b66346f066667b9b739d7d6e
+ bd8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261210T092507Z
+CREATED:20261210T092507Z
+LAST-MODIFIED:20261210T092507Z
+SEQUENCE:0
+DTSTART:20261220T023000Z
+SUMMARY:初！いぎなりアリーナライブ 当日物販開始
+DESCRIPTION:開場14:00、開演15:00、終演後列が途切れ次第終
+ 了。公式グッズは開演前は当日のチケット保有者のみ
+ 、開演後はチケットなしでも購入可能。新作生写真・
+ 日別キーホルダーなど。在庫限り、販売時刻変更の場
+ 合あり。\nアーティスト公式告知で確認。\nhttps://madeinto
+ hoku.com/contents/1135811
+LOCATION:あすと長町 杜の広場公園（ゼビオアリーナ仙台
+ 隣接）
+URL:https://madeintohoku.com/contents/1135811
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H30M
+DESCRIPTION:初！いぎなりアリーナライブ 当日物販開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:初！いぎなりアリーナライブ 当日物販開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

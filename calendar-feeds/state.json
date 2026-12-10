@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-10T03:16:58Z",
-  "dataGeneratedAt": "2026-12-10T03:16:58Z",
-  "inputSha256": "3d01d1e0f13af0d58523f43f4f5b2be774f1a124e6deeaff74db0da70ef5eb4d",
+  "dataVersion": "hourly-2026-12-10T09:25:07Z",
+  "dataGeneratedAt": "2026-12-10T09:25:07Z",
+  "inputSha256": "40e714a683b2d07d95044242334214b6c04fa640288845c411f3874b6fc6159d",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -12807,6 +12807,70 @@
       ]
     },
     {
+      "key": "[\"re-ge\",\"curated-calendar\",\"rege-ultragt-benefit-20261211-1\"]",
+      "uid": "public-v1-0f61bf8a2674ad12aedb8ac6b7db8597a5b0eb2899d109f8d29d06e52f742515@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "rege-ultragt-benefit-20261211-1",
+        "category": "live",
+        "title": "ULTRA GT FES 2026 RE-GE 特典会・販売 第1回",
+        "start": "2026-12-11T15:40:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "渋谷ストリームホール 4Fエントランスロビー",
+        "publicNote": "開始時刻は公式の予定。2ショット撮影（1ショットも可）、当日公演チケットと対象生写真3セット購入の参加券が必要。先着、列途切れ次第終了。\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-856/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T09:25:07Z",
+      "modified": "2026-12-10T09:25:07Z",
+      "lastTiming": {
+        "start": "2026-12-11T15:40:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-live"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"rege-ultragt-benefit-20261211-2\"]",
+      "uid": "public-v1-623f94cff09f52846a22644f216034fccaf460c027f88af918f9a781731baa62@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "rege-ultragt-benefit-20261211-2",
+        "category": "live",
+        "title": "ULTRA GT FES 2026 RE-GE 特典会・販売 第2回",
+        "start": "2026-12-11T20:20:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "渋谷ストリームホール 4Fエントランスロビー",
+        "publicNote": "開始時刻は公式の予定。2ショット撮影（1ショットも可）、当日公演チケットと対象生写真3セット購入の参加券が必要。先着、列途切れ次第終了。森瀬こころは第2回に不参加。\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-856/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T09:25:07Z",
+      "modified": "2026-12-10T09:25:07Z",
+      "lastTiming": {
+        "start": "2026-12-11T20:20:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-live"
+      ]
+    },
+    {
       "key": "[\"re-ge\",\"curated-calendar\",\"rege-unit-20261117\"]",
       "uid": "public-v1-ff1c475d3db20647fc060952ca11c9ff2063a1d9a43ed83f15be12fbdcbc733c@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -14976,6 +15040,70 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-cd-sales-20261219\"]",
+      "uid": "public-v1-0f5fc9324d076723e282f605ac2135df73eda026b6d73bff3cf445f7f216527d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-cd-sales-20261219",
+        "category": "benefit",
+        "title": "初！いぎなりアリーナライブ 会場CD販売開始",
+        "start": "2026-12-19T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "あすと長町 杜の広場公園（ゼビオアリーナ仙台隣接） TOHOKU STARS★PARK",
+        "publicNote": "終演後約30分まで、在庫限り。対象アルバム1枚または旧譜シングル3600円以上で後日ライブ音源データを送付予定（2027年2月上旬）。送付日未確定。\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1136523"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T09:25:07Z",
+      "modified": "2026-12-10T09:25:07Z",
+      "lastTiming": {
+        "start": "2026-12-19T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-cd-sales-20261220\"]",
+      "uid": "public-v1-cc18522bdccc05b38ea2748207fb18b7605f7cc8dbf7b21e51258ec3384f371f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-cd-sales-20261220",
+        "category": "benefit",
+        "title": "初！いぎなりアリーナライブ 会場CD販売開始",
+        "start": "2026-12-20T11:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "あすと長町 杜の広場公園（ゼビオアリーナ仙台隣接） TOHOKU STARS★PARK",
+        "publicNote": "終演後約30分まで、在庫限り。対象アルバム1枚または旧譜シングル3600円以上で後日ライブ音源データを送付予定（2027年2月上旬）。送付日未確定。\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1136523"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T09:25:07Z",
+      "modified": "2026-12-10T09:25:07Z",
+      "lastTiming": {
+        "start": "2026-12-20T11:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-day1-20261219\"]",
       "uid": "public-v1-d8185ae46ff34a646e7cd6b047b438e7aa72d24497611144307c4794167c5ef1@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -15040,6 +15168,70 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-fc-booth-20261219\"]",
+      "uid": "public-v1-c4fef067a2cbd4378a81517bd1f7d14ca9039e33de6f7316e254e2ac98e453eb@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-fc-booth-20261219",
+        "category": "live",
+        "title": "初！いぎなりアリーナライブ FCブース受付開始",
+        "start": "2026-12-19T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ゼビオアリーナ仙台 FCブース",
+        "publicNote": "該当公演チケット保有者のみ。開場16:00・開演17:00、開演中は休止、終演後30分以内に列が途切れ次第終了。会員新規入会・紹介、デジタル企画、FC先行特典引換等。後日発送なし、受付時間内に引換。\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1135400"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T09:25:07Z",
+      "modified": "2026-12-10T09:25:07Z",
+      "lastTiming": {
+        "start": "2026-12-19T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-fc-booth-20261220\"]",
+      "uid": "public-v1-03a625c14d0d5d5c3753786c39195bddd5c57e6147c126fe02833a9f6431920a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-fc-booth-20261220",
+        "category": "live",
+        "title": "初！いぎなりアリーナライブ FCブース受付開始",
+        "start": "2026-12-20T11:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ゼビオアリーナ仙台 FCブース",
+        "publicNote": "該当公演チケット保有者のみ。開場14:00・開演15:00、開演中は休止、終演後30分以内に列が途切れ次第終了。会員新規入会・紹介、デジタル企画、FC先行特典引換等。後日発送なし、受付時間内に引換。\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1135400"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T09:25:07Z",
+      "modified": "2026-12-10T09:25:07Z",
+      "lastTiming": {
+        "start": "2026-12-20T11:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-goods-deadline-20261124\"]",
       "uid": "public-v1-3a7ac5c62cd6089912e58893618dce7ea9549ce0dad2351b4c40e3fce2f5c53a@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -15063,6 +15255,70 @@
       "modified": "2026-11-19T09:46:35.640Z",
       "lastTiming": {
         "start": "2026-11-24T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-goods-sales-20261219\"]",
+      "uid": "public-v1-31cc1b65447ad53875aa4558f814233aa53d0c3da71e5b632e142b5ba645ee28@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-goods-sales-20261219",
+        "category": "benefit",
+        "title": "初！いぎなりアリーナライブ 当日物販開始",
+        "start": "2026-12-19T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "あすと長町 杜の広場公園（ゼビオアリーナ仙台隣接）",
+        "publicNote": "開場16:00、開演17:00、終演後列が途切れ次第終了。公式グッズは開演前は当日のチケット保有者のみ、開演後はチケットなしでも購入可能。新作生写真・日別キーホルダーなど。在庫限り、販売時刻変更の場合あり。\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1135811"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T09:25:07Z",
+      "modified": "2026-12-10T09:25:07Z",
+      "lastTiming": {
+        "start": "2026-12-19T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-goods-sales-20261220\"]",
+      "uid": "public-v1-564fcb6208c287fda4d2821281d0007645b00b66346f066667b9b739d7d6ebd8@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-goods-sales-20261220",
+        "category": "benefit",
+        "title": "初！いぎなりアリーナライブ 当日物販開始",
+        "start": "2026-12-20T11:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "あすと長町 杜の広場公園（ゼビオアリーナ仙台隣接）",
+        "publicNote": "開場14:00、開演15:00、終演後列が途切れ次第終了。公式グッズは開演前は当日のチケット保有者のみ、開演後はチケットなしでも購入可能。新作生写真・日別キーホルダーなど。在庫限り、販売時刻変更の場合あり。\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1135811"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T09:25:07Z",
+      "modified": "2026-12-10T09:25:07Z",
+      "lastTiming": {
+        "start": "2026-12-20T11:30:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -26945,5 +27201,5 @@
       ]
     }
   ],
-  "integritySha256": "c59630e0a05259e629efa2dc4bb0a492b04f5c1137c02510dc845c8eedd9e95e"
+  "integritySha256": "ba9737eb7779d6486807b1ccc950117c1359612ee9949b50a5ec02f3095ef41a"
 }

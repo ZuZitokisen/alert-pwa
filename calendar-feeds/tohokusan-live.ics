@@ -78,6 +78,44 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-c4fef067a2cbd4378a81517bd1f7d14ca9039e33de6f7316e254e2ac98e45
+ 3eb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261210T092507Z
+CREATED:20261210T092507Z
+LAST-MODIFIED:20261210T092507Z
+SEQUENCE:0
+DTSTART:20261219T040000Z
+SUMMARY:初！いぎなりアリーナライブ FCブース受付開始
+DESCRIPTION:該当公演チケット保有者のみ。開場16:00・開演1
+ 7:00、開演中は休止、終演後30分以内に列が途切れ次第
+ 終了。会員新規入会・紹介、デジタル企画、FC先行特典
+ 引換等。後日発送なし、受付時間内に引換。\nアーティ
+ スト公式告知で確認。\nhttps://madeintohoku.com/contents/1135400
+LOCATION:ゼビオアリーナ仙台 FCブース
+URL:https://madeintohoku.com/contents/1135400
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-03a625c14d0d5d5c3753786c39195bddd5c57e6147c126fe02833a9f64319
+ 20a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261210T092507Z
+CREATED:20261210T092507Z
+LAST-MODIFIED:20261210T092507Z
+SEQUENCE:0
+DTSTART:20261220T023000Z
+SUMMARY:初！いぎなりアリーナライブ FCブース受付開始
+DESCRIPTION:該当公演チケット保有者のみ。開場14:00・開演1
+ 5:00、開演中は休止、終演後30分以内に列が途切れ次第
+ 終了。会員新規入会・紹介、デジタル企画、FC先行特典
+ 引換等。後日発送なし、受付時間内に引換。\nアーティ
+ スト公式告知で確認。\nhttps://madeintohoku.com/contents/1135400
+LOCATION:ゼビオアリーナ仙台 FCブース
+URL:https://madeintohoku.com/contents/1135400
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-3f2517c1ffc7517587a336bc4d68a45f3c6775f15414a4f5ac9eea6ff822d
  b8a@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261124T091742Z
