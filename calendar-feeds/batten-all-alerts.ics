@@ -909,14 +909,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-8628e0c8fa3d38b99e06df5279e23c12339519eb8dbec4882a9b04cb48016
  ac6@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261121T173209Z
+DTSTAMP:20261210T131721Z
 CREATED:20261121T173209Z
-LAST-MODIFIED:20261121T173209Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T131721Z
+SEQUENCE:1
 DTSTART:20261213T030000Z
 SUMMARY:GOBOU FES.2026
-DESCRIPTION:11:30開場。12:00は公演全体の開演。\nばってん少
- 女隊公式の案内。\nhttps://battengirls.com/contents/1113330
+DESCRIPTION:11:30開場。12:00は公演全体の開演。 ばってん少
+ 女隊の出演17:00〜17:30。春乃きいなはアイドル歌会14:00
+ 〜14:50、15:50〜16:30にも出演。\nばってん少女隊公式の案
+ 内。\nhttps://battengirls.com/contents/1113302\nhttps://battengirls.com/
+ contents/1113330
 LOCATION:BASE GRANBELL
 URL:https://battengirls.com/contents/1113330
 STATUS:CONFIRMED
@@ -930,6 +933,33 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:GOBOU FES.2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ceed742669a883d981dd3b8aa2e6cff96ad830c73176ac35117e9b43a0daf
+ aa5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261210T131721Z
+CREATED:20261210T131721Z
+LAST-MODIFIED:20261210T131721Z
+SEQUENCE:0
+DTSTART:20261213T080000Z
+DTEND:20261213T083000Z
+SUMMARY:ばってん少女隊 · GOBOU FES.2026 出演
+DESCRIPTION:公演全体の開演は12:00。\nばってん少女隊公式
+ の案内で確認。\nhttps://battengirls.com/contents/1113302
+LOCATION:BASE GRANBELL
+URL:https://battengirls.com/contents/1113302
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT9H
+DESCRIPTION:ばってん少女隊 · GOBOU FES.2026 出演
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:ばってん少女隊 · GOBOU FES.2026 出演
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1292,6 +1322,64 @@ ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:IDOL COLLECTION FESTIVAL supported by UP-T 先行抽選受付
  開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-211f0459b906ea1c8d9ac5128ecb25efeb69fd6bc057350489f7b1c41fac6
+ 0ad@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261210T131721Z
+CREATED:20261210T131721Z
+LAST-MODIFIED:20261210T131721Z
+SEQUENCE:0
+DTSTART:20261213T050000Z
+DTEND:20261213T055000Z
+SUMMARY:春乃きいな · アイドル歌会 in GOBOU FES.（1回目）
+DESCRIPTION:GOBOU FES.2026内の出演枠。\nばってん少女隊公式
+ の案内で確認。\nhttps://battengirls.com/contents/1113302
+LOCATION:BASE GRANBELL
+URL:https://battengirls.com/contents/1113302
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:春乃きいな · アイドル歌会 in GOBOU FES.（1回目
+ ）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:春乃きいな · アイドル歌会 in GOBOU FES.（1回目
+ ）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-aac800ce9b8a3c33bfebbb19d839b5cdf524d09a6d2092adaa95cea6e4339
+ 1ed@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261210T131721Z
+CREATED:20261210T131721Z
+LAST-MODIFIED:20261210T131721Z
+SEQUENCE:0
+DTSTART:20261213T065000Z
+DTEND:20261213T073000Z
+SUMMARY:春乃きいな · アイドル歌会 in GOBOU FES.（2回目）
+DESCRIPTION:GOBOU FES.2026内の出演枠。\nばってん少女隊公式
+ の案内で確認。\nhttps://battengirls.com/contents/1113302
+LOCATION:BASE GRANBELL
+URL:https://battengirls.com/contents/1113302
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H50M
+DESCRIPTION:春乃きいな · アイドル歌会 in GOBOU FES.（2回目
+ ）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:春乃きいな · アイドル歌会 in GOBOU FES.（2回目
+ ）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -2400,17 +2488,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-280a1ef0f0f206163e42103e61d87f9d220a35ba11acf274aaef63419fcc9
  d99@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261202T031447Z
+DTSTAMP:20261210T131721Z
 CREATED:20261121T173209Z
-LAST-MODIFIED:20261202T031447Z
-SEQUENCE:1
+LAST-MODIFIED:20261210T131721Z
+SEQUENCE:2
 DTSTART:20261216T093000Z
 SUMMARY:蒼井りるあ生誕ソロライブ「りるわーるど♡♡〜
  はっぴい20歳〜」
 DESCRIPTION:18:00開場、18:30開演。希山愛・柳美舞のゲスト
- 出演が決定。\nばってん少女隊公式の案内および12月2日
- ゲスト発表で確認。\nhttps://battengirls.com/contents/1108094\nhtt
- ps://battengirls.com/contents/1109243
+ 出演が決定。 先行物販15:30〜17:30、開場中18:00〜18:30（
+ 予定）。対象生写真3セット以上購入のチケット所持者
+ に動画付きお見送り会（1人1枚、時刻未発表）。 終演
+ 後も物販および動画付きお見送り会を実施（時間未発
+ 表、特典会は列途切れ次第終了）。\nばってん少女隊公
+ 式の案内および12月2日ゲスト発表で確認。\nhttps://batteng
+ irls.com/contents/1108094\nhttps://battengirls.com/contents/1109243\nhttps
+ ://battengirls.com/contents/1137268\nhttps://store.battengirls.com/blogs/n
+ ewstopics/riru-world20
 LOCATION:Veats Shibuya
 URL:https://battengirls.com/contents/1108094
 STATUS:CONFIRMED
@@ -2426,6 +2520,70 @@ ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:蒼井りるあ生誕ソロライブ「りるわーるど♡♡
  〜はっぴい20歳〜」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-768f232c992e07538d1751d01c4a07e60a786ed04667717a9ad2cf6524587
+ 13b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261210T131721Z
+CREATED:20261210T131721Z
+LAST-MODIFIED:20261210T131721Z
+SEQUENCE:0
+DTSTART:20261216T063000Z
+DTEND:20261216T083000Z
+SUMMARY:蒼井りるあ生誕ソロライブ 先行物販
+DESCRIPTION:販売時間は予定。公演チケット所持者対象、数
+ 量限定、開演優先。対象生写真3セット以上購入で動画
+ 付きお見送り会の特典券（1人1枚）。 終演後も物販お
+ よび動画付きお見送り会を実施（時間未発表、特典会
+ は列途切れ次第終了）。\nばってん少女隊公式の案内で
+ 確認。\nhttps://battengirls.com/contents/1137268\nhttps://store.batteng
+ irls.com/blogs/newstopics/riru-world20
+LOCATION:Veats Shibuya
+URL:https://battengirls.com/contents/1137268
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H30M
+DESCRIPTION:蒼井りるあ生誕ソロライブ 先行物販
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:蒼井りるあ生誕ソロライブ 先行物販
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-01d29484f1fba8f384f0f40ad2df1a8a1813fedfcd78a37a80885aeaaaab6
+ ce1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261210T131721Z
+CREATED:20261210T131721Z
+LAST-MODIFIED:20261210T131721Z
+SEQUENCE:0
+DTSTART:20261216T090000Z
+DTEND:20261216T093000Z
+SUMMARY:蒼井りるあ生誕ソロライブ 開場中物販
+DESCRIPTION:販売時間は予定。公演チケット所持者対象、数
+ 量限定、開演優先。対象生写真3セット以上購入で動画
+ 付きお見送り会の特典券（1人1枚）。 終演後も物販お
+ よび動画付きお見送り会を実施（時間未発表、特典会
+ は列途切れ次第終了）。\nばってん少女隊公式の案内で
+ 確認。\nhttps://battengirls.com/contents/1137268\nhttps://store.batteng
+ irls.com/blogs/newstopics/riru-world20
+LOCATION:Veats Shibuya
+URL:https://battengirls.com/contents/1137268
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10H
+DESCRIPTION:蒼井りるあ生誕ソロライブ 開場中物販
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:蒼井りるあ生誕ソロライブ 開場中物販
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
