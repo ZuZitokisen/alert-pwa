@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-10T09:25:07Z",
-  "dataGeneratedAt": "2026-12-10T09:25:07Z",
-  "inputSha256": "40e714a683b2d07d95044242334214b6c04fa640288845c411f3874b6fc6159d",
+  "dataVersion": "hourly-2026-12-10T11:23:18Z",
+  "dataGeneratedAt": "2026-12-10T11:23:18Z",
+  "inputSha256": "32eb95d3f87a18a72e62a897af41b8be9b3725e17137d1c3ce36705181cddc14",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -72,6 +72,70 @@
       "memberships": [
         "batten-all",
         "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-aoi-rirua-20th-talkport-20261218\"]",
+      "uid": "public-v1-5e97b936e6f65367627a5d5a006d46c6fc9c9a3a860153b6bf501ff904bb4b3b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-aoi-rirua-20th-talkport-20261218",
+        "category": "live",
+        "title": "蒼井りるあ 20th talkportサイン会",
+        "start": "2026-12-18T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "talkport（オンライン）",
+        "publicNote": "対象商品：トレカ。12/12 22:00販売開始。終了時刻未発表。\nばってん少女隊公式スケジュールで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1137266"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T11:23:18Z",
+      "modified": "2026-12-10T11:23:18Z",
+      "lastTiming": {
+        "start": "2026-12-18T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-live"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-aoi-rirua-20th-talkport-sales-20261212\"]",
+      "uid": "public-v1-b5b0cb0081f75f3c587c7c26077fe00e598ce0d379e2e01cfab3b26b489abd12@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-aoi-rirua-20th-talkport-sales-20261212",
+        "category": "benefit",
+        "title": "蒼井りるあ 20th talkportサイン会 販売開始",
+        "start": "2026-12-12T22:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "talkport（オンライン）",
+        "publicNote": "12/18 21:00開催のオンラインサイン会。対象商品：トレカ。販売終了時刻未発表。\nばってん少女隊公式スケジュールで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1137266"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T11:23:18Z",
+      "modified": "2026-12-10T11:23:18Z",
+      "lastTiming": {
+        "start": "2026-12-12T22:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
       ]
     },
     {
@@ -27201,5 +27265,5 @@
       ]
     }
   ],
-  "integritySha256": "ba9737eb7779d6486807b1ccc950117c1359612ee9949b50a5ec02f3095ef41a"
+  "integritySha256": "84bace684f0eb2f8f5ccc02bdc4fe7c476cd3117dddf1e123f3af8337b5bbf08"
 }

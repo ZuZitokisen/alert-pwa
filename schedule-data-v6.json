@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-10T09:25:07Z",
-  "generatedAt": "2026-12-10T09:25:07Z",
+  "version": "hourly-2026-12-10T11:23:18Z",
+  "generatedAt": "2026-12-10T11:23:18Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -29700,6 +29700,62 @@
       "revision": 1,
       "present": true,
       "groupId": "re-ge-hourly-official-item-819"
+    },
+    {
+      "id": "batten-aoi-rirua-20th-talkport-sales-20261212",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "蒼井りるあ 20th talkportサイン会 販売開始",
+      "start": "2026-12-12T22:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "talkport（オンライン）",
+      "note": "12/18 21:00開催のオンラインサイン会。対象商品：トレカ。販売終了時刻未発表。",
+      "evidence": "ばってん少女隊公式スケジュールで確認。",
+      "sourceUrl": "https://battengirls.com/contents/1137266",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1137266",
+          "type": "artist_official",
+          "checkedAt": "2026-12-10T11:23:18Z"
+        }
+      ],
+      "checkedAt": "2026-12-10T11:23:18Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-aoi-rirua-20th-talkport-202612"
+    },
+    {
+      "id": "batten-aoi-rirua-20th-talkport-20261218",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "蒼井りるあ 20th talkportサイン会",
+      "start": "2026-12-18T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "talkport（オンライン）",
+      "note": "対象商品：トレカ。12/12 22:00販売開始。終了時刻未発表。",
+      "evidence": "ばってん少女隊公式スケジュールで確認。",
+      "sourceUrl": "https://battengirls.com/contents/1137266",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1137266",
+          "type": "artist_official",
+          "checkedAt": "2026-12-10T11:23:18Z"
+        }
+      ],
+      "checkedAt": "2026-12-10T11:23:18Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-aoi-rirua-20th-talkport-202612"
     }
   ],
   "notes": [
