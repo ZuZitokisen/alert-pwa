@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-09T23:23:20Z",
-  "generatedAt": "2026-12-09T23:23:20Z",
+  "version": "hourly-2026-12-10T03:16:58Z",
+  "generatedAt": "2026-12-10T03:16:58Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -29364,6 +29364,118 @@
       "revision": 1,
       "present": true,
       "groupId": "straightangeli-aquaman"
+    },
+    {
+      "id": "ebichu-sakurai-kitson-20270125-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "桜井えま kitson me コラボアイテム受注締切",
+      "start": "2027-01-25T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "kitson me",
+      "note": "MA-1・プルオーバーパーカーの受注販売。公式告知では受注開始時刻の記載なし。",
+      "evidence": "私立恵比寿中学公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16327/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16327/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-10T03:16:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-10T03:16:58Z",
+      "timings": [],
+      "deadline": "2027-01-25T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-sakurai-kitson-20270125-close"
+    },
+    {
+      "id": "ebichu-mayama-birthday-online-gacha-20261211-open",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "真山りか 生誕記念オンラインガチャ開始",
+      "start": "2026-12-11T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "オンライン",
+      "note": "生誕ソロライブ「まやまにあ-Level.11-」記念のオンライン企画。期間は12/11 12:00〜12/16 23:59。",
+      "evidence": "私立恵比寿中学公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16326/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16326/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-10T03:16:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-10T03:16:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-mayama-birthday-online-gacha-202612"
+    },
+    {
+      "id": "ebichu-mayama-birthday-online-gacha-20261216-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "真山りか 生誕記念オンラインガチャ締切",
+      "start": "2026-12-16T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "オンライン",
+      "note": "生誕ソロライブ記念のオンライン企画の実施期間終了。",
+      "evidence": "私立恵比寿中学公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16326/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16326/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-10T03:16:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-10T03:16:58Z",
+      "timings": [],
+      "deadline": "2026-12-16T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-mayama-birthday-online-gacha-202612"
+    },
+    {
+      "id": "ebichu-sakuragi-shukaraji-20261217",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "桜木心菜 NACK5「斉藤朱夏 しゅかラジ！」",
+      "start": "2026-12-17T00:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "NACK5",
+      "note": "公式スケジュール表記は12/16(水)24:30。暦日では12/17(木)00:30。終了時刻は未確認。",
+      "evidence": "私立恵比寿中学公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/?ym=2026-12",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2026-12",
+          "type": "artist_official",
+          "checkedAt": "2026-12-10T03:16:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-10T03:16:58Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-sakuragi-shukaraji-20261217"
     }
   ],
   "notes": [
