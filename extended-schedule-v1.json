@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T17:16:55Z",
+  "generatedAt": "2026-12-10T09:25:07Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3823,6 +3823,149 @@
       "note": "12/9 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26120901/",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501506946",
       "checkedAt": "2026-12-09T17:16:55Z"
+    },
+    {
+      "id": "akb48-16th-anniversary-20261218-show-1",
+      "artistId": "akb48",
+      "title": "16期生デビュー10周年公演 第1回",
+      "start": "2026-12-18T12:30:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "AKB48劇場",
+      "note": "黒須遥香・長友彩海・武藤小麟・山内瑞葵・山根涼羽。6300円。顔写真付き本人確認書類が必要。DMM/VR SQUARE配信予定、終演時刻未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501660452",
+      "checkedAt": "2026-12-10T09:25:07Z"
+    },
+    {
+      "id": "akb48-16th-anniversary-20261218-show-2",
+      "artistId": "akb48",
+      "title": "16期生デビュー10周年公演 第2回",
+      "start": "2026-12-18T18:30:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "AKB48劇場",
+      "note": "黒須遥香・長友彩海・武藤小麟・山内瑞葵・山根涼羽。6300円。顔写真付き本人確認書類が必要。DMM/VR SQUARE配信予定、終演時刻未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501660452",
+      "checkedAt": "2026-12-10T09:25:07Z"
+    },
+    {
+      "id": "akb48-16th-anniversary-fc-close",
+      "artistId": "akb48",
+      "title": "16期生デビュー10周年公演 柱の会・映像倉庫会員枠 応募締切",
+      "start": "2026-12-11T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "12/18 12:30・18:30の公演。公演6300円。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501660452",
+      "checkedAt": "2026-12-10T09:25:07Z"
+    },
+    {
+      "id": "akb48-16th-anniversary-fc-result",
+      "artistId": "akb48",
+      "title": "16期生デビュー10周年公演 柱の会・映像倉庫会員枠 当落発表・入金開始",
+      "start": "2026-12-12T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "12/18 12:30・18:30の公演。公演6300円。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501660452",
+      "checkedAt": "2026-12-10T09:25:07Z"
+    },
+    {
+      "id": "akb48-16th-anniversary-fc-pay",
+      "artistId": "akb48",
+      "title": "16期生デビュー10周年公演 柱の会・映像倉庫会員枠 入金締切",
+      "start": "2026-12-13T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "12/18 12:30・18:30の公演。公演6300円。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501660452",
+      "checkedAt": "2026-12-10T09:25:07Z"
+    },
+    {
+      "id": "akb48-16th-anniversary-general-close",
+      "artistId": "akb48",
+      "title": "16期生デビュー10周年公演 一般・ファミリーカップル・女性小中学生枠 応募締切",
+      "start": "2026-12-13T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "12/18 12:30・18:30の公演。公演6300円。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501660452",
+      "checkedAt": "2026-12-10T09:25:07Z"
+    },
+    {
+      "id": "akb48-16th-anniversary-general-result",
+      "artistId": "akb48",
+      "title": "16期生デビュー10周年公演 一般・ファミリーカップル・女性小中学生枠 当落発表・入金開始",
+      "start": "2026-12-14T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "12/18 12:30・18:30の公演。公演6300円。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501660452",
+      "checkedAt": "2026-12-10T09:25:07Z"
+    },
+    {
+      "id": "akb48-16th-anniversary-general-pay",
+      "artistId": "akb48",
+      "title": "16期生デビュー10周年公演 一般・ファミリーカップル・女性小中学生枠 入金締切",
+      "start": "2026-12-15T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "12/18 12:30・18:30の公演。公演6300円。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501660452",
+      "checkedAt": "2026-12-10T09:25:07Z"
+    },
+    {
+      "id": "akb48-16th-anniversary-lobby-close",
+      "artistId": "akb48",
+      "title": "16期生デビュー10周年公演 お見送り参加権付きロビー観覧券 応募締切",
+      "start": "2026-12-15T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "12/18 12:30・18:30の公演。ロビー観覧券1800円。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501660452",
+      "checkedAt": "2026-12-10T09:25:07Z"
+    },
+    {
+      "id": "akb48-16th-anniversary-lobby-result",
+      "artistId": "akb48",
+      "title": "16期生デビュー10周年公演 お見送り参加権付きロビー観覧券 当落発表・入金開始",
+      "start": "2026-12-16T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "12/18 12:30・18:30の公演。ロビー観覧券1800円。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501660452",
+      "checkedAt": "2026-12-10T09:25:07Z"
+    },
+    {
+      "id": "akb48-16th-anniversary-lobby-pay",
+      "artistId": "akb48",
+      "title": "16期生デビュー10周年公演 お見送り参加権付きロビー観覧券 入金締切",
+      "start": "2026-12-17T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "12/18 12:30・18:30の公演。ロビー観覧券1800円。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501660452",
+      "checkedAt": "2026-12-10T09:25:07Z"
     }
   ]
 }
