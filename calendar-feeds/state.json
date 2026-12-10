@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-09T23:23:20Z",
-  "dataGeneratedAt": "2026-12-09T23:23:20Z",
-  "inputSha256": "d483bdbaa9f3660f8625069dda41f78090641e40609fde38b937daeb40ee66b9",
+  "dataVersion": "hourly-2026-12-10T03:16:58Z",
+  "dataGeneratedAt": "2026-12-10T03:16:58Z",
+  "inputSha256": "3d01d1e0f13af0d58523f43f4f5b2be774f1a124e6deeaff74db0da70ef5eb4d",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -5670,6 +5670,70 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-birthday-online-gacha-20261211-open\"]",
+      "uid": "public-v1-f8d493bed2ea98d1f1cc9279e1757998352aa20f04727ab70c51365a2f91969c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-birthday-online-gacha-20261211-open",
+        "category": "benefit",
+        "title": "真山りか 生誕記念オンラインガチャ開始",
+        "start": "2026-12-11T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オンライン",
+        "publicNote": "生誕ソロライブ「まやまにあ-Level.11-」記念のオンライン企画。期間は12/11 12:00〜12/16 23:59。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16326/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T03:16:58Z",
+      "modified": "2026-12-10T03:16:58Z",
+      "lastTiming": {
+        "start": "2026-12-11T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-birthday-online-gacha-20261216-close\"]",
+      "uid": "public-v1-07a51d21fca4ad83a5d362d35ce45d272190d9cf971d7de197859921f04d753f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-birthday-online-gacha-20261216-close",
+        "category": "benefit",
+        "title": "真山りか 生誕記念オンラインガチャ締切",
+        "start": "2026-12-16T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オンライン",
+        "publicNote": "生誕ソロライブ記念のオンライン企画の実施期間終了。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16326/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T03:16:58Z",
+      "modified": "2026-12-10T03:16:58Z",
+      "lastTiming": {
+        "start": "2026-12-16T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-score-20270109\"]",
       "uid": "public-v1-7b9d2a202f2441c1dffc8b2defcbbfeb90808e6f5aa6e32a6ef158185f89124b@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -7558,6 +7622,70 @@
       "memberships": [
         "ebichu-all",
         "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-sakuragi-shukaraji-20261217\"]",
+      "uid": "public-v1-66acad893dbe238e8f33bb7ce12888d1224c2fec511740499cb9f8ec431466bc@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-sakuragi-shukaraji-20261217",
+        "category": "media",
+        "title": "桜木心菜 NACK5「斉藤朱夏 しゅかラジ！」",
+        "start": "2026-12-17T00:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "NACK5",
+        "publicNote": "公式スケジュール表記は12/16(水)24:30。暦日では12/17(木)00:30。終了時刻は未確認。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/?ym=2026-12"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T03:16:58Z",
+      "modified": "2026-12-10T03:16:58Z",
+      "lastTiming": {
+        "start": "2026-12-17T00:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-sakurai-kitson-20270125-close\"]",
+      "uid": "public-v1-27c7b0f675308bfe5e567da87cbd76f856982f64e373a8a4113227b38e69d5d9@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-sakurai-kitson-20270125-close",
+        "category": "benefit",
+        "title": "桜井えま kitson me コラボアイテム受注締切",
+        "start": "2027-01-25T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "kitson me",
+        "publicNote": "MA-1・プルオーバーパーカーの受注販売。公式告知では受注開始時刻の記載なし。\n私立恵比寿中学公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16327/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-10T03:16:58Z",
+      "modified": "2026-12-10T03:16:58Z",
+      "lastTiming": {
+        "start": "2027-01-25T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
       ]
     },
     {
@@ -26817,5 +26945,5 @@
       ]
     }
   ],
-  "integritySha256": "1062c8ea6e413c8719e02735107ccad28083f851135a469e0fd67e7f91677df7"
+  "integritySha256": "c59630e0a05259e629efa2dc4bb0a492b04f5c1137c02510dc845c8eedd9e95e"
 }
