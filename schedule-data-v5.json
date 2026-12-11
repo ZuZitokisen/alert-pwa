@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-11T06:49:03Z",
-  "generatedAt": "2026-12-11T06:49:03Z",
+  "version": "hourly-2026-12-11T09:23:05Z",
+  "generatedAt": "2026-12-11T09:23:05Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -14620,7 +14620,7 @@
       "status": "confirmed",
       "category": "EVENT",
       "location": "ららぽーと立川立飛",
-      "note": "ミニライブと握手会。出演者の変更告知は公式ページを確認。",
+      "note": "ミニライブと握手会。出演者の変更告知は公式ページを確認。 12/18 19:00～12/19 10:00に商品優先購入番号発券（予定数で早期終了）。番号001～200は9:50、201～400は10:25、401～600は10:55、601～1000は11:25呼出目安。一般販売11:40。",
       "evidence": "私立恵比寿中学公式サイトで確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16244/",
       "sources": [
@@ -14628,9 +14628,14 @@
           "url": "https://www.shiritsuebichu.jp/news/16244/",
           "type": "artist_official",
           "checkedAt": "2026-11-21T01:14:50Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16328/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T09:23:05Z"
         }
       ],
-      "checkedAt": "2026-11-21T01:14:50Z",
+      "checkedAt": "2026-12-11T09:23:05Z",
       "timings": [
         {
           "kind": "open",
@@ -14642,6 +14647,12 @@
           "kind": "open",
           "label": "入場集合",
           "at": "2026-12-19T12:30:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "open",
+          "label": "一般販売開始",
+          "at": "2026-12-19T11:40:00+09:00",
           "status": "confirmed"
         }
       ],
@@ -14660,7 +14671,7 @@
       "status": "confirmed",
       "category": "EVENT",
       "location": "イオンレイクタウンkaze",
-      "note": "ミニライブと握手会。出演者の変更告知は公式ページを確認。",
+      "note": "ミニライブと握手会。出演者の変更告知は公式ページを確認。 12/11公式発表：小久保柚乃は二十歳の集いへの出席に伴い欠席。",
       "evidence": "私立恵比寿中学公式サイトで確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16244/",
       "sources": [
@@ -14668,9 +14679,14 @@
           "url": "https://www.shiritsuebichu.jp/news/16244/",
           "type": "artist_official",
           "checkedAt": "2026-11-21T01:14:50Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16328/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T09:23:05Z"
         }
       ],
-      "checkedAt": "2026-11-21T01:14:50Z",
+      "checkedAt": "2026-12-11T09:23:05Z",
       "timings": [
         {
           "kind": "open",
@@ -26683,6 +26699,90 @@
       "revision": 1,
       "present": true,
       "groupId": "tohokusan-yuina-oshitabi-20261215"
+    },
+    {
+      "id": "ebichu-superblue-release-20261219-priority-open",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「スーパーブルー」立川立飛 商品優先購入整理番号 受付開始",
+      "start": "2026-12-18T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "AirWAIT",
+      "note": "番号順発券、1人1回、予定数到達で早期終了。12/19 10:00締切。",
+      "evidence": "本人公式発表で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16328/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16328/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T09:23:05Z"
+        }
+      ],
+      "checkedAt": "2026-12-11T09:23:05Z",
+      "timings": [],
+      "deadline": "2026-12-19T10:00:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-superblue-release-20261219"
+    },
+    {
+      "id": "ebichu-superblue-release-20261219-priority-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「スーパーブルー」立川立飛 商品優先購入整理番号 受付締切",
+      "start": "2026-12-19T10:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "AirWAIT",
+      "note": "予定数到達で早期終了。",
+      "evidence": "本人公式発表で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16328/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16328/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T09:23:05Z"
+        }
+      ],
+      "checkedAt": "2026-12-11T09:23:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-superblue-release-20261219"
+    },
+    {
+      "id": "ebichu-superblue-release-20261219-general-sale",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「スーパーブルー」立川立飛 一般販売開始",
+      "start": "2026-12-19T11:40:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "ららぽーと立川立飛2F イベント広場",
+      "note": "番号別呼出の後、一般販売11:40開始。進行により前後する場合あり。終了時刻未発表。",
+      "evidence": "本人公式発表で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16328/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16328/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T09:23:05Z"
+        }
+      ],
+      "checkedAt": "2026-12-11T09:23:05Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-superblue-release-20261219"
     }
   ],
   "notes": [
