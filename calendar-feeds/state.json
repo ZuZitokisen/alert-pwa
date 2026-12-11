@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-11T11:18:24Z",
-  "dataGeneratedAt": "2026-12-11T11:18:24Z",
-  "inputSha256": "367fe0188d7253027a36f1dd2995c988eeb0e617346bfb50f33718a3b2bc03ba",
+  "dataVersion": "hourly-2026-12-11T13:15:55Z",
+  "dataGeneratedAt": "2026-12-11T13:15:55Z",
+  "inputSha256": "89cda3a8e0bbd9ad5e415f8f550c0aa683389118d3bd9072fe072f421e0974f9",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -19395,6 +19395,38 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-hiyori-meganebiiki-20261218\"]",
+      "uid": "public-v1-97c51bd89739b7aa7c2043b8c00f936fb44bf7eb5775fc662f85ed20e3700c49@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-hiyori-meganebiiki-20261218",
+        "category": "media",
+        "title": "吉川ひより TBSラジオ「JUNK おぎやはぎのメガネびいき」",
+        "start": "2026-12-18T01:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "TBSラジオ",
+        "publicNote": "12/17（木）25:00放送開始（実日時12/18 01:00）。吉川ひより出演。公式案内に終了時刻・個別出演時刻の記載なし。radiko https://radiko.jp/#!/ts/TBS/20261218010000\n本人公式予定で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137627"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-11T13:15:55Z",
+      "modified": "2026-12-11T13:15:55Z",
+      "lastTiming": {
+        "start": "2026-12-18T01:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-jr-10-from_date\"]",
       "uid": "public-v1-98a50177ccbbcdf393e6ab21715c3b28ec492514692d05275beb2ced810c67ca@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -27745,5 +27777,5 @@
       ]
     }
   ],
-  "integritySha256": "320d8a6ae54b4107291ad182372e2375722dd68b797a822dcd0e1daad7c2a799"
+  "integritySha256": "59162c698b3a20a954f8e373c0b01137bb6fc534bc62f60dcf360b9a513c73de"
 }
