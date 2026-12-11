@@ -486,4 +486,24 @@ URL:https://madeintohoku.com/contents/1129814
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-6655b9f2eafe8caf3bb68ccdd301bbef85c895bda94bfe74b579c93f2704d
+ 3ed@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261211T051845Z
+CREATED:20261211T051845Z
+LAST-MODIFIED:20261211T051845Z
+SEQUENCE:0
+DTSTART:20261215T064800Z
+SUMMARY:葉月結菜 ミヤギテレビ「OH!バンデス」ここを推し
+ 旅 初回放送
+DESCRIPTION:15:48は番組全体の開始時刻、コーナーの実放送
+ 時刻・終了時刻未発表。塚地武雅・葉月結菜出演。月2
+ 回程度、不定期火曜日放送。初回以後の日程未発表。\n
+ いぎなり東北産公式スケジュールで初回放送日・番組
+ 開始を確認。\nhttps://madeintohoku.com/contents/1136933
+LOCATION:ミヤギテレビ（宮城県内）
+URL:https://madeintohoku.com/contents/1136933
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
