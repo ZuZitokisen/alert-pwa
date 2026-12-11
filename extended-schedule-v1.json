@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T15:21:04Z",
+  "generatedAt": "2026-12-11T03:21:19Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4018,6 +4018,110 @@
       "note": "12/10 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26121001/",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501732602",
       "checkedAt": "2026-12-10T15:21:04Z"
+    },
+    {
+      "id": "monaki-gloryday-online-talk-sales-start",
+      "artistId": "monaki",
+      "title": "愛と言う名のGloryDay 個別オンライントーク会 抽選対象CD予約開始",
+      "start": "2026-12-14T18:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "HMV&BOOKS online",
+      "note": "対象CD3形態セット5100円、全額内金・ローソンWEB会員限定。12/20 23:59まで。",
+      "sourceUrl": "https://monaki.jp/news/detail/99337",
+      "checkedAt": "2026-12-11T03:21:19Z"
+    },
+    {
+      "id": "monaki-gloryday-online-talk-sales-end",
+      "artistId": "monaki",
+      "title": "愛と言う名のGloryDay 個別オンライントーク会 抽選対象CD予約締切",
+      "start": "2026-12-20T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "HMV&BOOKS online",
+      "note": "対象CD予約で抽選応募。",
+      "sourceUrl": "https://monaki.jp/news/detail/99337",
+      "checkedAt": "2026-12-11T03:21:19Z"
+    },
+    {
+      "id": "monaki-gloryday-online-talk-result",
+      "artistId": "monaki",
+      "title": "愛と言う名のGloryDay 個別オンライントーク会 当落・シリアル案内",
+      "start": "2027-01-07T18:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "HMV&BOOKS online",
+      "note": "18時以降予定、マイページで結果・当選者シリアルを案内。",
+      "sourceUrl": "https://monaki.jp/news/detail/99337",
+      "checkedAt": "2026-12-11T03:21:19Z"
+    },
+    {
+      "id": "monaki-gloryday-online-talk-slot-start",
+      "artistId": "monaki",
+      "title": "愛と言う名のGloryDay 個別オンライントーク会 当選者トーク枠予約開始",
+      "start": "2027-01-08T18:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "WithLIVE",
+      "note": "先着枠予約、各イベント開始10分前まで。個別メンバーの枠時刻未発表。前日までの予約推奨。",
+      "sourceUrl": "https://monaki.jp/news/detail/99337",
+      "checkedAt": "2026-12-11T03:21:19Z"
+    },
+    {
+      "id": "monaki-gloryday-online-talk-event",
+      "artistId": "monaki",
+      "title": "愛と言う名のGloryDay 個別オンライントーク会 開催",
+      "start": "2027-01-22T16:00:00+09:00",
+      "end": null,
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "WithLIVE",
+      "note": "じん、おヨネ、ケンケン、サカイJr.の個別枠（各300名、1枠約30秒）。メンバー別時刻・終了未発表。",
+      "sourceUrl": "https://monaki.jp/news/detail/99337",
+      "checkedAt": "2026-12-11T03:21:19Z"
+    },
+    {
+      "id": "akb48-eizo-20261211-19th-day2-noon",
+      "artistId": "akb48",
+      "title": "AKB48 19期生昇格記念LIVE ～次の夏まで、ギンガムチェック～ DAY2 昼公演 配信開始",
+      "start": "2026-12-11",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48グループ映像倉庫",
+      "note": "過去収録映像の配信開始。開始時刻・終了日未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501848047",
+      "checkedAt": "2026-12-11T03:21:19Z"
+    },
+    {
+      "id": "akb48-eizo-20261211-17ken-94",
+      "artistId": "akb48",
+      "title": "AKB48 17研究所！ #94 配信開始",
+      "start": "2026-12-11",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48グループ映像倉庫",
+      "note": "過去収録映像の配信開始。開始時刻・終了日未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501848047",
+      "checkedAt": "2026-12-11T03:21:19Z"
+    },
+    {
+      "id": "akb48-eizo-20261211-17ken-95",
+      "artistId": "akb48",
+      "title": "AKB48 17研究所！ #95 配信開始",
+      "start": "2026-12-11",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48グループ映像倉庫",
+      "note": "過去収録映像の配信開始。開始時刻・終了日未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501848047",
+      "checkedAt": "2026-12-11T03:21:19Z"
     }
   ]
 }
