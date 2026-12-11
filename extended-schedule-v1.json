@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T09:23:05Z",
+  "generatedAt": "2026-12-11T15:19:53Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4330,6 +4330,123 @@
       "note": "公式案内の締切（会員枠公演7日前16時、一般枠5日前16時）。詳細発表時に再確認。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501885961",
       "checkedAt": "2026-12-11T09:23:05Z"
+    },
+    {
+      "id": "akb48-reset-archive-20261212",
+      "artistId": "akb48",
+      "title": "12/11「RESET」公演 アーカイブ配信開始",
+      "start": "2026-12-12T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/11公演当日24:00（12/12 00:00）から30日間限定。正確な終了時刻は未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501958302",
+      "checkedAt": "2026-12-11T15:19:53Z"
+    },
+    {
+      "id": "akb48-mt-2shot-20261219",
+      "artistId": "akb48",
+      "title": "「M.T.に捧ぐ」発売記念2ショット写真会 大阪",
+      "start": "2026-12-19T09:45:00+09:00",
+      "end": "2026-12-19T20:00:00+09:00",
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "インテックス大阪",
+      "note": "イベント当日参加券付きグッズの購入制限対象7名は会場抽選制、新規参加枠も導入。先着対象・新規枠の詳細は公式案内。写真会本体9:45〜20:00、劇場公演衣装。開催日時の公式原案：https://www.akb48.co.jp/news/detailpage/481384889/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501941971",
+      "checkedAt": "2026-12-11T15:19:53Z"
+    },
+    {
+      "id": "akb48-mt-2shot-20261219-lottery",
+      "artistId": "akb48",
+      "title": "大阪2ショット写真会 当日参加券抽選受付",
+      "start": "2026-12-19T08:45:00+09:00",
+      "end": "2026-12-19T11:00:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "インテックス大阪",
+      "note": "会場掲示QRコードからLINE申し込み。対象：秋山由奈・伊藤百花・小栗有以・倉野尾成美・佐藤綺星・八木愛月・山内瑞葵。対象外・推し増し券は先着。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501941971",
+      "checkedAt": "2026-12-11T15:19:53Z"
+    },
+    {
+      "id": "akb48-mt-2shot-20261219-lottery-result",
+      "artistId": "akb48",
+      "title": "大阪2ショット写真会 当日参加券抽選結果",
+      "start": "2026-12-19T11:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "インテックス大阪",
+      "note": "11:00頃予定。LINEで確認、当選後は指定販売時間内に購入。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501941971",
+      "checkedAt": "2026-12-11T15:19:53Z"
+    },
+    {
+      "id": "akb48-mt-2shot-20261219-sales-1",
+      "artistId": "akb48",
+      "title": "大阪2ショット写真会 当日参加券当選者販売 1",
+      "start": "2026-12-19T11:15:00+09:00",
+      "end": "2026-12-19T12:30:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "インテックス大阪",
+      "note": "対象：伊藤百花・小栗有以・佐藤綺星・八木愛月。販売終了時刻からキャンセル待ち呼び出し予定。本人確認書類原本が必要。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501941971",
+      "checkedAt": "2026-12-11T15:19:53Z"
+    },
+    {
+      "id": "akb48-mt-2shot-20261219-sales-2",
+      "artistId": "akb48",
+      "title": "大阪2ショット写真会 当日参加券当選者販売 2",
+      "start": "2026-12-19T12:45:00+09:00",
+      "end": "2026-12-19T14:00:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "インテックス大阪",
+      "note": "対象：倉野尾成美・山内瑞葵。販売終了時刻からキャンセル待ち呼び出し予定。本人確認書類原本が必要。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501941971",
+      "checkedAt": "2026-12-11T15:19:53Z"
+    },
+    {
+      "id": "akb48-mt-2shot-20261219-sales-3",
+      "artistId": "akb48",
+      "title": "大阪2ショット写真会 当日参加券当選者販売 3",
+      "start": "2026-12-19T14:15:00+09:00",
+      "end": "2026-12-19T15:30:00+09:00",
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "インテックス大阪",
+      "note": "対象：秋山由奈。販売終了時刻からキャンセル待ち呼び出し予定。本人確認書類原本が必要。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501941971",
+      "checkedAt": "2026-12-11T15:19:53Z"
+    },
+    {
+      "id": "morningmusume-oda-cdjournal-20261218",
+      "artistId": "morningmusume",
+      "title": "小田さくら掲載「CDジャーナル2027冬号」",
+      "start": "2026-12-18",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "",
+      "note": "公式週間スケジュール12/18掲載。発売時刻未発表。",
+      "sourceUrl": "https://helloproject.com/morningmusume/",
+      "checkedAt": "2026-12-11T15:19:53Z"
+    },
+    {
+      "id": "akb48-mt-2shot-20261219-bonus-open",
+      "artistId": "akb48",
+      "title": "大阪2ショット写真会 追加特典抽選開始",
+      "start": "2026-12-14T18:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "WithLIVE Meet&Greet",
+      "note": "写真会参加券受取り後、該当部の開始30分前まで。追加抽選特典は私物サイン・色紙サイン・メンバー1ショット写真。部別締切のため統一締切なし。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/481384889/",
+      "checkedAt": "2026-12-11T15:19:53Z"
     }
   ]
 }
