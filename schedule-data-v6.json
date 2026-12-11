@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-11T11:18:24Z",
-  "generatedAt": "2026-12-11T11:18:24Z",
+  "version": "hourly-2026-12-11T13:15:55Z",
+  "generatedAt": "2026-12-11T13:15:55Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -30290,6 +30290,33 @@
       "revision": 1,
       "present": true,
       "groupId": "straightangeli-girls-power-live-20270119"
+    },
+    {
+      "id": "tokisen-hiyori-meganebiiki-20261218",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "吉川ひより TBSラジオ「JUNK おぎやはぎのメガネびいき」",
+      "start": "2026-12-18T01:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "TBSラジオ",
+      "note": "12/17（木）25:00放送開始（実日時12/18 01:00）。吉川ひより出演。公式案内に終了時刻・個別出演時刻の記載なし。radiko https://radiko.jp/#!/ts/TBS/20261218010000",
+      "evidence": "本人公式予定で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1137627",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1137627",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T13:15:55Z"
+        }
+      ],
+      "checkedAt": "2026-12-11T13:15:55Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [
