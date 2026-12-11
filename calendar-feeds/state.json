@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-11T03:21:19Z",
-  "dataGeneratedAt": "2026-12-11T03:21:19Z",
-  "inputSha256": "f700c4b15d3cd2f2da8b63f038a5cda1f388b166a84e06b0d256dc584065b9a6",
+  "dataVersion": "hourly-2026-12-11T05:18:45Z",
+  "dataGeneratedAt": "2026-12-11T05:18:45Z",
+  "inputSha256": "3ba6915ba615353e1736aee74927499eec00cabbf9cbbf1c4bcffaf0ddcaa177",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -17714,6 +17714,38 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-yuina-oshitabi-20261215\"]",
+      "uid": "public-v1-6655b9f2eafe8caf3bb68ccdd301bbef85c895bda94bfe74b579c93f2704d3ed@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-yuina-oshitabi-20261215",
+        "category": "media",
+        "title": "葉月結菜 ミヤギテレビ「OH!バンデス」ここを推し旅 初回放送",
+        "start": "2026-12-15T15:48:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ミヤギテレビ（宮城県内）",
+        "publicNote": "15:48は番組全体の開始時刻、コーナーの実放送時刻・終了時刻未発表。塚地武雅・葉月結菜出演。月2回程度、不定期火曜日放送。初回以後の日程未発表。\nいぎなり東北産公式スケジュールで初回放送日・番組開始を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1136933"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-11T05:18:45Z",
+      "modified": "2026-12-11T05:18:45Z",
+      "lastTiming": {
+        "start": "2026-12-15T15:48:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-20270124-pia-premium-deadline\"]",
       "uid": "public-v1-4b9bb6fa250bfa8249205be9720cddb52644c7c93c492581cc31ddf76917b196@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -27433,5 +27465,5 @@
       ]
     }
   ],
-  "integritySha256": "9d7b3a20d892b4be6a133d01f35b1ec0a2ce37272a4dbfe55e3b745a1a28fe61"
+  "integritySha256": "4318e64f04dbc97ad7b1e95992da26fca3c098271cb6b507093cf211466e9f9e"
 }
