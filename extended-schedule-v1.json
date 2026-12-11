@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T03:21:19Z",
+  "generatedAt": "2026-12-11T06:49:03Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4122,6 +4122,19 @@
       "note": "過去収録映像の配信開始。開始時刻・終了日未発表。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501848047",
       "checkedAt": "2026-12-11T03:21:19Z"
+    },
+    {
+      "id": "akb48-mt-album-release-20261216",
+      "artistId": "akb48",
+      "title": "AKB48 Team A 7th Stage「M.T.に捧ぐ」公演アルバム発売",
+      "start": "2026-12-16",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "AKB48 Official Shop",
+      "note": "Standard Edition（現役メンバーver.）とLimited Edition（現役＋オリジナルver.）。Official Shop限定、一般CDショップ販売なし。発売時刻未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501876621",
+      "checkedAt": "2026-12-11T06:49:03Z"
     }
   ]
 }
