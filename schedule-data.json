@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-11T05:18:45Z",
-  "generatedAt": "2026-12-11T05:18:45Z",
+  "version": "hourly-2026-12-11T06:49:03Z",
+  "generatedAt": "2026-12-11T06:49:03Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -12686,18 +12686,33 @@
       "allDay": false,
       "status": "confirmed",
       "category": "BENEFIT",
-      "location": "大手町プレイス ホール＆カンファレンス",
-      "note": "衣装：新衣装。各メンバー盤1枚ずつ計5枚で1回。90秒撮影・動画可、フラッシュ不可。",
+      "location": "有明セントラルタワーホール",
+      "note": "衣装：新衣装。各メンバー盤1枚ずつ計5枚で1回。90秒撮影・動画可、フラッシュ不可。 会場訂正：旧案内に大手町表記があったが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo特設・規約はいずれも有明。開催・受付時刻は変更なし。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
         {
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
-          "checkedAt": "2026-12-09T07:22:05Z"
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1136088",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/information.html",
+          "type": "seller_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-11T06:49:03Z",
       "timings": [
         {
           "label": "開催開始",
@@ -12735,18 +12750,33 @@
       "allDay": false,
       "status": "confirmed",
       "category": "BENEFIT",
-      "location": "大手町プレイス ホール＆カンファレンス",
-      "note": "衣装：新衣装。集合盤1枚で抽選1口、入金後当選者のみ参加。",
+      "location": "有明セントラルタワーホール",
+      "note": "衣装：新衣装。集合盤1枚で抽選1口、入金後当選者のみ参加。 会場訂正：旧案内に大手町表記があったが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo特設・規約はいずれも有明。開催・受付時刻は変更なし。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
         {
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
-          "checkedAt": "2026-12-09T07:22:05Z"
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1136088",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/information.html",
+          "type": "seller_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-11T06:49:03Z",
       "timings": [
         {
           "label": "開催開始",
@@ -12784,18 +12814,33 @@
       "allDay": false,
       "status": "confirmed",
       "category": "BENEFIT",
-      "location": "大手町プレイス ホール＆カンファレンス",
-      "note": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。",
+      "location": "有明セントラルタワーホール",
+      "note": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。 会場訂正：旧案内に大手町表記があったが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo特設・規約はいずれも有明。開催・受付時刻は変更なし。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
         {
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
-          "checkedAt": "2026-12-09T07:22:05Z"
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1136088",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/information.html",
+          "type": "seller_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-11T06:49:03Z",
       "timings": [
         {
           "label": "開催開始",
@@ -12833,18 +12878,33 @@
       "allDay": false,
       "status": "confirmed",
       "category": "BENEFIT",
-      "location": "大手町プレイス ホール＆カンファレンス",
-      "note": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。",
+      "location": "有明セントラルタワーホール",
+      "note": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。 会場訂正：旧案内に大手町表記があったが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo特設・規約はいずれも有明。開催・受付時刻は変更なし。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
         {
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
-          "checkedAt": "2026-12-09T07:22:05Z"
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1136088",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/information.html",
+          "type": "seller_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-11T06:49:03Z",
       "timings": [
         {
           "label": "開催開始",
@@ -12882,18 +12942,33 @@
       "allDay": false,
       "status": "confirmed",
       "category": "BENEFIT",
-      "location": "大手町プレイス ホール＆カンファレンス",
-      "note": "衣装：新衣装。集合盤＋対象メンバー盤各1枚で抽選1口、入金後当選者のみ参加。",
+      "location": "有明セントラルタワーホール",
+      "note": "衣装：新衣装。集合盤＋対象メンバー盤各1枚で抽選1口、入金後当選者のみ参加。 会場訂正：旧案内に大手町表記があったが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo特設・規約はいずれも有明。開催・受付時刻は変更なし。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
         {
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
-          "checkedAt": "2026-12-09T07:22:05Z"
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1136088",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/information.html",
+          "type": "seller_official",
+          "checkedAt": "2026-12-11T06:49:03Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-11T06:49:03Z",
       "timings": [
         {
           "label": "開催開始",
