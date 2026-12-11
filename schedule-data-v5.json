@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-10T13:17:21Z",
-  "generatedAt": "2026-12-10T13:17:21Z",
+  "version": "hourly-2026-12-11T03:21:19Z",
+  "generatedAt": "2026-12-11T03:21:19Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -5415,7 +5415,7 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "京王アリーナTOKYO",
-      "note": "12/7公式告知：通常指定席・注釈付き指定席を含む全席種完売。12/13公演はテラサ独占生配信（https://navi.telasa.jp/tokikuri2026/）。開演は17:00、終演時刻未発表。席番号は公演当日の表示。 CD予約購入特典：抽選で終演後お見送り会。終演後実施、開始・終了時刻未発表。当選券引換16:50締切。",
+      "note": "12/7公式告知：通常指定席・注釈付き指定席を含む全席種完売。12/13公演はテラサ独占生配信（https://navi.telasa.jp/tokikuri2026/）。開演は17:00、終演時刻未発表。席番号は公演当日の表示。 CD予約購入特典：抽選で終演後お見送り会。終演後実施、開始・終了時刻未発表。当選券引換16:50締切。 12/11公式入場案内：開場16:00。入場列でチケット画面を事前表示し、入場前に自分でもぎらない。本人確認はランダム。身分証持参、当日券なし。ロックオンフリータイムの許可時間内のみ着席したまま撮影可、フラッシュ・三脚・頭より上にカメラを上げる行為禁止。",
       "evidence": "12/7本人公式告知で全席種完売・両日開演日時確認。",
       "sourceUrl": "https://toki-sen.com/contents/1124898",
       "sources": [
@@ -5438,9 +5438,14 @@
           "url": "https://toki-sen.com/contents/1136252?tag=all",
           "type": "artist_official",
           "checkedAt": "2026-12-09T13:23:53Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1137163?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T03:21:19Z"
         }
       ],
-      "checkedAt": "2026-12-09T13:23:53Z",
+      "checkedAt": "2026-12-11T03:21:19Z",
       "timings": [
         {
           "label": "イベント開場",
@@ -5530,7 +5535,7 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "京王アリーナTOKYO",
-      "note": "12/7公式告知：通常指定席・注釈付き指定席を含む全席種完売。12/13公演はテラサ独占生配信（https://navi.telasa.jp/tokikuri2026/）。開演は15:00、終演時刻未発表。席番号は公演当日の表示。 CD予約購入特典：抽選で終演後お見送り会。終演後実施、開始・終了時刻未発表。当選券引換14:50締切。",
+      "note": "12/7公式告知：通常指定席・注釈付き指定席を含む全席種完売。12/13公演はテラサ独占生配信（https://navi.telasa.jp/tokikuri2026/）。開演は15:00、終演時刻未発表。席番号は公演当日の表示。 CD予約購入特典：抽選で終演後お見送り会。終演後実施、開始・終了時刻未発表。当選券引換14:50締切。 12/11公式入場案内：開場14:00。入場列でチケット画面を事前表示し、入場前に自分でもぎらない。本人確認はランダム。身分証持参、当日券なし。ロックオンフリータイムの許可時間内のみ着席したまま撮影可、フラッシュ・三脚・頭より上にカメラを上げる行為禁止。",
       "evidence": "12/7本人公式告知で全席種完売・両日開演日時確認。",
       "sourceUrl": "https://toki-sen.com/contents/1124898",
       "sources": [
@@ -5553,9 +5558,14 @@
           "url": "https://toki-sen.com/contents/1136252?tag=all",
           "type": "artist_official",
           "checkedAt": "2026-12-09T13:23:53Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1137163?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T03:21:19Z"
         }
       ],
-      "checkedAt": "2026-12-09T13:23:53Z",
+      "checkedAt": "2026-12-11T03:21:19Z",
       "timings": [
         {
           "label": "イベント開場",
