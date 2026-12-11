@@ -132,6 +132,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-e473a724a9e5d4ae68432ea316437c66e5fc440ac0f2cff9bc92b845ce277
+ b31@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261211T111824Z
+CREATED:20261211T111824Z
+LAST-MODIFIED:20261211T111824Z
+SEQUENCE:0
+DTSTART:20270119T070000Z
+SUMMARY:GiRLS POWER LiVE supported by STARIGHT
+DESCRIPTION:15:00開場、16:00開演（公演全体）。Straight Angeli
+ 出演は本人NEWS見出しと主催FM FUJIの出演一覧で確認。個
+ 別出演・終演時刻未発表。\n本人公式の掲載で確認。\nh
+ ttps://straight-angeli.com/news/item-1398/\nhttps://www1.fmfuji.jp/topics/
+ 1568/
+LOCATION:Zepp DiverCity（TOKYO）
+URL:https://straight-angeli.com/news/item-1398/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b6f07de538ca39cfc8635007275c8d3f13e8adc2ee9a76c94f2de421d7594
  54f@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261118T072647Z

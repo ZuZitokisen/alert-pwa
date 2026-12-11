@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-11T09:23:05Z",
-  "dataGeneratedAt": "2026-12-11T09:23:05Z",
+  "dataVersion": "hourly-2026-12-11T11:18:24Z",
+  "dataGeneratedAt": "2026-12-11T11:18:24Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "bc0950d56921334464e3e6d4a59847ae706b9edd12ac3062b3f21c41c8ed949e",
+  "inputSha256": "367fe0188d7253027a36f1dd2995c988eeb0e617346bfb50f33718a3b2bc03ba",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all.ics",
-      "count": 54,
+      "count": 56,
       "omittedUnknownDate": 0,
-      "sha256": "a8344bb30539c8b65ebbe4433423e85ea32135cda3ead66a7efe6589b5f9427e"
+      "sha256": "8e600b145151fd76772d931f1f6295c34648ad1396f4cf82fcd05d1526746d87"
     },
     {
       "id": "straightangeli-live",
@@ -126,9 +126,9 @@
       "category": "live",
       "label": "Straight Angeli / ライブ・イベント",
       "path": "calendar-feeds/straightangeli-live.ics",
-      "count": 11,
+      "count": 12,
       "omittedUnknownDate": 0,
-      "sha256": "03bc86e55e9543b713a98f982c0f00151d8467b8a70e30765acff5a53b340694"
+      "sha256": "0f585d110f3733884465666633e008ee2add6950e8638cc9aa71893c536ae707"
     },
     {
       "id": "straightangeli-benefit",
@@ -136,9 +136,9 @@
       "category": "benefit",
       "label": "Straight Angeli / 特典会・応募",
       "path": "calendar-feeds/straightangeli-benefit.ics",
-      "count": 16,
+      "count": 17,
       "omittedUnknownDate": 0,
-      "sha256": "b7b735272bd79647f71b032dcaed3e2fb9230351a5ea337208c0178c6d06620b"
+      "sha256": "8cda994e67924fcd32ce8e5d9b0b841fe9512e1b9d5185e198dba1943af52f51"
     },
     {
       "id": "straightangeli-media",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all.ics",
-      "count": 109,
+      "count": 111,
       "omittedUnknownDate": 0,
-      "sha256": "64573e7eb2ef8df37d1e80c14b05d783401852d2f87db955fe13f8c34e19fb38"
+      "sha256": "9b3ac71e6c6924521a19dcf79f760437c46ef0c2bcaecb2baa03eaa1e57528ed"
     },
     {
       "id": "batten-live",
@@ -326,9 +326,9 @@
       "category": "live",
       "label": "ばってん少女隊 / ライブ・イベント",
       "path": "calendar-feeds/batten-live.ics",
-      "count": 34,
+      "count": 35,
       "omittedUnknownDate": 0,
-      "sha256": "4364ee82701c68ac59e10b957779e72b10ee10ffb8c29faa5c6c6edf612fb3ac"
+      "sha256": "975545f0112bb97c98811a57be5b24c674fda97ed9ab8c8a6b8b1610ea50d611"
     },
     {
       "id": "batten-benefit",
@@ -336,9 +336,9 @@
       "category": "benefit",
       "label": "ばってん少女隊 / 特典会・応募",
       "path": "calendar-feeds/batten-benefit.ics",
-      "count": 45,
+      "count": 46,
       "omittedUnknownDate": 0,
-      "sha256": "2d49f7729f8245dc4d237419d4f4b0b36d15e33308d87dc8f52bfc408130985c"
+      "sha256": "7cd4b2235e9a7beeefd2f8db70736dba420b6d734433fc1643a4c81aad518c8e"
     },
     {
       "id": "batten-media",

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-11T09:23:05Z",
-  "dataGeneratedAt": "2026-12-11T09:23:05Z",
-  "inputSha256": "bc0950d56921334464e3e6d4a59847ae706b9edd12ac3062b3f21c41c8ed949e",
+  "dataVersion": "hourly-2026-12-11T11:18:24Z",
+  "dataGeneratedAt": "2026-12-11T11:18:24Z",
+  "inputSha256": "367fe0188d7253027a36f1dd2995c988eeb0e617346bfb50f33718a3b2bc03ba",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -1128,6 +1128,70 @@
       "modified": "2026-12-10T13:17:21Z",
       "lastTiming": {
         "start": "2026-12-13T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-live"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-gobou-fes-20261213-benefit\"]",
+      "uid": "public-v1-01c8429e0b8daada26026e8a31c47ba4c64c9b1f027f856f7fef67760e17251f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-gobou-fes-20261213-benefit",
+        "category": "benefit",
+        "title": "GOBOU FES.2026 2ショット特典会",
+        "start": "2026-12-13T18:30:00+09:00",
+        "end": "2026-12-13T20:00:00+09:00",
+        "allDay": false,
+        "location": "BASE GRANBELL B2F",
+        "publicNote": "18:30頃開始、20:00までの予定。各レーン列が途切れ次第終了。スマートフォン撮影のみ、生写真3セットにつき特典券1枚。\n本人公式の掲載で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1113302"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-11T11:18:24Z",
+      "modified": "2026-12-11T11:18:24Z",
+      "lastTiming": {
+        "start": "2026-12-13T18:30:00+09:00",
+        "end": "2026-12-13T20:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-gobou-fes-20261213-goods\"]",
+      "uid": "public-v1-3c8caedb4ed5d1fc47b32dfda66642e85485b5ec0e658d874bf9b9b332681499@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-gobou-fes-20261213-goods",
+        "category": "live",
+        "title": "GOBOU FES.2026 物販開始",
+        "start": "2026-12-13T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "BASE GRANBELL B2F",
+        "publicNote": "18:00頃開始予定。第85・87弾生写真3セット購入につき特典券1枚。現金・PayPay。終了時刻未発表。\n本人公式の掲載で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1113302"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-11T11:18:24Z",
+      "modified": "2026-12-11T11:18:24Z",
+      "lastTiming": {
+        "start": "2026-12-13T18:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -14131,6 +14195,72 @@
       "memberships": [
         "straightangeli-all",
         "straightangeli-media"
+      ]
+    },
+    {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-girls-power-live-20270119\"]",
+      "uid": "public-v1-e473a724a9e5d4ae68432ea316437c66e5fc440ac0f2cff9bc92b845ce277b31@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-girls-power-live-20270119",
+        "category": "live",
+        "title": "GiRLS POWER LiVE supported by STARIGHT",
+        "start": "2027-01-19T16:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "Zepp DiverCity（TOKYO）",
+        "publicNote": "15:00開場、16:00開演（公演全体）。Straight Angeli出演は本人NEWS見出しと主催FM FUJIの出演一覧で確認。個別出演・終演時刻未発表。\n本人公式の掲載で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://straight-angeli.com/news/item-1398/",
+          "https://www1.fmfuji.jp/topics/1568/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-11T11:18:24Z",
+      "modified": "2026-12-11T11:18:24Z",
+      "lastTiming": {
+        "start": "2027-01-19T16:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-live"
+      ]
+    },
+    {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-girls-power-live-20270119-ticket-open\"]",
+      "uid": "public-v1-ce3b2d9e74882441aa059c36a7f1871119f0b55c300c3b50df7039de95a91b28@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-girls-power-live-20270119-ticket-open",
+        "category": "benefit",
+        "title": "GiRLS POWER LiVE チケット一般発売開始",
+        "start": "2026-12-12T10:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ぴあ・ローソンチケット・イープラス",
+        "publicNote": "主催FM FUJI公式の発売日時。前売7700円、当日9900円。公演日2027/1/19。締切未発表。\n本人公式の掲載で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://straight-angeli.com/news/item-1398/",
+          "https://www1.fmfuji.jp/topics/1568/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-11T11:18:24Z",
+      "modified": "2026-12-11T11:18:24Z",
+      "lastTiming": {
+        "start": "2026-12-12T10:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-benefit"
       ]
     },
     {
@@ -27615,5 +27745,5 @@
       ]
     }
   ],
-  "integritySha256": "75c296baf55bc98a76de543a5a82269cf73925539318e382850b821b390b923b"
+  "integritySha256": "320d8a6ae54b4107291ad182372e2375722dd68b797a822dcd0e1daad7c2a799"
 }
