@@ -1908,17 +1908,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-7a4af747a4412fd3e5618d4b98cab82964a12ba4efb88bff47cd6b994c972
  489@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261209T072205Z
+DTSTAMP:20261211T064903Z
 CREATED:20261209T072205Z
-LAST-MODIFIED:20261209T072205Z
-SEQUENCE:0
+LAST-MODIFIED:20261211T064903Z
+SEQUENCE:1
 DTSTART:20270111T030000Z
 DTEND:20270111T040000Z
 SUMMARY:ときめけみらい 特典会 1部・撮影・お見送り
 DESCRIPTION:衣装：新衣装。各メンバー盤1枚ずつ計5枚で1回
- 。90秒撮影・動画可、フラッシュ不可。\n本人公式発表
- にて確認。\nhttps://toki-sen.com/contents/1136209
-LOCATION:大手町プレイス ホール＆カンファレンス
+ 。90秒撮影・動画可、フラッシュ不可。 会場訂正：旧
+ 案内に大手町表記があったが、12/11再確認時点の本人公
+ 式NEWS・SCHEDULEおよびmu-mo特設・規約はいずれも有明。開
+ 催・受付時刻は変更なし。\n本人公式発表にて確認。\nh
+ ttps://shop.mu-mo.net/st/special/chotokisen0401/\nhttps://shop.mu-mo.net/s
+ t/special/chotokisen0401/information.html\nhttps://toki-sen.com/contents/1
+ 136088\nhttps://toki-sen.com/contents/1136209
+LOCATION:有明セントラルタワーホール
 URL:https://toki-sen.com/contents/1136209
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1936,17 +1941,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-6a8498350866d0fef2d2195c8e1c173c18d2d06fe2e6274dc4600e661091b
  5ec@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261209T072205Z
+DTSTAMP:20261211T064903Z
 CREATED:20261209T072205Z
-LAST-MODIFIED:20261209T072205Z
-SEQUENCE:0
+LAST-MODIFIED:20261211T064903Z
+SEQUENCE:1
 DTSTART:20270111T044000Z
 DTEND:20270111T052000Z
 SUMMARY:ときめけみらい 特典会 2部・冬まつり
 DESCRIPTION:衣装：新衣装。集合盤1枚で抽選1口、入金後当
- 選者のみ参加。\n本人公式発表にて確認。\nhttps://toki-sen
- .com/contents/1136209
-LOCATION:大手町プレイス ホール＆カンファレンス
+ 選者のみ参加。 会場訂正：旧案内に大手町表記があっ
+ たが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo
+ 特設・規約はいずれも有明。開催・受付時刻は変更な
+ し。\n本人公式発表にて確認。\nhttps://shop.mu-mo.net/st/speci
+ al/chotokisen0401/\nhttps://shop.mu-mo.net/st/special/chotokisen0401/infor
+ mation.html\nhttps://toki-sen.com/contents/1136088\nhttps://toki-sen.com/c
+ ontents/1136209
+LOCATION:有明セントラルタワーホール
 URL:https://toki-sen.com/contents/1136209
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1964,17 +1974,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-8d853a98010acf977253eba3b64fdc86c143ede96936c317e202b51b9beee
  6e2@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261209T072205Z
+DTSTAMP:20261211T064903Z
 CREATED:20261209T072205Z
-LAST-MODIFIED:20261209T072205Z
-SEQUENCE:0
+LAST-MODIFIED:20261211T064903Z
+SEQUENCE:1
 DTSTART:20270111T062000Z
 DTEND:20270111T075000Z
 SUMMARY:ときめけみらい 特典会 3部・個別トーク
 DESCRIPTION:衣装：新衣装。対象メンバー盤2枚で1回、まと
- め出し3枚まで。\n本人公式発表にて確認。\nhttps://toki-se
- n.com/contents/1136209
-LOCATION:大手町プレイス ホール＆カンファレンス
+ め出し3枚まで。 会場訂正：旧案内に大手町表記があっ
+ たが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo
+ 特設・規約はいずれも有明。開催・受付時刻は変更な
+ し。\n本人公式発表にて確認。\nhttps://shop.mu-mo.net/st/speci
+ al/chotokisen0401/\nhttps://shop.mu-mo.net/st/special/chotokisen0401/infor
+ mation.html\nhttps://toki-sen.com/contents/1136088\nhttps://toki-sen.com/c
+ ontents/1136209
+LOCATION:有明セントラルタワーホール
 URL:https://toki-sen.com/contents/1136209
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1992,17 +2007,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-6c65909cf53a9e142b321351f5e9aee47c2c3c4af072952f50061060ab5f3
  280@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261209T072205Z
+DTSTAMP:20261211T064903Z
 CREATED:20261209T072205Z
-LAST-MODIFIED:20261209T072205Z
-SEQUENCE:0
+LAST-MODIFIED:20261211T064903Z
+SEQUENCE:1
 DTSTART:20270111T082000Z
 DTEND:20270111T095000Z
 SUMMARY:ときめけみらい 特典会 4部・個別トーク
 DESCRIPTION:衣装：新衣装。対象メンバー盤2枚で1回、まと
- め出し3枚まで。\n本人公式発表にて確認。\nhttps://toki-se
- n.com/contents/1136209
-LOCATION:大手町プレイス ホール＆カンファレンス
+ め出し3枚まで。 会場訂正：旧案内に大手町表記があっ
+ たが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo
+ 特設・規約はいずれも有明。開催・受付時刻は変更な
+ し。\n本人公式発表にて確認。\nhttps://shop.mu-mo.net/st/speci
+ al/chotokisen0401/\nhttps://shop.mu-mo.net/st/special/chotokisen0401/infor
+ mation.html\nhttps://toki-sen.com/contents/1136088\nhttps://toki-sen.com/c
+ ontents/1136209
+LOCATION:有明セントラルタワーホール
 URL:https://toki-sen.com/contents/1136209
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2020,17 +2040,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-8bee0b604ff554fa469565d5f7a4df9640d379548e118f4a111b5dda745a5
  c64@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261209T072205Z
+DTSTAMP:20261211T064903Z
 CREATED:20261209T072205Z
-LAST-MODIFIED:20261209T072205Z
-SEQUENCE:0
+LAST-MODIFIED:20261211T064903Z
+SEQUENCE:1
 DTSTART:20270111T103000Z
 DTEND:20270111T111500Z
 SUMMARY:ときめけみらい 特典会 5部・ツーショットチェキ
 DESCRIPTION:衣装：新衣装。集合盤＋対象メンバー盤各1枚
- で抽選1口、入金後当選者のみ参加。\n本人公式発表に
- て確認。\nhttps://toki-sen.com/contents/1136209
-LOCATION:大手町プレイス ホール＆カンファレンス
+ で抽選1口、入金後当選者のみ参加。 会場訂正：旧案内
+ に大手町表記があったが、12/11再確認時点の本人公式NEW
+ S・SCHEDULEおよびmu-mo特設・規約はいずれも有明。開催・
+ 受付時刻は変更なし。\n本人公式発表にて確認。\nhttps:/
+ /shop.mu-mo.net/st/special/chotokisen0401/\nhttps://shop.mu-mo.net/st/spec
+ ial/chotokisen0401/information.html\nhttps://toki-sen.com/contents/1136088
+ \nhttps://toki-sen.com/contents/1136209
+LOCATION:有明セントラルタワーホール
 URL:https://toki-sen.com/contents/1136209
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

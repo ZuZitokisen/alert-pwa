@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-11T05:18:45Z",
-  "dataGeneratedAt": "2026-12-11T05:18:45Z",
-  "inputSha256": "3ba6915ba615353e1736aee74927499eec00cabbf9cbbf1c4bcffaf0ddcaa177",
+  "dataVersion": "hourly-2026-12-11T06:49:03Z",
+  "dataGeneratedAt": "2026-12-11T06:49:03Z",
+  "inputSha256": "b50d8f1a19379280113c87046f34665dc813f25b1a6236d8760ce3f98ccca35c",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -25331,16 +25331,20 @@
         "start": "2027-01-11T12:00:00+09:00",
         "end": "2027-01-11T13:00:00+09:00",
         "allDay": false,
-        "location": "大手町プレイス ホール＆カンファレンス",
-        "publicNote": "衣装：新衣装。各メンバー盤1枚ずつ計5枚で1回。90秒撮影・動画可、フラッシュ不可。\n本人公式発表にて確認。",
+        "location": "有明セントラルタワーホール",
+        "publicNote": "衣装：新衣装。各メンバー盤1枚ずつ計5枚で1回。90秒撮影・動画可、フラッシュ不可。 会場訂正：旧案内に大手町表記があったが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo特設・規約はいずれも有明。開催・受付時刻は変更なし。\n本人公式発表にて確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "https://shop.mu-mo.net/st/special/chotokisen0401/information.html",
+          "https://toki-sen.com/contents/1136088",
           "https://toki-sen.com/contents/1136209"
-        ]
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1136209"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-09T07:22:05Z",
-      "modified": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-11T06:49:03Z",
       "lastTiming": {
         "start": "2027-01-11T12:00:00+09:00",
         "end": "2027-01-11T13:00:00+09:00",
@@ -25363,16 +25367,20 @@
         "start": "2027-01-11T13:40:00+09:00",
         "end": "2027-01-11T14:20:00+09:00",
         "allDay": false,
-        "location": "大手町プレイス ホール＆カンファレンス",
-        "publicNote": "衣装：新衣装。集合盤1枚で抽選1口、入金後当選者のみ参加。\n本人公式発表にて確認。",
+        "location": "有明セントラルタワーホール",
+        "publicNote": "衣装：新衣装。集合盤1枚で抽選1口、入金後当選者のみ参加。 会場訂正：旧案内に大手町表記があったが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo特設・規約はいずれも有明。開催・受付時刻は変更なし。\n本人公式発表にて確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "https://shop.mu-mo.net/st/special/chotokisen0401/information.html",
+          "https://toki-sen.com/contents/1136088",
           "https://toki-sen.com/contents/1136209"
-        ]
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1136209"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-09T07:22:05Z",
-      "modified": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-11T06:49:03Z",
       "lastTiming": {
         "start": "2027-01-11T13:40:00+09:00",
         "end": "2027-01-11T14:20:00+09:00",
@@ -25395,16 +25403,20 @@
         "start": "2027-01-11T15:20:00+09:00",
         "end": "2027-01-11T16:50:00+09:00",
         "allDay": false,
-        "location": "大手町プレイス ホール＆カンファレンス",
-        "publicNote": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。\n本人公式発表にて確認。",
+        "location": "有明セントラルタワーホール",
+        "publicNote": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。 会場訂正：旧案内に大手町表記があったが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo特設・規約はいずれも有明。開催・受付時刻は変更なし。\n本人公式発表にて確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "https://shop.mu-mo.net/st/special/chotokisen0401/information.html",
+          "https://toki-sen.com/contents/1136088",
           "https://toki-sen.com/contents/1136209"
-        ]
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1136209"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-09T07:22:05Z",
-      "modified": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-11T06:49:03Z",
       "lastTiming": {
         "start": "2027-01-11T15:20:00+09:00",
         "end": "2027-01-11T16:50:00+09:00",
@@ -25427,16 +25439,20 @@
         "start": "2027-01-11T17:20:00+09:00",
         "end": "2027-01-11T18:50:00+09:00",
         "allDay": false,
-        "location": "大手町プレイス ホール＆カンファレンス",
-        "publicNote": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。\n本人公式発表にて確認。",
+        "location": "有明セントラルタワーホール",
+        "publicNote": "衣装：新衣装。対象メンバー盤2枚で1回、まとめ出し3枚まで。 会場訂正：旧案内に大手町表記があったが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo特設・規約はいずれも有明。開催・受付時刻は変更なし。\n本人公式発表にて確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "https://shop.mu-mo.net/st/special/chotokisen0401/information.html",
+          "https://toki-sen.com/contents/1136088",
           "https://toki-sen.com/contents/1136209"
-        ]
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1136209"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-09T07:22:05Z",
-      "modified": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-11T06:49:03Z",
       "lastTiming": {
         "start": "2027-01-11T17:20:00+09:00",
         "end": "2027-01-11T18:50:00+09:00",
@@ -25459,16 +25475,20 @@
         "start": "2027-01-11T19:30:00+09:00",
         "end": "2027-01-11T20:15:00+09:00",
         "allDay": false,
-        "location": "大手町プレイス ホール＆カンファレンス",
-        "publicNote": "衣装：新衣装。集合盤＋対象メンバー盤各1枚で抽選1口、入金後当選者のみ参加。\n本人公式発表にて確認。",
+        "location": "有明セントラルタワーホール",
+        "publicNote": "衣装：新衣装。集合盤＋対象メンバー盤各1枚で抽選1口、入金後当選者のみ参加。 会場訂正：旧案内に大手町表記があったが、12/11再確認時点の本人公式NEWS・SCHEDULEおよびmu-mo特設・規約はいずれも有明。開催・受付時刻は変更なし。\n本人公式発表にて確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "https://shop.mu-mo.net/st/special/chotokisen0401/information.html",
+          "https://toki-sen.com/contents/1136088",
           "https://toki-sen.com/contents/1136209"
-        ]
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1136209"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-09T07:22:05Z",
-      "modified": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-11T06:49:03Z",
       "lastTiming": {
         "start": "2027-01-11T19:30:00+09:00",
         "end": "2027-01-11T20:15:00+09:00",
@@ -27465,5 +27485,5 @@
       ]
     }
   ],
-  "integritySha256": "4318e64f04dbc97ad7b1e95992da26fca3c098271cb6b507093cf211466e9f9e"
+  "integritySha256": "b192d99fd009ce58b53cd986de73f9d1ab7224475b58fdfdd7e55c7ab9537124"
 }
