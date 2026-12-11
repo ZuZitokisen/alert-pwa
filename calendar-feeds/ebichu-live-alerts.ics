@@ -1169,15 +1169,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-80c2e89ab65c9981b2411a99bace1a957572492aa6ac78a1f8d10a210b518
  775@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261121T011450Z
+DTSTAMP:20261211T092305Z
 CREATED:20261121T011450Z
-LAST-MODIFIED:20261121T011450Z
-SEQUENCE:0
+LAST-MODIFIED:20261211T092305Z
+SEQUENCE:1
 DTSTART:20261219T040000Z
 SUMMARY:「スーパーブルー」リリースイベント
 DESCRIPTION:ミニライブと握手会。出演者の変更告知は公式
- ページを確認。\n私立恵比寿中学公式サイトで確認。\nh
- ttps://www.shiritsuebichu.jp/news/16244/
+ ページを確認。 12/18 19:00～12/19 10:00に商品優先購入番号
+ 発券（予定数で早期終了）。番号001～200は9:50、201～400
+ は10:25、401～600は10:55、601～1000は11:25呼出目安。一般販
+ 売11:40。\n私立恵比寿中学公式サイトで確認。\nhttps://www
+ .shiritsuebichu.jp/news/16244/\nhttps://www.shiritsuebichu.jp/news/16328/
 LOCATION:ららぽーと立川立飛
 URL:https://www.shiritsuebichu.jp/news/16244/
 STATUS:CONFIRMED
@@ -1194,17 +1197,46 @@ DESCRIPTION:「スーパーブルー」リリースイベント
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-fe1ca439ecc147a8a0a488c029dc59504139be6125540449df7b579a3f98d
+ 297@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261211T092305Z
+CREATED:20261211T092305Z
+LAST-MODIFIED:20261211T092305Z
+SEQUENCE:0
+DTSTART:20261219T024000Z
+SUMMARY:「スーパーブルー」立川立飛 一般販売開始
+DESCRIPTION:番号別呼出の後、一般販売11:40開始。進行によ
+ り前後する場合あり。終了時刻未発表。\n本人公式発表
+ で確認。\nhttps://www.shiritsuebichu.jp/news/16328/
+LOCATION:ららぽーと立川立飛2F イベント広場
+URL:https://www.shiritsuebichu.jp/news/16328/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H40M
+DESCRIPTION:「スーパーブルー」立川立飛 一般販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「スーパーブルー」立川立飛 一般販売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-0e143a183618265722176b66d7f2f9f1303e796f54759f8df743e1800d501
  792@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261121T011450Z
+DTSTAMP:20261211T092305Z
 CREATED:20261121T011450Z
-LAST-MODIFIED:20261121T011450Z
-SEQUENCE:0
+LAST-MODIFIED:20261211T092305Z
+SEQUENCE:1
 DTSTART:20270111T040000Z
 SUMMARY:「スーパーブルー」リリースイベント
 DESCRIPTION:ミニライブと握手会。出演者の変更告知は公式
- ページを確認。\n私立恵比寿中学公式サイトで確認。\nh
- ttps://www.shiritsuebichu.jp/news/16244/
+ ページを確認。 12/11公式発表：小久保柚乃は二十歳の
+ 集いへの出席に伴い欠席。\n私立恵比寿中学公式サイト
+ で確認。\nhttps://www.shiritsuebichu.jp/news/16244/\nhttps://www.shiri
+ tsuebichu.jp/news/16328/
 LOCATION:イオンレイクタウンkaze
 URL:https://www.shiritsuebichu.jp/news/16244/
 STATUS:CONFIRMED
