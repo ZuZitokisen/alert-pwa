@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-11T13:15:55Z",
-  "generatedAt": "2026-12-11T13:15:55Z",
+  "version": "hourly-2026-12-11T17:16:24Z",
+  "generatedAt": "2026-12-11T17:16:24Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -30230,22 +30230,22 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "Zepp DiverCity（TOKYO）",
-      "note": "15:00開場、16:00開演（公演全体）。Straight Angeli出演は本人NEWS見出しと主催FM FUJIの出演一覧で確認。個別出演・終演時刻未発表。",
+      "note": "主催FM FUJIは15:00開場・16:00開演と案内。Straight Angeli本人公式ページは16:00開場・17:00開演と表記が異なるため、来場前に主催・購入先の最新案内を確認してください。高嶋杏は学業のため欠席。個別出演・終演時刻は未発表。",
       "evidence": "本人公式の掲載で確認。",
       "sourceUrl": "https://straight-angeli.com/news/item-1398/",
       "sources": [
         {
           "url": "https://straight-angeli.com/news/item-1398/",
           "type": "artist_official",
-          "checkedAt": "2026-12-11T11:18:24Z"
+          "checkedAt": "2026-12-11T17:16:24Z"
         },
         {
           "url": "https://www1.fmfuji.jp/topics/1568/",
           "type": "organizer_official",
-          "checkedAt": "2026-12-11T11:18:24Z"
+          "checkedAt": "2026-12-11T17:16:24Z"
         }
       ],
-      "checkedAt": "2026-12-11T11:18:24Z",
+      "checkedAt": "2026-12-11T17:16:24Z",
       "timings": [
         {
           "label": "開場",
