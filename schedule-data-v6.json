@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-11T09:23:05Z",
-  "generatedAt": "2026-12-11T09:23:05Z",
+  "version": "hourly-2026-12-11T11:18:24Z",
+  "generatedAt": "2026-12-11T11:18:24Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -30162,6 +30162,134 @@
       "revision": 1,
       "present": true,
       "groupId": "ebichu-superblue-release-20261219"
+    },
+    {
+      "id": "batten-gobou-fes-20261213-goods",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "GOBOU FES.2026 物販開始",
+      "start": "2026-12-13T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "BASE GRANBELL B2F",
+      "note": "18:00頃開始予定。第85・87弾生写真3セット購入につき特典券1枚。現金・PayPay。終了時刻未発表。",
+      "evidence": "本人公式の掲載で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1113302",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1113302",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T11:18:24Z"
+        }
+      ],
+      "checkedAt": "2026-12-11T11:18:24Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-gobou-fes-20261213"
+    },
+    {
+      "id": "batten-gobou-fes-20261213-benefit",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "GOBOU FES.2026 2ショット特典会",
+      "start": "2026-12-13T18:30:00+09:00",
+      "end": "2026-12-13T20:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "BASE GRANBELL B2F",
+      "note": "18:30頃開始、20:00までの予定。各レーン列が途切れ次第終了。スマートフォン撮影のみ、生写真3セットにつき特典券1枚。",
+      "evidence": "本人公式の掲載で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1113302",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1113302",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T11:18:24Z"
+        }
+      ],
+      "checkedAt": "2026-12-11T11:18:24Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-gobou-fes-20261213"
+    },
+    {
+      "id": "straightangeli-girls-power-live-20270119",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "GiRLS POWER LiVE supported by STARIGHT",
+      "start": "2027-01-19T16:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "Zepp DiverCity（TOKYO）",
+      "note": "15:00開場、16:00開演（公演全体）。Straight Angeli出演は本人NEWS見出しと主催FM FUJIの出演一覧で確認。個別出演・終演時刻未発表。",
+      "evidence": "本人公式の掲載で確認。",
+      "sourceUrl": "https://straight-angeli.com/news/item-1398/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/news/item-1398/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T11:18:24Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/topics/1568/",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-11T11:18:24Z"
+        }
+      ],
+      "checkedAt": "2026-12-11T11:18:24Z",
+      "timings": [
+        {
+          "label": "開場",
+          "kind": "open",
+          "at": "2027-01-19T15:00:00+09:00"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-girls-power-live-20270119"
+    },
+    {
+      "id": "straightangeli-girls-power-live-20270119-ticket-open",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "GiRLS POWER LiVE チケット一般発売開始",
+      "start": "2026-12-12T10:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "ぴあ・ローソンチケット・イープラス",
+      "note": "主催FM FUJI公式の発売日時。前売7700円、当日9900円。公演日2027/1/19。締切未発表。",
+      "evidence": "本人公式の掲載で確認。",
+      "sourceUrl": "https://straight-angeli.com/news/item-1398/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/news/item-1398/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-11T11:18:24Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/topics/1568/",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-11T11:18:24Z"
+        }
+      ],
+      "checkedAt": "2026-12-11T11:18:24Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-girls-power-live-20270119"
     }
   ],
   "notes": [
