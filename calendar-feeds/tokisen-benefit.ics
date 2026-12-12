@@ -394,6 +394,303 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-9616763763e5130d3fb2606d1380d7f2c322c51ce7bb66f2a32a731d41833
+ 685@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270123T030000Z
+DTEND:20270123T040000Z
+SUMMARY:メモリアル写真集「Merci」 1部 個別おはなし会（1
+ 冊券）
+DESCRIPTION:集合 11:30。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:ベルサール渋谷ガーデン 1F HALL
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-466dc1c5115cb78ce1d81d9d7ff720ea9d48ccc7fda76ac3f442cc5dc3495
+ dc0@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270123T043000Z
+DTEND:20270123T053000Z
+SUMMARY:メモリアル写真集「Merci」 2部 個別コメント動画
+ 撮影会（2冊券）
+DESCRIPTION:集合 13:00。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:ベルサール渋谷ガーデン 1F HALL
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-33c29408eb9d64294f3e5beb11638bdb8ced05bcc94f72bb9fbdade637f4b
+ a2a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270123T060000Z
+DTEND:20270123T070000Z
+SUMMARY:メモリアル写真集「Merci」 3部 個別サイン会（3冊
+ 券）
+DESCRIPTION:集合 14:30。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:ベルサール渋谷ガーデン 1F HALL
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b72dc2e384ac8593222e2748433400baab42391ae2999b1fac5cba2ec6549
+ 422@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270123T073000Z
+DTEND:20270123T083000Z
+SUMMARY:メモリアル写真集「Merci」 4部 個別サイン会（3冊
+ 券）
+DESCRIPTION:集合 16:00。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:ベルサール渋谷ガーデン 1F HALL
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f925fc63b8677dceaca24f7d2279b902980348f160aecb9a4558889f705ca
+ ad5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270130T030000Z
+DTEND:20270130T040000Z
+SUMMARY:メモリアル写真集「Merci」 1部 個別おはなし会（1
+ 冊券）
+DESCRIPTION:集合 11:30。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:大手町プレイス ホール＆カンファレンス
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-95a464d55cfde32c4d59c65ae89525f455148700f01c626fbefdce9ebafa6
+ 270@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270130T043000Z
+DTEND:20270130T053000Z
+SUMMARY:メモリアル写真集「Merci」 2部 個別コメント動画
+ 撮影会（2冊券）
+DESCRIPTION:集合 13:00。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:大手町プレイス ホール＆カンファレンス
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-80da8a38492b2b162c6a3cd0a1c21587cb8bcfdc3f1710fd7057c41a9bd3a
+ af1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270130T060000Z
+DTEND:20270130T070000Z
+SUMMARY:メモリアル写真集「Merci」 3部 個別サイン会（3冊
+ 券）
+DESCRIPTION:集合 14:30。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:大手町プレイス ホール＆カンファレンス
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-10ca184d64a2b0b93bc221d33f7615be4bf0902401649b2aa71c9e291a46c
+ b99@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270130T073000Z
+DTEND:20270130T083000Z
+SUMMARY:メモリアル写真集「Merci」 4部 個別サイン会（3冊
+ 券）
+DESCRIPTION:集合 16:00。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:大手町プレイス ホール＆カンファレンス
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-fd019576a30f0e396c2a0fdf166c2b61e59a92f6c0875b087a848900b11fb
+ 300@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270130T090000Z
+DTEND:20270130T100000Z
+SUMMARY:メモリアル写真集「Merci」 6ショットチェキ撮影会
+DESCRIPTION:集合 17:30。HMV対象セットの抽選当選者のみ。\n
+ アーティスト公式発表にて確認。\nhttps://toki-sen.com/conten
+ ts/1137398?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senb
+ ook_event.html
+LOCATION:大手町プレイス ホール＆カンファレンス
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5e1b0b6cc8128efa3052c5fbfb3977f68cd6958174204d28f3d94d0e92afe
+ f93@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261220T145900Z
+SUMMARY:メモリアル写真集「Merci」 6ショット抽選付きセッ
+ ト（HMV） 受付締切
+DESCRIPTION:全額内金 22\,000 円の5冊セット。1冊に5名全員の
+ 直筆サイン。6ショットは抽選で当選者のみ。数量上限
+ で早期終了あり。結果は12/25 15:00以降。\nアーティスト
+ 公式発表にて確認。\nhttps://toki-sen.com/contents/1137398?tag=all
+ \nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-78ed5230f8f912ac4b178507977f933edbcbc3995a54d281c11de5ca4d367
+ b61@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261212T120000Z
+SUMMARY:メモリアル写真集「Merci」 6ショット抽選付きセッ
+ ト（HMV） 受付開始
+DESCRIPTION:全額内金 22\,000 円の5冊セット。1冊に5名全員の
+ 直筆サイン。6ショットは抽選で当選者のみ。数量上限
+ で早期終了あり。結果は12/25 15:00以降。\nアーティスト
+ 公式発表にて確認。\nhttps://toki-sen.com/contents/1137398?tag=all
+ \nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b98d07abd6e9babe68e4f30a411afef5a9385c7faa9243d5c01cd7d649a78
+ ce5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261220T145900Z
+SUMMARY:メモリアル写真集「Merci」 個別イベント抽選（ロ
+ ーチケ） 受付締切
+DESCRIPTION:1冊券：個別トーク、2冊券：個別コメント動画
+ 、3冊券：個別サイン。結果12/25 15:00予定、決済は12/27 23
+ :00まで。申込：https://l-tike.com/tokisen-pb/。HMVの6ショット
+ 抽選とは別。\nアーティスト公式発表にて確認。\nhttps:/
+ /l-tike.com/tokisen-pb/\nhttps://toki-sen.com/contents/1137398?tag=all\nht
+ tps://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-0edd3e56ab4c7e107f9450113d6eedb2f8f96524bca3674f62b2593275265
+ 9af@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261215T010000Z
+SUMMARY:メモリアル写真集「Merci」 個別イベント抽選（ロ
+ ーチケ） 受付開始
+DESCRIPTION:1冊券：個別トーク、2冊券：個別コメント動画
+ 、3冊券：個別サイン。結果12/25 15:00予定、決済は12/27 23
+ :00まで。申込：https://l-tike.com/tokisen-pb/。HMVの6ショット
+ 抽選とは別。\nアーティスト公式発表にて確認。\nhttps:/
+ /l-tike.com/tokisen-pb/\nhttps://toki-sen.com/contents/1137398?tag=all\nht
+ tps://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9ceb5ce392c8b132ee40c7b6d3006a390b282c6439b1fa442f03f4787cd80
+ 80f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261220T145900Z
+SUMMARY:メモリアル写真集「Merci」 選べる直筆サイン本（
+ 楽天ブックス） 受付締切
+DESCRIPTION:希望メンバー1名の直筆サイン入り 4\,400 円。イ
+ ベント参加券ではない。\nアーティスト公式発表にて確
+ 認。\nhttps://toki-sen.com/contents/1137398?tag=all
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-86a0b5548c52bd9abb556d21b9f3659ce2d07c8fedfd4ef8575b64e9632fa
+ f80@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261212T120000Z
+SUMMARY:メモリアル写真集「Merci」 選べる直筆サイン本（
+ 楽天ブックス） 受付開始
+DESCRIPTION:希望メンバー1名の直筆サイン入り 4\,400 円。イ
+ ベント参加券ではない。\nアーティスト公式発表にて確
+ 認。\nhttps://toki-sen.com/contents/1137398?tag=all
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-5bf12f9c9bb693b27c243a2f29b9c9edc0a707388a8caaaefd28eb753c190
  216@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261209T072205Z
@@ -693,6 +990,42 @@ DESCRIPTION:入金後に別途抽選、開催日ごとに締切が異なる
  209
 LOCATION:
 URL:https://toki-sen.com/contents/1136209
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-02a59dae20b13bb9f66a6bfeebd22356b4d5a1a1fc83f874cc974721684a9
+ 17d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261220T145900Z
+SUMMARY:国内ツアー FC先行抽選 受付締切
+DESCRIPTION:抽選。チケット 10\,800 円。申込：https://toki-sen.c
+ om/contents/1136122。当選分の入金：12/23 15:00〜12/27 23:59。\n
+ アーティスト公式発表にて確認。\nhttps://toki-sen.com/conten
+ ts/1136122\nhttps://toki-sen.com/contents/1137259?tag=all
+LOCATION:
+URL:https://toki-sen.com/contents/1137259?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-1459b2a447d9ede81d7dc1adbbdba14730470e23162a4d691fe4ab834e62b
+ ed7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261212T120000Z
+SUMMARY:国内ツアー FC先行抽選 受付開始
+DESCRIPTION:抽選。チケット 10\,800 円。申込：https://toki-sen.c
+ om/contents/1136122。当選分の入金：12/23 15:00〜12/27 23:59。\n
+ アーティスト公式発表にて確認。\nhttps://toki-sen.com/conten
+ ts/1136122\nhttps://toki-sen.com/contents/1137259?tag=all
+LOCATION:
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2225,6 +2558,42 @@ DESCRIPTION:CDの購入・予約に付く特典物の案内です。対面
  6?tag=all
 LOCATION:
 URL:https://toki-sen.com/contents/1125616?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9d17382ccb278f5686cfc8c5e2c8c9e4e37ca426bd1029796b346269635ec
+ 1d7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261220T145900Z
+SUMMARY:横浜スタジアム FC先行抽選 受付締切
+DESCRIPTION:抽選。チケット 13\,000 円。申込：https://toki-sen.c
+ om/contents/1136134。当選分の入金：12/23 15:00〜12/27 23:59。\n
+ アーティスト公式発表にて確認。\nhttps://toki-sen.com/conten
+ ts/1136134\nhttps://toki-sen.com/contents/1137265
+LOCATION:
+URL:https://toki-sen.com/contents/1137265
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-e767eae7905b87497acf98b4a44484a00b447118eb390348f03e24447559e
+ e55@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261212T120000Z
+SUMMARY:横浜スタジアム FC先行抽選 受付開始
+DESCRIPTION:抽選。チケット 13\,000 円。申込：https://toki-sen.c
+ om/contents/1136134。当選分の入金：12/23 15:00〜12/27 23:59。\n
+ アーティスト公式発表にて確認。\nhttps://toki-sen.com/conten
+ ts/1136134\nhttps://toki-sen.com/contents/1137265
+LOCATION:
+URL:https://toki-sen.com/contents/1137265
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
