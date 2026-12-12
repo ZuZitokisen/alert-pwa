@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-11T13:15:55Z",
-  "dataGeneratedAt": "2026-12-11T13:15:55Z",
-  "inputSha256": "89cda3a8e0bbd9ad5e415f8f550c0aa683389118d3bd9072fe072f421e0974f9",
+  "dataVersion": "official-2026-12-12-late",
+  "dataGeneratedAt": "2026-12-12T13:34:27Z",
+  "inputSha256": "32ba7c376ca8987cdb5c62543b9ee4043862257d2daf108f0d2925811f91f3a5",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -23520,6 +23520,535 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-2027-01-23-part1\"]",
+      "uid": "public-v1-9616763763e5130d3fb2606d1380d7f2c322c51ce7bb66f2a32a731d41833685@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-2027-01-23-part1",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 1部 個別おはなし会（1冊券）",
+        "start": "2027-01-23T12:00:00+09:00",
+        "end": "2027-01-23T13:00:00+09:00",
+        "allDay": false,
+        "location": "ベルサール渋谷ガーデン 1F HALL",
+        "publicNote": "集合 11:30。ローチケ抽選当選者対象。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2027-01-23T12:00:00+09:00",
+        "end": "2027-01-23T13:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-2027-01-23-part2\"]",
+      "uid": "public-v1-466dc1c5115cb78ce1d81d9d7ff720ea9d48ccc7fda76ac3f442cc5dc3495dc0@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-2027-01-23-part2",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 2部 個別コメント動画撮影会（2冊券）",
+        "start": "2027-01-23T13:30:00+09:00",
+        "end": "2027-01-23T14:30:00+09:00",
+        "allDay": false,
+        "location": "ベルサール渋谷ガーデン 1F HALL",
+        "publicNote": "集合 13:00。ローチケ抽選当選者対象。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2027-01-23T13:30:00+09:00",
+        "end": "2027-01-23T14:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-2027-01-23-part3\"]",
+      "uid": "public-v1-33c29408eb9d64294f3e5beb11638bdb8ced05bcc94f72bb9fbdade637f4ba2a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-2027-01-23-part3",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 3部 個別サイン会（3冊券）",
+        "start": "2027-01-23T15:00:00+09:00",
+        "end": "2027-01-23T16:00:00+09:00",
+        "allDay": false,
+        "location": "ベルサール渋谷ガーデン 1F HALL",
+        "publicNote": "集合 14:30。ローチケ抽選当選者対象。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2027-01-23T15:00:00+09:00",
+        "end": "2027-01-23T16:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-2027-01-23-part4\"]",
+      "uid": "public-v1-b72dc2e384ac8593222e2748433400baab42391ae2999b1fac5cba2ec6549422@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-2027-01-23-part4",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 4部 個別サイン会（3冊券）",
+        "start": "2027-01-23T16:30:00+09:00",
+        "end": "2027-01-23T17:30:00+09:00",
+        "allDay": false,
+        "location": "ベルサール渋谷ガーデン 1F HALL",
+        "publicNote": "集合 16:00。ローチケ抽選当選者対象。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2027-01-23T16:30:00+09:00",
+        "end": "2027-01-23T17:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-2027-01-30-part1\"]",
+      "uid": "public-v1-f925fc63b8677dceaca24f7d2279b902980348f160aecb9a4558889f705caad5@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-2027-01-30-part1",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 1部 個別おはなし会（1冊券）",
+        "start": "2027-01-30T12:00:00+09:00",
+        "end": "2027-01-30T13:00:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "集合 11:30。ローチケ抽選当選者対象。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2027-01-30T12:00:00+09:00",
+        "end": "2027-01-30T13:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-2027-01-30-part2\"]",
+      "uid": "public-v1-95a464d55cfde32c4d59c65ae89525f455148700f01c626fbefdce9ebafa6270@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-2027-01-30-part2",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 2部 個別コメント動画撮影会（2冊券）",
+        "start": "2027-01-30T13:30:00+09:00",
+        "end": "2027-01-30T14:30:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "集合 13:00。ローチケ抽選当選者対象。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2027-01-30T13:30:00+09:00",
+        "end": "2027-01-30T14:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-2027-01-30-part3\"]",
+      "uid": "public-v1-80da8a38492b2b162c6a3cd0a1c21587cb8bcfdc3f1710fd7057c41a9bd3aaf1@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-2027-01-30-part3",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 3部 個別サイン会（3冊券）",
+        "start": "2027-01-30T15:00:00+09:00",
+        "end": "2027-01-30T16:00:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "集合 14:30。ローチケ抽選当選者対象。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2027-01-30T15:00:00+09:00",
+        "end": "2027-01-30T16:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-2027-01-30-part4\"]",
+      "uid": "public-v1-10ca184d64a2b0b93bc221d33f7615be4bf0902401649b2aa71c9e291a46cb99@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-2027-01-30-part4",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 4部 個別サイン会（3冊券）",
+        "start": "2027-01-30T16:30:00+09:00",
+        "end": "2027-01-30T17:30:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "集合 16:00。ローチケ抽選当選者対象。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2027-01-30T16:30:00+09:00",
+        "end": "2027-01-30T17:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-2027-01-30-part5\"]",
+      "uid": "public-v1-fd019576a30f0e396c2a0fdf166c2b61e59a92f6c0875b087a848900b11fb300@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-2027-01-30-part5",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 6ショットチェキ撮影会",
+        "start": "2027-01-30T18:00:00+09:00",
+        "end": "2027-01-30T19:00:00+09:00",
+        "allDay": false,
+        "location": "大手町プレイス ホール＆カンファレンス",
+        "publicNote": "集合 17:30。HMV対象セットの抽選当選者のみ。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2027-01-30T18:00:00+09:00",
+        "end": "2027-01-30T19:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-hmv-sixshot-close\"]",
+      "uid": "public-v1-5e1b0b6cc8128efa3052c5fbfb3977f68cd6958174204d28f3d94d0e92afef93@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-hmv-sixshot-close",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 6ショット抽選付きセット（HMV） 受付締切",
+        "start": "2026-12-20T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "全額内金 22,000 円の5冊セット。1冊に5名全員の直筆サイン。6ショットは抽選で当選者のみ。数量上限で早期終了あり。結果は12/25 15:00以降。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2026-12-20T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-hmv-sixshot-open\"]",
+      "uid": "public-v1-78ed5230f8f912ac4b178507977f933edbcbc3995a54d281c11de5ca4d367b61@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-hmv-sixshot-open",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 6ショット抽選付きセット（HMV） 受付開始",
+        "start": "2026-12-12T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "全額内金 22,000 円の5冊セット。1冊に5名全員の直筆サイン。6ショットは抽選で当選者のみ。数量上限で早期終了あり。結果は12/25 15:00以降。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2026-12-12T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-lawson-event-close\"]",
+      "uid": "public-v1-b98d07abd6e9babe68e4f30a411afef5a9385c7faa9243d5c01cd7d649a78ce5@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-lawson-event-close",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 個別イベント抽選（ローチケ） 受付締切",
+        "start": "2026-12-20T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1冊券：個別トーク、2冊券：個別コメント動画、3冊券：個別サイン。結果12/25 15:00予定、決済は12/27 23:00まで。申込：https://l-tike.com/tokisen-pb/。HMVの6ショット抽選とは別。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://l-tike.com/tokisen-pb/",
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137398?tag=all"
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2026-12-20T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-lawson-event-open\"]",
+      "uid": "public-v1-0edd3e56ab4c7e107f9450113d6eedb2f8f96524bca3674f62b25932752659af@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-lawson-event-open",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 個別イベント抽選（ローチケ） 受付開始",
+        "start": "2026-12-15T10:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1冊券：個別トーク、2冊券：個別コメント動画、3冊券：個別サイン。結果12/25 15:00予定、決済は12/27 23:00まで。申込：https://l-tike.com/tokisen-pb/。HMVの6ショット抽選とは別。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://l-tike.com/tokisen-pb/",
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137398?tag=all"
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2026-12-15T10:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-rakuten-signed-close\"]",
+      "uid": "public-v1-9ceb5ce392c8b132ee40c7b6d3006a390b282c6439b1fa442f03f4787cd8080f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-rakuten-signed-close",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 選べる直筆サイン本（楽天ブックス） 受付締切",
+        "start": "2026-12-20T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "希望メンバー1名の直筆サイン入り 4,400 円。イベント参加券ではない。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2026-12-20T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-rakuten-signed-open\"]",
+      "uid": "public-v1-86a0b5548c52bd9abb556d21b9f3659ce2d07c8fedfd4ef8575b64e9632faf80@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-rakuten-signed-open",
+        "category": "benefit",
+        "title": "メモリアル写真集「Merci」 選べる直筆サイン本（楽天ブックス） 受付開始",
+        "start": "2026-12-12T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "希望メンバー1名の直筆サイン入り 4,400 円。イベント参加券ではない。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2026-12-12T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-release\"]",
+      "uid": "public-v1-7f0d15182f850356f5d63a94f2a7d6877c02433e5b50da9aed4bc0f5c8335a37@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-release",
+        "category": "other",
+        "title": "メモリアル写真集「Merci」 発売",
+        "start": "2027-02-17",
+        "end": null,
+        "allDay": true,
+        "location": "",
+        "publicNote": "SDP刊、通常版 4,400 円。発売時刻は発表なし。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2027-02-17",
+        "end": null,
+        "allDay": true
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-other"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-real-2027-0111-close\"]",
       "uid": "public-v1-5bf12f9c9bb693b27c243a2f29b9c9edc0a707388a8caaaefd28eb753c190216@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -24103,23 +24632,25 @@
         "source": "curated-calendar",
         "id": "tokisen-mirai-tour-20270315",
         "category": "live",
-        "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027（時刻仮）",
-        "start": "2027-03-15T16:00:00+09:00",
-        "end": "2027-03-15T20:00:00+09:00",
+        "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
+        "start": "2027-03-15T18:00:00+09:00",
+        "end": null,
         "allDay": false,
         "location": "北海道・カナモトホール",
-        "publicNote": "開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "publicNote": "開場 17:00／開演 18:00。終演未発表。指定席・着席指定席ともに 10,800 円。FC先行抽選：12/12 21:00〜12/20 23:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーティスト公式告知で開場・開演、FC先行受付を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1135092"
-        ]
+          "https://toki-sen.com/contents/1135092",
+          "https://toki-sen.com/contents/1137259?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137259?tag=all"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-12T13:34:27Z",
       "lastTiming": {
-        "start": "2027-03-15T16:00:00+09:00",
-        "end": "2027-03-15T20:00:00+09:00",
+        "start": "2027-03-15T18:00:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -24135,23 +24666,25 @@
         "source": "curated-calendar",
         "id": "tokisen-mirai-tour-20270321",
         "category": "live",
-        "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027（時刻仮）",
-        "start": "2027-03-21T16:00:00+09:00",
-        "end": "2027-03-21T20:00:00+09:00",
+        "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
+        "start": "2027-03-21T18:00:00+09:00",
+        "end": null,
         "allDay": false,
         "location": "大阪・グランキューブ大阪 メインホール",
-        "publicNote": "開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "publicNote": "開場 17:00／開演 18:00。終演未発表。指定席・着席指定席ともに 10,800 円。FC先行抽選：12/12 21:00〜12/20 23:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーティスト公式告知で開場・開演、FC先行受付を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1135092"
-        ]
+          "https://toki-sen.com/contents/1135092",
+          "https://toki-sen.com/contents/1137259?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137259?tag=all"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-12T13:34:27Z",
       "lastTiming": {
-        "start": "2027-03-21T16:00:00+09:00",
-        "end": "2027-03-21T20:00:00+09:00",
+        "start": "2027-03-21T18:00:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -24167,23 +24700,25 @@
         "source": "curated-calendar",
         "id": "tokisen-mirai-tour-20270322",
         "category": "live",
-        "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027（時刻仮）",
-        "start": "2027-03-22T16:00:00+09:00",
-        "end": "2027-03-22T20:00:00+09:00",
+        "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
+        "start": "2027-03-22T17:00:00+09:00",
+        "end": null,
         "allDay": false,
         "location": "大阪・グランキューブ大阪 メインホール",
-        "publicNote": "開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "publicNote": "開場 16:00／開演 17:00。終演未発表。指定席・着席指定席ともに 10,800 円。FC先行抽選：12/12 21:00〜12/20 23:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーティスト公式告知で開場・開演、FC先行受付を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1135092"
-        ]
+          "https://toki-sen.com/contents/1135092",
+          "https://toki-sen.com/contents/1137259?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137259?tag=all"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-12T13:34:27Z",
       "lastTiming": {
-        "start": "2027-03-22T16:00:00+09:00",
-        "end": "2027-03-22T20:00:00+09:00",
+        "start": "2027-03-22T17:00:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -24199,23 +24734,25 @@
         "source": "curated-calendar",
         "id": "tokisen-mirai-tour-20270324",
         "category": "live",
-        "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027（時刻仮）",
-        "start": "2027-03-24T16:00:00+09:00",
-        "end": "2027-03-24T20:00:00+09:00",
+        "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
+        "start": "2027-03-24T18:00:00+09:00",
+        "end": null,
         "allDay": false,
         "location": "福岡・福岡サンパレス",
-        "publicNote": "開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "publicNote": "開場 17:00／開演 18:00。終演未発表。指定席・着席指定席ともに 10,800 円。FC先行抽選：12/12 21:00〜12/20 23:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーティスト公式告知で開場・開演、FC先行受付を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1135092"
-        ]
+          "https://toki-sen.com/contents/1135092",
+          "https://toki-sen.com/contents/1137259?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137259?tag=all"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-12T13:34:27Z",
       "lastTiming": {
-        "start": "2027-03-24T16:00:00+09:00",
-        "end": "2027-03-24T20:00:00+09:00",
+        "start": "2027-03-24T18:00:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -24231,23 +24768,25 @@
         "source": "curated-calendar",
         "id": "tokisen-mirai-tour-20270405",
         "category": "live",
-        "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027（時刻仮）",
-        "start": "2027-04-05T16:00:00+09:00",
-        "end": "2027-04-05T20:00:00+09:00",
+        "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
+        "start": "2027-04-05T18:00:00+09:00",
+        "end": null,
         "allDay": false,
         "location": "愛知・Niterra日本特殊陶業市民会館フォレストホール",
-        "publicNote": "開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "publicNote": "開場 17:00／開演 18:00。終演未発表。指定席・着席指定席ともに 10,800 円。FC先行抽選：12/12 21:00〜12/20 23:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーティスト公式告知で開場・開演、FC先行受付を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1135092"
-        ]
+          "https://toki-sen.com/contents/1135092",
+          "https://toki-sen.com/contents/1137259?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137259?tag=all"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-12T13:34:27Z",
       "lastTiming": {
-        "start": "2027-04-05T16:00:00+09:00",
-        "end": "2027-04-05T20:00:00+09:00",
+        "start": "2027-04-05T18:00:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -24263,28 +24802,98 @@
         "source": "curated-calendar",
         "id": "tokisen-mirai-tour-20270411",
         "category": "live",
-        "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027（時刻仮）",
-        "start": "2027-04-11T16:00:00+09:00",
-        "end": "2027-04-11T20:00:00+09:00",
+        "title": "超ときめき♡宣伝部のときめけみらいへTOUR 2027",
+        "start": "2027-04-11T18:00:00+09:00",
+        "end": null,
         "allDay": false,
         "location": "宮城・東京エレクトロンホール宮城",
-        "publicNote": "開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "publicNote": "開場 17:00／開演 18:00。終演未発表。指定席・着席指定席ともに 10,800 円。FC先行抽選：12/12 21:00〜12/20 23:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーティスト公式告知で開場・開演、FC先行受付を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1135092"
-        ]
+          "https://toki-sen.com/contents/1135092",
+          "https://toki-sen.com/contents/1137259?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137259?tag=all"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-12T13:34:27Z",
       "lastTiming": {
-        "start": "2027-04-11T16:00:00+09:00",
-        "end": "2027-04-11T20:00:00+09:00",
+        "start": "2027-04-11T18:00:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
         "tokisen-all",
         "tokisen-live"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-tour-fc-advance-close\"]",
+      "uid": "public-v1-02a59dae20b13bb9f66a6bfeebd22356b4d5a1a1fc83f874cc974721684a917d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-tour-fc-advance-close",
+        "category": "benefit",
+        "title": "国内ツアー FC先行抽選 受付締切",
+        "start": "2026-12-20T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "抽選。チケット 10,800 円。申込：https://toki-sen.com/contents/1136122。当選分の入金：12/23 15:00〜12/27 23:59。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136122",
+          "https://toki-sen.com/contents/1137259?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137259?tag=all"
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2026-12-20T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-tour-fc-advance-open\"]",
+      "uid": "public-v1-1459b2a447d9ede81d7dc1adbbdba14730470e23162a4d691fe4ab834e62bed7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-tour-fc-advance-open",
+        "category": "benefit",
+        "title": "国内ツアー FC先行抽選 受付開始",
+        "start": "2026-12-12T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "抽選。チケット 10,800 円。申込：https://toki-sen.com/contents/1136122。当選分の入金：12/23 15:00〜12/27 23:59。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136122",
+          "https://toki-sen.com/contents/1137259?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137259?tag=all"
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2026-12-12T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
       ]
     },
     {
@@ -27336,6 +27945,39 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-tokimeki-jyudenchu-korea-episode1\"]",
+      "uid": "public-v1-27428b1d6da30fd20468ba0431622145ab2b0aee271b75767515c801589c10bb@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-tokimeki-jyudenchu-korea-episode1",
+        "category": "media",
+        "title": "トキメキ充電ちゅ～う in 韓国 初回",
+        "start": "2027-01-06T01:39:00+09:00",
+        "end": "2027-01-06T02:15:00+09:00",
+        "allDay": false,
+        "location": "ABCテレビ（関西ローカル）",
+        "publicNote": "1/5(火)深夜25:39〜26:15。地上波全6話。ABEMAは配信限定2話を加え全8話、各配信日時は未確認。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137249?tag=all",
+          "https://www.asahi.co.jp/tokimeki_jyudenchu/index.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2027-01-06T01:39:00+09:00",
+        "end": "2027-01-06T02:15:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-tour-oita-20261114-2026-11-14\"]",
       "uid": "public-v1-62e99bb11de8b8e93cb65bf1b77433f1faec59f9fd85f698af6a013f9ee8e98d@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -27720,23 +28362,25 @@
         "source": "curated-calendar",
         "id": "tokisen-yokohama-stadium-20270424",
         "category": "live",
-        "title": "行くぜ！超ときめき♡宣伝部 at 横浜スタジアム（時刻仮）",
-        "start": "2027-04-24T16:00:00+09:00",
-        "end": "2027-04-24T20:00:00+09:00",
+        "title": "行くぜ！超ときめき♡宣伝部 at 横浜スタジアム",
+        "start": "2027-04-24T17:00:00+09:00",
+        "end": null,
         "allDay": false,
         "location": "神奈川・横浜スタジアム",
-        "publicNote": "最後のワンマンライブ。開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "publicNote": "開場 15:00／開演 17:00。終演未発表。指定席・着席指定席ともに 13,000 円。FC先行抽選：12/12 21:00〜12/20 23:59。申込：https://toki-sen.com/contents/1136134\n12/12のアーティスト公式告知で開場・開演、FC先行受付を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1135093"
-        ]
+          "https://toki-sen.com/contents/1135093",
+          "https://toki-sen.com/contents/1137265"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137265"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-12T13:34:27Z",
       "lastTiming": {
-        "start": "2027-04-24T16:00:00+09:00",
-        "end": "2027-04-24T20:00:00+09:00",
+        "start": "2027-04-24T17:00:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -27752,30 +28396,100 @@
         "source": "curated-calendar",
         "id": "tokisen-yokohama-stadium-20270425",
         "category": "live",
-        "title": "行くぜ！超ときめき♡宣伝部 at 横浜スタジアム（時刻仮）",
-        "start": "2027-04-25T16:00:00+09:00",
-        "end": "2027-04-25T20:00:00+09:00",
+        "title": "行くぜ！超ときめき♡宣伝部 at 横浜スタジアム",
+        "start": "2027-04-25T17:00:00+09:00",
+        "end": null,
         "allDay": false,
         "location": "神奈川・横浜スタジアム",
-        "publicNote": "最後のワンマンライブ。開演・チケット詳細は後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "publicNote": "開場 15:00／開演 17:00。終演未発表。指定席・着席指定席ともに 13,000 円。FC先行抽選：12/12 21:00〜12/20 23:59。申込：https://toki-sen.com/contents/1136134\n12/12のアーティスト公式告知で開場・開演、FC先行受付を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1135093"
-        ]
+          "https://toki-sen.com/contents/1135093",
+          "https://toki-sen.com/contents/1137265"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137265"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-12T13:34:27Z",
       "lastTiming": {
-        "start": "2027-04-25T16:00:00+09:00",
-        "end": "2027-04-25T20:00:00+09:00",
+        "start": "2027-04-25T17:00:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
         "tokisen-all",
         "tokisen-live"
       ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-yokohama-stadium-fc-advance-close\"]",
+      "uid": "public-v1-9d17382ccb278f5686cfc8c5e2c8c9e4e37ca426bd1029796b346269635ec1d7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-yokohama-stadium-fc-advance-close",
+        "category": "benefit",
+        "title": "横浜スタジアム FC先行抽選 受付締切",
+        "start": "2026-12-20T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "抽選。チケット 13,000 円。申込：https://toki-sen.com/contents/1136134。当選分の入金：12/23 15:00〜12/27 23:59。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136134",
+          "https://toki-sen.com/contents/1137265"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137265"
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2026-12-20T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-yokohama-stadium-fc-advance-open\"]",
+      "uid": "public-v1-e767eae7905b87497acf98b4a44484a00b447118eb390348f03e24447559ee55@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-yokohama-stadium-fc-advance-open",
+        "category": "benefit",
+        "title": "横浜スタジアム FC先行抽選 受付開始",
+        "start": "2026-12-12T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "抽選。チケット 13,000 円。申込：https://toki-sen.com/contents/1136134。当選分の入金：12/23 15:00〜12/27 23:59。\nアーティスト公式発表にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1136134",
+          "https://toki-sen.com/contents/1137265"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1137265"
+      },
+      "sequence": 0,
+      "created": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-12T13:34:27Z",
+      "lastTiming": {
+        "start": "2026-12-12T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
     }
   ],
-  "integritySha256": "59162c698b3a20a954f8e373c0b01137bb6fc534bc62f60dcf360b9a513c73de"
+  "integritySha256": "fcb5dfee9db53bf3742abdf132abcea6ee7751b16f65b29adf78bab8b340678c"
 }

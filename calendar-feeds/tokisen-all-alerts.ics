@@ -4414,6 +4414,500 @@ DESCRIPTION:超ときめき♡宣伝部のめっちゃわかりみ〜!!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-9616763763e5130d3fb2606d1380d7f2c322c51ce7bb66f2a32a731d41833
+ 685@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270123T030000Z
+DTEND:20270123T040000Z
+SUMMARY:メモリアル写真集「Merci」 1部 個別おはなし会（1
+ 冊券）
+DESCRIPTION:集合 11:30。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:ベルサール渋谷ガーデン 1F HALL
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT4H
+DESCRIPTION:メモリアル写真集「Merci」 1部 個別おはなし会
+ （1冊券）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:メモリアル写真集「Merci」 1部 個別おはなし会
+ （1冊券）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-466dc1c5115cb78ce1d81d9d7ff720ea9d48ccc7fda76ac3f442cc5dc3495
+ dc0@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270123T043000Z
+DTEND:20270123T053000Z
+SUMMARY:メモリアル写真集「Merci」 2部 個別コメント動画
+ 撮影会（2冊券）
+DESCRIPTION:集合 13:00。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:ベルサール渋谷ガーデン 1F HALL
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H30M
+DESCRIPTION:メモリアル写真集「Merci」 2部 個別コメント動
+ 画撮影会（2冊券）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:メモリアル写真集「Merci」 2部 個別コメント動
+ 画撮影会（2冊券）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-33c29408eb9d64294f3e5beb11638bdb8ced05bcc94f72bb9fbdade637f4b
+ a2a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270123T060000Z
+DTEND:20270123T070000Z
+SUMMARY:メモリアル写真集「Merci」 3部 個別サイン会（3冊
+ 券）
+DESCRIPTION:集合 14:30。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:ベルサール渋谷ガーデン 1F HALL
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:メモリアル写真集「Merci」 3部 個別サイン会（3
+ 冊券）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:メモリアル写真集「Merci」 3部 個別サイン会（3
+ 冊券）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b72dc2e384ac8593222e2748433400baab42391ae2999b1fac5cba2ec6549
+ 422@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270123T073000Z
+DTEND:20270123T083000Z
+SUMMARY:メモリアル写真集「Merci」 4部 個別サイン会（3冊
+ 券）
+DESCRIPTION:集合 16:00。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:ベルサール渋谷ガーデン 1F HALL
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT8H30M
+DESCRIPTION:メモリアル写真集「Merci」 4部 個別サイン会（3
+ 冊券）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:メモリアル写真集「Merci」 4部 個別サイン会（3
+ 冊券）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f925fc63b8677dceaca24f7d2279b902980348f160aecb9a4558889f705ca
+ ad5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270130T030000Z
+DTEND:20270130T040000Z
+SUMMARY:メモリアル写真集「Merci」 1部 個別おはなし会（1
+ 冊券）
+DESCRIPTION:集合 11:30。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:大手町プレイス ホール＆カンファレンス
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT4H
+DESCRIPTION:メモリアル写真集「Merci」 1部 個別おはなし会
+ （1冊券）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:メモリアル写真集「Merci」 1部 個別おはなし会
+ （1冊券）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-95a464d55cfde32c4d59c65ae89525f455148700f01c626fbefdce9ebafa6
+ 270@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270130T043000Z
+DTEND:20270130T053000Z
+SUMMARY:メモリアル写真集「Merci」 2部 個別コメント動画
+ 撮影会（2冊券）
+DESCRIPTION:集合 13:00。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:大手町プレイス ホール＆カンファレンス
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H30M
+DESCRIPTION:メモリアル写真集「Merci」 2部 個別コメント動
+ 画撮影会（2冊券）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:メモリアル写真集「Merci」 2部 個別コメント動
+ 画撮影会（2冊券）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-80da8a38492b2b162c6a3cd0a1c21587cb8bcfdc3f1710fd7057c41a9bd3a
+ af1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270130T060000Z
+DTEND:20270130T070000Z
+SUMMARY:メモリアル写真集「Merci」 3部 個別サイン会（3冊
+ 券）
+DESCRIPTION:集合 14:30。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:大手町プレイス ホール＆カンファレンス
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:メモリアル写真集「Merci」 3部 個別サイン会（3
+ 冊券）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:メモリアル写真集「Merci」 3部 個別サイン会（3
+ 冊券）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-10ca184d64a2b0b93bc221d33f7615be4bf0902401649b2aa71c9e291a46c
+ b99@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270130T073000Z
+DTEND:20270130T083000Z
+SUMMARY:メモリアル写真集「Merci」 4部 個別サイン会（3冊
+ 券）
+DESCRIPTION:集合 16:00。ローチケ抽選当選者対象。\nアーテ
+ ィスト公式発表にて確認。\nhttps://toki-sen.com/contents/113739
+ 8?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event
+ .html
+LOCATION:大手町プレイス ホール＆カンファレンス
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT8H30M
+DESCRIPTION:メモリアル写真集「Merci」 4部 個別サイン会（3
+ 冊券）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:メモリアル写真集「Merci」 4部 個別サイン会（3
+ 冊券）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-fd019576a30f0e396c2a0fdf166c2b61e59a92f6c0875b087a848900b11fb
+ 300@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270130T090000Z
+DTEND:20270130T100000Z
+SUMMARY:メモリアル写真集「Merci」 6ショットチェキ撮影会
+DESCRIPTION:集合 17:30。HMV対象セットの抽選当選者のみ。\n
+ アーティスト公式発表にて確認。\nhttps://toki-sen.com/conten
+ ts/1137398?tag=all\nhttps://www.stardustpictures.co.jp/book/2027/toki-senb
+ ook_event.html
+LOCATION:大手町プレイス ホール＆カンファレンス
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10H
+DESCRIPTION:メモリアル写真集「Merci」 6ショットチェキ撮
+ 影会
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:メモリアル写真集「Merci」 6ショットチェキ撮
+ 影会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5e1b0b6cc8128efa3052c5fbfb3977f68cd6958174204d28f3d94d0e92afe
+ f93@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261220T145900Z
+SUMMARY:メモリアル写真集「Merci」 6ショット抽選付きセッ
+ ト（HMV） 受付締切
+DESCRIPTION:全額内金 22\,000 円の5冊セット。1冊に5名全員の
+ 直筆サイン。6ショットは抽選で当選者のみ。数量上限
+ で早期終了あり。結果は12/25 15:00以降。\nアーティスト
+ 公式発表にて確認。\nhttps://toki-sen.com/contents/1137398?tag=all
+ \nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:メモリアル写真集「Merci」 6ショット抽選付き
+ セット（HMV） 受付締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:メモリアル写真集「Merci」 6ショット抽選付き
+ セット（HMV） 受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-78ed5230f8f912ac4b178507977f933edbcbc3995a54d281c11de5ca4d367
+ b61@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261212T120000Z
+SUMMARY:メモリアル写真集「Merci」 6ショット抽選付きセッ
+ ト（HMV） 受付開始
+DESCRIPTION:全額内金 22\,000 円の5冊セット。1冊に5名全員の
+ 直筆サイン。6ショットは抽選で当選者のみ。数量上限
+ で早期終了あり。結果は12/25 15:00以降。\nアーティスト
+ 公式発表にて確認。\nhttps://toki-sen.com/contents/1137398?tag=all
+ \nhttps://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT179H
+DESCRIPTION:メモリアル写真集「Merci」 6ショット抽選付き
+ セット（HMV） 受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT194H
+DESCRIPTION:メモリアル写真集「Merci」 6ショット抽選付き
+ セット（HMV） 受付開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b98d07abd6e9babe68e4f30a411afef5a9385c7faa9243d5c01cd7d649a78
+ ce5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261220T145900Z
+SUMMARY:メモリアル写真集「Merci」 個別イベント抽選（ロ
+ ーチケ） 受付締切
+DESCRIPTION:1冊券：個別トーク、2冊券：個別コメント動画
+ 、3冊券：個別サイン。結果12/25 15:00予定、決済は12/27 23
+ :00まで。申込：https://l-tike.com/tokisen-pb/。HMVの6ショット
+ 抽選とは別。\nアーティスト公式発表にて確認。\nhttps:/
+ /l-tike.com/tokisen-pb/\nhttps://toki-sen.com/contents/1137398?tag=all\nht
+ tps://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:メモリアル写真集「Merci」 個別イベント抽選（
+ ローチケ） 受付締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:メモリアル写真集「Merci」 個別イベント抽選（
+ ローチケ） 受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-0edd3e56ab4c7e107f9450113d6eedb2f8f96524bca3674f62b2593275265
+ 9af@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261215T010000Z
+SUMMARY:メモリアル写真集「Merci」 個別イベント抽選（ロ
+ ーチケ） 受付開始
+DESCRIPTION:1冊券：個別トーク、2冊券：個別コメント動画
+ 、3冊券：個別サイン。結果12/25 15:00予定、決済は12/27 23
+ :00まで。申込：https://l-tike.com/tokisen-pb/。HMVの6ショット
+ 抽選とは別。\nアーティスト公式発表にて確認。\nhttps:/
+ /l-tike.com/tokisen-pb/\nhttps://toki-sen.com/contents/1137398?tag=all\nht
+ tps://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT118H
+DESCRIPTION:メモリアル写真集「Merci」 個別イベント抽選（
+ ローチケ） 受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT133H
+DESCRIPTION:メモリアル写真集「Merci」 個別イベント抽選（
+ ローチケ） 受付開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9ceb5ce392c8b132ee40c7b6d3006a390b282c6439b1fa442f03f4787cd80
+ 80f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261220T145900Z
+SUMMARY:メモリアル写真集「Merci」 選べる直筆サイン本（
+ 楽天ブックス） 受付締切
+DESCRIPTION:希望メンバー1名の直筆サイン入り 4\,400 円。イ
+ ベント参加券ではない。\nアーティスト公式発表にて確
+ 認。\nhttps://toki-sen.com/contents/1137398?tag=all
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:メモリアル写真集「Merci」 選べる直筆サイン本
+ （楽天ブックス） 受付締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:メモリアル写真集「Merci」 選べる直筆サイン本
+ （楽天ブックス） 受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-86a0b5548c52bd9abb556d21b9f3659ce2d07c8fedfd4ef8575b64e9632fa
+ f80@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261212T120000Z
+SUMMARY:メモリアル写真集「Merci」 選べる直筆サイン本（
+ 楽天ブックス） 受付開始
+DESCRIPTION:希望メンバー1名の直筆サイン入り 4\,400 円。イ
+ ベント参加券ではない。\nアーティスト公式発表にて確
+ 認。\nhttps://toki-sen.com/contents/1137398?tag=all
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT179H
+DESCRIPTION:メモリアル写真集「Merci」 選べる直筆サイン本
+ （楽天ブックス） 受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT194H
+DESCRIPTION:メモリアル写真集「Merci」 選べる直筆サイン本
+ （楽天ブックス） 受付開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-7f0d15182f850356f5d63a94f2a7d6877c02433e5b50da9aed4bc0f5c8335
+ a37@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+SUMMARY:メモリアル写真集「Merci」 発売
+DESCRIPTION:SDP刊、通常版 4\,400 円。発売時刻は発表なし。\
+ nアーティスト公式発表にて確認。\nhttps://toki-sen.com/conte
+ nts/1137398?tag=all
+LOCATION:
+URL:https://toki-sen.com/contents/1137398?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-5bf12f9c9bb693b27c243a2f29b9c9edc0a707388a8caaaefd28eb753c190
  216@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261209T072205Z
@@ -4857,212 +5351,238 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-45c0cb0a5d88b9d7def3c94412acd4ebfe10694ac6caf882325bc40f29f45
  902@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270315T070000Z
-DTEND:20270315T110000Z
-SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
- 時刻仮）
-DESCRIPTION:開演・チケット詳細は後日発表。 【時刻仮設
- 定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1135092
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270315T090000Z
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027
+DESCRIPTION:開場 17:00／開演 18:00。終演未発表。指定席・着
+ 席指定席ともに 10\,800 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135092\nhttps://toki-sen.com/contents/1137259?t
+ ag=all
 LOCATION:北海道・カナモトホール
-URL:https://toki-sen.com/contents/1135092
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT8H
+TRIGGER:-PT10H
 DESCRIPTION:超ときめき♡宣伝部のときめけみらいへTOUR 2027
- （時刻仮）
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:超ときめき♡宣伝部のときめけみらいへTOUR 2027
- （時刻仮）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-7320da2b2738d094c67a0ef7fb71844621a41f6ad098eff08edeabb9718f0
  e68@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270321T070000Z
-DTEND:20270321T110000Z
-SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
- 時刻仮）
-DESCRIPTION:開演・チケット詳細は後日発表。 【時刻仮設
- 定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1135092
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270321T090000Z
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027
+DESCRIPTION:開場 17:00／開演 18:00。終演未発表。指定席・着
+ 席指定席ともに 10\,800 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135092\nhttps://toki-sen.com/contents/1137259?t
+ ag=all
 LOCATION:大阪・グランキューブ大阪 メインホール
-URL:https://toki-sen.com/contents/1135092
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT8H
+TRIGGER:-PT10H
 DESCRIPTION:超ときめき♡宣伝部のときめけみらいへTOUR 2027
- （時刻仮）
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:超ときめき♡宣伝部のときめけみらいへTOUR 2027
- （時刻仮）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-158198e5d777747e6c9b57239ceae96c568a3be45db9ac2030ffc9c091d1a
  f59@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270322T070000Z
-DTEND:20270322T110000Z
-SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
- 時刻仮）
-DESCRIPTION:開演・チケット詳細は後日発表。 【時刻仮設
- 定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1135092
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270322T080000Z
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027
+DESCRIPTION:開場 16:00／開演 17:00。終演未発表。指定席・着
+ 席指定席ともに 10\,800 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135092\nhttps://toki-sen.com/contents/1137259?t
+ ag=all
 LOCATION:大阪・グランキューブ大阪 メインホール
-URL:https://toki-sen.com/contents/1135092
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT8H
+TRIGGER:-PT9H
 DESCRIPTION:超ときめき♡宣伝部のときめけみらいへTOUR 2027
- （時刻仮）
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:超ときめき♡宣伝部のときめけみらいへTOUR 2027
- （時刻仮）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-beace7ebe4dc1b7b7b9c505ea8d65fb347aefbecf42ebd8bdd6335170ccec
  a3e@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270324T070000Z
-DTEND:20270324T110000Z
-SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
- 時刻仮）
-DESCRIPTION:開演・チケット詳細は後日発表。 【時刻仮設
- 定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1135092
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270324T090000Z
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027
+DESCRIPTION:開場 17:00／開演 18:00。終演未発表。指定席・着
+ 席指定席ともに 10\,800 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135092\nhttps://toki-sen.com/contents/1137259?t
+ ag=all
 LOCATION:福岡・福岡サンパレス
-URL:https://toki-sen.com/contents/1135092
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT8H
+TRIGGER:-PT10H
 DESCRIPTION:超ときめき♡宣伝部のときめけみらいへTOUR 2027
- （時刻仮）
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:超ときめき♡宣伝部のときめけみらいへTOUR 2027
- （時刻仮）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-8161f9edd841aaad1726d05178fc4d34c741a1c9db2fe1992f7079082194d
  f6d@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270405T070000Z
-DTEND:20270405T110000Z
-SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
- 時刻仮）
-DESCRIPTION:開演・チケット詳細は後日発表。 【時刻仮設
- 定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1135092
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270405T090000Z
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027
+DESCRIPTION:開場 17:00／開演 18:00。終演未発表。指定席・着
+ 席指定席ともに 10\,800 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135092\nhttps://toki-sen.com/contents/1137259?t
+ ag=all
 LOCATION:愛知・Niterra日本特殊陶業市民会館フォレストホ
  ール
-URL:https://toki-sen.com/contents/1135092
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT8H
+TRIGGER:-PT10H
 DESCRIPTION:超ときめき♡宣伝部のときめけみらいへTOUR 2027
- （時刻仮）
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:超ときめき♡宣伝部のときめけみらいへTOUR 2027
- （時刻仮）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-0ae64fbf00acd83d4d82cbfd8b73836fe56072c773b032139f8a284534f1a
  2d3@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270411T070000Z
-DTEND:20270411T110000Z
-SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
- 時刻仮）
-DESCRIPTION:開演・チケット詳細は後日発表。 【時刻仮設
- 定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1135092
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270411T090000Z
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027
+DESCRIPTION:開場 17:00／開演 18:00。終演未発表。指定席・着
+ 席指定席ともに 10\,800 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135092\nhttps://toki-sen.com/contents/1137259?t
+ ag=all
 LOCATION:宮城・東京エレクトロンホール宮城
-URL:https://toki-sen.com/contents/1135092
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT8H
+TRIGGER:-PT10H
 DESCRIPTION:超ときめき♡宣伝部のときめけみらいへTOUR 2027
- （時刻仮）
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:超ときめき♡宣伝部のときめけみらいへTOUR 2027
- （時刻仮）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-02a59dae20b13bb9f66a6bfeebd22356b4d5a1a1fc83f874cc974721684a9
+ 17d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261220T145900Z
+SUMMARY:国内ツアー FC先行抽選 受付締切
+DESCRIPTION:抽選。チケット 10\,800 円。申込：https://toki-sen.c
+ om/contents/1136122。当選分の入金：12/23 15:00〜12/27 23:59。\n
+ アーティスト公式発表にて確認。\nhttps://toki-sen.com/conten
+ ts/1136122\nhttps://toki-sen.com/contents/1137259?tag=all
+LOCATION:
+URL:https://toki-sen.com/contents/1137259?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:国内ツアー FC先行抽選 受付締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:国内ツアー FC先行抽選 受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-1459b2a447d9ede81d7dc1adbbdba14730470e23162a4d691fe4ab834e62b
+ ed7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261212T120000Z
+SUMMARY:国内ツアー FC先行抽選 受付開始
+DESCRIPTION:抽選。チケット 10\,800 円。申込：https://toki-sen.c
+ om/contents/1136122。当選分の入金：12/23 15:00〜12/27 23:59。\n
+ アーティスト公式発表にて確認。\nhttps://toki-sen.com/conten
+ ts/1136122\nhttps://toki-sen.com/contents/1137259?tag=all
+LOCATION:
+URL:https://toki-sen.com/contents/1137259?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT179H
+DESCRIPTION:国内ツアー FC先行抽選 受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT194H
+DESCRIPTION:国内ツアー FC先行抽選 受付開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -7479,6 +7999,30 @@ DESCRIPTION:ときクリ2026 グッズ・組長くじ会場販売開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-27428b1d6da30fd20468ba0431622145ab2b0aee271b75767515c801589c1
+ 0bb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20270105T163900Z
+DTEND:20270105T171500Z
+SUMMARY:トキメキ充電ちゅ～う in 韓国 初回
+DESCRIPTION:1/5(火)深夜25:39〜26:15。地上波全6話。ABEMAは配信
+ 限定2話を加え全8話、各配信日時は未確認。\nアーティ
+ スト公式発表にて確認。\nhttps://toki-sen.com/contents/1137249?t
+ ag=all\nhttps://www.asahi.co.jp/tokimeki_jyudenchu/index.html
+LOCATION:ABCテレビ（関西ローカル）
+URL:https://toki-sen.com/contents/1137249?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:トキメキ充電ちゅ～う in 韓国 初回
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-62e99bb11de8b8e93cb65bf1b77433f1faec59f9fd85f698af6a013f9ee8e
  98d@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261111T093246Z
@@ -7717,71 +8261,119 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-a2293a698aaa6e73d9f790a6126eeb8faafe5772bc787c51cc00b68b10547
  dd4@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270424T070000Z
-DTEND:20270424T110000Z
-SUMMARY:行くぜ！超ときめき♡宣伝部 at 横浜スタジアム（
- 時刻仮）
-DESCRIPTION:最後のワンマンライブ。開演・チケット詳細は
- 後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演
- 時刻は公式未発表で、表示用の仮設定です。公式発表
- 後に置換します。仮終演を実際の終演・セットリスト
- 調査の開始基準とは扱いません。\nアーティスト公式ニ
- ュースで開催日・会場を確認。\n開催日確定・開演／終
- 演時刻仮設定\nhttps://toki-sen.com/contents/1135093
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270424T080000Z
+SUMMARY:行くぜ！超ときめき♡宣伝部 at 横浜スタジアム
+DESCRIPTION:開場 15:00／開演 17:00。終演未発表。指定席・着
+ 席指定席ともに 13\,000 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136134\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135093\nhttps://toki-sen.com/contents/1137265
 LOCATION:神奈川・横浜スタジアム
-URL:https://toki-sen.com/contents/1135093
+URL:https://toki-sen.com/contents/1137265
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT8H
+TRIGGER:-PT9H
 DESCRIPTION:行くぜ！超ときめき♡宣伝部 at 横浜スタジア
- ム（時刻仮）
+ ム
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:行くぜ！超ときめき♡宣伝部 at 横浜スタジア
- ム（時刻仮）
+ ム
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-f400b44e11d41bbd70a449369cd8dc74c7cbff3603203c70f968822b0cdc5
  b40@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270425T070000Z
-DTEND:20270425T110000Z
-SUMMARY:行くぜ！超ときめき♡宣伝部 at 横浜スタジアム（
- 時刻仮）
-DESCRIPTION:最後のワンマンライブ。開演・チケット詳細は
- 後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演
- 時刻は公式未発表で、表示用の仮設定です。公式発表
- 後に置換します。仮終演を実際の終演・セットリスト
- 調査の開始基準とは扱いません。\nアーティスト公式ニ
- ュースで開催日・会場を確認。\n開催日確定・開演／終
- 演時刻仮設定\nhttps://toki-sen.com/contents/1135093
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270425T080000Z
+SUMMARY:行くぜ！超ときめき♡宣伝部 at 横浜スタジアム
+DESCRIPTION:開場 15:00／開演 17:00。終演未発表。指定席・着
+ 席指定席ともに 13\,000 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136134\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135093\nhttps://toki-sen.com/contents/1137265
 LOCATION:神奈川・横浜スタジアム
-URL:https://toki-sen.com/contents/1135093
+URL:https://toki-sen.com/contents/1137265
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT8H
+TRIGGER:-PT9H
 DESCRIPTION:行くぜ！超ときめき♡宣伝部 at 横浜スタジア
- ム（時刻仮）
+ ム
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:行くぜ！超ときめき♡宣伝部 at 横浜スタジア
- ム（時刻仮）
+ ム
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9d17382ccb278f5686cfc8c5e2c8c9e4e37ca426bd1029796b346269635ec
+ 1d7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261220T145900Z
+SUMMARY:横浜スタジアム FC先行抽選 受付締切
+DESCRIPTION:抽選。チケット 13\,000 円。申込：https://toki-sen.c
+ om/contents/1136134。当選分の入金：12/23 15:00〜12/27 23:59。\n
+ アーティスト公式発表にて確認。\nhttps://toki-sen.com/conten
+ ts/1136134\nhttps://toki-sen.com/contents/1137265
+LOCATION:
+URL:https://toki-sen.com/contents/1137265
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:横浜スタジアム FC先行抽選 受付締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:横浜スタジアム FC先行抽選 受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-e767eae7905b87497acf98b4a44484a00b447118eb390348f03e24447559e
+ e55@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261212T133427Z
+CREATED:20261212T133427Z
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:0
+DTSTART:20261212T120000Z
+SUMMARY:横浜スタジアム FC先行抽選 受付開始
+DESCRIPTION:抽選。チケット 13\,000 円。申込：https://toki-sen.c
+ om/contents/1136134。当選分の入金：12/23 15:00〜12/27 23:59。\n
+ アーティスト公式発表にて確認。\nhttps://toki-sen.com/conten
+ ts/1136134\nhttps://toki-sen.com/contents/1137265
+LOCATION:
+URL:https://toki-sen.com/contents/1137265
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT179H
+DESCRIPTION:横浜スタジアム FC先行抽選 受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT194H
+DESCRIPTION:横浜スタジアム FC先行抽選 受付開始
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -303,139 +303,121 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-45c0cb0a5d88b9d7def3c94412acd4ebfe10694ac6caf882325bc40f29f45
  902@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270315T070000Z
-DTEND:20270315T110000Z
-SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
- 時刻仮）
-DESCRIPTION:開演・チケット詳細は後日発表。 【時刻仮設
- 定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1135092
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270315T090000Z
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027
+DESCRIPTION:開場 17:00／開演 18:00。終演未発表。指定席・着
+ 席指定席ともに 10\,800 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135092\nhttps://toki-sen.com/contents/1137259?t
+ ag=all
 LOCATION:北海道・カナモトホール
-URL:https://toki-sen.com/contents/1135092
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-7320da2b2738d094c67a0ef7fb71844621a41f6ad098eff08edeabb9718f0
  e68@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270321T070000Z
-DTEND:20270321T110000Z
-SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
- 時刻仮）
-DESCRIPTION:開演・チケット詳細は後日発表。 【時刻仮設
- 定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1135092
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270321T090000Z
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027
+DESCRIPTION:開場 17:00／開演 18:00。終演未発表。指定席・着
+ 席指定席ともに 10\,800 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135092\nhttps://toki-sen.com/contents/1137259?t
+ ag=all
 LOCATION:大阪・グランキューブ大阪 メインホール
-URL:https://toki-sen.com/contents/1135092
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-158198e5d777747e6c9b57239ceae96c568a3be45db9ac2030ffc9c091d1a
  f59@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270322T070000Z
-DTEND:20270322T110000Z
-SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
- 時刻仮）
-DESCRIPTION:開演・チケット詳細は後日発表。 【時刻仮設
- 定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1135092
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270322T080000Z
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027
+DESCRIPTION:開場 16:00／開演 17:00。終演未発表。指定席・着
+ 席指定席ともに 10\,800 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135092\nhttps://toki-sen.com/contents/1137259?t
+ ag=all
 LOCATION:大阪・グランキューブ大阪 メインホール
-URL:https://toki-sen.com/contents/1135092
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-beace7ebe4dc1b7b7b9c505ea8d65fb347aefbecf42ebd8bdd6335170ccec
  a3e@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270324T070000Z
-DTEND:20270324T110000Z
-SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
- 時刻仮）
-DESCRIPTION:開演・チケット詳細は後日発表。 【時刻仮設
- 定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1135092
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270324T090000Z
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027
+DESCRIPTION:開場 17:00／開演 18:00。終演未発表。指定席・着
+ 席指定席ともに 10\,800 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135092\nhttps://toki-sen.com/contents/1137259?t
+ ag=all
 LOCATION:福岡・福岡サンパレス
-URL:https://toki-sen.com/contents/1135092
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-8161f9edd841aaad1726d05178fc4d34c741a1c9db2fe1992f7079082194d
  f6d@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270405T070000Z
-DTEND:20270405T110000Z
-SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
- 時刻仮）
-DESCRIPTION:開演・チケット詳細は後日発表。 【時刻仮設
- 定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1135092
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270405T090000Z
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027
+DESCRIPTION:開場 17:00／開演 18:00。終演未発表。指定席・着
+ 席指定席ともに 10\,800 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135092\nhttps://toki-sen.com/contents/1137259?t
+ ag=all
 LOCATION:愛知・Niterra日本特殊陶業市民会館フォレストホ
  ール
-URL:https://toki-sen.com/contents/1135092
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-0ae64fbf00acd83d4d82cbfd8b73836fe56072c773b032139f8a284534f1a
  2d3@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270411T070000Z
-DTEND:20270411T110000Z
-SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027（
- 時刻仮）
-DESCRIPTION:開演・チケット詳細は後日発表。 【時刻仮設
- 定】16:00〜20:00 JST。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1135092
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270411T090000Z
+SUMMARY:超ときめき♡宣伝部のときめけみらいへTOUR 2027
+DESCRIPTION:開場 17:00／開演 18:00。終演未発表。指定席・着
+ 席指定席ともに 10\,800 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136122\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135092\nhttps://toki-sen.com/contents/1137259?t
+ ag=all
 LOCATION:宮城・東京エレクトロンホール宮城
-URL:https://toki-sen.com/contents/1135092
+URL:https://toki-sen.com/contents/1137259?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -661,46 +643,38 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-a2293a698aaa6e73d9f790a6126eeb8faafe5772bc787c51cc00b68b10547
  dd4@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270424T070000Z
-DTEND:20270424T110000Z
-SUMMARY:行くぜ！超ときめき♡宣伝部 at 横浜スタジアム（
- 時刻仮）
-DESCRIPTION:最後のワンマンライブ。開演・チケット詳細は
- 後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演
- 時刻は公式未発表で、表示用の仮設定です。公式発表
- 後に置換します。仮終演を実際の終演・セットリスト
- 調査の開始基準とは扱いません。\nアーティスト公式ニ
- ュースで開催日・会場を確認。\n開催日確定・開演／終
- 演時刻仮設定\nhttps://toki-sen.com/contents/1135093
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270424T080000Z
+SUMMARY:行くぜ！超ときめき♡宣伝部 at 横浜スタジアム
+DESCRIPTION:開場 15:00／開演 17:00。終演未発表。指定席・着
+ 席指定席ともに 13\,000 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136134\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135093\nhttps://toki-sen.com/contents/1137265
 LOCATION:神奈川・横浜スタジアム
-URL:https://toki-sen.com/contents/1135093
+URL:https://toki-sen.com/contents/1137265
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-f400b44e11d41bbd70a449369cd8dc74c7cbff3603203c70f968822b0cdc5
  b40@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261212T133427Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270425T070000Z
-DTEND:20270425T110000Z
-SUMMARY:行くぜ！超ときめき♡宣伝部 at 横浜スタジアム（
- 時刻仮）
-DESCRIPTION:最後のワンマンライブ。開演・チケット詳細は
- 後日発表。 【時刻仮設定】16:00〜20:00 JST。開演・終演
- 時刻は公式未発表で、表示用の仮設定です。公式発表
- 後に置換します。仮終演を実際の終演・セットリスト
- 調査の開始基準とは扱いません。\nアーティスト公式ニ
- ュースで開催日・会場を確認。\n開催日確定・開演／終
- 演時刻仮設定\nhttps://toki-sen.com/contents/1135093
+LAST-MODIFIED:20261212T133427Z
+SEQUENCE:2
+DTSTART:20270425T080000Z
+SUMMARY:行くぜ！超ときめき♡宣伝部 at 横浜スタジアム
+DESCRIPTION:開場 15:00／開演 17:00。終演未発表。指定席・着
+ 席指定席ともに 13\,000 円。FC先行抽選：12/12 21:00〜12/20 2
+ 3:59。申込：https://toki-sen.com/contents/1136134\n12/12のアーテ
+ ィスト公式告知で開場・開演、FC先行受付を確認。\nhttp
+ s://toki-sen.com/contents/1135093\nhttps://toki-sen.com/contents/1137265
 LOCATION:神奈川・横浜スタジアム
-URL:https://toki-sen.com/contents/1135093
+URL:https://toki-sen.com/contents/1137265
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
