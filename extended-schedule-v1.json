@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T09:14:04Z",
+  "generatedAt": "2026-12-12T17:15:21Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4512,6 +4512,32 @@
       "note": "ネットもテレ東・TVer。モナキのトーク・歌唱映像。",
       "sourceUrl": "https://monaki.jp/news/detail/99445",
       "checkedAt": "2026-12-12T09:14:04Z"
+    },
+    {
+      "id": "akb48-dream-popstar-20261212-archive-1300",
+      "artistId": "akb48",
+      "title": "12/12 13:00「夢のポップスター」公演 アーカイブ配信開始",
+      "start": "2026-12-13T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/12 13:00公演。12/12 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26121201/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/502184383",
+      "checkedAt": "2026-12-12T17:15:21Z"
+    },
+    {
+      "id": "akb48-dream-popstar-20261212-archive-1730",
+      "artistId": "akb48",
+      "title": "12/12 17:30「夢のポップスター」公演 アーカイブ配信開始",
+      "start": "2026-12-13T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/12 17:30公演。12/12 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26121202/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/502184384",
+      "checkedAt": "2026-12-12T17:15:21Z"
     }
   ]
 }
