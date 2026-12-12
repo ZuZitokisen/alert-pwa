@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-2026-12-12-late",
-  "generatedAt": "2026-12-12T13:34:27Z",
+  "version": "hourly-2026-12-12T20:49:21.916Z",
+  "generatedAt": "2026-12-12T20:49:21.916Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -27622,6 +27622,39 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-merci-2027-01-30"
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-3347eac4-1637-47f6-9373-e1d6345cfbf8",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "日本テレビ『花ざかりの君たちへ』第3話（矢嶋）",
+      "start": "2026-12-19",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/3347eac4-1637-47f6-9373-e1d6345cfbf8",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "type": "artist_official",
+          "checkedAt": "2026-12-12T20:49:21.916Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/3347eac4-1637-47f6-9373-e1d6345cfbf8",
+          "type": "artist_official",
+          "checkedAt": "2026-12-12T20:49:21.916Z"
+        }
+      ],
+      "checkedAt": "2026-12-12T20:49:21.916Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-3347eac4-1637-47f6-9373-e1d6345cfbf8"
     }
   ],
   "notes": [

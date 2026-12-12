@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2026-12-12-late",
-  "dataGeneratedAt": "2026-12-12T13:34:27Z",
-  "inputSha256": "32ba7c376ca8987cdb5c62543b9ee4043862257d2daf108f0d2925811f91f3a5",
+  "dataVersion": "hourly-2026-12-12T20:49:21.916Z",
+  "dataGeneratedAt": "2026-12-12T20:49:21.916Z",
+  "inputSha256": "d774f94a3118b2fbf9053b82a368b8804527645e657fd6d70c322db7df9a9410",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -9185,6 +9185,40 @@
       "modified": "2026-12-03T19:34:14.134Z",
       "lastTiming": {
         "start": "2026-12-13",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-media"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-hourly-fc-3347eac4-1637-47f6-9373-e1d6345cfbf8\"]",
+      "uid": "public-v1-890aa348ef3295fb3b02c50221ef02d8f48bd3be382b085addc9d9f25c6b04de@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-hourly-fc-3347eac4-1637-47f6-9373-e1d6345cfbf8",
+        "category": "media",
+        "title": "日本テレビ『花ざかりの君たちへ』第3話（矢嶋）",
+        "start": "2026-12-19",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。\n本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "https://oneloveoneheart.officialfc.jp/schedules/3347eac4-1637-47f6-9373-e1d6345cfbf8"
+        ],
+        "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/3347eac4-1637-47f6-9373-e1d6345cfbf8"
+      },
+      "sequence": 0,
+      "created": "2026-12-12T20:49:21.916Z",
+      "modified": "2026-12-12T20:49:21.916Z",
+      "lastTiming": {
+        "start": "2026-12-19",
         "end": null,
         "allDay": false
       },
@@ -28491,5 +28525,5 @@
       ]
     }
   ],
-  "integritySha256": "fcb5dfee9db53bf3742abdf132abcea6ee7751b16f65b29adf78bab8b340678c"
+  "integritySha256": "a3cf2c3f6146f7e153ac448de42aa3e8b28f502c64d92a8dbbdf9ccc151079e1"
 }
