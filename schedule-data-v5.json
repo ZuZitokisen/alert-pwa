@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-12T20:49:21.916Z",
-  "generatedAt": "2026-12-12T20:49:21.916Z",
+  "version": "hourly-2026-12-14T15:46:30.460Z",
+  "generatedAt": "2026-12-14T15:46:30.460Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -27655,6 +27655,133 @@
       "revision": 1,
       "present": true,
       "groupId": "oneloveoneheart-hourly-fc-3347eac4-1637-47f6-9373-e1d6345cfbf8"
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-7c380b1a-c04e-4b05-83c8-8cf82f1d6a8d",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "★リリースイベント ＠ららぽーと名古屋みなとアクルス",
+      "start": "2027-01-24",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/7c380b1a-c04e-4b05-83c8-8cf82f1d6a8d",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-14T15:46:30.460Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/7c380b1a-c04e-4b05-83c8-8cf82f1d6a8d",
+          "type": "artist_official",
+          "checkedAt": "2026-12-14T15:46:30.460Z"
+        }
+      ],
+      "checkedAt": "2026-12-14T15:46:30.460Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-7c380b1a-c04e-4b05-83c8-8cf82f1d6a8d"
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-a71c4821-9829-41f5-a914-7a3965c5542d",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "★リリースイベント ＠東京都・某所",
+      "start": "2027-01-23",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/a71c4821-9829-41f5-a914-7a3965c5542d",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-14T15:46:30.460Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/a71c4821-9829-41f5-a914-7a3965c5542d",
+          "type": "artist_official",
+          "checkedAt": "2026-12-14T15:46:30.460Z"
+        }
+      ],
+      "checkedAt": "2026-12-14T15:46:30.460Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-a71c4821-9829-41f5-a914-7a3965c5542d"
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-bd5aa6c1-0eb6-4a6e-8bce-5c33353038e4",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "★リリースイベント ＠アリオ橋本",
+      "start": "2027-01-17",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/bd5aa6c1-0eb6-4a6e-8bce-5c33353038e4",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-14T15:46:30.460Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/bd5aa6c1-0eb6-4a6e-8bce-5c33353038e4",
+          "type": "artist_official",
+          "checkedAt": "2026-12-14T15:46:30.460Z"
+        }
+      ],
+      "checkedAt": "2026-12-14T15:46:30.460Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-bd5aa6c1-0eb6-4a6e-8bce-5c33353038e4"
+    },
+    {
+      "id": "straightangeli-hourly-official-item-1402",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "Angel Winter♡2027＠すみだ産業会館",
+      "start": "2027-01-09",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://straight-angeli.com/schedule/item-1402/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/schedule/item-1402/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-14T15:46:30.460Z"
+        }
+      ],
+      "checkedAt": "2026-12-14T15:46:30.460Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-hourly-official-item-1402"
     }
   ],
   "notes": [

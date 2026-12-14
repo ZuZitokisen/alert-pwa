@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-12T20:49:21.916Z",
-  "dataGeneratedAt": "2026-12-12T20:49:21.916Z",
+  "dataVersion": "hourly-2026-12-14T15:46:30.460Z",
+  "dataGeneratedAt": "2026-12-14T15:46:30.460Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "d774f94a3118b2fbf9053b82a368b8804527645e657fd6d70c322db7df9a9410",
+  "inputSha256": "088de4a06ae9318a1d1790dacd32cca1160bd4ef0a740e4d9853645e3ab3b0eb",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all.ics",
-      "count": 56,
+      "count": 57,
       "omittedUnknownDate": 0,
-      "sha256": "8e600b145151fd76772d931f1f6295c34648ad1396f4cf82fcd05d1526746d87"
+      "sha256": "4a4774fd90787512700ffcc347f34bc06fa4432e2fd07401d441c377feaf1908"
     },
     {
       "id": "straightangeli-live",
@@ -126,9 +126,9 @@
       "category": "live",
       "label": "Straight Angeli / ライブ・イベント",
       "path": "calendar-feeds/straightangeli-live.ics",
-      "count": 12,
+      "count": 13,
       "omittedUnknownDate": 0,
-      "sha256": "0f585d110f3733884465666633e008ee2add6950e8638cc9aa71893c536ae707"
+      "sha256": "b82de2ae8aba81d4151548f0725baf5f011497711c527966086d4ffccc7e75c9"
     },
     {
       "id": "straightangeli-benefit",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all.ics",
-      "count": 53,
+      "count": 56,
       "omittedUnknownDate": 0,
-      "sha256": "b96969569cd6fe4ea64a92a481ed3770ef7aae5552d0143df51dfaa3d54b5a6d"
+      "sha256": "e3b54a2f93c38b4135d923fd3b9685da4c8b0e724738242d7c0e8a185588bad3"
     },
     {
       "id": "oneloveoneheart-live",
@@ -176,9 +176,9 @@
       "category": "live",
       "label": "ONE LOVE ONE HEART / ライブ・イベント",
       "path": "calendar-feeds/oneloveoneheart-live.ics",
-      "count": 12,
+      "count": 15,
       "omittedUnknownDate": 0,
-      "sha256": "199ba41a2c4de70137f6184c400a20b2f3238a0b8aa0826470b7c2a6f13417bc"
+      "sha256": "2e6692c028441584983ad6a8d510406e7020446510cc459753a1c24109ffe9a9"
     },
     {
       "id": "oneloveoneheart-benefit",

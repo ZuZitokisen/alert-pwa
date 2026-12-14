@@ -193,6 +193,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-5bbdec08c5824098b72a8012b48b82c077ef6be57a7b6c9a336862dfa5cfc
+ 877@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261214T154630Z
+CREATED:20261214T154630Z
+LAST-MODIFIED:20261214T154630Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270124
+SUMMARY:★リリースイベント ＠ららぽーと名古屋みなとア
+ クルス（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
+ 場詳細は未確認。一覧内部時刻は管理用の場合がある
+ ため採用していません。\n本人公式FCの一般公開カレン
+ ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
+ alfc.jp/calendars/2027/1\nhttps://oneloveoneheart.officialfc.jp/schedules/
+ 7c380b1a-c04e-4b05-83c8-8cf82f1d6a8d
+LOCATION:
+URL:https://oneloveoneheart.officialfc.jp/schedules/7c380b1a-c04e-4b05-83c8
+ -8cf82f1d6a8d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-682911ee3e2d686717a012c31dca093e330a09149520e3bbc44c176df0b3f
  0b1@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261209T132353Z
@@ -212,6 +235,50 @@ DESCRIPTION:公式FCとTBS番組表で確認。藤咲碧羽が出演、BoA
 LOCATION:
 URL:https://oneloveoneheart.officialfc.jp/schedules/96c097b8-9c48-42b7-b589
  -99bd239b907d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5ef9c9f98696e5a8e15ab80b70d966f15422b5e6489fd301ba4733339c57f
+ 875@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261214T154630Z
+CREATED:20261214T154630Z
+LAST-MODIFIED:20261214T154630Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+SUMMARY:★リリースイベント ＠東京都・某所（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
+ 場詳細は未確認。一覧内部時刻は管理用の場合がある
+ ため採用していません。\n本人公式FCの一般公開カレン
+ ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
+ alfc.jp/calendars/2027/1\nhttps://oneloveoneheart.officialfc.jp/schedules/
+ a71c4821-9829-41f5-a914-7a3965c5542d
+LOCATION:
+URL:https://oneloveoneheart.officialfc.jp/schedules/a71c4821-9829-41f5-a914
+ -7a3965c5542d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-abb3277e0540d3860cfea31db52cc80d4486839368644c43fcdef9432a5c2
+ 35a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261214T154630Z
+CREATED:20261214T154630Z
+LAST-MODIFIED:20261214T154630Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270117
+SUMMARY:★リリースイベント ＠アリオ橋本（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
+ 場詳細は未確認。一覧内部時刻は管理用の場合がある
+ ため採用していません。\n本人公式FCの一般公開カレン
+ ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
+ alfc.jp/calendars/2027/1\nhttps://oneloveoneheart.officialfc.jp/schedules/
+ bd5aa6c1-0eb6-4a6e-8bce-5c33353038e4
+LOCATION:
+URL:https://oneloveoneheart.officialfc.jp/schedules/bd5aa6c1-0eb6-4a6e-8bce
+ -5c33353038e4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

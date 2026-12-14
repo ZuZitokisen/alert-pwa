@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-12T20:49:21.916Z",
-  "generatedAt": "2026-12-12T20:49:21.916Z",
+  "version": "hourly-2026-12-14T15:46:30.460Z",
+  "generatedAt": "2026-12-14T15:46:30.460Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -17733,6 +17733,34 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-merci-2027-01-30"
+    },
+    {
+      "id": "straightangeli-hourly-official-item-1402",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "Angel Winter♡2027＠すみだ産業会館",
+      "start": "2027-01-09",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://straight-angeli.com/schedule/item-1402/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/schedule/item-1402/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-14T15:46:30.460Z"
+        }
+      ],
+      "checkedAt": "2026-12-14T15:46:30.460Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-hourly-official-item-1402"
     }
   ],
   "notes": [
