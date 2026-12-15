@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-14T15:46:30.460Z",
-  "dataGeneratedAt": "2026-12-14T15:46:30.460Z",
+  "dataVersion": "hourly-2026-12-15T12:46:12.355Z",
+  "dataGeneratedAt": "2026-12-15T12:46:12.355Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "b2c590e1c2d6248a39bb87e178a26001db2cb5bf3474712d5a4f0d14542a45a9",
+  "inputSha256": "e66c844cb1d102830a7b80743065640765ef2910ad9a89a852a83ccfd98d672e",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all.ics",
-      "count": 86,
+      "count": 87,
       "omittedUnknownDate": 0,
-      "sha256": "b528cb85cc603d910aa29b4d1bd6c63af1cefaad6220f3715e8a16251e93e26e"
+      "sha256": "40a9361697621eefbc3aa006e6926379e4aa9bc00b393aa8a198e74fa8788e0d"
     },
     {
       "id": "re-ge-live",
@@ -96,9 +96,9 @@
       "category": "media",
       "label": "RE-GE / メディア",
       "path": "calendar-feeds/re-ge-media.ics",
-      "count": 21,
+      "count": 22,
       "omittedUnknownDate": 0,
-      "sha256": "7b219c68cb5b2500526a770344ceabfe09c9a1b96e6d5f88fe6513b8ac7fcc2b"
+      "sha256": "d19240afb8801e8616314b15a38a36341cce8956e860dd44e860a356fde0535d"
     },
     {
       "id": "re-ge-other",
