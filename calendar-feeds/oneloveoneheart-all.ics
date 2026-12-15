@@ -171,6 +171,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-5ff3438fba823c368bd3127ae77982bfb25e291a4a2c473377a326f59628c
+ ea6@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261215T170459Z
+CREATED:20261215T170459Z
+LAST-MODIFIED:20261215T170459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261216
+SUMMARY:「拝啓 大人の少年たちよ」「運命響同体」リリー
+ ス（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
+ 場詳細は未確認。一覧内部時刻は管理用の場合がある
+ ため採用していません。\n本人公式FCの一般公開カレン
+ ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
+ alfc.jp/calendars/2026/12\nhttps://oneloveoneheart.officialfc.jp/schedules
+ /5ec7371b-bd2e-4d13-bd74-c5f359ca1a7e
+LOCATION:
+URL:https://oneloveoneheart.officialfc.jp/schedules/5ec7371b-bd2e-4d13-bd74
+ -c5f359ca1a7e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b032da1b32382db561911859e8b3f081217b87fd7185ec4b46539422017f2
  c48@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261205T105059Z

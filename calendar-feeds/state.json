@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-15T12:46:12.355Z",
-  "dataGeneratedAt": "2026-12-15T12:46:12.355Z",
-  "inputSha256": "195714bb42644e03813b3fbc5ddaf05e8b3ed8167f3f65fecc1b06a4ca90da25",
+  "dataVersion": "hourly-2026-12-15T17:04:59.219Z",
+  "dataGeneratedAt": "2026-12-15T17:04:59.219Z",
+  "inputSha256": "71db05eb2ee9a78b5c2a067610879f7d06bbe7fcbb4d745c3f3117e722e99c8d",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -9225,6 +9225,40 @@
       "memberships": [
         "oneloveoneheart-all",
         "oneloveoneheart-media"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-hourly-fc-5ec7371b-bd2e-4d13-bd74-c5f359ca1a7e\"]",
+      "uid": "public-v1-5ff3438fba823c368bd3127ae77982bfb25e291a4a2c473377a326f59628cea6@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-hourly-fc-5ec7371b-bd2e-4d13-bd74-c5f359ca1a7e",
+        "category": "live",
+        "title": "「拝啓 大人の少年たちよ」「運命響同体」リリース",
+        "start": "2026-12-16",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。\n本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "https://oneloveoneheart.officialfc.jp/schedules/5ec7371b-bd2e-4d13-bd74-c5f359ca1a7e"
+        ],
+        "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/5ec7371b-bd2e-4d13-bd74-c5f359ca1a7e"
+      },
+      "sequence": 0,
+      "created": "2026-12-15T17:04:59.219Z",
+      "modified": "2026-12-15T17:04:59.219Z",
+      "lastTiming": {
+        "start": "2026-12-16",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
       ]
     },
     {
@@ -28691,5 +28725,5 @@
       ]
     }
   ],
-  "integritySha256": "ccfecbe3c412332ba6068e0b135de86525b9d3e694e2ab671153a1b136e82ecb"
+  "integritySha256": "13df588d41b39b441485d035b89871cddd4037cc58a4c464fbb7e1977087ad06"
 }

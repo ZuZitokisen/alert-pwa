@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-15T12:46:12.355Z",
-  "generatedAt": "2026-12-15T12:46:12.355Z",
+  "version": "hourly-2026-12-15T17:04:59.219Z",
+  "generatedAt": "2026-12-15T17:04:59.219Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -19688,6 +19688,39 @@
       "revision": 1,
       "present": true,
       "groupId": "re-ge-hourly-official-item-862"
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-5ec7371b-bd2e-4d13-bd74-c5f359ca1a7e",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "「拝啓 大人の少年たちよ」「運命響同体」リリース",
+      "start": "2026-12-16",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/5ec7371b-bd2e-4d13-bd74-c5f359ca1a7e",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "type": "artist_official",
+          "checkedAt": "2026-12-15T17:04:59.219Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/5ec7371b-bd2e-4d13-bd74-c5f359ca1a7e",
+          "type": "artist_official",
+          "checkedAt": "2026-12-15T17:04:59.219Z"
+        }
+      ],
+      "checkedAt": "2026-12-15T17:04:59.219Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-5ec7371b-bd2e-4d13-bd74-c5f359ca1a7e"
     }
   ],
   "notes": [
