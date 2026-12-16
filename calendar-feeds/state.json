@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-16T08:11:12.528Z",
-  "dataGeneratedAt": "2026-12-16T08:11:12.528Z",
-  "inputSha256": "55d22856e6f470cb923b63b081bbf4019f17fb39b772476d4f6b0af0ba577be8",
+  "dataVersion": "hourly-2026-12-16T18:01:20.371Z",
+  "dataGeneratedAt": "2026-12-16T18:01:20.371Z",
+  "inputSha256": "ea25bf531975c4aabf36014bd1d409b0c5017bc0407ee8e9f0e8b6057a3a5ea5",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -9219,6 +9219,40 @@
       "modified": "2026-12-12T20:49:21.916Z",
       "lastTiming": {
         "start": "2026-12-19",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-media"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-hourly-fc-3d464eca-c827-4d83-a20a-f858bca2029b\"]",
+      "uid": "public-v1-1a2579b488c024b02f779e6ab34e7333b047819e12e27b2470bbddbc2cadcee3@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-hourly-fc-3d464eca-c827-4d83-a20a-f858bca2029b",
+        "category": "media",
+        "title": "TBS「ラヴィット！」（藤咲）",
+        "start": "2026-12-25",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。\n本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "https://oneloveoneheart.officialfc.jp/schedules/3d464eca-c827-4d83-a20a-f858bca2029b"
+        ],
+        "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/3d464eca-c827-4d83-a20a-f858bca2029b"
+      },
+      "sequence": 0,
+      "created": "2026-12-16T18:01:20.371Z",
+      "modified": "2026-12-16T18:01:20.371Z",
+      "lastTiming": {
+        "start": "2026-12-25",
         "end": null,
         "allDay": false
       },
@@ -28789,5 +28823,5 @@
       ]
     }
   ],
-  "integritySha256": "ddcfbac2461a5b6530c8c8e15059d8e4fafa16e6f5696a3e98ea2b92d4c32959"
+  "integritySha256": "4983d7100ef12e9eb563d60dc9263c25d1fac43e71db5cb0ad60462b42a714b2"
 }

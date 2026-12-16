@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-16T08:11:12.528Z",
-  "generatedAt": "2026-12-16T08:11:12.528Z",
+  "version": "hourly-2026-12-16T18:01:20.371Z",
+  "generatedAt": "2026-12-16T18:01:20.371Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -31334,6 +31334,39 @@
       "revision": 1,
       "present": true,
       "groupId": "re-ge-hourly-official-item-869"
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-3d464eca-c827-4d83-a20a-f858bca2029b",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "TBS「ラヴィット！」（藤咲）",
+      "start": "2026-12-25",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/3d464eca-c827-4d83-a20a-f858bca2029b",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "type": "artist_official",
+          "checkedAt": "2026-12-16T18:01:20.371Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/3d464eca-c827-4d83-a20a-f858bca2029b",
+          "type": "artist_official",
+          "checkedAt": "2026-12-16T18:01:20.371Z"
+        }
+      ],
+      "checkedAt": "2026-12-16T18:01:20.371Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-3d464eca-c827-4d83-a20a-f858bca2029b"
     }
   ],
   "notes": [
