@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-15T17:04:59.219Z",
-  "dataGeneratedAt": "2026-12-15T17:04:59.219Z",
-  "inputSha256": "71db05eb2ee9a78b5c2a067610879f7d06bbe7fcbb4d745c3f3117e722e99c8d",
+  "dataVersion": "hourly-2026-12-16T08:11:12.528Z",
+  "dataGeneratedAt": "2026-12-16T08:11:12.528Z",
+  "inputSha256": "55d22856e6f470cb923b63b081bbf4019f17fb39b772476d4f6b0af0ba577be8",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -11092,6 +11092,70 @@
       "memberships": [
         "re-ge-all",
         "re-ge-media"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-hourly-official-item-868\"]",
+      "uid": "public-v1-4f9edb6e448af1834d9bcb445aeef169acfddb0212e2331c8d173637bee5cb03@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-hourly-official-item-868",
+        "category": "live",
+        "title": "RE-GE『ウインターフリーライブ2026〜寒い冬に、青春の灯火を〜』@東京・タワーレコード渋谷店B1F CUTUP STUDIO",
+        "start": "2027-01-17",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/schedule/item-868/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-16T08:11:12.528Z",
+      "modified": "2026-12-16T08:11:12.528Z",
+      "lastTiming": {
+        "start": "2027-01-17",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-live"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-hourly-official-item-869\"]",
+      "uid": "public-v1-110856ef4dc9d8d340c40e938bf3b9596d90f284399b4a95aa8f39c1f69ac7a5@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-hourly-official-item-869",
+        "category": "live",
+        "title": "RE-GE『ウインターフリーライブ2026〜寒い冬に、青春の灯火を〜』＠千葉県某所",
+        "start": "2027-01-30",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/schedule/item-869/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-16T08:11:12.528Z",
+      "modified": "2026-12-16T08:11:12.528Z",
+      "lastTiming": {
+        "start": "2027-01-30",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-live"
       ]
     },
     {
@@ -28725,5 +28789,5 @@
       ]
     }
   ],
-  "integritySha256": "13df588d41b39b441485d035b89871cddd4037cc58a4c464fbb7e1977087ad06"
+  "integritySha256": "ddcfbac2461a5b6530c8c8e15059d8e4fafa16e6f5696a3e98ea2b92d4c32959"
 }

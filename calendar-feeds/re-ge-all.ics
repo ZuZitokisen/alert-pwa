@@ -156,6 +156,49 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-4f9edb6e448af1834d9bcb445aeef169acfddb0212e2331c8d173637bee5c
+ b03@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261216T081112Z
+CREATED:20261216T081112Z
+LAST-MODIFIED:20261216T081112Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270117
+SUMMARY:RE-GE『ウインターフリーライブ2026〜寒い冬に、青
+ 春の灯火を〜』@東京・タワーレコード渋谷店B1F CUTUP STU
+ DIO（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://re-ge.com/schedule/
+ item-868/
+LOCATION:
+URL:https://re-ge.com/schedule/item-868/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-110856ef4dc9d8d340c40e938bf3b9596d90f284399b4a95aa8f39c1f69ac
+ 7a5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261216T081112Z
+CREATED:20261216T081112Z
+LAST-MODIFIED:20261216T081112Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+SUMMARY:RE-GE『ウインターフリーライブ2026〜寒い冬に、青
+ 春の灯火を〜』＠千葉県某所（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://re-ge.com/schedule/
+ item-869/
+LOCATION:
+URL:https://re-ge.com/schedule/item-869/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-0482ba6945b40db483468d1755bb81d87f008f656723f31cd42d575a4cae1
  86a@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261204T072054Z
