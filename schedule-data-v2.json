@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-16T18:01:20.371Z",
-  "generatedAt": "2026-12-16T18:01:20.371Z",
+  "version": "mercirelease-format-2026-12-16T23:08:29.196Z",
+  "generatedAt": "2026-12-16T23:08:29.196Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -17165,7 +17165,7 @@
       "title": "メモリアル写真集「Merci」 発売",
       "start": "2027-02-17",
       "end": null,
-      "allDay": true,
+      "allDay": false,
       "status": "confirmed",
       "category": "MEMO",
       "location": "",
