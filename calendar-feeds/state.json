@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-16T18:01:20.371Z",
-  "dataGeneratedAt": "2026-12-16T18:01:20.371Z",
-  "inputSha256": "ea25bf531975c4aabf36014bd1d409b0c5017bc0407ee8e9f0e8b6057a3a5ea5",
+  "dataVersion": "mercirelease-format-2026-12-16T23:08:29.196Z",
+  "dataGeneratedAt": "2026-12-16T23:08:29.196Z",
+  "inputSha256": "073b8ee1ff67b4e356b2af057cfdee01edeb86bf98507d5f48d783db426dc8ee",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -24359,7 +24359,7 @@
         "title": "メモリアル写真集「Merci」 発売",
         "start": "2027-02-17",
         "end": null,
-        "allDay": true,
+        "allDay": false,
         "location": "",
         "publicNote": "SDP刊、通常版 4,400 円。発売時刻は発表なし。\nアーティスト公式発表にて確認。",
         "status": "confirmed",
@@ -24367,13 +24367,13 @@
           "https://toki-sen.com/contents/1137398?tag=all"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-12T13:34:27Z",
-      "modified": "2026-12-12T13:34:27Z",
+      "modified": "2026-12-16T23:08:29.196Z",
       "lastTiming": {
         "start": "2027-02-17",
         "end": null,
-        "allDay": true
+        "allDay": false
       },
       "memberships": [
         "tokisen-all",
@@ -28823,5 +28823,5 @@
       ]
     }
   ],
-  "integritySha256": "4983d7100ef12e9eb563d60dc9263c25d1fac43e71db5cb0ad60462b42a714b2"
+  "integritySha256": "13d40d9d833cd155e651718ab01a4325dabbe09cc9aa6e76976684da6ba8fbc4"
 }

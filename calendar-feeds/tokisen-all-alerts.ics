@@ -4893,15 +4893,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-7f0d15182f850356f5d63a94f2a7d6877c02433e5b50da9aed4bc0f5c8335
  a37@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261212T133427Z
+DTSTAMP:20261216T230829Z
 CREATED:20261212T133427Z
-LAST-MODIFIED:20261212T133427Z
-SEQUENCE:0
+LAST-MODIFIED:20261216T230829Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270217
-SUMMARY:メモリアル写真集「Merci」 発売
-DESCRIPTION:SDP刊、通常版 4\,400 円。発売時刻は発表なし。\
- nアーティスト公式発表にて確認。\nhttps://toki-sen.com/conte
- nts/1137398?tag=all
+SUMMARY:メモリアル写真集「Merci」 発売（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\nSDP刊、通常版 4\,400 円。発売時刻は発表なし。\nア
+ ーティスト公式発表にて確認。\nhttps://toki-sen.com/contents/
+ 1137398?tag=all
 LOCATION:
 URL:https://toki-sen.com/contents/1137398?tag=all
 STATUS:CONFIRMED
