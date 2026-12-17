@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-17T03:20:05.955Z",
-  "dataGeneratedAt": "2026-12-17T03:20:05.955Z",
-  "inputSha256": "b8ecb9b5ef96134abb7fb84e4627bf051da5c3dca55631c46e7abcaca7a8c14b",
+  "dataVersion": "official-details-2026-12-17T05:11:51.005Z",
+  "dataGeneratedAt": "2026-12-17T05:11:51.005Z",
+  "inputSha256": "fe20ecf2e2885635e52239c11a49869b4ef666843e35533a1752b215cd2ef8b8",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -2344,28 +2344,95 @@
         "id": "batten-mixing-build-vol2-20270116",
         "category": "live",
         "title": "LINKL PLANET Presents MIXING BUILD Vol.2",
-        "start": "2027-01-16",
+        "start": "2027-01-16T13:00:00+09:00",
         "end": null,
         "allDay": false,
-        "location": "",
-        "publicNote": "公式ニュースと1月カレンダーで出演日を確認。開演・会場・受付詳細は未確認。\n本人側の公式発表で確認。",
+        "location": "恵比寿 The Garden Hall",
+        "publicNote": "12:15開場、13:00開演。柳美舞は欠席。一般4,000円、前方8,000円、別途ドリンク代。終演・出演時刻は未確認。\n本人側の公式発表で確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://battengirls.com/contents/1139093",
-          "https://battengirls.com/vertical_calendar/2027/1"
+          "https://battengirls.com/contents/1139094",
+          "https://eplus.jp/linklplanet/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-17T03:20:05.955Z",
-      "modified": "2026-12-17T03:20:05.955Z",
+      "modified": "2026-12-17T05:11:51.005Z",
       "lastTiming": {
-        "start": "2027-01-16",
+        "start": "2027-01-16T13:00:00+09:00",
         "end": null,
         "allDay": false
       },
       "memberships": [
         "batten-all",
         "batten-live"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-mixing-build-vol2-20270116-door-sales\"]",
+      "uid": "public-v1-47b5593a6d011120e8b44032d3e70a0d37645bd74c9d2a24c25f833456110a23@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-mixing-build-vol2-20270116-door-sales",
+        "category": "benefit",
+        "title": "MIXING BUILD Vol.2 当日券発売（残席がある場合）",
+        "start": "2027-01-16T00:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イープラス",
+        "publicNote": "残席がある券種のみ販売。当日料金は各券種+500円。\n本人側の公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1139093",
+          "https://eplus.jp/linklplanet/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-17T05:11:51.005Z",
+      "modified": "2026-12-17T05:11:51.005Z",
+      "lastTiming": {
+        "start": "2027-01-16T00:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-mixing-build-vol2-20270116-sales-open\"]",
+      "uid": "public-v1-6221e04d0d59474f1d1dd73a9f87cc22adbcd4964167efee7316b42885e75568@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-mixing-build-vol2-20270116-sales-open",
+        "category": "benefit",
+        "title": "MIXING BUILD Vol.2 一般先着発売",
+        "start": "2026-12-17T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イープラス",
+        "publicNote": "一般先着。一般4,000円、前方8,000円、別途ドリンク代。終了時刻未確認。https://eplus.jp/linklplanet/\n本人側の公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1139093",
+          "https://eplus.jp/linklplanet/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-17T05:11:51.005Z",
+      "modified": "2026-12-17T05:11:51.005Z",
+      "lastTiming": {
+        "start": "2026-12-17T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
       ]
     },
     {
@@ -17776,6 +17843,38 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-nico-icon-collab-20261219\"]",
+      "uid": "public-v1-5ffd8da9fbfb2b029bedf6e2886e9360775ba65110665ed07570562403b36765@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-nico-icon-collab-20261219",
+        "category": "live",
+        "title": "NICO ICON CREATOR 期間限定コラボ",
+        "start": "2026-12-19T10:00:00+09:00",
+        "end": "2027-01-31T23:59:00+09:00",
+        "allDay": false,
+        "location": "オンライン",
+        "publicNote": "無料のアイコン作成企画。メンバー9人の髪型・メンバーカラー衣装が登場。https://nicochan.nico-design.co.jp/\n本人側の公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1138789"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-17T05:11:51.005Z",
+      "modified": "2026-12-17T05:11:51.005Z",
+      "lastTiming": {
+        "start": "2026-12-19T10:00:00+09:00",
+        "end": "2027-01-31T23:59:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-omiya-20261119\"]",
       "uid": "public-v1-92d0fe35aa4cdc44d45fd249660225a0d6288e673f73110269b217d5f3609d6c@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -18495,6 +18594,102 @@
       "modified": "2026-11-23T21:19:11Z",
       "lastTiming": {
         "start": "2026-11-24T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-ad-extra-20270115\"]",
+      "uid": "public-v1-0ef30220f554ddc06d9fe041b53ee3d4482516bf3faf2c1db6ba458b1648a3ee@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-ad-extra-20270115",
+        "category": "live",
+        "title": "広告撮影エキストラ（当選者のみ）",
+        "start": "2027-01-15",
+        "end": null,
+        "allDay": false,
+        "location": "東京都内（詳細は当選者のみに案内）",
+        "publicNote": "集合17:00・撮影18:30〜22:00はいずれも予定。告知によると通常のライブ観覧ではない。\n本人側の公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1138832"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-17T05:11:51.005Z",
+      "modified": "2026-12-17T05:11:51.005Z",
+      "lastTiming": {
+        "start": "2027-01-15",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-live"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-ad-extra-20270115-application\"]",
+      "uid": "public-v1-be9afee64a20ffa927483506251f8c687a245620afe8cdc3cca13fe81931ff9d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-ad-extra-20270115-application",
+        "category": "benefit",
+        "title": "広告撮影エキストラ FC抽選応募",
+        "start": "2026-12-17T12:00:00+09:00",
+        "end": "2026-12-21T23:59:00+09:00",
+        "allDay": false,
+        "location": "ファンクラブ",
+        "publicNote": "FC有効会員で撮影日までに18歳以上（高校生不可）。顔写真付き身分証、指定時間の全参加と肖像使用への同意が必要。通常のライブ観覧ではなく広告撮影。\n本人側の公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1138832"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-17T05:11:51.005Z",
+      "modified": "2026-12-17T05:11:51.005Z",
+      "lastTiming": {
+        "start": "2026-12-17T12:00:00+09:00",
+        "end": "2026-12-21T23:59:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-ad-extra-20270115-result\"]",
+      "uid": "public-v1-909b79e1947f41be0091b9e440a4a6a94fbd57a581013c533299704cfdfec405@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-ad-extra-20270115-result",
+        "category": "benefit",
+        "title": "広告撮影エキストラ 当選発表",
+        "start": "2026-12-28T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ファンクラブ",
+        "publicNote": "当選者のみメールとマイページで案内。\n本人側の公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1138832"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-17T05:11:51.005Z",
+      "modified": "2026-12-17T05:11:51.005Z",
+      "lastTiming": {
+        "start": "2026-12-28T18:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -28957,5 +29152,5 @@
       ]
     }
   ],
-  "integritySha256": "afae205acd1ea69ca38177ccb1ad6cef3fc228058b2dab611376fb180326b6e2"
+  "integritySha256": "0ef22818d0a4e14164caac6ce190ef2c6b0b3736fe4c982b9d37133132e40985"
 }
