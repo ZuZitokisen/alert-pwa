@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-17T03:20:05.955Z",
-  "generatedAt": "2026-12-17T03:20:05.955Z",
+  "version": "official-details-2026-12-17T05:11:51.005Z",
+  "generatedAt": "2026-12-17T05:11:51.005Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -31472,33 +31472,268 @@
       "source": "curated-calendar",
       "artistId": "batten",
       "title": "LINKL PLANET Presents MIXING BUILD Vol.2",
-      "start": "2027-01-16",
+      "start": "2027-01-16T13:00:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "",
-      "note": "公式ニュースと1月カレンダーで出演日を確認。開演・会場・受付詳細は未確認。",
+      "location": "恵比寿 The Garden Hall",
+      "note": "12:15開場、13:00開演。柳美舞は欠席。一般4,000円、前方8,000円、別途ドリンク代。終演・出演時刻は未確認。",
       "evidence": "本人側の公式発表で確認。",
       "sourceUrl": "https://battengirls.com/contents/1139093",
       "sources": [
         {
           "url": "https://battengirls.com/contents/1139093",
           "type": "artist_official",
-          "checkedAt": "2026-12-17T03:20:05.955Z"
+          "checkedAt": "2026-12-17T05:11:51.005Z"
         },
         {
-          "url": "https://battengirls.com/vertical_calendar/2027/1",
+          "url": "https://battengirls.com/contents/1139094",
           "type": "artist_official",
-          "checkedAt": "2026-12-17T03:20:05.955Z"
+          "checkedAt": "2026-12-17T05:11:51.005Z"
+        },
+        {
+          "url": "https://eplus.jp/linklplanet/",
+          "type": "ticket_official",
+          "checkedAt": "2026-12-17T05:11:51.005Z"
         }
       ],
-      "checkedAt": "2026-12-17T03:20:05.955Z",
+      "checkedAt": "2026-12-17T05:11:51.005Z",
+      "timings": [
+        {
+          "label": "開場",
+          "kind": "doors",
+          "at": "2027-01-16T12:15:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "開演",
+          "kind": "performance_start",
+          "at": "2027-01-16T13:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-mixing-build-vol2-20270116"
+    },
+    {
+      "id": "batten-mixing-build-vol2-20270116-sales-open",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "MIXING BUILD Vol.2 一般先着発売",
+      "start": "2026-12-17T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "イープラス",
+      "note": "一般先着。一般4,000円、前方8,000円、別途ドリンク代。終了時刻未確認。https://eplus.jp/linklplanet/",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1139093",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1139093",
+          "type": "artist_official",
+          "checkedAt": "2026-12-17T05:11:51.005Z"
+        },
+        {
+          "url": "https://eplus.jp/linklplanet/",
+          "type": "ticket_official",
+          "checkedAt": "2026-12-17T05:11:51.005Z"
+        }
+      ],
+      "checkedAt": "2026-12-17T05:11:51.005Z",
+      "timings": [
+        {
+          "label": "一般先着発売",
+          "kind": "ticket_sales_start",
+          "at": "2026-12-17T20:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-mixing-build-vol2-20270116"
+    },
+    {
+      "id": "batten-mixing-build-vol2-20270116-door-sales",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "MIXING BUILD Vol.2 当日券発売（残席がある場合）",
+      "start": "2027-01-16T00:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "イープラス",
+      "note": "残席がある券種のみ販売。当日料金は各券種+500円。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1139093",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1139093",
+          "type": "artist_official",
+          "checkedAt": "2026-12-17T05:11:51.005Z"
+        },
+        {
+          "url": "https://eplus.jp/linklplanet/",
+          "type": "ticket_official",
+          "checkedAt": "2026-12-17T05:11:51.005Z"
+        }
+      ],
+      "checkedAt": "2026-12-17T05:11:51.005Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
       "present": true,
       "groupId": "batten-mixing-build-vol2-20270116"
+    },
+    {
+      "id": "tokisen-ad-extra-20270115-application",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "広告撮影エキストラ FC抽選応募",
+      "start": "2026-12-17T12:00:00+09:00",
+      "end": "2026-12-21T23:59:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "ファンクラブ",
+      "note": "FC有効会員で撮影日までに18歳以上（高校生不可）。顔写真付き身分証、指定時間の全参加と肖像使用への同意が必要。通常のライブ観覧ではなく広告撮影。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1138832",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1138832",
+          "type": "artist_official",
+          "checkedAt": "2026-12-17T05:11:51.005Z"
+        }
+      ],
+      "checkedAt": "2026-12-17T05:11:51.005Z",
+      "timings": [
+        {
+          "label": "応募開始",
+          "kind": "application_start",
+          "at": "2026-12-17T12:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "応募締切",
+          "kind": "application_end",
+          "at": "2026-12-21T23:59:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-21T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-ad-extra-20270115"
+    },
+    {
+      "id": "tokisen-ad-extra-20270115-result",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "広告撮影エキストラ 当選発表",
+      "start": "2026-12-28T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "ファンクラブ",
+      "note": "当選者のみメールとマイページで案内。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1138832",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1138832",
+          "type": "artist_official",
+          "checkedAt": "2026-12-17T05:11:51.005Z"
+        }
+      ],
+      "checkedAt": "2026-12-17T05:11:51.005Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-ad-extra-20270115"
+    },
+    {
+      "id": "tokisen-ad-extra-20270115",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "広告撮影エキストラ（当選者のみ）",
+      "start": "2027-01-15",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "東京都内（詳細は当選者のみに案内）",
+      "note": "集合17:00・撮影18:30〜22:00はいずれも予定。告知によると通常のライブ観覧ではない。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1138832",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1138832",
+          "type": "artist_official",
+          "checkedAt": "2026-12-17T05:11:51.005Z"
+        }
+      ],
+      "checkedAt": "2026-12-17T05:11:51.005Z",
+      "timings": [
+        {
+          "label": "集合予定",
+          "kind": "checkin_open",
+          "at": "2027-01-15T17:00:00+09:00",
+          "status": "possible"
+        },
+        {
+          "label": "撮影開始予定",
+          "kind": "event_start",
+          "at": "2027-01-15T18:30:00+09:00",
+          "status": "possible"
+        },
+        {
+          "label": "撮影終了予定",
+          "kind": "event_end",
+          "at": "2027-01-15T22:00:00+09:00",
+          "status": "possible"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-ad-extra-20270115"
+    },
+    {
+      "id": "tohokusan-nico-icon-collab-20261219",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "NICO ICON CREATOR 期間限定コラボ",
+      "start": "2026-12-19T10:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "オンライン",
+      "note": "無料のアイコン作成企画。メンバー9人の髪型・メンバーカラー衣装が登場。https://nicochan.nico-design.co.jp/",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1138789",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1138789",
+          "type": "artist_official",
+          "checkedAt": "2026-12-17T05:11:51.005Z"
+        }
+      ],
+      "checkedAt": "2026-12-17T05:11:51.005Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-nico-icon-collab-20261219"
     }
   ],
   "notes": [
