@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-17T01:17:56.008Z",
-  "generatedAt": "2026-12-17T01:17:56.008Z",
+  "version": "official-details-2026-12-17T03:20:05.955Z",
+  "generatedAt": "2026-12-17T03:20:05.955Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -31466,6 +31466,39 @@
       "revision": 1,
       "present": true,
       "groupId": "batten-momoiro-utagassen-20261231"
+    },
+    {
+      "id": "batten-mixing-build-vol2-20270116",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "LINKL PLANET Presents MIXING BUILD Vol.2",
+      "start": "2027-01-16",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "公式ニュースと1月カレンダーで出演日を確認。開演・会場・受付詳細は未確認。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1139093",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1139093",
+          "type": "artist_official",
+          "checkedAt": "2026-12-17T03:20:05.955Z"
+        },
+        {
+          "url": "https://battengirls.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-17T03:20:05.955Z"
+        }
+      ],
+      "checkedAt": "2026-12-17T03:20:05.955Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-mixing-build-vol2-20270116"
     }
   ],
   "notes": [
