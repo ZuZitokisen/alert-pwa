@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-17T01:17:56.008Z",
-  "dataGeneratedAt": "2026-12-17T01:17:56.008Z",
-  "inputSha256": "da4cf51d6dff988e35d11ca1dead08720453e75be825dfd0facff9b8afd9bc39",
+  "dataVersion": "official-details-2026-12-17T03:20:05.955Z",
+  "dataGeneratedAt": "2026-12-17T03:20:05.955Z",
+  "inputSha256": "b8ecb9b5ef96134abb7fb84e4627bf051da5c3dca55631c46e7abcaca7a8c14b",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -2333,6 +2333,39 @@
       "memberships": [
         "batten-all",
         "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-mixing-build-vol2-20270116\"]",
+      "uid": "public-v1-27108d14fe83464bfc950269668b654cc016a0d610593f73977f555b43923920@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-mixing-build-vol2-20270116",
+        "category": "live",
+        "title": "LINKL PLANET Presents MIXING BUILD Vol.2",
+        "start": "2027-01-16",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "公式ニュースと1月カレンダーで出演日を確認。開演・会場・受付詳細は未確認。\n本人側の公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1139093",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-17T03:20:05.955Z",
+      "modified": "2026-12-17T03:20:05.955Z",
+      "lastTiming": {
+        "start": "2027-01-16",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-live"
       ]
     },
     {
@@ -28924,5 +28957,5 @@
       ]
     }
   ],
-  "integritySha256": "4729a7c77b4f91512bb40f26b85252dfcf77b74bc413836da0bbc3feccd859bb"
+  "integritySha256": "afae205acd1ea69ca38177ccb1ad6cef3fc228058b2dab611376fb180326b6e2"
 }

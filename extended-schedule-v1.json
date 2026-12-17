@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T17:15:21Z",
+  "generatedAt": "2026-12-17T03:20:05.955Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4538,6 +4538,32 @@
       "note": "12/12 17:30公演。12/12 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26121202/",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/502184384",
       "checkedAt": "2026-12-12T17:15:21Z"
+    },
+    {
+      "id": "morningmusume-oda-sakura-ebook-20261217",
+      "artistId": "morningmusume",
+      "title": "小田さくら ラスト写真集「さくら」電子版配信",
+      "start": "2026-12-17",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "対象電子書店",
+      "note": "電子版3,520円。配信開始時刻は未確認。",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21426/",
+      "checkedAt": "2026-12-17T03:20:05.955Z"
+    },
+    {
+      "id": "morningmusume-oda-sakura-ebook-fair-close-20261230",
+      "artistId": "morningmusume",
+      "title": "小田さくら 既刊電子写真集20%OFFフェア最終日",
+      "start": "2026-12-30",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "対象電子書店",
+      "note": "12/17〜12/30。対象5作品。実施書店と締切時刻は各ストアで確認。",
+      "sourceUrl": "https://helloproject.com/morningmusume/news/21426/",
+      "checkedAt": "2026-12-17T03:20:05.955Z"
     }
   ]
 }
