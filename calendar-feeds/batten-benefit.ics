@@ -529,6 +529,41 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-47b5593a6d011120e8b44032d3e70a0d37645bd74c9d2a24c25f833456110
+ a23@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261217T051151Z
+CREATED:20261217T051151Z
+LAST-MODIFIED:20261217T051151Z
+SEQUENCE:0
+DTSTART:20270115T150000Z
+SUMMARY:MIXING BUILD Vol.2 当日券発売（残席がある場合）
+DESCRIPTION:残席がある券種のみ販売。当日料金は各券種+50
+ 0円。\n本人側の公式発表で確認。\nhttps://battengirls.com/con
+ tents/1139093\nhttps://eplus.jp/linklplanet/
+LOCATION:イープラス
+URL:https://battengirls.com/contents/1139093
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-6221e04d0d59474f1d1dd73a9f87cc22adbcd4964167efee7316b42885e75
+ 568@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261217T051151Z
+CREATED:20261217T051151Z
+LAST-MODIFIED:20261217T051151Z
+SEQUENCE:0
+DTSTART:20261217T110000Z
+SUMMARY:MIXING BUILD Vol.2 一般先着発売
+DESCRIPTION:一般先着。一般4\,000円、前方8\,000円、別途ドリ
+ ンク代。終了時刻未確認。https://eplus.jp/linklplanet/\n本人
+ 側の公式発表で確認。\nhttps://battengirls.com/contents/1139093\n
+ https://eplus.jp/linklplanet/
+LOCATION:イープラス
+URL:https://battengirls.com/contents/1139093
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-3e4e43950c1899f6a427a957c06875c02f96c4a655494622767af114e09ca
  7f8@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261217T011756Z

@@ -1295,18 +1295,53 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-27108d14fe83464bfc950269668b654cc016a0d610593f73977f555b43923
  920@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261217T032005Z
+DTSTAMP:20261217T051151Z
 CREATED:20261217T032005Z
-LAST-MODIFIED:20261217T032005Z
+LAST-MODIFIED:20261217T051151Z
+SEQUENCE:1
+DTSTART:20270116T040000Z
+SUMMARY:LINKL PLANET Presents MIXING BUILD Vol.2
+DESCRIPTION:12:15開場、13:00開演。柳美舞は欠席。一般4\,000
+ 円、前方8\,000円、別途ドリンク代。終演・出演時刻は
+ 未確認。\n本人側の公式発表で確認。\nhttps://battengirls.co
+ m/contents/1139093\nhttps://battengirls.com/contents/1139094\nhttps://eplu
+ s.jp/linklplanet/
+LOCATION:恵比寿 The Garden Hall
+URL:https://battengirls.com/contents/1139093
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-47b5593a6d011120e8b44032d3e70a0d37645bd74c9d2a24c25f833456110
+ a23@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261217T051151Z
+CREATED:20261217T051151Z
+LAST-MODIFIED:20261217T051151Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20270116
-SUMMARY:LINKL PLANET Presents MIXING BUILD Vol.2（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n公式ニュースと1月カレンダーで出演日を確認。開
- 演・会場・受付詳細は未確認。\n本人側の公式発表で確
- 認。\nhttps://battengirls.com/contents/1139093\nhttps://battengirls.com/
- vertical_calendar/2027/1
-LOCATION:
+DTSTART:20270115T150000Z
+SUMMARY:MIXING BUILD Vol.2 当日券発売（残席がある場合）
+DESCRIPTION:残席がある券種のみ販売。当日料金は各券種+50
+ 0円。\n本人側の公式発表で確認。\nhttps://battengirls.com/con
+ tents/1139093\nhttps://eplus.jp/linklplanet/
+LOCATION:イープラス
+URL:https://battengirls.com/contents/1139093
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-6221e04d0d59474f1d1dd73a9f87cc22adbcd4964167efee7316b42885e75
+ 568@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261217T051151Z
+CREATED:20261217T051151Z
+LAST-MODIFIED:20261217T051151Z
+SEQUENCE:0
+DTSTART:20261217T110000Z
+SUMMARY:MIXING BUILD Vol.2 一般先着発売
+DESCRIPTION:一般先着。一般4\,000円、前方8\,000円、別途ドリ
+ ンク代。終了時刻未確認。https://eplus.jp/linklplanet/\n本人
+ 側の公式発表で確認。\nhttps://battengirls.com/contents/1139093\n
+ https://eplus.jp/linklplanet/
+LOCATION:イープラス
 URL:https://battengirls.com/contents/1139093
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
