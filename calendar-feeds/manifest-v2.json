@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "mercirelease-format-2026-12-16T23:08:29.196Z",
-  "dataGeneratedAt": "2026-12-16T23:08:29.196Z",
+  "dataVersion": "official-details-2026-12-17T01:17:56.008Z",
+  "dataGeneratedAt": "2026-12-17T01:17:56.008Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "2abe1ab7910482a5d58313557f6d070af8a6ff0563f96b1551f60ffc26c714a8",
+  "inputSha256": "1c0478d4f3bef61cd016c8b87f89191c2a7869ceb5a2fcf1cad0f16855e07605",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -68,7 +68,7 @@
       "path": "calendar-feeds/re-ge-all.ics",
       "count": 89,
       "omittedUnknownDate": 0,
-      "sha256": "9b0deaf4f504b903dc92fcf620cc32f2d0b1f4eb500346b60ef86e8cc556bd80"
+      "sha256": "e7dfbd6e63f16102b2baa7b8fd9cd7a0ebb6e7e0296407baa8f6918c284526ac"
     },
     {
       "id": "re-ge-live",
@@ -78,7 +78,7 @@
       "path": "calendar-feeds/re-ge-live.ics",
       "count": 18,
       "omittedUnknownDate": 0,
-      "sha256": "3ca3a43d7cee8bb57d82e1efc73fd6504db445a2a1cd3d01fd318e9fbfd739a9"
+      "sha256": "6f4f92eb8dc6c3fd5c3f3c9805fc95a4eee098456d9c79ba92cefa6b02282723"
     },
     {
       "id": "re-ge-benefit",
@@ -98,7 +98,7 @@
       "path": "calendar-feeds/re-ge-media.ics",
       "count": 22,
       "omittedUnknownDate": 0,
-      "sha256": "d19240afb8801e8616314b15a38a36341cce8956e860dd44e860a356fde0535d"
+      "sha256": "12ce65ec5866ebb48e94c3d54670816d0a23f22015bfb8507c85b5ee2c8c90d7"
     },
     {
       "id": "re-ge-other",

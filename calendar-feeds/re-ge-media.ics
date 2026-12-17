@@ -25,19 +25,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-57738f66f1715f627a873c98e3ad2e5643c91a80cb399d91df98b0ffab311
  89a@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261215T124612Z
+DTSTAMP:20261217T011756Z
 CREATED:20261215T124612Z
-LAST-MODIFIED:20261215T124612Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261220
-SUMMARY:オンラインお話し会Talkport（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n本人公式スケジュールの日付を確認。開始・終了時
- 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
- 細のイベント日付属性・見出し・カテゴリ。公開日を
- 開催日として使用していません。\nhttps://re-ge.com/schedule/
- item-862/
-LOCATION:
+LAST-MODIFIED:20261217T011756Z
+SEQUENCE:1
+DTSTART:20261220T050000Z
+DTEND:20261220T074500Z
+SUMMARY:オンラインお話し会Talkport
+DESCRIPTION:1枠60秒・3\,000円。12/16 18:00販売開始。メンバー
+ 別の時間は公式詳細を参照。\n本人公式の実施日時を確
+ 認。\nhttps://re-ge.com/schedule/item-862/
+LOCATION:Talkport
 URL:https://re-ge.com/schedule/item-862/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
