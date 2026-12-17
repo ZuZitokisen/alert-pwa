@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "mercirelease-format-2026-12-16T23:08:29.196Z",
-  "dataGeneratedAt": "2026-12-16T23:08:29.196Z",
-  "inputSha256": "073b8ee1ff67b4e356b2af057cfdee01edeb86bf98507d5f48d783db426dc8ee",
+  "dataVersion": "official-details-2026-12-17T01:17:56.008Z",
+  "dataGeneratedAt": "2026-12-17T01:17:56.008Z",
+  "inputSha256": "da4cf51d6dff988e35d11ca1dead08720453e75be825dfd0facff9b8afd9bc39",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -556,6 +556,38 @@
       "memberships": [
         "batten-all",
         "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-chupi-online-sign-20261219\"]",
+      "uid": "public-v1-5ddb3c135177dbd116d373d285987c3ed909087edf5fb0e91df32f64d564dd26@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-chupi-online-sign-20261219",
+        "category": "live",
+        "title": "「ちゅぴ」オンラインサイン会",
+        "start": "2026-12-19T17:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オンライン",
+        "publicNote": "希山・逢里→蒼井→柳→春乃→日南→上田。終了時刻は未発表。\n本人公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1138229"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-17T01:17:56.008Z",
+      "modified": "2026-12-17T01:17:56.008Z",
+      "lastTiming": {
+        "start": "2026-12-19T17:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-live"
       ]
     },
     {
@@ -2301,6 +2333,41 @@
       "memberships": [
         "batten-all",
         "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-momoiro-utagassen-20261231-general-close\"]",
+      "uid": "public-v1-3e4e43950c1899f6a427a957c06875c02f96c4a655494622767af114e09ca7f8@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-momoiro-utagassen-20261231-general-close",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 一般発売締切",
+        "start": "2026-12-24T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イープラス",
+        "publicNote": "12/31 有明アリーナ公演。一般発売は12/15 18:00から先着。予定枚数に達し次第終了。\n出演は本人公式、販売期間は主催者・イープラスで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1134648",
+          "https://eplus.jp/sf/detail/0424190001-P0030255?P1=0402&P59=1&P6=001",
+          "https://www.momoclo.net/archives/news/261214_02"
+        ],
+        "sourceUrl": "https://eplus.jp/sf/detail/0424190001-P0030255?P1=0402&P59=1&P6=001"
+      },
+      "sequence": 0,
+      "created": "2026-12-17T01:17:56.008Z",
+      "modified": "2026-12-17T01:17:56.008Z",
+      "lastTiming": {
+        "start": "2026-12-24T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
       ]
     },
     {
@@ -10911,15 +10978,17 @@
         "end": "2027-01-23T17:00:00+09:00",
         "allDay": false,
         "location": "アリーナ立川立飛",
-        "publicNote": "12:00開場、13:00開演、17:00終演予定。個別出演時刻未発表。大人9900円。\n主催者の出演者一覧に掲載。本人側の個別発表未確認。",
-        "status": "possible",
+        "publicNote": "12:00開場、13:00開演、17:00終演予定。個別出演時刻未発表。大人9900円。\n本人公式スケジュールと主催者の出演者一覧で確認。",
+        "status": "confirmed",
         "sourceUrls": [
-          "https://entame.knt.co.jp/tour/2027/01/starplanet_2027/"
-        ]
+          "https://entame.knt.co.jp/tour/2027/01/starplanet_2027/",
+          "https://re-ge.com/schedule/item-852/"
+        ],
+        "sourceUrl": "https://re-ge.com/schedule/item-852/"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-30T11:21:30Z",
-      "modified": "2026-11-30T11:21:30Z",
+      "modified": "2026-12-17T01:17:56.008Z",
       "lastTiming": {
         "start": "2027-01-23T13:00:00+09:00",
         "end": "2027-01-23T17:00:00+09:00",
@@ -11105,22 +11174,22 @@
         "id": "re-ge-hourly-official-item-862",
         "category": "media",
         "title": "オンラインお話し会Talkport",
-        "start": "2026-12-20",
-        "end": null,
+        "start": "2026-12-20T14:00:00+09:00",
+        "end": "2026-12-20T16:45:00+09:00",
         "allDay": false,
-        "location": "",
-        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "location": "Talkport",
+        "publicNote": "1枠60秒・3,000円。12/16 18:00販売開始。メンバー別の時間は公式詳細を参照。\n本人公式の実施日時を確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://re-ge.com/schedule/item-862/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-15T12:46:12.355Z",
-      "modified": "2026-12-15T12:46:12.355Z",
+      "modified": "2026-12-17T01:17:56.008Z",
       "lastTiming": {
-        "start": "2026-12-20",
-        "end": null,
+        "start": "2026-12-20T14:00:00+09:00",
+        "end": "2026-12-20T16:45:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -17767,6 +17836,38 @@
       "memberships": [
         "tohokusan-all",
         "tohokusan-other"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-ritsuki-idol-uta-20270114\"]",
+      "uid": "public-v1-081b23e490cf1e5014e8dcaf0883a76e64dbc339caa2dc26413b3894acd53033@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-ritsuki-idol-uta-20270114",
+        "category": "live",
+        "title": "律月ひかる出演「アイドル歌会@2027新春スペシャル」",
+        "start": "2027-01-14T19:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "表参道GROUND",
+        "publicNote": "18:00開場。\n本人公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1138940"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-17T01:17:56.008Z",
+      "modified": "2026-12-17T01:17:56.008Z",
+      "lastTiming": {
+        "start": "2027-01-14T19:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
       ]
     },
     {
@@ -28823,5 +28924,5 @@
       ]
     }
   ],
-  "integritySha256": "13d40d9d833cd155e651718ab01a4325dabbe09cc9aa6e76976684da6ba8fbc4"
+  "integritySha256": "4729a7c77b4f91512bb40f26b85252dfcf77b74bc413836da0bbc3feccd859bb"
 }

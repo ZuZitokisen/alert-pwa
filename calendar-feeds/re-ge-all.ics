@@ -24,20 +24,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-a124f6ca49ee0bf91b4cadf4b2e972a59f909c93547f6f3ccb8eb94c3f84f
  51a@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261130T112130Z
+DTSTAMP:20261217T011756Z
 CREATED:20261130T112130Z
-LAST-MODIFIED:20261130T112130Z
-SEQUENCE:0
+LAST-MODIFIED:20261217T011756Z
+SEQUENCE:1
 DTSTART:20270123T040000Z
 DTEND:20270123T080000Z
-SUMMARY:スタプラFuture Culture Festival（かも？）
+SUMMARY:スタプラFuture Culture Festival
 DESCRIPTION:12:00開場、13:00開演、17:00終演予定。個別出演時
- 刻未発表。大人9900円。\n主催者の出演者一覧に掲載。
- 本人側の個別発表未確認。\nhttps://entame.knt.co.jp/tour/2027/0
- 1/starplanet_2027/
+ 刻未発表。大人9900円。\n本人公式スケジュールと主催
+ 者の出演者一覧で確認。\nhttps://entame.knt.co.jp/tour/2027/01/s
+ tarplanet_2027/\nhttps://re-ge.com/schedule/item-852/
 LOCATION:アリーナ立川立飛
-URL:https://entame.knt.co.jp/tour/2027/01/starplanet_2027/
-STATUS:TENTATIVE
+URL:https://re-ge.com/schedule/item-852/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -138,19 +138,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-57738f66f1715f627a873c98e3ad2e5643c91a80cb399d91df98b0ffab311
  89a@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261215T124612Z
+DTSTAMP:20261217T011756Z
 CREATED:20261215T124612Z
-LAST-MODIFIED:20261215T124612Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261220
-SUMMARY:オンラインお話し会Talkport（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n本人公式スケジュールの日付を確認。開始・終了時
- 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
- 細のイベント日付属性・見出し・カテゴリ。公開日を
- 開催日として使用していません。\nhttps://re-ge.com/schedule/
- item-862/
-LOCATION:
+LAST-MODIFIED:20261217T011756Z
+SEQUENCE:1
+DTSTART:20261220T050000Z
+DTEND:20261220T074500Z
+SUMMARY:オンラインお話し会Talkport
+DESCRIPTION:1枠60秒・3\,000円。12/16 18:00販売開始。メンバー
+ 別の時間は公式詳細を参照。\n本人公式の実施日時を確
+ 認。\nhttps://re-ge.com/schedule/item-862/
+LOCATION:Talkport
 URL:https://re-ge.com/schedule/item-862/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
