@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-17T05:11:51.005Z",
-  "dataGeneratedAt": "2026-12-17T05:11:51.005Z",
+  "dataVersion": "hourly-2026-12-18T15:58:39.590Z",
+  "dataGeneratedAt": "2026-12-18T15:58:39.590Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "fe20ecf2e2885635e52239c11a49869b4ef666843e35533a1752b215cd2ef8b8",
+  "inputSha256": "c9abd6650df0ec349dab66d13e393e063867bbc7dfc43c0e11abb6bfa6babcbf",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all.ics",
-      "count": 89,
+      "count": 90,
       "omittedUnknownDate": 0,
-      "sha256": "e7dfbd6e63f16102b2baa7b8fd9cd7a0ebb6e7e0296407baa8f6918c284526ac"
+      "sha256": "e9ea7f98e14599a85a43cc0f1b140997c9230238abfacf1950af7a460b594436"
     },
     {
       "id": "re-ge-live",
@@ -76,9 +76,9 @@
       "category": "live",
       "label": "RE-GE / ライブ・イベント",
       "path": "calendar-feeds/re-ge-live.ics",
-      "count": 18,
+      "count": 19,
       "omittedUnknownDate": 0,
-      "sha256": "6f4f92eb8dc6c3fd5c3f3c9805fc95a4eee098456d9c79ba92cefa6b02282723"
+      "sha256": "f5140fdce1bfb40092ac72924e64051d35a221f7ada6d99cdf43a019b587f5eb"
     },
     {
       "id": "re-ge-benefit",

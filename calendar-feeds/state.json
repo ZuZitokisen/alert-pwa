@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-17T05:11:51.005Z",
-  "dataGeneratedAt": "2026-12-17T05:11:51.005Z",
-  "inputSha256": "fe20ecf2e2885635e52239c11a49869b4ef666843e35533a1752b215cd2ef8b8",
+  "dataVersion": "hourly-2026-12-18T15:58:39.590Z",
+  "dataGeneratedAt": "2026-12-18T15:58:39.590Z",
+  "inputSha256": "c9abd6650df0ec349dab66d13e393e063867bbc7dfc43c0e11abb6bfa6babcbf",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -11353,6 +11353,38 @@
       "modified": "2026-12-16T08:11:12.528Z",
       "lastTiming": {
         "start": "2027-01-30",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-live"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-hourly-official-item-873\"]",
+      "uid": "public-v1-710637e9adbf3f446c367572f35724101d1533311923e1c8c35cec38339b0363@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-hourly-official-item-873",
+        "category": "live",
+        "title": "『GiRLS POWER LiVE supported by STARIGHT』",
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/schedule/item-873/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-18T15:58:39.590Z",
+      "modified": "2026-12-18T15:58:39.590Z",
+      "lastTiming": {
+        "start": "2027-01-19",
         "end": null,
         "allDay": false
       },
@@ -29152,5 +29184,5 @@
       ]
     }
   ],
-  "integritySha256": "0ef22818d0a4e14164caac6ce190ef2c6b0b3736fe4c982b9d37133132e40985"
+  "integritySha256": "560232ded20962f5f91de2142bff96522a572078c7fa77aaaf197f457795b847"
 }
