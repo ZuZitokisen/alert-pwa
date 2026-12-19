@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T03:20:05.955Z",
+  "generatedAt": "2026-12-19T17:18:32Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4564,6 +4564,71 @@
       "note": "12/17〜12/30。対象5作品。実施書店と締切時刻は各ストアで確認。",
       "sourceUrl": "https://helloproject.com/morningmusume/news/21426/",
       "checkedAt": "2026-12-17T03:20:05.955Z"
+    },
+    {
+      "id": "juicejuice-danbara-sound-inn-s-20261220",
+      "artistId": "juicejuice",
+      "title": "段原瑠々 BS-TBS「Sound Inn S」",
+      "start": "2026-12-20T18:00:00+09:00",
+      "end": "2026-12-20T19:00:00+09:00",
+      "category": "TV",
+      "location": "BS-TBS",
+      "note": "Juice=Juice公式の放送枠。",
+      "sourceUrl": "https://helloproject.com/juicejuice/",
+      "status": "confirmed",
+      "checkedAt": "2026-12-19T17:18:32Z"
+    },
+    {
+      "id": "juicejuice-cdtv-20261221",
+      "artistId": "juicejuice",
+      "title": "TBS「CDTVライブ！ライブ！」",
+      "start": "2026-12-21T18:00:00+09:00",
+      "end": "2026-12-21T22:00:00+09:00",
+      "category": "TV",
+      "location": "TBS",
+      "note": "番組全体の放送枠。Juice=Juiceの出演時刻は未発表。",
+      "sourceUrl": "https://helloproject.com/juicejuice/",
+      "status": "confirmed",
+      "checkedAt": "2026-12-19T17:18:32Z"
+    },
+    {
+      "id": "monaki-london-hearts-20261222",
+      "artistId": "monaki",
+      "title": "テレビ朝日「ロンドンハーツ」太夫フェス2026",
+      "start": "2026-12-22T23:15:00+09:00",
+      "end": null,
+      "category": "TV",
+      "location": "テレビ朝日",
+      "note": "公式は23:15開始と60分拡大SPを告知。出演時刻は未発表。",
+      "sourceUrl": "https://monaki.jp/news/detail/99711",
+      "status": "confirmed",
+      "checkedAt": "2026-12-19T17:18:32Z"
+    },
+    {
+      "id": "monaki-bs-nihon-no-uta-application-end-20270117",
+      "artistId": "monaki",
+      "title": "NHK BS「新・BS日本のうた」公開収録 観覧申込締切",
+      "start": "2027-01-17T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "location": "NHK",
+      "note": "2/18 ハーモニーホール座間の公開収録。観覧無料、事前申込制。",
+      "sourceUrl": "https://monaki.jp/news/detail/99713",
+      "status": "confirmed",
+      "checkedAt": "2026-12-19T17:18:32Z"
+    },
+    {
+      "id": "monaki-bs-nihon-no-uta-recording-20270218",
+      "artistId": "monaki",
+      "title": "NHK BS「新・BS日本のうた」公開収録",
+      "start": "2027-02-18T18:30:00+09:00",
+      "end": "2027-02-18T20:30:00+09:00",
+      "category": "LIVE",
+      "location": "ハーモニーホール座間",
+      "note": "開場17:50、終演は予定。放送日は未定。",
+      "sourceUrl": "https://monaki.jp/news/detail/99713",
+      "status": "confirmed",
+      "checkedAt": "2026-12-19T17:18:32Z"
     }
   ]
 }
