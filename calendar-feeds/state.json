@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-0015-streams-and-tickets",
-  "dataGeneratedAt": "2026-12-19T15:17:50Z",
-  "inputSha256": "4ae25d8114b877382f6f2f9051447acd888731342b6fda6434f668d250360878",
+  "dataVersion": "official-details-2026-12-20-0415-oneloveoneheart",
+  "dataGeneratedAt": "2026-12-19T19:20:44Z",
+  "inputSha256": "25fa58bb2ba9c516d18dada618833c83b8108406f90f8451066548e7944621d4",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -10690,22 +10690,24 @@
         "source": "curated-calendar",
         "id": "oneloveoneheart-release-2026-12-20",
         "category": "live",
-        "title": "愛の証明 リリースイベント",
-        "start": "2026-12-20",
+        "title": "「愛の証明」リリースイベント＆ISSHIN’S BIRTHDAY EVENT",
+        "start": "2026-12-20T13:30:00+09:00",
         "end": null,
         "allDay": false,
-        "location": "ららぽーと立川立飛",
-        "publicNote": "日程・開催地のみ公式発表。開始時刻、特典会内容、購入受付などの詳細は未発表。\n本人側の公式発表で確認。時刻未発表は日付のみ。",
+        "location": "ららぽーと立川立飛 2Fイベント広場",
+        "publicNote": "商品販売10:00、優先入場集合13:00、ミニライブ13:30、特典会14:30頃。ミニライブは観覧フリー。終演時刻は未発表。\n本人側の公式個別告知で確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://5th.oneloveoneheart.jp/"
-        ]
+          "https://5th.oneloveoneheart.jp/",
+          "https://oneloveoneheart.jp/news/news-7543/"
+        ],
+        "sourceUrl": "https://oneloveoneheart.jp/news/news-7543/"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-18T06:20:10Z",
-      "modified": "2026-11-18T06:20:10Z",
+      "modified": "2026-12-19T19:20:44Z",
       "lastTiming": {
-        "start": "2026-12-20",
+        "start": "2026-12-20T13:30:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -30194,5 +30196,5 @@
       ]
     }
   ],
-  "integritySha256": "4ed63cae1f306fa57b0bc47d3415180eddbaa725700cf376118d60f92d920765"
+  "integritySha256": "7f788d87bbf9208953e95c0d951b5bff79013f70a3496a4702a9746cc5c79013"
 }

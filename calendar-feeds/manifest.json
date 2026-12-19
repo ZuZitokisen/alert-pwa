@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-0015-streams-and-tickets",
-  "dataGeneratedAt": "2026-12-19T15:17:50Z",
+  "dataVersion": "official-details-2026-12-20-0415-oneloveoneheart",
+  "dataGeneratedAt": "2026-12-19T19:20:44Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "b313762c86ed1cce33039efb2d33d043d4893b60003e9c33ac131b05eac811c1",
+  "inputSha256": "654e21c02489070c6456fde04604229ac92bbb295d5d2114be7d86791fb26a40",
   "feeds": [
     {
       "id": "tokisen-all",

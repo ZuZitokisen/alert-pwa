@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-20-0015-streams-and-tickets",
-  "generatedAt": "2026-12-19T15:17:50Z",
+  "version": "official-details-2026-12-20-0415-oneloveoneheart",
+  "generatedAt": "2026-12-19T19:20:44Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -12661,25 +12661,49 @@
       "id": "oneloveoneheart-release-2026-12-20",
       "source": "curated-calendar",
       "artistId": "oneloveoneheart",
-      "title": "愛の証明 リリースイベント",
-      "start": "2026-12-20",
+      "title": "「愛の証明」リリースイベント＆ISSHIN’S BIRTHDAY EVENT",
+      "start": "2026-12-20T13:30:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
-      "location": "ららぽーと立川立飛",
-      "note": "日程・開催地のみ公式発表。開始時刻、特典会内容、購入受付などの詳細は未発表。",
-      "evidence": "本人側の公式発表で確認。時刻未発表は日付のみ。",
-      "sourceUrl": "https://5th.oneloveoneheart.jp/",
+      "location": "ららぽーと立川立飛 2Fイベント広場",
+      "note": "商品販売10:00、優先入場集合13:00、ミニライブ13:30、特典会14:30頃。ミニライブは観覧フリー。終演時刻は未発表。",
+      "evidence": "本人側の公式個別告知で確認。",
+      "sourceUrl": "https://oneloveoneheart.jp/news/news-7543/",
       "sources": [
+        {
+          "url": "https://oneloveoneheart.jp/news/news-7543/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T19:20:44Z"
+        },
         {
           "url": "https://5th.oneloveoneheart.jp/",
           "type": "artist_official",
           "checkedAt": "2026-11-18T06:18:35.860957Z"
         }
       ],
-      "checkedAt": "2026-11-18T06:18:35.860957Z",
-      "timings": [],
+      "checkedAt": "2026-12-19T19:20:44Z",
+      "timings": [
+        {
+          "label": "商品販売開始",
+          "kind": "ticket_sales_start",
+          "at": "2026-12-20T10:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "優先入場集合",
+          "kind": "reception_start",
+          "at": "2026-12-20T13:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "ミニライブ開始",
+          "kind": "event_start",
+          "at": "2026-12-20T13:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
       "deadline": null,
       "revision": 1,
       "present": true,
