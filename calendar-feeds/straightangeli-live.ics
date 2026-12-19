@@ -50,18 +50,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-b67b5d64ce6de77d3869b2d065d018b1d846f3b23238b04de28c7681b531d
  0b7@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261112T042817Z
+DTSTAMP:20261219T131706Z
 CREATED:20261112T042817Z
-LAST-MODIFIED:20261112T042817Z
-SEQUENCE:0
+LAST-MODIFIED:20261219T131706Z
+SEQUENCE:1
 DTSTART:20261225T100000Z
 SUMMARY:メジャーデビュー記念！全国ごあいさつフリーラ
  イブツアー Christmas party!!
-DESCRIPTION:その他の詳細・終了時刻は後日発表。\n本人公
- 式サイトの掲載を確認。時刻の意味や未発表事項は注
- 記に記載。\nhttps://straight-angeli.com/schedule/item-1301/
+DESCRIPTION:ミニライブ＋特典会。16:30販売、18:30集合、18:40
+ 優先入場、18:50フリー入場、19:00開演。終了時刻は未発
+ 表。\n本人公式サイトの掲載を確認。時刻の意味や未発
+ 表事項は注記に記載。\nhttps://straight-angeli.com/news/item-1405
+ /\nhttps://straight-angeli.com/schedule/item-1301/
 LOCATION:タワーレコード渋谷店 B1F CUTUP STUDIO
-URL:https://straight-angeli.com/schedule/item-1301/
+URL:https://straight-angeli.com/news/item-1405/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
