@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-19-0415-ebichu",
-  "dataGeneratedAt": "2026-12-18T19:15:00Z",
+  "dataVersion": "official-details-2026-12-19-2015-fc-batten",
+  "dataGeneratedAt": "2026-12-19T11:21:37Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "a1bc0c224159b2db9bb37f5672ffac1ca0f15b9f11e0375460dc219f58e630ae",
+  "inputSha256": "d53666ae96a8bf96644cf8a509109b8c6c435c0f5c5f9934814721b67315afb1",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 315,
+      "count": 317,
       "omittedUnknownDate": 10,
-      "sha256": "f743bc71684df822d5c354cf107b1e14c52c888c5b0b81d186dd5364c4a17d97"
+      "sha256": "172f9689a972c94e9828ef0e76dc2b699b5082f730be75da2d7452875f7a1097"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit-alerts.ics",
-      "count": 142,
+      "count": 143,
       "omittedUnknownDate": 5,
-      "sha256": "75d90ddde946ffd83b0ad4bb0b6c3cee90bf51d261080a5d9a24c92c9d942a0b"
+      "sha256": "41076397927b12f5bb008f68328d09038d9bb56d68970ed7691bbb615f1e139e"
     },
     {
       "id": "tokisen-media",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media-alerts.ics",
-      "count": 135,
+      "count": 136,
       "omittedUnknownDate": 2,
-      "sha256": "c7d1cc4dc5812fcdcf1148393c376f05bdef5efe84b56261e4f17659b314df11"
+      "sha256": "a63ea47866124bea46fd726b3eca65ad323846f5a6c159925074991dca5d07b1"
     },
     {
       "id": "tokisen-other",
@@ -318,7 +318,7 @@
       "path": "calendar-feeds/batten-all-alerts.ics",
       "count": 116,
       "omittedUnknownDate": 0,
-      "sha256": "4a0bbec0ebb22fde569c31824c7e8637a5b2af4baa11a3b24959264fa79405a2"
+      "sha256": "c8aaa7317b47172952be17a37cbceebbed383b0f1c3b9659c7f93fc95646bfb6"
     },
     {
       "id": "batten-live",
@@ -328,7 +328,7 @@
       "path": "calendar-feeds/batten-live-alerts.ics",
       "count": 37,
       "omittedUnknownDate": 0,
-      "sha256": "f3e71c7caf094e3365be8ec191ac944fb443d0ebad0f7e727c453e24795ae4a8"
+      "sha256": "3a850b102614d3282e7069185565b30a3f109f95e7ca2c8ce47ee309cbfc47d6"
     },
     {
       "id": "batten-benefit",

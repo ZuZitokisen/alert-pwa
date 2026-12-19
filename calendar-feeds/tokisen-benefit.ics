@@ -60,6 +60,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-fffc1257be7772a1b4465b7e56bbbe392707d6cc15fefe8fcedfc3bcf7f8c
+ 5ab@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261219T112137Z
+CREATED:20261219T112137Z
+LAST-MODIFIED:20261219T112137Z
+SEQUENCE:0
+DTSTART:20261223T060000Z
+SUMMARY:アジアツアー VIP付き宿泊パック FC抽選締切
+DESCRIPTION:香港・台北・ソウルが対象。航空券は別手配。
+ VIP券単体は後日販売予定、日時・価格未発表。受付12/19
+  18:00、当落12/24 20:00まで、入金12/29 15:00まで（日本時間
+ ）。\n本人側の公式発表で確認。\nhttps://iaa-t.com/feature/TO
+ KISEN27A/?RT_CD=A0511&S_CD=03\nhttps://toki-sen.com/contents/1139745
+LOCATION:FC公式サイト
+URL:https://toki-sen.com/contents/1139745
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-637c8710c6c3c4285979503970a1d4bc8dc29193844faf09027354dce8b0e
  8e6@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261125T111857Z
