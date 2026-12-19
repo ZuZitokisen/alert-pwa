@@ -365,6 +365,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-4b177e0c6f84d9da310e75d8d32d175405f5559e9743ca6f118c465bd3d80
+ 543@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261219T151750Z
+CREATED:20261219T151750Z
+LAST-MODIFIED:20261219T151750Z
+SEQUENCE:0
+DTSTART:20261225T154000Z
+DTEND:20261225T170000Z
+SUMMARY:とっておきのクリスマスプレゼント！GIFT ～Girls Id
+ ol Festival Tokyo～ ダイジェスト
+DESCRIPTION:12/25深夜24:40〜26:00。出演場面の時刻・編集内容
+ は未発表。\n本人側の公式発表で確認。\nhttps://gift-idol.j
+ p/special.html\nhttps://www.shiritsuebichu.jp/media/97509/
+LOCATION:テレビ朝日（関東地区）
+URL:https://www.shiritsuebichu.jp/media/97509/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-78549b16387c976e3ed1dc118e0d32128b1322d42664fdedd36bee43a05d6
  9a2@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261129T152014Z

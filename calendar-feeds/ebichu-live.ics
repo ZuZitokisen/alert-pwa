@@ -230,14 +230,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-1cf41d97f787cf32efc8cc38f58667a8f3fcac559be454b0a38e0c3179fd8
  9ae@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261126T131454Z
+DTSTAMP:20261219T151750Z
 CREATED:20261121T011450Z
-LAST-MODIFIED:20261126T131454Z
-SEQUENCE:1
+LAST-MODIFIED:20261219T151750Z
+SEQUENCE:2
 DTSTART:20270206T090000Z
 SUMMARY:私立恵比寿中学 大学芸会2027「This is GR8」
 DESCRIPTION:出演者の変更告知は公式特設ページを確認。 
- イープラス3次抽選：11/26 12:00〜12/9 23:59。\n私立恵比寿
+ イープラス3次抽選：11/26 12:00〜12/9 23:59。 オフィシャル
+ 最終先行（抽選）：12/17 19:00〜12/22 23:59。\n私立恵比寿
  中学公式サイトで確認。\nhttps://www.shiritsuebichu.jp/news/1608
  2/\nhttps://www.shiritsuebichu.jp/this-is-gr8/
 LOCATION:東京ガーデンシアター
@@ -248,14 +249,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-6154396542894fea7952e609d7a571ed1da1803df1d142a567243e524cda9
  541@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261126T131454Z
+DTSTAMP:20261219T151750Z
 CREATED:20261121T011450Z
-LAST-MODIFIED:20261126T131454Z
-SEQUENCE:1
+LAST-MODIFIED:20261219T151750Z
+SEQUENCE:2
 DTSTART:20270207T070000Z
 SUMMARY:私立恵比寿中学 大学芸会2027「This is GR8」
 DESCRIPTION:出演者の変更告知は公式特設ページを確認。 
- イープラス3次抽選：11/26 12:00〜12/9 23:59。\n私立恵比寿
+ イープラス3次抽選：11/26 12:00〜12/9 23:59。 オフィシャル
+ 最終先行（抽選）：12/17 19:00〜12/22 23:59。\n私立恵比寿
  中学公式サイトで確認。\nhttps://www.shiritsuebichu.jp/news/1608
  2/\nhttps://www.shiritsuebichu.jp/this-is-gr8/
 LOCATION:東京ガーデンシアター
