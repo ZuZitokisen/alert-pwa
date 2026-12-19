@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-18T15:58:39.590Z",
-  "dataGeneratedAt": "2026-12-18T15:58:39.590Z",
-  "inputSha256": "c9abd6650df0ec349dab66d13e393e063867bbc7dfc43c0e11abb6bfa6babcbf",
+  "dataVersion": "official-details-2026-12-19-0415-ebichu",
+  "dataGeneratedAt": "2026-12-18T19:15:00Z",
+  "inputSha256": "a1bc0c224159b2db9bb37f5672ffac1ca0f15b9f11e0375460dc219f58e630ae",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -6003,6 +6003,102 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-kokubo-yuno-birthday-live-20270323\"]",
+      "uid": "public-v1-86646a950ab7a81b95427efe6354f232a8f1ebcf7e7628b30b80f5d739befb85@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-kokubo-yuno-birthday-live-20270323",
+        "category": "live",
+        "title": "小久保柚乃 生誕ソロライブ",
+        "start": "2027-03-23T19:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "Zepp DiverCity(TOKYO)",
+        "publicNote": "指定席6,900円・カメコ席12,000円（別途ドリンク代）。撮影は指定時間のみ。終演未発表。\n本人公式個別記事で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16332/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-18T19:15:00Z",
+      "modified": "2026-12-18T19:15:00Z",
+      "lastTiming": {
+        "start": "2027-03-23T19:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-kokubo-yuno-birthday-live-20270323-fc-close\"]",
+      "uid": "public-v1-6daa0db9aea271b607a8e6f75b57c4a7f8b2f2da89018b74e16229a1e591b710@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-kokubo-yuno-birthday-live-20270323-fc-close",
+        "category": "benefit",
+        "title": "小久保柚乃 生誕ソロライブ FC先行受付締切",
+        "start": "2027-01-05T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "FC先行は抽選。1人4枚まで。\n本人公式案内で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16332/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-18T19:15:00Z",
+      "modified": "2026-12-18T19:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-05T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-kokubo-yuno-birthday-live-20270323-fc-open\"]",
+      "uid": "public-v1-cde06a85364c7d1666a793084ed90ac2406a63f01043ebec26cabed605419baf@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-kokubo-yuno-birthday-live-20270323-fc-open",
+        "category": "benefit",
+        "title": "小久保柚乃 生誕ソロライブ FC先行受付開始",
+        "start": "2026-12-18T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "FC先行は抽選。1/5 23:59まで。1人4枚まで。\n本人公式個別記事で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16332/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-18T19:15:00Z",
+      "modified": "2026-12-18T19:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-18T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-kyoryujima-sakurai-20261222\"]",
       "uid": "public-v1-5e56c6934dbd1f654bf8ea8507431c0f88aad5ffaec0a74b294ab8cb7568bd8c@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -6015,15 +6111,15 @@
         "end": "2026-12-22T07:30:00+09:00",
         "allDay": false,
         "location": "TOKYO MX",
-        "publicNote": "桜井えまが声優として出演。\n私立恵比寿中学公式スケジュールで確認。",
-        "status": "confirmed",
+        "publicNote": "12/18更新：この日本語吹替版の放送は中止。TOKYO MXでは別作品を再放送。\n本人公式の中止告知。",
+        "status": "cancelled",
         "sourceUrls": [
-          "https://www.shiritsuebichu.jp/media/96774/"
+          "https://www.shiritsuebichu.jp/news/16222/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-21T13:15:16.638Z",
-      "modified": "2026-11-21T13:15:16.638Z",
+      "modified": "2026-12-18T19:15:00Z",
       "lastTiming": {
         "start": "2026-12-22T07:00:00+09:00",
         "end": "2026-12-22T07:30:00+09:00",
@@ -6047,15 +6143,15 @@
         "end": "2026-12-23T07:30:00+09:00",
         "allDay": false,
         "location": "TOKYO MX",
-        "publicNote": "桜井えまが声優として出演。\n私立恵比寿中学公式スケジュールで確認。",
-        "status": "confirmed",
+        "publicNote": "12/18更新：この日本語吹替版の放送は中止。TOKYO MXでは別作品を再放送。\n本人公式の中止告知。",
+        "status": "cancelled",
         "sourceUrls": [
-          "https://www.shiritsuebichu.jp/media/96775/"
+          "https://www.shiritsuebichu.jp/news/16222/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-21T13:15:16.638Z",
-      "modified": "2026-11-21T13:15:16.638Z",
+      "modified": "2026-12-18T19:15:00Z",
       "lastTiming": {
         "start": "2026-12-23T07:00:00+09:00",
         "end": "2026-12-23T07:30:00+09:00",
@@ -6079,15 +6175,15 @@
         "end": "2026-12-24T07:30:00+09:00",
         "allDay": false,
         "location": "TOKYO MX",
-        "publicNote": "桜井えまが声優として出演。\n私立恵比寿中学公式スケジュールで確認。",
-        "status": "confirmed",
+        "publicNote": "12/18更新：この日本語吹替版の放送は中止。TOKYO MXでは別作品を再放送。\n本人公式の中止告知。",
+        "status": "cancelled",
         "sourceUrls": [
-          "https://www.shiritsuebichu.jp/media/96776/"
+          "https://www.shiritsuebichu.jp/news/16222/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-21T13:15:16.638Z",
-      "modified": "2026-11-21T13:15:16.638Z",
+      "modified": "2026-12-18T19:15:00Z",
       "lastTiming": {
         "start": "2026-12-24T07:00:00+09:00",
         "end": "2026-12-24T07:30:00+09:00",
@@ -29184,5 +29280,5 @@
       ]
     }
   ],
-  "integritySha256": "560232ded20962f5f91de2142bff96522a572078c7fa77aaaf197f457795b847"
+  "integritySha256": "656bc39a4812c6abd3f2858e222680abc9ab4172a53796dfd79bb8dce2cb5e3a"
 }

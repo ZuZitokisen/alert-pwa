@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-18T15:58:39.590Z",
-  "generatedAt": "2026-12-18T15:58:39.590Z",
+  "version": "official-details-2026-12-19-0415-ebichu",
+  "generatedAt": "2026-12-18T19:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -16148,20 +16148,20 @@
       "start": "2026-12-22T07:00:00+09:00",
       "end": "2026-12-22T07:30:00+09:00",
       "allDay": false,
-      "status": "confirmed",
+      "status": "cancelled",
       "category": "TV",
       "location": "TOKYO MX",
-      "note": "桜井えまが声優として出演。",
-      "evidence": "私立恵比寿中学公式スケジュールで確認。",
-      "sourceUrl": "https://www.shiritsuebichu.jp/media/96774/",
+      "note": "12/18更新：この日本語吹替版の放送は中止。TOKYO MXでは別作品を再放送。",
+      "evidence": "本人公式の中止告知。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16222/",
       "sources": [
         {
-          "url": "https://www.shiritsuebichu.jp/media/96774/",
+          "url": "https://www.shiritsuebichu.jp/news/16222/",
           "type": "artist_official",
-          "checkedAt": "2026-11-21T13:15:16.638Z"
+          "checkedAt": "2026-12-18T05:12:00Z"
         }
       ],
-      "checkedAt": "2026-11-21T13:15:16.638Z",
+      "checkedAt": "2026-12-18T05:12:00Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -16176,20 +16176,20 @@
       "start": "2026-12-23T07:00:00+09:00",
       "end": "2026-12-23T07:30:00+09:00",
       "allDay": false,
-      "status": "confirmed",
+      "status": "cancelled",
       "category": "TV",
       "location": "TOKYO MX",
-      "note": "桜井えまが声優として出演。",
-      "evidence": "私立恵比寿中学公式スケジュールで確認。",
-      "sourceUrl": "https://www.shiritsuebichu.jp/media/96775/",
+      "note": "12/18更新：この日本語吹替版の放送は中止。TOKYO MXでは別作品を再放送。",
+      "evidence": "本人公式の中止告知。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16222/",
       "sources": [
         {
-          "url": "https://www.shiritsuebichu.jp/media/96775/",
+          "url": "https://www.shiritsuebichu.jp/news/16222/",
           "type": "artist_official",
-          "checkedAt": "2026-11-21T13:15:16.638Z"
+          "checkedAt": "2026-12-18T05:12:00Z"
         }
       ],
-      "checkedAt": "2026-11-21T13:15:16.638Z",
+      "checkedAt": "2026-12-18T05:12:00Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -16204,20 +16204,20 @@
       "start": "2026-12-24T07:00:00+09:00",
       "end": "2026-12-24T07:30:00+09:00",
       "allDay": false,
-      "status": "confirmed",
+      "status": "cancelled",
       "category": "TV",
       "location": "TOKYO MX",
-      "note": "桜井えまが声優として出演。",
-      "evidence": "私立恵比寿中学公式スケジュールで確認。",
-      "sourceUrl": "https://www.shiritsuebichu.jp/media/96776/",
+      "note": "12/18更新：この日本語吹替版の放送は中止。TOKYO MXでは別作品を再放送。",
+      "evidence": "本人公式の中止告知。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16222/",
       "sources": [
         {
-          "url": "https://www.shiritsuebichu.jp/media/96776/",
+          "url": "https://www.shiritsuebichu.jp/news/16222/",
           "type": "artist_official",
-          "checkedAt": "2026-11-21T13:15:16.638Z"
+          "checkedAt": "2026-12-18T05:12:00Z"
         }
       ],
-      "checkedAt": "2026-11-21T13:15:16.638Z",
+      "checkedAt": "2026-12-18T05:12:00Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -31762,6 +31762,117 @@
       "revision": 1,
       "present": true,
       "groupId": "re-ge-hourly-official-item-873"
+    },
+    {
+      "id": "ebichu-kokubo-yuno-birthday-live-20270323",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "小久保柚乃 生誕ソロライブ",
+      "start": "2027-03-23T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "Zepp DiverCity(TOKYO)",
+      "note": "指定席6,900円・カメコ席12,000円（別途ドリンク代）。撮影は指定時間のみ。終演未発表。",
+      "evidence": "本人公式個別記事で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16332/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16332/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-18T05:12:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-18T05:12:00Z",
+      "timings": [
+        {
+          "kind": "open",
+          "label": "開場",
+          "at": "2027-03-23T18:15:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "event_start",
+          "label": "開演",
+          "at": "2027-03-23T19:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-kokubo-yuno-birthday-live-20270323"
+    },
+    {
+      "id": "ebichu-kokubo-yuno-birthday-live-20270323-fc-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "小久保柚乃 生誕ソロライブ FC先行受付締切",
+      "start": "2027-01-05T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "FC先行は抽選。1人4枚まで。",
+      "evidence": "本人公式案内で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16332/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16332/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-18T05:12:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-18T05:12:00Z",
+      "timings": [
+        {
+          "kind": "application_deadline",
+          "label": "FC先行受付締切",
+          "at": "2027-01-05T23:59:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-kokubo-yuno-birthday-live-20270323"
+    },
+    {
+      "id": "ebichu-kokubo-yuno-birthday-live-20270323-fc-open",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "小久保柚乃 生誕ソロライブ FC先行受付開始",
+      "start": "2026-12-18T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "FC先行は抽選。1/5 23:59まで。1人4枚まで。",
+      "evidence": "本人公式個別記事で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16332/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16332/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-18T05:12:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-18T05:12:00Z",
+      "timings": [
+        {
+          "label": "FC先行受付開始",
+          "kind": "application_start",
+          "at": "2026-12-18T12:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-kokubo-yuno-birthday-live-20270323"
     }
   ],
   "notes": [

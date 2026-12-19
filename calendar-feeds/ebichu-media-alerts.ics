@@ -750,71 +750,59 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-5e56c6934dbd1f654bf8ea8507431c0f88aad5ffaec0a74b294ab8cb7568b
  d8c@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261121T131516Z
+DTSTAMP:20261218T191500Z
 CREATED:20261121T131516Z
-LAST-MODIFIED:20261121T131516Z
-SEQUENCE:0
+LAST-MODIFIED:20261218T191500Z
+SEQUENCE:1
 DTSTART:20261221T220000Z
 DTEND:20261221T223000Z
-SUMMARY:劇場版「恐竜島大冒険」日本語吹替版 第1回
-DESCRIPTION:桜井えまが声優として出演。\n私立恵比寿中学
- 公式スケジュールで確認。\nhttps://www.shiritsuebichu.jp/media/
- 96774/
+SUMMARY:劇場版「恐竜島大冒険」日本語吹替版 第1回（中
+ 止）
+DESCRIPTION:12/18更新：この日本語吹替版の放送は中止。TOKY
+ O MXでは別作品を再放送。\n本人公式の中止告知。\nhttps:
+ //www.shiritsuebichu.jp/news/16222/
 LOCATION:TOKYO MX
-URL:https://www.shiritsuebichu.jp/media/96774/
-STATUS:CONFIRMED
+URL:https://www.shiritsuebichu.jp/news/16222/
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:劇場版「恐竜島大冒険」日本語吹替版 第1回
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-14a208d34145c0a7923d202655febbdba1c120af54355c9784d9426fd685c
  5eb@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261121T131516Z
+DTSTAMP:20261218T191500Z
 CREATED:20261121T131516Z
-LAST-MODIFIED:20261121T131516Z
-SEQUENCE:0
+LAST-MODIFIED:20261218T191500Z
+SEQUENCE:1
 DTSTART:20261222T220000Z
 DTEND:20261222T223000Z
-SUMMARY:劇場版「恐竜島大冒険」日本語吹替版 第2回
-DESCRIPTION:桜井えまが声優として出演。\n私立恵比寿中学
- 公式スケジュールで確認。\nhttps://www.shiritsuebichu.jp/media/
- 96775/
+SUMMARY:劇場版「恐竜島大冒険」日本語吹替版 第2回（中
+ 止）
+DESCRIPTION:12/18更新：この日本語吹替版の放送は中止。TOKY
+ O MXでは別作品を再放送。\n本人公式の中止告知。\nhttps:
+ //www.shiritsuebichu.jp/news/16222/
 LOCATION:TOKYO MX
-URL:https://www.shiritsuebichu.jp/media/96775/
-STATUS:CONFIRMED
+URL:https://www.shiritsuebichu.jp/news/16222/
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:劇場版「恐竜島大冒険」日本語吹替版 第2回
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-a31a2d549fa4e4ab8f97c6ae622e9a1f8debca28087bd6d5cd5cdbd3fd6d8
  785@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261121T131516Z
+DTSTAMP:20261218T191500Z
 CREATED:20261121T131516Z
-LAST-MODIFIED:20261121T131516Z
-SEQUENCE:0
+LAST-MODIFIED:20261218T191500Z
+SEQUENCE:1
 DTSTART:20261223T220000Z
 DTEND:20261223T223000Z
-SUMMARY:劇場版「恐竜島大冒険」日本語吹替版 第3回
-DESCRIPTION:桜井えまが声優として出演。\n私立恵比寿中学
- 公式スケジュールで確認。\nhttps://www.shiritsuebichu.jp/media/
- 96776/
+SUMMARY:劇場版「恐竜島大冒険」日本語吹替版 第3回（中
+ 止）
+DESCRIPTION:12/18更新：この日本語吹替版の放送は中止。TOKY
+ O MXでは別作品を再放送。\n本人公式の中止告知。\nhttps:
+ //www.shiritsuebichu.jp/news/16222/
 LOCATION:TOKYO MX
-URL:https://www.shiritsuebichu.jp/media/96776/
-STATUS:CONFIRMED
+URL:https://www.shiritsuebichu.jp/news/16222/
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:劇場版「恐竜島大冒険」日本語吹替版 第3回
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-997b4be4fd4e4927c5a4c698ba02d41da49910fc89a80b600918824e3868f
