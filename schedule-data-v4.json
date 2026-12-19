@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-19-2015-fc-batten",
-  "generatedAt": "2026-12-19T11:21:37Z",
+  "version": "official-details-2026-12-19-2215-winter-release",
+  "generatedAt": "2026-12-19T13:17:06Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -10504,21 +10504,50 @@
       "status": "confirmed",
       "category": "EVENT",
       "location": "タワーレコード渋谷店 B1F CUTUP STUDIO",
-      "note": "その他の詳細・終了時刻は後日発表。",
+      "note": "ミニライブ＋特典会。16:30販売、18:30集合、18:40優先入場、18:50フリー入場、19:00開演。終了時刻は未発表。",
       "evidence": "本人公式サイトの掲載を確認。時刻の意味や未発表事項は注記に記載。",
-      "sourceUrl": "https://straight-angeli.com/schedule/item-1301/",
+      "sourceUrl": "https://straight-angeli.com/news/item-1405/",
       "sources": [
+        {
+          "url": "https://straight-angeli.com/news/item-1405/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        },
         {
           "url": "https://straight-angeli.com/schedule/item-1301/",
           "type": "artist_official_site",
           "checkedAt": "2026-11-12T13:10:22+09:00"
         }
       ],
-      "checkedAt": "2026-11-12T13:10:22+09:00",
+      "checkedAt": "2026-12-19T13:17:06Z",
       "timings": [
         {
-          "kind": "event_start",
+          "label": "販売開始",
+          "kind": "sales_start",
+          "at": "2026-12-25T16:30:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "集合",
+          "kind": "assembly",
+          "at": "2026-12-25T18:30:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "優先入場",
+          "kind": "priority_entry",
+          "at": "2026-12-25T18:40:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "フリー入場",
+          "kind": "free_entry",
+          "at": "2026-12-25T18:50:00+09:00",
+          "status": "confirmed"
+        },
+        {
           "label": "開演",
+          "kind": "event_start",
           "at": "2026-12-25T19:00:00+09:00",
           "status": "confirmed"
         }
@@ -22762,24 +22791,42 @@
       "source": "curated-calendar",
       "artistId": "re-ge",
       "title": "『GiRLS POWER LiVE supported by STARIGHT』",
-      "start": "2027-01-19",
+      "start": "2027-01-19T16:00:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "",
-      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "location": "Zepp DiverCity (TOKYO)",
+      "note": "開場15:00／開演16:00。RE-GEの出演時刻・公演の終了時刻は未確認。",
       "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
-      "sourceUrl": "https://re-ge.com/schedule/item-873/",
+      "sourceUrl": "https://re-ge.com/news/girls-power-live-supported-by-starlght/",
       "sources": [
+        {
+          "url": "https://re-ge.com/news/girls-power-live-supported-by-starlght/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        },
         {
           "url": "https://re-ge.com/schedule/item-873/",
           "type": "artist_official",
           "checkedAt": "2026-12-18T15:58:39.590Z"
         }
       ],
-      "checkedAt": "2026-12-18T15:58:39.590Z",
-      "timings": [],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [
+        {
+          "label": "開場",
+          "kind": "doors_open",
+          "at": "2027-01-19T15:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "開演",
+          "kind": "event_start",
+          "at": "2027-01-19T16:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
       "deadline": null,
       "revision": 1,
       "present": true,
@@ -22869,6 +22916,527 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-asia-vip-package-20261219"
+    },
+    {
+      "id": "tohokusan-gachikenage-kawasaki-20270109",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」リリース記念フリーライブ＆特典会",
+      "start": "2027-01-09T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "ラゾーナ川崎プラザ 2Fルーファ広場",
+      "note": "イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-01-09T15:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-kawasaki-20270109"
+    },
+    {
+      "id": "tohokusan-gachikenage-nagoya-20270110-part1",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」リリース記念フリーライブ＆特典会 第1部",
+      "start": "2027-01-10T13:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "ららぽーと名古屋みなとアクルス デカゴン",
+      "note": "イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-01-10T13:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-nagoya-20270110"
+    },
+    {
+      "id": "tohokusan-gachikenage-nagoya-20270110-part2",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」リリース記念フリーライブ＆特典会 第2部",
+      "start": "2027-01-10T16:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "ららぽーと名古屋みなとアクルス デカゴン",
+      "note": "イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-01-10T16:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-nagoya-20270110"
+    },
+    {
+      "id": "tohokusan-gachikenage-morinomiya-20270111-part1",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」リリース記念フリーライブ＆特典会 第1部",
+      "start": "2027-01-11T13:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "もりのみやキューズモールBASE 1F BASEパーク",
+      "note": "イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-01-11T13:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-morinomiya-20270111"
+    },
+    {
+      "id": "tohokusan-gachikenage-morinomiya-20270111-part2",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」リリース記念フリーライブ＆特典会 第2部",
+      "start": "2027-01-11T16:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "もりのみやキューズモールBASE 1F BASEパーク",
+      "note": "イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-01-11T16:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-morinomiya-20270111"
+    },
+    {
+      "id": "tohokusan-gachikenage-tachikawa-20270124",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」リリース記念フリーライブ＆特典会",
+      "start": "2027-01-24",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "ららぽーと立川立飛 2Fイベント広場",
+      "note": "開始時刻未発表。イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-tachikawa-20270124"
+    },
+    {
+      "id": "tohokusan-gachikenage-morioka-20270130",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」リリース記念フリーライブ＆特典会",
+      "start": "2027-01-30T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "イオンモール盛岡 1Fイーハトーブ広場",
+      "note": "イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-01-30T12:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-morioka-20270130"
+    },
+    {
+      "id": "tohokusan-gachikenage-tokyo-20270206",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」リリース記念フリーライブ＆特典会",
+      "start": "2027-02-06",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "",
+      "note": "会場は東京都内と発表。施設名は未発表。開始時刻未発表。イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-tokyo-20270206"
+    },
+    {
+      "id": "tohokusan-gachikenage-amami-20270220-part1",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」リリース記念フリーライブ＆特典会 第1部",
+      "start": "2027-02-20T13:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "セブンパーク天美 1F AMAMI STADIUM",
+      "note": "イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-02-20T13:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-amami-20270220"
+    },
+    {
+      "id": "tohokusan-gachikenage-amami-20270220-part2",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」リリース記念フリーライブ＆特典会 第2部",
+      "start": "2027-02-20T16:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "セブンパーク天美 1F AMAMI STADIUM",
+      "note": "イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-02-20T16:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-amami-20270220"
+    },
+    {
+      "id": "tohokusan-gachikenage-saitama-20270223-part1",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」リリース記念フリーライブ＆特典会 第1部",
+      "start": "2027-02-23T13:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "",
+      "note": "会場は埼玉県内と発表。施設名は未発表。イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-02-23T13:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-saitama-20270223"
+    },
+    {
+      "id": "tohokusan-gachikenage-saitama-20270223-part2",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」リリース記念フリーライブ＆特典会 第2部",
+      "start": "2027-02-23T16:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "",
+      "note": "会場は埼玉県内と発表。施設名は未発表。イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-02-23T16:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-saitama-20270223"
+    },
+    {
+      "id": "tohokusan-gachikenage-newyear",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」新春大特典会",
+      "start": "2027-01-17T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "シティホール＆ギャラリー五反田",
+      "note": "イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-01-17T12:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tohokusan-gachikenage-valentine",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」バレンタイン大特典会",
+      "start": "2027-02-13",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "新宿パークタワーホール",
+      "note": "開始時刻未発表。イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tohokusan-gachikenage-sign",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」YouTubeオンラインサイン会",
+      "start": "2027-01-31",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "YouTube",
+      "note": "開始時刻未発表。イベント詳細は後日発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139286",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tohokusan-gachikenage-release-20270310",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "3rdシングル「ガチ健気」発売",
+      "start": "2027-03-10",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "発売日。発売時刻は未発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1139285",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1139285",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T13:17:06Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T13:17:06Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [
