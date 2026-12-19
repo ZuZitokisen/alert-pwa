@@ -199,20 +199,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-710637e9adbf3f446c367572f35724101d1533311923e1c8c35cec38339b0
  363@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261218T155839Z
+DTSTAMP:20261219T131706Z
 CREATED:20261218T155839Z
-LAST-MODIFIED:20261218T155839Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270119
-SUMMARY:『GiRLS POWER LiVE supported by STARIGHT』（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n本人公式スケジュールの日付を確認。開始・終了時
- 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
- 細のイベント日付属性・見出し・カテゴリ。公開日を
- 開催日として使用していません。\nhttps://re-ge.com/schedule/
- item-873/
-LOCATION:
-URL:https://re-ge.com/schedule/item-873/
+LAST-MODIFIED:20261219T131706Z
+SEQUENCE:1
+DTSTART:20270119T070000Z
+SUMMARY:『GiRLS POWER LiVE supported by STARIGHT』
+DESCRIPTION:開場15:00／開演16:00。RE-GEの出演時刻・公演の終
+ 了時刻は未確認。\n本人公式スケジュール詳細のイベン
+ ト日付属性・見出し・カテゴリ。公開日を開催日とし
+ て使用していません。\nhttps://re-ge.com/news/girls-power-live-su
+ pported-by-starlght/\nhttps://re-ge.com/schedule/item-873/
+LOCATION:Zepp DiverCity (TOKYO)
+URL:https://re-ge.com/news/girls-power-live-supported-by-starlght/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

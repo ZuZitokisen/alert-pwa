@@ -261,6 +261,24 @@ DESCRIPTION:藤谷美海：昼ドキ!TV やまがたチョイす
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-328c0f3c975fc8655dee3d38c8024a6ca79d501c3257f000540e6254d3da7
+ fb3@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261219T131706Z
+CREATED:20261219T131706Z
+LAST-MODIFIED:20261219T131706Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+SUMMARY:「ガチ健気」YouTubeオンラインサイン会（時刻未定
+ ）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開始時刻未発表。イベント詳細は後日発表。\n本人
+ 側の公式発表で確認。\nhttps://madeintohoku.com/contents/1139286
+LOCATION:YouTube
+URL:https://madeintohoku.com/contents/1139286
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-971b2216fcec58c1a02c4b794f0e0b80065da04bd0eefeabf5d5504c8d8dc
  09d@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261208T232320Z

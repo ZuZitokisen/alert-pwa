@@ -55,6 +55,82 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-411daa438fe7596e16573344d3f75f67fa83dc2a6fadeb9b82015011cbc20
+ 27d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261219T131706Z
+CREATED:20261219T131706Z
+LAST-MODIFIED:20261219T131706Z
+SEQUENCE:0
+DTSTART:20261224T050000Z
+SUMMARY:「FAMIEN 2026」オンライン個別サイン会 第1次抽選受
+ 付締切
+DESCRIPTION:公式案内で申込期間を確認。サイン会の開催表
+ 記に日付・曜日の不一致があるため開催枠は未掲載。\n
+ 本人側の公式発表で確認。\nhttps://www.shiritsuebichu.jp/news/1
+ 6340/
+LOCATION:forTUNE music
+URL:https://www.shiritsuebichu.jp/news/16340/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b0e9740be0fbf6da136312fcf283ea59b67afd371aeadead59b51c8dbd2c7
+ 071@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261219T131706Z
+CREATED:20261219T131706Z
+LAST-MODIFIED:20261219T131706Z
+SEQUENCE:0
+DTSTART:20261222T090000Z
+SUMMARY:「FAMIEN 2026」オンライン個別サイン会 第1次抽選受
+ 付開始
+DESCRIPTION:公式案内で申込期間を確認。サイン会の開催表
+ 記に日付・曜日の不一致があるため開催枠は未掲載。\n
+ 本人側の公式発表で確認。\nhttps://www.shiritsuebichu.jp/news/1
+ 6340/
+LOCATION:forTUNE music
+URL:https://www.shiritsuebichu.jp/news/16340/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-a8563f19d1b894a93010795c47431eca2e4aaedc614dec99b6c60d01d469e
+ a67@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261219T131706Z
+CREATED:20261219T131706Z
+LAST-MODIFIED:20261219T131706Z
+SEQUENCE:0
+DTSTART:20270107T050000Z
+SUMMARY:「FAMIEN 2026」オンライン個別サイン会 第2次抽選受
+ 付締切
+DESCRIPTION:公式案内で申込期間を確認。サイン会の開催表
+ 記に日付・曜日の不一致があるため開催枠は未掲載。\n
+ 本人側の公式発表で確認。\nhttps://www.shiritsuebichu.jp/news/1
+ 6340/
+LOCATION:forTUNE music
+URL:https://www.shiritsuebichu.jp/news/16340/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-4aaf7e846af79d6a17cca6f147865a6ca93ba4fa8be3a6af7346c94fbc0ef
+ 963@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261219T131706Z
+CREATED:20261219T131706Z
+LAST-MODIFIED:20261219T131706Z
+SEQUENCE:0
+DTSTART:20270105T090000Z
+SUMMARY:「FAMIEN 2026」オンライン個別サイン会 第2次抽選受
+ 付開始
+DESCRIPTION:公式案内で申込期間を確認。サイン会の開催表
+ 記に日付・曜日の不一致があるため開催枠は未掲載。\n
+ 本人側の公式発表で確認。\nhttps://www.shiritsuebichu.jp/news/1
+ 6340/
+LOCATION:forTUNE music
+URL:https://www.shiritsuebichu.jp/news/16340/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-9f9d6e77d6fa7de073d35b86e41add2ea2b6e63e7ccae466ea751df9804ae
  d53@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261201T232049Z

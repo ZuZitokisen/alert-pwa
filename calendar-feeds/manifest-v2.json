@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-19-2015-fc-batten",
-  "dataGeneratedAt": "2026-12-19T11:21:37Z",
+  "dataVersion": "official-details-2026-12-19-2215-winter-release",
+  "dataGeneratedAt": "2026-12-19T13:17:06Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "0aa188be4844c1361e37784c534d9d754df0ac2ad031ec74ffa66dfb6a266ecd",
+  "inputSha256": "9f8dbe6a5f7dd96f241583fc43ffc1951ded09f8cdff567146b848207e356fac",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -68,7 +68,7 @@
       "path": "calendar-feeds/re-ge-all.ics",
       "count": 90,
       "omittedUnknownDate": 0,
-      "sha256": "e9ea7f98e14599a85a43cc0f1b140997c9230238abfacf1950af7a460b594436"
+      "sha256": "0b9e3945b6d781af4c5254908767663eef45c87bfa86bd3c2da179b72975953c"
     },
     {
       "id": "re-ge-live",
@@ -78,7 +78,7 @@
       "path": "calendar-feeds/re-ge-live.ics",
       "count": 19,
       "omittedUnknownDate": 0,
-      "sha256": "f5140fdce1bfb40092ac72924e64051d35a221f7ada6d99cdf43a019b587f5eb"
+      "sha256": "d74f79bb241c30d8f2c76dfefe37c18eb9a3839f04d11492089a30dc3b8338c4"
     },
     {
       "id": "re-ge-benefit",
@@ -118,7 +118,7 @@
       "path": "calendar-feeds/straightangeli-all.ics",
       "count": 57,
       "omittedUnknownDate": 0,
-      "sha256": "4a4774fd90787512700ffcc347f34bc06fa4432e2fd07401d441c377feaf1908"
+      "sha256": "bf3fc730085a2bc795355b8cca787bb85e28a10a36433fc049bd9e984dffb48d"
     },
     {
       "id": "straightangeli-live",
@@ -128,7 +128,7 @@
       "path": "calendar-feeds/straightangeli-live.ics",
       "count": 13,
       "omittedUnknownDate": 0,
-      "sha256": "b82de2ae8aba81d4151548f0725baf5f011497711c527966086d4ffccc7e75c9"
+      "sha256": "b662a7918871e7206c51da9ea6b62b984afefda277f26035cb33121f6b9ac35e"
     },
     {
       "id": "straightangeli-benefit",

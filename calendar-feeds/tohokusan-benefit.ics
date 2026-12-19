@@ -213,6 +213,39 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-39826fdc77c94c5c6b069dda224758ce246d751e52edfb5e17ed9d45ef0d7
+ e2f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261219T131706Z
+CREATED:20261219T131706Z
+LAST-MODIFIED:20261219T131706Z
+SEQUENCE:0
+DTSTART:20270117T030000Z
+SUMMARY:「ガチ健気」新春大特典会
+DESCRIPTION:イベント詳細は後日発表。\n本人側の公式発表
+ で確認。\nhttps://madeintohoku.com/contents/1139286
+LOCATION:シティホール＆ギャラリー五反田
+URL:https://madeintohoku.com/contents/1139286
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5ee6a5ede22a7045ee6c01b5ac6bd2b9ece87683a7275841665532dfa704b
+ 678@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261219T131706Z
+CREATED:20261219T131706Z
+LAST-MODIFIED:20261219T131706Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270213
+SUMMARY:「ガチ健気」バレンタイン大特典会（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開始時刻未発表。イベント詳細は後日発表。\n本人
+ 側の公式発表で確認。\nhttps://madeintohoku.com/contents/1139286
+LOCATION:新宿パークタワーホール
+URL:https://madeintohoku.com/contents/1139286
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-064a7bec1d7d81559e9637ca80e5edc3cd2a09d35814c79c36b067aa38c51
  baf@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261207T112522Z
