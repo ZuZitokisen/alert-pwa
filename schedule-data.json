@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-19-0415-ebichu",
-  "generatedAt": "2026-12-18T19:15:00Z",
+  "version": "official-details-2026-12-19-2015-fc-batten",
+  "generatedAt": "2026-12-19T11:21:37Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -15837,6 +15837,91 @@
       "revision": 1,
       "present": true,
       "groupId": "re-ge-hourly-official-item-873"
+    },
+    {
+      "id": "tokisen-suda-aki-birthday-stream-20261220",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "菅田愛貴 誕生日生配信",
+      "start": "2026-12-20T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "YouTube／ファンクラブ（Bitfan）",
+      "note": "FCでは別画角で同時配信し、YouTube配信後にFC限定アフタートーク。アフタートーク開始・終演時刻は未発表。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1139512",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1139512",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T11:21:37Z"
+        },
+        {
+          "url": "https://chotokisen-fc.bitfan.id/broadcastings/9a889738050d6a9b216b0253736e191c",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T11:21:37Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T11:21:37Z",
+      "timings": [
+        {
+          "label": "配信開始",
+          "kind": "broadcast_start",
+          "at": "2026-12-20T18:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-asia-vip-package-20261219-deadline",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "アジアツアー VIP付き宿泊パック FC抽選締切",
+      "start": "2026-12-23T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "FC公式サイト",
+      "note": "香港・台北・ソウルが対象。航空券は別手配。VIP券単体は後日販売予定、日時・価格未発表。受付12/19 18:00、当落12/24 20:00まで、入金12/29 15:00まで（日本時間）。",
+      "evidence": "本人側の公式発表で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1139745",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1139745",
+          "type": "artist_official",
+          "checkedAt": "2026-12-19T11:21:37Z"
+        },
+        {
+          "url": "https://iaa-t.com/feature/TOKISEN27A/?RT_CD=A0511&S_CD=03",
+          "type": "ticket_official",
+          "checkedAt": "2026-12-19T11:21:37Z"
+        }
+      ],
+      "checkedAt": "2026-12-19T11:21:37Z",
+      "timings": [
+        {
+          "label": "FC抽選受付開始",
+          "kind": "application_start",
+          "at": "2026-12-19T18:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "FC抽選締切",
+          "kind": "application_deadline",
+          "at": "2026-12-23T15:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-23T15:00:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-asia-vip-package-20261219"
     }
   ],
   "notes": [
