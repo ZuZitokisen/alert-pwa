@@ -270,16 +270,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-1665d04e043fcc5bda03a85a981522c045cc8f87b748f93ef320588b29558
  00d@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261119T084531Z
+DTSTAMP:20261219T151750Z
 CREATED:20261119T084531Z
-LAST-MODIFIED:20261119T084531Z
-SEQUENCE:0
+LAST-MODIFIED:20261219T151750Z
+SEQUENCE:1
 DTSTART:20261220T060000Z
 SUMMARY:初！いぎなりアリーナライブ ～かわいいの向こう
  側へ～
-DESCRIPTION:開場14:00。終了時刻未発表。\n本人公式の開催
- 日・本文記載を確認。\nhttps://madeintohoku.com/pages/iginari-are
- na
+DESCRIPTION:開場14:00。終了時刻未発表。 ニコ生で15:00から
+ 生中継（配信開場14:50、後半プレミアム会員限定）。ア
+ ーカイブは2027/1/19いっぱいまで。視聴：https://live.nicovid
+ eo.jp/watch/lv351988290\n本人公式の開催日・本文記載を確認
+ 。\nhttps://live.nicovideo.jp/watch/lv351988290\nhttps://madeintohoku.com
+ /pages/iginari-arena\nhttps://prtimes.com/main/html/rd/p/000001468.0000569
+ 82.html
 LOCATION:ゼビオアリーナ仙台
 URL:https://madeintohoku.com/pages/iginari-arena
 STATUS:CONFIRMED

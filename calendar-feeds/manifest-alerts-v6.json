@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-19-2215-winter-release",
-  "dataGeneratedAt": "2026-12-19T13:17:06Z",
+  "dataVersion": "official-details-2026-12-20-0015-streams-and-tickets",
+  "dataGeneratedAt": "2026-12-19T15:17:50Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "8b952f5e7f54affdccaea6d078c6031bb23d0853499d969860e9fa5ddd78c5ca",
+  "inputSha256": "4ae25d8114b877382f6f2f9051447acd888731342b6fda6434f668d250360878",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 317,
+      "count": 319,
       "omittedUnknownDate": 10,
-      "sha256": "172f9689a972c94e9828ef0e76dc2b699b5082f730be75da2d7452875f7a1097"
+      "sha256": "93afdff98dd99fc18272f7f3bd894fe451e34648b7fe3a3e1fcb8876c2caa27d"
     },
     {
       "id": "tokisen-live",
@@ -28,7 +28,7 @@
       "path": "calendar-feeds/tokisen-live-alerts.ics",
       "count": 34,
       "omittedUnknownDate": 3,
-      "sha256": "eba3c92e4d988fbca20643f3c69eac2467aca9bc9aad0fe0c04d31f8f7033be5"
+      "sha256": "d64643367aaefcf53b6b9ccfda74d72b7902eafed7cea2eda877b7e74f121bac"
     },
     {
       "id": "tokisen-benefit",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit-alerts.ics",
-      "count": 143,
+      "count": 145,
       "omittedUnknownDate": 5,
-      "sha256": "41076397927b12f5bb008f68328d09038d9bb56d68970ed7691bbb615f1e139e"
+      "sha256": "cd02c79475bb22effabd42a8cb3a021e845dacc5477fae85b423a00dcd576dbb"
     },
     {
       "id": "tokisen-media",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
-      "count": 58,
+      "count": 59,
       "omittedUnknownDate": 0,
-      "sha256": "52f24290c56c23fa71551e8456196b94cd9807cfedef73c91fad3f65da7bd0bc"
+      "sha256": "0272543e76019874b3693fad222c2e73b174da896f66d7b718bb06684c3a97a1"
     },
     {
       "id": "oneloveoneheart-live",
@@ -196,9 +196,9 @@
       "category": "media",
       "label": "ONE LOVE ONE HEART / メディア",
       "path": "calendar-feeds/oneloveoneheart-media-alerts.ics",
-      "count": 18,
+      "count": 19,
       "omittedUnknownDate": 0,
-      "sha256": "aa3d52c15c6dca6b380b758a66f17452544338099af8540be1df0b62389d49f7"
+      "sha256": "88f848bc7f35db279271606fb1372645d9c1dc6e722924614e857bb68b21672e"
     },
     {
       "id": "oneloveoneheart-other",
@@ -218,7 +218,7 @@
       "path": "calendar-feeds/tohokusan-all-alerts.ics",
       "count": 99,
       "omittedUnknownDate": 0,
-      "sha256": "ec96d5af7813dd2bf1fe551eba7a90bad985c36304d67257d3ecc9150b024b17"
+      "sha256": "31d711764210f3d202fc2945ca04f6dc41ccc9fb12b951e19b01c4a46d685772"
     },
     {
       "id": "tohokusan-live",
@@ -228,7 +228,7 @@
       "path": "calendar-feeds/tohokusan-live-alerts.ics",
       "count": 42,
       "omittedUnknownDate": 0,
-      "sha256": "acc609df2d3cb0bcd8d24d30f0db90b1fd1bd1fbde0ed38aaaa724b357f4ca11"
+      "sha256": "916000a9101332f503df7d0521ffac91fd1fea2a50b9471debdab7268611b9fd"
     },
     {
       "id": "tohokusan-benefit",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all-alerts.ics",
-      "count": 170,
+      "count": 172,
       "omittedUnknownDate": 0,
-      "sha256": "b677463bcb2b53a3251ee58a0c0070e68b1ea646f069a8691d6d9f39e2bbadfe"
+      "sha256": "e3f39e0e8fd155e5220ecfd9081f65358eeac52eade0b9fba0a1375871055e6f"
     },
     {
       "id": "ebichu-live",
@@ -278,7 +278,7 @@
       "path": "calendar-feeds/ebichu-live-alerts.ics",
       "count": 54,
       "omittedUnknownDate": 0,
-      "sha256": "0ba893aa9eec032b57203ba62b7100bf3d5ef32b6c29b7bc393c625d2c051f7a"
+      "sha256": "ee7516637cdda810396eddb95ce2e3f596ecd6500f6a37c16835c97e3a107f05"
     },
     {
       "id": "ebichu-benefit",
@@ -286,9 +286,9 @@
       "category": "benefit",
       "label": "私立恵比寿中学 / 特典会・応募",
       "path": "calendar-feeds/ebichu-benefit-alerts.ics",
-      "count": 58,
+      "count": 59,
       "omittedUnknownDate": 0,
-      "sha256": "45f0610f9bb5b2a7021761de5a6ac57f99a7b1023f181a32a3aeae1af8aa81b9"
+      "sha256": "774b367c559ad93eef16cf78bee5b3790c1c96ea481397842587157a538a0a4e"
     },
     {
       "id": "ebichu-media",
@@ -296,9 +296,9 @@
       "category": "media",
       "label": "私立恵比寿中学 / メディア",
       "path": "calendar-feeds/ebichu-media-alerts.ics",
-      "count": 56,
+      "count": 57,
       "omittedUnknownDate": 0,
-      "sha256": "70adb8d05f81e675e4ae7e9c59cdd1ec2157afd3e05ce8d7db493006af42bf1d"
+      "sha256": "fd1eca9d62df96f5e5c4f374491390084a167f15088a80ee509521ba3e4db83a"
     },
     {
       "id": "ebichu-other",

@@ -60,6 +60,50 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-1baaa880d54801bfcea6b23fb51e77b71e1acb0ffc74771254abbe6204646
+ 08c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261219T151750Z
+CREATED:20261219T151750Z
+LAST-MODIFIED:20261219T151750Z
+SEQUENCE:0
+DTSTART:20261223T030000Z
+SUMMARY:アジアツアー バンコク 現地一般販売開始（かも
+ ？）
+DESCRIPTION:タイ現地10:00（日本12:00）開始。日本在住者向
+ けVIPのFC抽選は別。\n現地主催・販売元による案内。日
+ 本在住者向けVIP抽選の日程ではありません。\nhttps://tick
+ etmaster.co.th/activity/detail/27th_tokimeki\nhttps://www.livenationtero.c
+ o.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-yo
+ u-bangkok-tickets-edp1732624
+LOCATION:タイ・オンライン販売
+URL:https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen
+ -asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-56772d468b593e7c0516b6e4399a8879f4db5e1ef06572d8d009c586e881d
+ c34@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261219T151750Z
+CREATED:20261219T151750Z
+LAST-MODIFIED:20261219T151750Z
+SEQUENCE:0
+DTSTART:20261222T030000Z
+SUMMARY:アジアツアー バンコク 現地先行販売開始（かも
+ ？）
+DESCRIPTION:タイ現地10:00–22:00（日本12:00〜翌日0:00）。Live 
+ Nation Tero先行。日本在住者向けVIPのFC抽選は別。\n現地
+ 主催・販売元による案内。日本在住者向けVIP抽選の日
+ 程ではありません。\nhttps://ticketmaster.co.th/activity/detail/27
+ th_tokimeki\nhttps://www.livenationtero.co.th/en/event/cho-tokimeki-senden
+ bu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624
+LOCATION:タイ・オンライン販売
+URL:https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen
+ -asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-fffc1257be7772a1b4465b7e56bbbe392707d6cc15fefe8fcedfc3bcf7f8c
  5ab@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261219T112137Z

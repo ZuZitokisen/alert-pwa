@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-19-2215-winter-release",
-  "dataGeneratedAt": "2026-12-19T13:17:06Z",
-  "inputSha256": "8b952f5e7f54affdccaea6d078c6031bb23d0853499d969860e9fa5ddd78c5ca",
+  "dataVersion": "official-details-2026-12-20-0015-streams-and-tickets",
+  "dataGeneratedAt": "2026-12-19T15:17:50Z",
+  "inputSha256": "4ae25d8114b877382f6f2f9051447acd888731342b6fda6434f668d250360878",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -5229,6 +5229,40 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-gift-terrestrial-digest-20261226\"]",
+      "uid": "public-v1-4b177e0c6f84d9da310e75d8d32d175405f5559e9743ca6f118c465bd3d80543@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-gift-terrestrial-digest-20261226",
+        "category": "media",
+        "title": "とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト",
+        "start": "2026-12-26T00:40:00+09:00",
+        "end": "2026-12-26T02:00:00+09:00",
+        "allDay": false,
+        "location": "テレビ朝日（関東地区）",
+        "publicNote": "12/25深夜24:40〜26:00。出演場面の時刻・編集内容は未発表。\n本人側の公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://gift-idol.jp/special.html",
+          "https://www.shiritsuebichu.jp/media/97509/"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/media/97509/"
+      },
+      "sequence": 0,
+      "created": "2026-12-19T15:17:50Z",
+      "modified": "2026-12-19T15:17:50Z",
+      "lastTiming": {
+        "start": "2026-12-26T00:40:00+09:00",
+        "end": "2026-12-26T02:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-girls-street-20261206\"]",
       "uid": "public-v1-78549b16387c976e3ed1dc118e0d32128b1322d42664fdedd36bee43a05d69a2@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -5261,6 +5295,38 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-gr8-final-ticket-deadline-20261222\"]",
+      "uid": "public-v1-b1a97fb9cd72fdcec8cc3bed512964057f55797997257b3f1c677262871aa4fe@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-gr8-final-ticket-deadline-20261222",
+        "category": "benefit",
+        "title": "大学芸会2027「This is GR8」オフィシャル最終先行 受付締切",
+        "start": "2026-12-22T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オフィシャル先行受付",
+        "publicNote": "2/6・7 東京ガーデンシアター公演。受付開始は12/17 19:00。\n本人側の公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/this-is-gr8/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-19T15:17:50Z",
+      "modified": "2026-12-19T15:17:50Z",
+      "lastTiming": {
+        "start": "2026-12-22T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-gr8-live-20270206\"]",
       "uid": "public-v1-1cf41d97f787cf32efc8cc38f58667a8f3fcac559be454b0a38e0c3179fd89ae@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -5273,7 +5339,7 @@
         "end": null,
         "allDay": false,
         "location": "東京ガーデンシアター",
-        "publicNote": "出演者の変更告知は公式特設ページを確認。 イープラス3次抽選：11/26 12:00〜12/9 23:59。\n私立恵比寿中学公式サイトで確認。",
+        "publicNote": "出演者の変更告知は公式特設ページを確認。 イープラス3次抽選：11/26 12:00〜12/9 23:59。 オフィシャル最終先行（抽選）：12/17 19:00〜12/22 23:59。\n私立恵比寿中学公式サイトで確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://www.shiritsuebichu.jp/news/16082/",
@@ -5281,9 +5347,9 @@
         ],
         "sourceUrl": "https://www.shiritsuebichu.jp/this-is-gr8/"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-11-21T01:14:50Z",
-      "modified": "2026-11-26T13:14:54Z",
+      "modified": "2026-12-19T15:17:50Z",
       "lastTiming": {
         "start": "2027-02-06T18:00:00+09:00",
         "end": null,
@@ -5307,7 +5373,7 @@
         "end": null,
         "allDay": false,
         "location": "東京ガーデンシアター",
-        "publicNote": "出演者の変更告知は公式特設ページを確認。 イープラス3次抽選：11/26 12:00〜12/9 23:59。\n私立恵比寿中学公式サイトで確認。",
+        "publicNote": "出演者の変更告知は公式特設ページを確認。 イープラス3次抽選：11/26 12:00〜12/9 23:59。 オフィシャル最終先行（抽選）：12/17 19:00〜12/22 23:59。\n私立恵比寿中学公式サイトで確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://www.shiritsuebichu.jp/news/16082/",
@@ -5315,9 +5381,9 @@
         ],
         "sourceUrl": "https://www.shiritsuebichu.jp/this-is-gr8/"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-11-21T01:14:50Z",
-      "modified": "2026-11-26T13:14:54Z",
+      "modified": "2026-12-19T15:17:50Z",
       "lastTiming": {
         "start": "2027-02-07T16:00:00+09:00",
         "end": null,
@@ -11257,6 +11323,38 @@
       ]
     },
     {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-spotify-listening-party-20261222\"]",
+      "uid": "public-v1-90007538bde9c731f843ad088a00b423b9ae21579a538f03828d15a34e67e467@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-spotify-listening-party-20261222",
+        "category": "media",
+        "title": "「拝啓 大人の少年たちよ／運命響同体」Spotify公式リスニングパーティ",
+        "start": "2026-12-22T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "Spotify",
+        "publicNote": "相原一心・洸瑛・佐々木杏莉・藤咲碧羽。Spotify Premium対象。アーカイブなし。\n本人側の公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7571/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-19T15:17:50Z",
+      "modified": "2026-12-19T15:17:50Z",
+      "lastTiming": {
+        "start": "2026-12-22T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-media"
+      ]
+    },
+    {
       "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-zenin-20261123\"]",
       "uid": "public-v1-ae8ee9b35e96b307ef51b59bd72ea862e7f0fe33e4e9335185109a67ed376c54@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -16429,15 +16527,18 @@
         "end": null,
         "allDay": false,
         "location": "ゼビオアリーナ仙台",
-        "publicNote": "開場14:00。終了時刻未発表。\n本人公式の開催日・本文記載を確認。",
+        "publicNote": "開場14:00。終了時刻未発表。 ニコ生で15:00から生中継（配信開場14:50、後半プレミアム会員限定）。アーカイブは2027/1/19いっぱいまで。視聴：https://live.nicovideo.jp/watch/lv351988290\n本人公式の開催日・本文記載を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://madeintohoku.com/pages/iginari-arena"
-        ]
+          "https://live.nicovideo.jp/watch/lv351988290",
+          "https://madeintohoku.com/pages/iginari-arena",
+          "https://prtimes.com/main/html/rd/p/000001468.000056982.html"
+        ],
+        "sourceUrl": "https://madeintohoku.com/pages/iginari-arena"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-19T08:45:31.941Z",
-      "modified": "2026-11-19T08:45:31.941Z",
+      "modified": "2026-12-19T15:17:50Z",
       "lastTiming": {
         "start": "2026-12-20T15:00:00+09:00",
         "end": null,
@@ -19501,6 +19602,74 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-asia-bangkok-202612-general\"]",
+      "uid": "public-v1-1baaa880d54801bfcea6b23fb51e77b71e1acb0ffc74771254abbe620464608c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-asia-bangkok-202612-general",
+        "category": "benefit",
+        "title": "アジアツアー バンコク 現地一般販売開始",
+        "start": "2026-12-23T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "タイ・オンライン販売",
+        "publicNote": "タイ現地10:00（日本12:00）開始。日本在住者向けVIPのFC抽選は別。\n現地主催・販売元による案内。日本在住者向けVIP抽選の日程ではありません。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://ticketmaster.co.th/activity/detail/27th_tokimeki",
+          "https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624"
+        ],
+        "sourceUrl": "https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624"
+      },
+      "sequence": 0,
+      "created": "2026-12-19T15:17:50Z",
+      "modified": "2026-12-19T15:17:50Z",
+      "lastTiming": {
+        "start": "2026-12-23T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-asia-bangkok-202612-presale\"]",
+      "uid": "public-v1-56772d468b593e7c0516b6e4399a8879f4db5e1ef06572d8d009c586e881dc34@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-asia-bangkok-202612-presale",
+        "category": "benefit",
+        "title": "アジアツアー バンコク 現地先行販売開始",
+        "start": "2026-12-22T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "タイ・オンライン販売",
+        "publicNote": "タイ現地10:00–22:00（日本12:00〜翌日0:00）。Live Nation Tero先行。日本在住者向けVIPのFC抽選は別。\n現地主催・販売元による案内。日本在住者向けVIP抽選の日程ではありません。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://ticketmaster.co.th/activity/detail/27th_tokimeki",
+          "https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624"
+        ],
+        "sourceUrl": "https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624"
+      },
+      "sequence": 0,
+      "created": "2026-12-19T15:17:50Z",
+      "modified": "2026-12-19T15:17:50Z",
+      "lastTiming": {
+        "start": "2026-12-22T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-asia-tour-20270219\"]",
       "uid": "public-v1-0194d33366cc9cb8c6d7679ec1926a59a51c6c9716d0d149add5c07d6636854e@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -19508,23 +19677,26 @@
         "source": "curated-calendar",
         "id": "tokisen-asia-tour-20270219",
         "category": "live",
-        "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）",
-        "start": "2027-02-19T18:00:00+09:00",
-        "end": "2027-02-19T22:00:00+09:00",
+        "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
+        "start": "2027-02-19T22:00:00+09:00",
+        "end": null,
         "allDay": false,
-        "location": "バンコク・Siam Pic-Ganesha Theatre",
-        "publicNote": "現地開催日。主催：LIVE NATION TERO。開演・チケット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00（日本時間18:00〜22:00）。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "location": "バンコク・SiamPic Hall（Siam Square One 7F）",
+        "publicNote": "タイ現地20:00開演（日本22:00）。終演時刻未発表。主催はLIVE NATION TERO。日本在住者向けVIP枠はFC抽選を別途案内予定。\n開催日・会場は本人公式、開演は現地主催・販売元を照合。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1134966"
-        ]
+          "https://ticketmaster.co.th/activity/detail/27th_tokimeki",
+          "https://toki-sen.com/contents/1134966",
+          "https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1134966"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-19T15:17:50Z",
       "lastTiming": {
-        "start": "2027-02-19T18:00:00+09:00",
-        "end": "2027-02-19T22:00:00+09:00",
+        "start": "2027-02-19T22:00:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -30022,5 +30194,5 @@
       ]
     }
   ],
-  "integritySha256": "0d9e9ab82964e70126b7814d37b9aae338dcaf049a9bfd842f7b3ef123a2da22"
+  "integritySha256": "4ed63cae1f306fa57b0bc47d3415180eddbaa725700cf376118d60f92d920765"
 }

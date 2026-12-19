@@ -25,34 +25,32 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-0194d33366cc9cb8c6d7679ec1926a59a51c6c9716d0d149add5c07d66368
  54e@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261219T151750Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270219T090000Z
-DTEND:20270219T130000Z
-SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
-DESCRIPTION:現地開催日。主催：LIVE NATION TERO。開演・チケ
- ット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00（
- 日本時間18:00〜22:00）。開演・終演時刻は公式未発表で
- 、表示用の仮設定です。公式発表後に置換します。仮
- 終演を実際の終演・セットリスト調査の開始基準とは
- 扱いません。\nアーティスト公式ニュースで開催日・会
- 場を確認。\n開催日確定・開演／終演時刻仮設定\nhttps:/
- /toki-sen.com/contents/1134966
-LOCATION:バンコク・Siam Pic-Ganesha Theatre
+LAST-MODIFIED:20261219T151750Z
+SEQUENCE:2
+DTSTART:20270219T130000Z
+SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
+DESCRIPTION:タイ現地20:00開演（日本22:00）。終演時刻未発
+ 表。主催はLIVE NATION TERO。日本在住者向けVIP枠はFC抽選
+ を別途案内予定。\n開催日・会場は本人公式、開演は現
+ 地主催・販売元を照合。\nhttps://ticketmaster.co.th/activity/det
+ ail/27th_tokimeki\nhttps://toki-sen.com/contents/1134966\nhttps://www.live
+ nationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-for
+ ever-with-you-bangkok-tickets-edp1732624
+LOCATION:バンコク・SiamPic Hall（Siam Square One 7F）
 URL:https://toki-sen.com/contents/1134966
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT10H
-DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
+TRIGGER:-PT14H
+DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
-DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
+DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

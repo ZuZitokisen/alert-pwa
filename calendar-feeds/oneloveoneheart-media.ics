@@ -362,6 +362,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-90007538bde9c731f843ad088a00b423b9ae21579a538f03828d15a34e67e
+ 467@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261219T151750Z
+CREATED:20261219T151750Z
+LAST-MODIFIED:20261219T151750Z
+SEQUENCE:0
+DTSTART:20261222T120000Z
+SUMMARY:「拝啓 大人の少年たちよ／運命響同体」Spotify公
+ 式リスニングパーティ
+DESCRIPTION:相原一心・洸瑛・佐々木杏莉・藤咲碧羽。Spotif
+ y Premium対象。アーカイブなし。\n本人側の公式発表で確
+ 認。\nhttps://oneloveoneheart.jp/news/news-7571/
+LOCATION:Spotify
+URL:https://oneloveoneheart.jp/news/news-7571/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-ae8ee9b35e96b307ef51b59bd72ea862e7f0fe33e4e9335185109a67ed376
  c54@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261118T062010Z
