@@ -975,21 +975,33 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-7dcae698119be7fba710b3b75886731d23c1a3cbe00fcef786f1c1140e793
  448@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261118T062010Z
+DTSTAMP:20261219T192044Z
 CREATED:20261118T062010Z
-LAST-MODIFIED:20261118T062010Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261220
-SUMMARY:愛の証明 リリースイベント（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n日程・開催地のみ公式発表。開始時刻、特典会内容
- 、購入受付などの詳細は未発表。\n本人側の公式発表で
- 確認。時刻未発表は日付のみ。\nhttps://5th.oneloveoneheart.jp
- /
-LOCATION:ららぽーと立川立飛
-URL:https://5th.oneloveoneheart.jp/
+LAST-MODIFIED:20261219T192044Z
+SEQUENCE:1
+DTSTART:20261220T043000Z
+SUMMARY:「愛の証明」リリースイベント＆ISSHIN’S BIRTHDAY EV
+ ENT
+DESCRIPTION:商品販売10:00、優先入場集合13:00、ミニライブ13
+ :30、特典会14:30頃。ミニライブは観覧フリー。終演時刻
+ は未発表。\n本人側の公式個別告知で確認。\nhttps://5th.o
+ neloveoneheart.jp/\nhttps://oneloveoneheart.jp/news/news-7543/
+LOCATION:ららぽーと立川立飛 2Fイベント広場
+URL:https://oneloveoneheart.jp/news/news-7543/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H30M
+DESCRIPTION:「愛の証明」リリースイベント＆ISSHIN’S BIRTHDA
+ Y EVENT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「愛の証明」リリースイベント＆ISSHIN’S BIRTHDA
+ Y EVENT
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-65eea62fd40565963da96f580e5e9fe7ca53d2b26e58d44a7b818d9afaa8d

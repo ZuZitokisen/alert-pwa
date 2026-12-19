@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-0015-streams-and-tickets",
-  "dataGeneratedAt": "2026-12-19T15:17:50Z",
+  "dataVersion": "official-details-2026-12-20-0415-oneloveoneheart",
+  "dataGeneratedAt": "2026-12-19T19:20:44Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "253b7e32780c6b547bf0e6573fb9c1a4ee1dc541309bc48d8ce0803de260163f",
+  "inputSha256": "1877347e4432bf02f4f4cd36969bcbf4b40bf30e7cb9adb7ded9c91b120087a2",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -168,7 +168,7 @@
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
       "count": 59,
       "omittedUnknownDate": 0,
-      "sha256": "0272543e76019874b3693fad222c2e73b174da896f66d7b718bb06684c3a97a1"
+      "sha256": "f58d2ff15f613fff909cf414e56b112f7fe3fa3c4e150691ec094fa8120766c3"
     },
     {
       "id": "oneloveoneheart-live",
@@ -178,7 +178,7 @@
       "path": "calendar-feeds/oneloveoneheart-live-alerts.ics",
       "count": 16,
       "omittedUnknownDate": 0,
-      "sha256": "4a153cd681b261507e8dba9514f382e261f90a8362609d51e5fa30e408d6b014"
+      "sha256": "ebb962dc745107af1070e3bbf1abb4c1d9bf1fa2059a66163e9f51b2413fc352"
     },
     {
       "id": "oneloveoneheart-benefit",
