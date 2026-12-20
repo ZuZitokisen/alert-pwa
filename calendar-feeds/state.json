@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-0415-oneloveoneheart",
-  "dataGeneratedAt": "2026-12-19T19:20:44Z",
-  "inputSha256": "25fa58bb2ba9c516d18dada618833c83b8108406f90f8451066548e7944621d4",
+  "dataVersion": "official-details-2026-12-20-1015-melodix",
+  "dataGeneratedAt": "2026-12-20T01:17:19Z",
+  "inputSha256": "294f0a94bfa272e177e5abe82161842c22aaed3cb0af41b73ad124a341cea100",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -25191,6 +25191,38 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-melodix-special-20270103\"]",
+      "uid": "public-v1-d7935858e398fde395751b6ec606c2ac4d7948aaff3caa9fabf42e87f673721f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-melodix-special-20270103",
+        "category": "media",
+        "title": "テレビ東京系「プレミアMelodiX!スペシャル2027」",
+        "start": "2027-01-03T23:45:00+09:00",
+        "end": "2027-01-04T01:15:00+09:00",
+        "allDay": false,
+        "location": "テレビ東京系6局",
+        "publicNote": "放送局が出演を告知。記載時刻は番組全体の放送枠。個別の出演時刻は未発表。\nテレビ東京の番組公式ページの2027年出演者欄と放送枠で確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/melodix_premium/sp2027/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-20T01:17:19Z",
+      "modified": "2026-12-20T01:17:19Z",
+      "lastTiming": {
+        "start": "2027-01-03T23:45:00+09:00",
+        "end": "2027-01-04T01:15:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-2027-01-23-part1\"]",
       "uid": "public-v1-9616763763e5130d3fb2606d1380d7f2c322c51ce7bb66f2a32a731d41833685@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -30196,5 +30228,5 @@
       ]
     }
   ],
-  "integritySha256": "7f788d87bbf9208953e95c0d951b5bff79013f70a3496a4702a9746cc5c79013"
+  "integritySha256": "0233ed60294ae6825e8ccb41524fe897e815d94e2b8a96e1c557066f9f3d46a1"
 }

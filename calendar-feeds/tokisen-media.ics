@@ -2398,6 +2398,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-d7935858e398fde395751b6ec606c2ac4d7948aaff3caa9fabf42e87f6737
+ 21f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261220T011719Z
+CREATED:20261220T011719Z
+LAST-MODIFIED:20261220T011719Z
+SEQUENCE:0
+DTSTART:20270103T144500Z
+DTEND:20270103T161500Z
+SUMMARY:テレビ東京系「プレミアMelodiX!スペシャル2027」（
+ かも？）
+DESCRIPTION:放送局が出演を告知。記載時刻は番組全体の放
+ 送枠。個別の出演時刻は未発表。\nテレビ東京の番組公
+ 式ページの2027年出演者欄と放送枠で確認。\nhttps://www.tv
+ -tokyo.co.jp/melodix_premium/sp2027/
+LOCATION:テレビ東京系6局
+URL:https://www.tv-tokyo.co.jp/melodix_premium/sp2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-fcc1370b74e36b2ffa2685d01e45a1e528f486a8b293c7a41e2dbdaf687fd
  15a@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261203T091854Z
