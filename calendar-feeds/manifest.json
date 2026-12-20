@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-1215-kijima",
-  "dataGeneratedAt": "2026-12-20T03:20:39Z",
+  "dataVersion": "official-details-2026-12-20-1415-ebichu-famien",
+  "dataGeneratedAt": "2026-12-20T05:15:18Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "c21f30b7ce7407328c6218b52fddc3056fe66a90f22570e128a23552de1a413a",
+  "inputSha256": "386f270f8d662b263ed122d2481a071015f74a81db8ac9d523df4527b16a84e5",
   "feeds": [
     {
       "id": "tokisen-all",

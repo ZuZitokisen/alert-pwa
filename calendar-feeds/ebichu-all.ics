@@ -462,6 +462,48 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-ae6d568bb6f4724efbd9811728326cb6e6e0e179eeb797ee3f383a8af71e7
+ b70@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261220T051518Z
+CREATED:20261220T051518Z
+LAST-MODIFIED:20261220T051518Z
+SEQUENCE:0
+DTSTART:20270120T093000Z
+DTEND:20270120T103000Z
+SUMMARY:「FAMIEN 2026」発売記念 オンライン個別1分サイン会
+  第1部
+DESCRIPTION:受付 18:15〜19:10。参加：真山りか、安本彩花、
+ 桜木心菜、小久保柚乃、風見和香、桜井えま、仲村悠
+ 菜。\n本人公式カレンダーの個別イベント詳細で開催日
+ 時・受付を確認。\nhttps://www.shiritsuebichu.jp/media/97510/\nhttp
+ s://www.shiritsuebichu.jp/news/16340/
+LOCATION:オンライン
+URL:https://www.shiritsuebichu.jp/media/97510/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f1cf68642eef20f54a0fe4f9298a76f60927c6a15cab987a7887fa17c543c
+ 4a4@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261220T051518Z
+CREATED:20261220T051518Z
+LAST-MODIFIED:20261220T051518Z
+SEQUENCE:0
+DTSTART:20270120T120000Z
+DTEND:20270120T130000Z
+SUMMARY:「FAMIEN 2026」発売記念 オンライン個別1分サイン会
+  第2部
+DESCRIPTION:受付 20:45〜21:40。参加：真山りか、安本彩花、
+ 桜木心菜、小久保柚乃、風見和香、桜井えま、仲村悠
+ 菜。\n本人公式カレンダーの個別イベント詳細で開催日
+ 時・受付を確認。\nhttps://www.shiritsuebichu.jp/media/97510/\nhttp
+ s://www.shiritsuebichu.jp/news/16340/
+LOCATION:オンライン
+URL:https://www.shiritsuebichu.jp/media/97510/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-411daa438fe7596e16573344d3f75f67fa83dc2a6fadeb9b82015011cbc20
  27d@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261219T131706Z

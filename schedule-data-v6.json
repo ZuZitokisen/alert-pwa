@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-20-1215-kijima",
-  "generatedAt": "2026-12-20T03:20:39Z",
+  "version": "official-details-2026-12-20-1415-ebichu-famien",
+  "generatedAt": "2026-12-20T05:15:18Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -33108,6 +33108,106 @@
       ],
       "checkedAt": "2026-12-20T03:20:39Z",
       "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "ebichu-famien-2026-sign-20270120-part1",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「FAMIEN 2026」発売記念 オンライン個別1分サイン会 第1部",
+      "start": "2027-01-20T18:30:00+09:00",
+      "end": "2027-01-20T19:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "オンライン",
+      "note": "受付 18:15〜19:10。参加：真山りか、安本彩花、桜木心菜、小久保柚乃、風見和香、桜井えま、仲村悠菜。",
+      "evidence": "本人公式カレンダーの個別イベント詳細で開催日時・受付を確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/97510/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97510/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T05:15:18Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16340/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T05:15:18Z"
+        }
+      ],
+      "checkedAt": "2026-12-20T05:15:18Z",
+      "timings": [
+        {
+          "label": "受付開始",
+          "kind": "reception_start",
+          "at": "2027-01-20T18:15:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "受付締切",
+          "kind": "reception_end",
+          "at": "2027-01-20T19:10:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-01-20T18:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "ebichu-famien-2026-sign-20270120-part2",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「FAMIEN 2026」発売記念 オンライン個別1分サイン会 第2部",
+      "start": "2027-01-20T21:00:00+09:00",
+      "end": "2027-01-20T22:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "オンライン",
+      "note": "受付 20:45〜21:40。参加：真山りか、安本彩花、桜木心菜、小久保柚乃、風見和香、桜井えま、仲村悠菜。",
+      "evidence": "本人公式カレンダーの個別イベント詳細で開催日時・受付を確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/97510/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97510/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T05:15:18Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16340/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T05:15:18Z"
+        }
+      ],
+      "checkedAt": "2026-12-20T05:15:18Z",
+      "timings": [
+        {
+          "label": "受付開始",
+          "kind": "reception_start",
+          "at": "2027-01-20T20:45:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "受付締切",
+          "kind": "reception_end",
+          "at": "2027-01-20T21:40:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "開始",
+          "kind": "event_start",
+          "at": "2027-01-20T21:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
       "revision": 1,
       "present": true
     }
