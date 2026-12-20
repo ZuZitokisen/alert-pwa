@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-20-1815-melodix-monaki",
-  "generatedAt": "2026-12-20T09:21:09Z",
+  "version": "official-details-2026-12-20-2015-goods-style-osaka",
+  "generatedAt": "2026-12-20T11:13:37Z",
   "coverage": {
     "from": "2026-11-11",
-    "through": "2027-04-25"
+    "through": "2027-05-02"
   },
   "events": [
     {
@@ -33218,6 +33218,125 @@
           "status": "confirmed"
         }
       ],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-christmas-goods-after-20261220-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときクリ2026 グッズ事後通販 開始",
+      "start": "2026-12-20T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "MAILIVIS",
+      "note": "在庫限り。ハチマキ・生写真第4弾は2027年2月中旬〜下旬以降発送。",
+      "evidence": "本人公式の個別告知で販売開始日時を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1139184?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1139184?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T11:13:37Z"
+        },
+        {
+          "url": "https://mailivis.jp/shop/r/r3-tokisen/",
+          "type": "seller",
+          "checkedAt": "2026-12-20T11:13:37Z"
+        }
+      ],
+      "checkedAt": "2026-12-20T11:13:37Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-style-20261220",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ニッポン放送「超ときめき♡STYLE」",
+      "start": "2026-12-21T00:30:00+09:00",
+      "end": "2026-12-21T00:50:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "ニッポン放送",
+      "note": "12/20（日）深夜24:30〜24:50。MC：辻野かなみ・吉川ひより。ゲストは未確認。",
+      "evidence": "本人公式の個別告知と放送局の当日番組表で当該回を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1140030",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1140030",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T11:13:37Z"
+        },
+        {
+          "url": "https://www.1242.com/timetable/?target_date=20261220",
+          "type": "broadcaster",
+          "checkedAt": "2026-12-20T11:13:37Z"
+        },
+        {
+          "url": "https://radiko.jp/mobile/events/14341542?play=auto",
+          "type": "broadcaster",
+          "checkedAt": "2026-12-20T11:13:37Z"
+        }
+      ],
+      "checkedAt": "2026-12-20T11:13:37Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tohokusan-nhk-osaka-20270502",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "いぎなり東北産 NHK大阪ホール公演",
+      "start": "2027-05-02",
+      "end": null,
+      "allDay": true,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "NHK大阪ホール",
+      "note": "公演タイトルは後日発表。開場／開演時刻・受付詳細は記載なし。",
+      "evidence": "本人公式の個別開催告知に日付と会場が明記。",
+      "sourceUrl": "https://madeintohoku.com/contents/1140002",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1140002",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T11:13:37Z"
+        }
+      ],
+      "checkedAt": "2026-12-20T11:13:37Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "ebichu-nakamura-imadoki-20261221",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "仲村悠菜 フジテレビ「めざましテレビ」イマドキ",
+      "start": "2026-12-21T06:50:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "フジテレビ",
+      "note": "番組内のイマドキに出演。終了時刻は未発表。",
+      "evidence": "本人公式の当日スケジュールと個別告知の出演時刻を確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/97511/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97511/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T11:13:37Z"
+        }
+      ],
+      "checkedAt": "2026-12-20T11:13:37Z",
+      "timings": [],
       "revision": 1,
       "present": true
     }

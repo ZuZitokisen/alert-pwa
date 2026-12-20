@@ -1262,6 +1262,29 @@ DESCRIPTION:第10回 ももいろ歌合戦 ABEMA生放送
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-212db81c79d103bf534258b034a3fb2fd7ca49e887193bb2c7ec706a5016a
+ 581@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261220T111337Z
+CREATED:20261220T111337Z
+LAST-MODIFIED:20261220T111337Z
+SEQUENCE:0
+DTSTART:20261220T215000Z
+SUMMARY:仲村悠菜 フジテレビ「めざましテレビ」イマドキ
+DESCRIPTION:番組内のイマドキに出演。終了時刻は未発表。
+ \n本人公式の当日スケジュールと個別告知の出演時刻を
+ 確認。\nhttps://www.shiritsuebichu.jp/media/97511/
+LOCATION:フジテレビ
+URL:https://www.shiritsuebichu.jp/media/97511/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:仲村悠菜 フジテレビ「めざましテレビ」イマ
+ ドキ
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-699b38f1d5ee32d8f332adcec25d3f193eec6771a992c378596ea55555c9b
  a6a@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261129T152014Z

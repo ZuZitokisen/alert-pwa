@@ -2522,6 +2522,26 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-7cee9dd6d0380893b5bb04eb7a8e164b2848a99a383db8d35311abf22dcf3
+ 247@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261220T111337Z
+CREATED:20261220T111337Z
+LAST-MODIFIED:20261220T111337Z
+SEQUENCE:0
+DTSTART:20261220T153000Z
+DTEND:20261220T155000Z
+SUMMARY:ニッポン放送「超ときめき♡STYLE」
+DESCRIPTION:12/20（日）深夜24:30〜24:50。MC：辻野かなみ・吉
+ 川ひより。ゲストは未確認。\n本人公式の個別告知と放
+ 送局の当日番組表で当該回を確認。\nhttps://radiko.jp/mobile
+ /events/14341542?play=auto\nhttps://toki-sen.com/contents/1140030\nhttps:/
+ /www.1242.com/timetable/?target_date=20261220
+LOCATION:ニッポン放送
+URL:https://toki-sen.com/contents/1140030
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-df3499a7e44840f02d37324cc4c1f2e1585e9f0291d3550fe86c86887df9d
  f34@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261220T092109Z
