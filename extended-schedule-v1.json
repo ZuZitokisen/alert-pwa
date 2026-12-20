@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T17:18:32Z",
+  "generatedAt": "2026-12-20T01:17:19Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4629,6 +4629,19 @@
       "sourceUrl": "https://monaki.jp/news/detail/99713",
       "status": "confirmed",
       "checkedAt": "2026-12-19T17:18:32Z"
+    },
+    {
+      "id": "juicejuice-melodix-special-20270103",
+      "artistId": "juicejuice",
+      "title": "テレビ東京系「プレミアMelodiX!スペシャル2027」",
+      "start": "2027-01-03T23:45:00+09:00",
+      "end": "2027-01-04T01:15:00+09:00",
+      "category": "TV",
+      "status": "possible",
+      "location": "テレビ東京系6局",
+      "note": "放送局が出演を告知。記載時刻は番組全体の放送枠。個別の出演時刻は未発表。",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/melodix_premium/sp2027/",
+      "checkedAt": "2026-12-20T01:17:19Z"
     }
   ]
 }
