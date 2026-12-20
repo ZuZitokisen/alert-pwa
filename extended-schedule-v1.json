@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T11:13:37Z",
+  "generatedAt": "2026-12-20T23:18:10Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4733,6 +4733,45 @@
       "note": "12/22（火）深夜25:31。放送局の当該回に出演者名掲載。本人側の告知未確認。 個別出演時刻は未発表。",
       "sourceUrl": "https://rkb.jp/tv/mlw/",
       "checkedAt": "2026-12-20T11:13:37Z"
+    },
+    {
+      "id": "akb48-mt-20261220-archive",
+      "artistId": "akb48",
+      "title": "12/20「M.T.に捧ぐ」公演 アーカイブ配信開始",
+      "start": "2026-12-21T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/20 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26122001/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504002728",
+      "checkedAt": "2026-12-20T23:18:10Z"
+    },
+    {
+      "id": "akb48-16th-20261218-archive-1230",
+      "artistId": "akb48",
+      "title": "12/18 12:30「16期生デビュー10周年」公演 アーカイブ配信開始",
+      "start": "2026-12-19T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/18 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26121801/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/503547686",
+      "checkedAt": "2026-12-20T23:18:10Z"
+    },
+    {
+      "id": "akb48-16th-20261218-archive-1830",
+      "artistId": "akb48",
+      "title": "12/18 18:30「16期生デビュー10周年」公演 アーカイブ配信開始",
+      "start": "2026-12-19T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/18 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26121802/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/503547687",
+      "checkedAt": "2026-12-20T23:18:10Z"
     }
   ]
 }
