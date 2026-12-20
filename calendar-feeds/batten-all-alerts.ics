@@ -2994,6 +2994,28 @@ DESCRIPTION:#スタダ顔 ライブ 〜まじで頑張ろ！女のスタダ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-f554939d03b0cd00aa108961835a16a5a647076b3150bea8c46e50a0cd5bc
+ eb8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261220T032039Z
+CREATED:20261220T032039Z
+LAST-MODIFIED:20261220T032039Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+SUMMARY:春のスターダストスペシャルライブ in 城島高原202
+ 7（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開場・開演時刻は未発表。チケットは2027年1月発売
+ 予定（日付未発表）。\n本人公式のニュース一覧で出演
+ 告知、共演者の公式個別記事で日付・会場を確認。\nhtt
+ ps://battengirls.com/contents/news\nhttps://oneloveoneheart.jp/news/news-7
+ 575/
+LOCATION:城島高原パーク ウッドパワースタジアム（大分
+ 県別府市）
+URL:https://battengirls.com/contents/news
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-d0ac252e01b4e7d8280028ce5746261f9af684a890d4bfef6bc0dd15d5045
  ef3@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261126T171406Z

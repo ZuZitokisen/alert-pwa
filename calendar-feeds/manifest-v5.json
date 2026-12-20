@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-1015-melodix",
-  "dataGeneratedAt": "2026-12-20T01:17:19Z",
+  "dataVersion": "official-details-2026-12-20-1215-kijima",
+  "dataGeneratedAt": "2026-12-20T03:20:39Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "d023f020c0c4627d501ffa052e8e66863186ec47d81ba959a5a6dd3e45f18b33",
+  "inputSha256": "679bdfc3afa87673dc7aa50fe7925e132bc60f02fafe9e88c2f73b92d9cf3555",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all.ics",
-      "count": 90,
+      "count": 91,
       "omittedUnknownDate": 0,
-      "sha256": "0b9e3945b6d781af4c5254908767663eef45c87bfa86bd3c2da179b72975953c"
+      "sha256": "79b8fd0de22eccec00d1de6aa0a3d059e59a20239358703218ed1dde815246dc"
     },
     {
       "id": "re-ge-live",
@@ -76,9 +76,9 @@
       "category": "live",
       "label": "RE-GE / ライブ・イベント",
       "path": "calendar-feeds/re-ge-live.ics",
-      "count": 19,
+      "count": 20,
       "omittedUnknownDate": 0,
-      "sha256": "d74f79bb241c30d8f2c76dfefe37c18eb9a3839f04d11492089a30dc3b8338c4"
+      "sha256": "7682ad628a873e25b73318a7917c4181b60070058928c2c64745bd72b507a904"
     },
     {
       "id": "re-ge-benefit",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all.ics",
-      "count": 59,
+      "count": 60,
       "omittedUnknownDate": 0,
-      "sha256": "f9e8054bf39430bc8b29437d1606ee4492f7580157cd34c7256400d708b14e8b"
+      "sha256": "6f7247e9cd13c62e84d2e346ce19a6b12cb40df1cd821c3008e20d311869902b"
     },
     {
       "id": "oneloveoneheart-live",
@@ -176,9 +176,9 @@
       "category": "live",
       "label": "ONE LOVE ONE HEART / ライブ・イベント",
       "path": "calendar-feeds/oneloveoneheart-live.ics",
-      "count": 16,
+      "count": 17,
       "omittedUnknownDate": 0,
-      "sha256": "10505fdbff9650110e1329411e0bf65d03eef483697b17ed0e9fe14764fc0201"
+      "sha256": "4825a1f43ec91a322ba82366b9a7a346851a041e16f05b775836b241fefb8164"
     },
     {
       "id": "oneloveoneheart-benefit",

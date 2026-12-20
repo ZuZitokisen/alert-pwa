@@ -127,6 +127,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-715fc75ae477565bc101eca59a585fdf106a72add18527229e2122bd7beda
+ c6e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261220T032039Z
+CREATED:20261220T032039Z
+LAST-MODIFIED:20261220T032039Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+SUMMARY:春のスターダストスペシャルライブ in 城島高原202
+ 7（かも？）（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開場・開演時刻は未発表。チケットは2027年1月発売
+ 予定（日付未発表）。\nラブワン公式の共演告知で確認
+ 。RE-GE本人公式の個別告知は未確認。\nhttps://oneloveonehear
+ t.jp/news/news-7575/
+LOCATION:城島高原パーク ウッドパワースタジアム（大分
+ 県別府市）
+URL:https://oneloveoneheart.jp/news/news-7575/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-3692c1da814c2659a3b7bb82b8ed821a974fd260f5227e9e0504c469f0107
  7ae@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261111T093246Z

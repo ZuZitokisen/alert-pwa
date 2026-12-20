@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-1015-melodix",
-  "dataGeneratedAt": "2026-12-20T01:17:19Z",
+  "dataVersion": "official-details-2026-12-20-1215-kijima",
+  "dataGeneratedAt": "2026-12-20T03:20:39Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "d023f020c0c4627d501ffa052e8e66863186ec47d81ba959a5a6dd3e45f18b33",
+  "inputSha256": "679bdfc3afa87673dc7aa50fe7925e132bc60f02fafe9e88c2f73b92d9cf3555",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all-alerts.ics",
-      "count": 90,
+      "count": 91,
       "omittedUnknownDate": 0,
-      "sha256": "da54a2e32b24010283692d6c18c6eac4e51e924d860782594d02176d64c7f411"
+      "sha256": "63d3f673cee3cbb90834a94f25503fd399eebfc501061af0ec80af2c8423eece"
     },
     {
       "id": "re-ge-live",
@@ -76,9 +76,9 @@
       "category": "live",
       "label": "RE-GE / ライブ・イベント",
       "path": "calendar-feeds/re-ge-live-alerts.ics",
-      "count": 19,
+      "count": 20,
       "omittedUnknownDate": 0,
-      "sha256": "fdf0ef0adcfde40d6d39321b2b1bd2a38fc1f40fb5e435b574e42bd011b239be"
+      "sha256": "975729203a60ab19a95bf9e325a871399b8964486ffcea704598aecb21985059"
     },
     {
       "id": "re-ge-benefit",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
-      "count": 59,
+      "count": 60,
       "omittedUnknownDate": 0,
-      "sha256": "f58d2ff15f613fff909cf414e56b112f7fe3fa3c4e150691ec094fa8120766c3"
+      "sha256": "40c8a6985399cd3bae3beef9e00f75ad498b08659de3072dc4a16474867a1cfd"
     },
     {
       "id": "oneloveoneheart-live",
@@ -176,9 +176,9 @@
       "category": "live",
       "label": "ONE LOVE ONE HEART / ライブ・イベント",
       "path": "calendar-feeds/oneloveoneheart-live-alerts.ics",
-      "count": 16,
+      "count": 17,
       "omittedUnknownDate": 0,
-      "sha256": "ebb962dc745107af1070e3bbf1abb4c1d9bf1fa2059a66163e9f51b2413fc352"
+      "sha256": "d0de9201c11e9d78e5a982f8841f5f7856762d8f25b50597eaed494a16f29c29"
     },
     {
       "id": "oneloveoneheart-benefit",
