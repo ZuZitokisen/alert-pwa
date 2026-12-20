@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-20-2015-goods-style-osaka",
-  "generatedAt": "2026-12-20T11:13:37Z",
+  "version": "official-details-2026-12-21-0015-aki-birthday",
+  "generatedAt": "2026-12-20T15:17:31Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
@@ -29671,6 +29671,142 @@
       "timings": [],
       "revision": 1,
       "present": true
+    },
+    {
+      "id": "tokisen-aki-22nd-goods-sale-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "菅田愛貴22歳生誕 生写真・組長くじ・喜怒哀楽チャーム 通販開始",
+      "start": "2026-12-20T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "MAILIVIS",
+      "note": "在庫限り。2027年2月中旬〜下旬以降、順次発送予定。",
+      "evidence": "本人公式の個別告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1139576?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1139576?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T15:17:31Z"
+        }
+      ],
+      "checkedAt": "2026-12-20T15:17:31Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-aki-22nd-draw-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "菅田愛貴誕生日記念 FCデジタル抽選会 開始",
+      "start": "2026-12-21T00:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "超ときめき♡宣伝本部",
+      "note": "FC会員は1日1回、毎日0時に更新。特典は直筆サイン入りセルフィーチェキ・オフショット画像。",
+      "evidence": "本人公式の個別告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1139193?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1139193?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T15:17:31Z"
+        }
+      ],
+      "checkedAt": "2026-12-20T15:17:31Z",
+      "timings": [],
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-aki-22nd-draw"
+    },
+    {
+      "id": "tokisen-aki-22nd-draw-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "菅田愛貴誕生日記念 FCデジタル抽選会 締切",
+      "start": "2026-12-30T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "超ときめき♡宣伝本部",
+      "note": "FC会員は1日1回、毎日0時に更新。特典は直筆サイン入りセルフィーチェキ・オフショット画像。",
+      "evidence": "本人公式の個別告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1139193?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1139193?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T15:17:31Z"
+        }
+      ],
+      "checkedAt": "2026-12-20T15:17:31Z",
+      "timings": [],
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-aki-22nd-draw",
+      "deadline": "2026-12-30T23:59:00+09:00"
+    },
+    {
+      "id": "tokisen-aki-22nd-points-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "菅田愛貴誕生日記念 FCポイント特典 開始",
+      "start": "2026-12-21T00:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "超ときめき♡宣伝本部",
+      "note": "FC有料会員向けの直筆メッセージ入り画像。1種類200ポイント、全2種類400ポイント。",
+      "evidence": "本人公式の個別告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1139197?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1139197?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T15:17:31Z"
+        }
+      ],
+      "checkedAt": "2026-12-20T15:17:31Z",
+      "timings": [],
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-aki-22nd-points"
+    },
+    {
+      "id": "tokisen-aki-22nd-points-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "菅田愛貴誕生日記念 FCポイント特典 締切",
+      "start": "2026-12-30T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "超ときめき♡宣伝本部",
+      "note": "FC有料会員向けの直筆メッセージ入り画像。1種類200ポイント、全2種類400ポイント。",
+      "evidence": "本人公式の個別告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1139197?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1139197?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-20T15:17:31Z"
+        }
+      ],
+      "checkedAt": "2026-12-20T15:17:31Z",
+      "timings": [],
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-aki-22nd-points",
+      "deadline": "2026-12-30T23:59:00+09:00"
     }
   ],
   "notes": [
