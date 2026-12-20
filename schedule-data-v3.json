@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-20-0415-oneloveoneheart",
-  "generatedAt": "2026-12-19T19:20:44Z",
+  "version": "official-details-2026-12-20-1015-melodix",
+  "generatedAt": "2026-12-20T01:17:19Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -20228,6 +20228,32 @@
         }
       ],
       "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-melodix-special-20270103",
+      "artistId": "tokisen",
+      "title": "テレビ東京系「プレミアMelodiX!スペシャル2027」",
+      "start": "2027-01-03T23:45:00+09:00",
+      "end": "2027-01-04T01:15:00+09:00",
+      "category": "TV",
+      "status": "possible",
+      "location": "テレビ東京系6局",
+      "note": "放送局が出演を告知。記載時刻は番組全体の放送枠。個別の出演時刻は未発表。",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/melodix_premium/sp2027/",
+      "checkedAt": "2026-12-20T01:17:19Z",
+      "source": "curated-calendar",
+      "allDay": false,
+      "evidence": "テレビ東京の番組公式ページの2027年出演者欄と放送枠で確認。",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/melodix_premium/sp2027/",
+          "type": "broadcaster",
+          "checkedAt": "2026-12-20T01:17:19Z"
+        }
+      ],
+      "timings": [],
       "revision": 1,
       "present": true
     }
