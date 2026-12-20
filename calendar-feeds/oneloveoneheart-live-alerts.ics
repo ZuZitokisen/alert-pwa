@@ -415,4 +415,24 @@ TRIGGER:-PT1H
 DESCRIPTION:Oneman Live 2027 “祝祭” 第2部
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-d951391f9f63c8e2a20e970b93c588e8ea9847ec340dac079cc4adf3b995c
+ 528@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261220T032039Z
+CREATED:20261220T032039Z
+LAST-MODIFIED:20261220T032039Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270429
+SUMMARY:春のスターダストスペシャルライブ in 城島高原202
+ 7（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開場・開演時刻は未発表。チケットは2027年1月発売
+ 予定（日付未発表）。\nラブワン公式の本人告知で確認
+ 。\nhttps://oneloveoneheart.jp/news/news-7575/
+LOCATION:城島高原パーク ウッドパワースタジアム（大分
+ 県別府市）
+URL:https://oneloveoneheart.jp/news/news-7575/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

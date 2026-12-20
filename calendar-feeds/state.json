@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-1015-melodix",
-  "dataGeneratedAt": "2026-12-20T01:17:19Z",
-  "inputSha256": "294f0a94bfa272e177e5abe82161842c22aaed3cb0af41b73ad124a341cea100",
+  "dataVersion": "official-details-2026-12-20-1215-kijima",
+  "dataGeneratedAt": "2026-12-20T03:20:39Z",
+  "inputSha256": "e4c58cee99b2889f7b93287731ede8d42677b910a2389fc39f393ebaaca87eea",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -3507,6 +3507,39 @@
       "modified": "2026-11-21T21:17:40.778Z",
       "lastTiming": {
         "start": "2026-11-24T17:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-live"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-stardust-kijima-20270429\"]",
+      "uid": "public-v1-f554939d03b0cd00aa108961835a16a5a647076b3150bea8c46e50a0cd5bceb8@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-stardust-kijima-20270429",
+        "category": "live",
+        "title": "春のスターダストスペシャルライブ in 城島高原2027",
+        "start": "2027-04-29",
+        "end": null,
+        "allDay": false,
+        "location": "城島高原パーク ウッドパワースタジアム（大分県別府市）",
+        "publicNote": "開場・開演時刻は未発表。チケットは2027年1月発売予定（日付未発表）。\n本人公式のニュース一覧で出演告知、共演者の公式個別記事で日付・会場を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/news",
+          "https://oneloveoneheart.jp/news/news-7575/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-20T03:20:39Z",
+      "modified": "2026-12-20T03:20:39Z",
+      "lastTiming": {
+        "start": "2027-04-29",
         "end": null,
         "allDay": false
       },
@@ -11357,6 +11390,38 @@
       ]
     },
     {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-stardust-kijima-20270429\"]",
+      "uid": "public-v1-d951391f9f63c8e2a20e970b93c588e8ea9847ec340dac079cc4adf3b995c528@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-stardust-kijima-20270429",
+        "category": "live",
+        "title": "春のスターダストスペシャルライブ in 城島高原2027",
+        "start": "2027-04-29",
+        "end": null,
+        "allDay": false,
+        "location": "城島高原パーク ウッドパワースタジアム（大分県別府市）",
+        "publicNote": "開場・開演時刻は未発表。チケットは2027年1月発売予定（日付未発表）。\nラブワン公式の本人告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7575/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-20T03:20:39Z",
+      "modified": "2026-12-20T03:20:39Z",
+      "lastTiming": {
+        "start": "2027-04-29",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
       "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-zenin-20261123\"]",
       "uid": "public-v1-ae8ee9b35e96b307ef51b59bd72ea862e7f0fe33e4e9335185109a67ed376c54@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -11913,6 +11978,38 @@
       "memberships": [
         "re-ge-all",
         "re-ge-media"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-stardust-kijima-20270429\"]",
+      "uid": "public-v1-715fc75ae477565bc101eca59a585fdf106a72add18527229e2122bd7bedac6e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-stardust-kijima-20270429",
+        "category": "live",
+        "title": "春のスターダストスペシャルライブ in 城島高原2027",
+        "start": "2027-04-29",
+        "end": null,
+        "allDay": false,
+        "location": "城島高原パーク ウッドパワースタジアム（大分県別府市）",
+        "publicNote": "開場・開演時刻は未発表。チケットは2027年1月発売予定（日付未発表）。\nラブワン公式の共演告知で確認。RE-GE本人公式の個別告知は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7575/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-20T03:20:39Z",
+      "modified": "2026-12-20T03:20:39Z",
+      "lastTiming": {
+        "start": "2027-04-29",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-live"
       ]
     },
     {
@@ -30228,5 +30325,5 @@
       ]
     }
   ],
-  "integritySha256": "0233ed60294ae6825e8ccb41524fe897e815d94e2b8a96e1c557066f9f3d46a1"
+  "integritySha256": "744defc0268592fe46c88b44db0dd8e863c197e364311d15eb88de03098fe1eb"
 }
