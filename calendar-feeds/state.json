@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-2015-goods-style-osaka",
-  "dataGeneratedAt": "2026-12-20T11:13:37Z",
-  "inputSha256": "e3962920edc1c4de7067b64fb50fb2db9bede96d0190cf031f9c6f77e6ed1b87",
+  "dataVersion": "official-details-2026-12-21-0015-aki-birthday",
+  "dataGeneratedAt": "2026-12-20T15:17:31Z",
+  "inputSha256": "598ebb54149989328f1b2d97aba5fb6128e3af10fb35018e3a99ec82a76d58f7",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
@@ -19831,6 +19831,166 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-aki-22nd-draw-close\"]",
+      "uid": "public-v1-3a0b9c49ef67d967d5ae2a784c498a74e814ff04eead90218b1321d06b1ad105@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-aki-22nd-draw-close",
+        "category": "benefit",
+        "title": "菅田愛貴誕生日記念 FCデジタル抽選会 締切",
+        "start": "2026-12-30T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "超ときめき♡宣伝本部",
+        "publicNote": "FC会員は1日1回、毎日0時に更新。特典は直筆サイン入りセルフィーチェキ・オフショット画像。\n本人公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1139193?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-20T15:17:31Z",
+      "modified": "2026-12-20T15:17:31Z",
+      "lastTiming": {
+        "start": "2026-12-30T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-aki-22nd-draw-open\"]",
+      "uid": "public-v1-0e657207ad54d5769b80270abbc62a7b426dc0419d7efbd3aa963f6b1d1df52c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-aki-22nd-draw-open",
+        "category": "benefit",
+        "title": "菅田愛貴誕生日記念 FCデジタル抽選会 開始",
+        "start": "2026-12-21T00:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "超ときめき♡宣伝本部",
+        "publicNote": "FC会員は1日1回、毎日0時に更新。特典は直筆サイン入りセルフィーチェキ・オフショット画像。\n本人公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1139193?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-20T15:17:31Z",
+      "modified": "2026-12-20T15:17:31Z",
+      "lastTiming": {
+        "start": "2026-12-21T00:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-aki-22nd-goods-sale-open\"]",
+      "uid": "public-v1-37724711a3fab8a9e7463013a6249c47ba1d9759a32e2480c2a9f8aa695e27a4@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-aki-22nd-goods-sale-open",
+        "category": "benefit",
+        "title": "菅田愛貴22歳生誕 生写真・組長くじ・喜怒哀楽チャーム 通販開始",
+        "start": "2026-12-20T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MAILIVIS",
+        "publicNote": "在庫限り。2027年2月中旬〜下旬以降、順次発送予定。\n本人公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1139576?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-20T15:17:31Z",
+      "modified": "2026-12-20T15:17:31Z",
+      "lastTiming": {
+        "start": "2026-12-20T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-aki-22nd-points-close\"]",
+      "uid": "public-v1-1b2fee207b38c37747167999fa690114ad406b6c990e2991959d0c1f051c2500@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-aki-22nd-points-close",
+        "category": "benefit",
+        "title": "菅田愛貴誕生日記念 FCポイント特典 締切",
+        "start": "2026-12-30T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "超ときめき♡宣伝本部",
+        "publicNote": "FC有料会員向けの直筆メッセージ入り画像。1種類200ポイント、全2種類400ポイント。\n本人公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1139197?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-20T15:17:31Z",
+      "modified": "2026-12-20T15:17:31Z",
+      "lastTiming": {
+        "start": "2026-12-30T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-aki-22nd-points-open\"]",
+      "uid": "public-v1-5753a1918412634e96b290f5373ed3263c46f97b6f3ea1582130229cb818ecfe@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-aki-22nd-points-open",
+        "category": "benefit",
+        "title": "菅田愛貴誕生日記念 FCポイント特典 開始",
+        "start": "2026-12-21T00:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "超ときめき♡宣伝本部",
+        "publicNote": "FC有料会員向けの直筆メッセージ入り画像。1種類200ポイント、全2種類400ポイント。\n本人公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1139197?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-20T15:17:31Z",
+      "modified": "2026-12-20T15:17:31Z",
+      "lastTiming": {
+        "start": "2026-12-21T00:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-asia-bangkok-202612-general\"]",
       "uid": "public-v1-1baaa880d54801bfcea6b23fb51e77b71e1acb0ffc74771254abbe620464608c@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -30526,5 +30686,5 @@
       ]
     }
   ],
-  "integritySha256": "9c5ade86a2c507be4a7a452ed4c2ad74bdb3c4a17ccfa47e5a3ed55ffd22bc50"
+  "integritySha256": "34ffc28eb04f73fe372cd09fc136c96ac686accf16eef8d1c251df7e72a26baf"
 }

@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-2015-goods-style-osaka",
-  "dataGeneratedAt": "2026-12-20T11:13:37Z",
+  "dataVersion": "official-details-2026-12-21-0015-aki-birthday",
+  "dataGeneratedAt": "2026-12-20T15:17:31Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
   },
-  "inputSha256": "a28ad2239ac310aed68c465e0537dd4ccddb4c572a52957bb30266742da35c52",
+  "inputSha256": "e3c21934d0771ea0a03d34b6e48ef4e467b88f9972394d929e3893257b081ffe",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 322,
+      "count": 327,
       "omittedUnknownDate": 10,
-      "sha256": "38b849c428250b25870c679931e180a14faa758dd12ac0576788d50fd4771e92"
+      "sha256": "1bcb372775ce03419cd7076e4c02af3d4a3fb8317d78f6535d5b999e032dbda6"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit.ics",
-      "count": 146,
+      "count": 151,
       "omittedUnknownDate": 5,
-      "sha256": "0f08520a4a8d32bbe0466b17cd65f2a457287be4b1547e0ec6ac14b42d104f64"
+      "sha256": "c8c89736d8e48334606fc8e825091404f51b345a0ada8a8031c350ee2a4ad296"
     },
     {
       "id": "tokisen-media",
