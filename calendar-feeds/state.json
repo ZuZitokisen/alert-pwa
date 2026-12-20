@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-1815-melodix-monaki",
-  "dataGeneratedAt": "2026-12-20T09:21:09Z",
-  "inputSha256": "0b07839179aef2db0d4ffd38acccab7bf44022fe7f8266336ea33997bc594ecf",
+  "dataVersion": "official-details-2026-12-20-2015-goods-style-osaka",
+  "dataGeneratedAt": "2026-12-20T11:13:37Z",
+  "inputSha256": "e3962920edc1c4de7067b64fb50fb2db9bede96d0190cf031f9c6f77e6ed1b87",
   "coverage": {
     "from": "2026-11-11",
-    "through": "2027-04-25"
+    "through": "2027-05-02"
   },
   "records": [
     {
@@ -8198,6 +8198,38 @@
       "memberships": [
         "ebichu-all",
         "ebichu-other"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-nakamura-imadoki-20261221\"]",
+      "uid": "public-v1-212db81c79d103bf534258b034a3fb2fd7ca49e887193bb2c7ec706a5016a581@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-nakamura-imadoki-20261221",
+        "category": "media",
+        "title": "仲村悠菜 フジテレビ「めざましテレビ」イマドキ",
+        "start": "2026-12-21T06:50:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "フジテレビ",
+        "publicNote": "番組内のイマドキに出演。終了時刻は未発表。\n本人公式の当日スケジュールと個別告知の出演時刻を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/97511/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-20T11:13:37Z",
+      "modified": "2026-12-20T11:13:37Z",
+      "lastTiming": {
+        "start": "2026-12-21T06:50:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
       ]
     },
     {
@@ -18847,6 +18879,38 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-nhk-osaka-20270502\"]",
+      "uid": "public-v1-ba7b06149c32ef23e84ade000aab777c884efed16a0bb9de267e5e3981283313@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-nhk-osaka-20270502",
+        "category": "live",
+        "title": "いぎなり東北産 NHK大阪ホール公演",
+        "start": "2027-05-02",
+        "end": null,
+        "allDay": true,
+        "location": "NHK大阪ホール",
+        "publicNote": "公演タイトルは後日発表。開場／開演時刻・受付詳細は記載なし。\n本人公式の個別開催告知に日付と会場が明記。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140002"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-20T11:13:37Z",
+      "modified": "2026-12-20T11:13:37Z",
+      "lastTiming": {
+        "start": "2027-05-02",
+        "end": null,
+        "allDay": true
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-nhk-shaberitei-20261219\"]",
       "uid": "public-v1-fb3e006a7c0b9ec28cb237b40ed242e8188e34ce8e04c6ea92a99dbcea82cb17@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -20520,6 +20584,40 @@
       "memberships": [
         "tokisen-all",
         "tokisen-live"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-christmas-goods-after-20261220-open\"]",
+      "uid": "public-v1-b791e4df049f897cde8f6272628121a56d0e6ccbc348747612dbec8a35e28e6d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-christmas-goods-after-20261220-open",
+        "category": "benefit",
+        "title": "ときクリ2026 グッズ事後通販 開始",
+        "start": "2026-12-20T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MAILIVIS",
+        "publicNote": "在庫限り。ハチマキ・生写真第4弾は2027年2月中旬〜下旬以降発送。\n本人公式の個別告知で販売開始日時を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://mailivis.jp/shop/r/r3-tokisen/",
+          "https://toki-sen.com/contents/1139184?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1139184?tag=all"
+      },
+      "sequence": 0,
+      "created": "2026-12-20T11:13:37Z",
+      "modified": "2026-12-20T11:13:37Z",
+      "lastTiming": {
+        "start": "2026-12-20T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
       ]
     },
     {
@@ -29496,6 +29594,41 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-style-20261220\"]",
+      "uid": "public-v1-7cee9dd6d0380893b5bb04eb7a8e164b2848a99a383db8d35311abf22dcf3247@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-style-20261220",
+        "category": "media",
+        "title": "ニッポン放送「超ときめき♡STYLE」",
+        "start": "2026-12-21T00:30:00+09:00",
+        "end": "2026-12-21T00:50:00+09:00",
+        "allDay": false,
+        "location": "ニッポン放送",
+        "publicNote": "12/20（日）深夜24:30〜24:50。MC：辻野かなみ・吉川ひより。ゲストは未確認。\n本人公式の個別告知と放送局の当日番組表で当該回を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://radiko.jp/mobile/events/14341542?play=auto",
+          "https://toki-sen.com/contents/1140030",
+          "https://www.1242.com/timetable/?target_date=20261220"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1140030"
+      },
+      "sequence": 0,
+      "created": "2026-12-20T11:13:37Z",
+      "modified": "2026-12-20T11:13:37Z",
+      "lastTiming": {
+        "start": "2026-12-21T00:30:00+09:00",
+        "end": "2026-12-21T00:50:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-suda-aki-birthday-stream-20261220\"]",
       "uid": "public-v1-df3499a7e44840f02d37324cc4c1f2e1585e9f0291d3550fe86c86887df9df34@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -30393,5 +30526,5 @@
       ]
     }
   ],
-  "integritySha256": "a43bd5b817601f10f17757f4848c5bc2b6576966ad596a30e2aedd487b0e9afc"
+  "integritySha256": "9c5ade86a2c507be4a7a452ed4c2ad74bdb3c4a17ccfa47e5a3ed55ffd22bc50"
 }

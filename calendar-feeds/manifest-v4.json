@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-1815-melodix-monaki",
-  "dataGeneratedAt": "2026-12-20T09:21:09Z",
+  "dataVersion": "official-details-2026-12-20-2015-goods-style-osaka",
+  "dataGeneratedAt": "2026-12-20T11:13:37Z",
   "coverage": {
     "from": "2026-11-11",
-    "through": "2027-04-25"
+    "through": "2027-05-02"
   },
-  "inputSha256": "7552df37fdc14d9ec755cc985f6dc4eb3eb3a49be1f66b2721300088954f10e0",
+  "inputSha256": "9888524fa87ef38bde21e266afbb44b338a7f6a8c59b7e5eb66090d622e066fa",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 320,
+      "count": 322,
       "omittedUnknownDate": 10,
-      "sha256": "70d0390281c064ff9619aa9e17416907609891544020cdb44fc7f85188830cb0"
+      "sha256": "38b849c428250b25870c679931e180a14faa758dd12ac0576788d50fd4771e92"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit.ics",
-      "count": 145,
+      "count": 146,
       "omittedUnknownDate": 5,
-      "sha256": "b19a264aba0766a0222f5d41103400f35f950d915679fa2d5d27ccfddb60cb8a"
+      "sha256": "0f08520a4a8d32bbe0466b17cd65f2a457287be4b1547e0ec6ac14b42d104f64"
     },
     {
       "id": "tokisen-media",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media.ics",
-      "count": 137,
+      "count": 138,
       "omittedUnknownDate": 2,
-      "sha256": "fed5db46c273cb84691f8de1a4b0518fe237d3f60afa3deeac07c1571dbb9274"
+      "sha256": "3c727bff3798ac73ab5fa4ebad4c68e5be1c09bfc51d64f7a6d63b28c782ee02"
     },
     {
       "id": "tokisen-other",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all.ics",
-      "count": 99,
+      "count": 100,
       "omittedUnknownDate": 0,
-      "sha256": "808fd51985869224efa607b234c81ae61c3a08cae77450b60a338683b6d5be3c"
+      "sha256": "b7fcc6df715ebcadd6b7299b61d51c350a378aef37d6d6e3cf825aadb344c917"
     },
     {
       "id": "tohokusan-live",
@@ -226,9 +226,9 @@
       "category": "live",
       "label": "いぎなり東北産 / ライブ・イベント",
       "path": "calendar-feeds/tohokusan-live.ics",
-      "count": 42,
+      "count": 43,
       "omittedUnknownDate": 0,
-      "sha256": "19dde0c9215a8001f60082aef25d211d5b7edb63484a2ebc809314851a44eb39"
+      "sha256": "fd9bdae0ea6c682fab48081bdfe74c29a36dfaac5625818db961dbae12cf459e"
     },
     {
       "id": "tohokusan-benefit",

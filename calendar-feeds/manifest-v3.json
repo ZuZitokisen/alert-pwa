@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-1815-melodix-monaki",
-  "dataGeneratedAt": "2026-12-20T09:21:09Z",
+  "dataVersion": "official-details-2026-12-20-2015-goods-style-osaka",
+  "dataGeneratedAt": "2026-12-20T11:13:37Z",
   "coverage": {
     "from": "2026-11-11",
-    "through": "2027-04-25"
+    "through": "2027-05-02"
   },
-  "inputSha256": "6e4e704df0509e22e9d6f030cf6d0b3a94d6cfa6adfd626806204922dea84196",
+  "inputSha256": "8c914a226ab31d67138f7f3ee79f4582921cf701f9b12200606e5b112b04bef0",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 320,
+      "count": 322,
       "omittedUnknownDate": 10,
-      "sha256": "70d0390281c064ff9619aa9e17416907609891544020cdb44fc7f85188830cb0"
+      "sha256": "38b849c428250b25870c679931e180a14faa758dd12ac0576788d50fd4771e92"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit.ics",
-      "count": 145,
+      "count": 146,
       "omittedUnknownDate": 5,
-      "sha256": "b19a264aba0766a0222f5d41103400f35f950d915679fa2d5d27ccfddb60cb8a"
+      "sha256": "0f08520a4a8d32bbe0466b17cd65f2a457287be4b1547e0ec6ac14b42d104f64"
     },
     {
       "id": "tokisen-media",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media.ics",
-      "count": 137,
+      "count": 138,
       "omittedUnknownDate": 2,
-      "sha256": "fed5db46c273cb84691f8de1a4b0518fe237d3f60afa3deeac07c1571dbb9274"
+      "sha256": "3c727bff3798ac73ab5fa4ebad4c68e5be1c09bfc51d64f7a6d63b28c782ee02"
     },
     {
       "id": "tokisen-other",

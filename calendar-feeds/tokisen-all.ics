@@ -552,6 +552,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-b791e4df049f897cde8f6272628121a56d0e6ccbc348747612dbec8a35e28
+ e6d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261220T111337Z
+CREATED:20261220T111337Z
+LAST-MODIFIED:20261220T111337Z
+SEQUENCE:0
+DTSTART:20261220T120000Z
+SUMMARY:ときクリ2026 グッズ事後通販 開始
+DESCRIPTION:在庫限り。ハチマキ・生写真第4弾は2027年2月中
+ 旬〜下旬以降発送。\n本人公式の個別告知で販売開始日
+ 時を確認。\nhttps://mailivis.jp/shop/r/r3-tokisen/\nhttps://toki-sen.
+ com/contents/1139184?tag=all
+LOCATION:MAILIVIS
+URL:https://toki-sen.com/contents/1139184?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-971c7eca06c607bb8aa2bf5ac4d5a2faaa763fecfcdfdc6d90f778e631f2d
  c0a@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261119T052158Z
@@ -5583,6 +5601,26 @@ DESCRIPTION:11月29日（日）24:30〜24:50の放送予定。担当メン
 LOCATION:ニッポン放送
 URL:https://www.1242.com/timetable/?target_date=20261129
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-7cee9dd6d0380893b5bb04eb7a8e164b2848a99a383db8d35311abf22dcf3
+ 247@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261220T111337Z
+CREATED:20261220T111337Z
+LAST-MODIFIED:20261220T111337Z
+SEQUENCE:0
+DTSTART:20261220T153000Z
+DTEND:20261220T155000Z
+SUMMARY:ニッポン放送「超ときめき♡STYLE」
+DESCRIPTION:12/20（日）深夜24:30〜24:50。MC：辻野かなみ・吉
+ 川ひより。ゲストは未確認。\n本人公式の個別告知と放
+ 送局の当日番組表で当該回を確認。\nhttps://radiko.jp/mobile
+ /events/14341542?play=auto\nhttps://toki-sen.com/contents/1140030\nhttps:/
+ /www.1242.com/timetable/?target_date=20261220
+LOCATION:ニッポン放送
+URL:https://toki-sen.com/contents/1140030
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
