@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T01:17:19Z",
+  "generatedAt": "2026-12-20T09:21:09Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4642,6 +4642,71 @@
       "note": "放送局が出演を告知。記載時刻は番組全体の放送枠。個別の出演時刻は未発表。",
       "sourceUrl": "https://www.tv-tokyo.co.jp/melodix_premium/sp2027/",
       "checkedAt": "2026-12-20T01:17:19Z"
+    },
+    {
+      "id": "monaki-ariyoshinokabe-20261221",
+      "artistId": "monaki",
+      "title": "日本テレビ「有吉の壁」復活SP",
+      "start": "2026-12-21T20:58:00+09:00",
+      "end": "2026-12-21T22:54:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "日本テレビ",
+      "note": "モナキがゲスト出演。番組枠。個別の出演時刻は未発表。先行する「有吉ゼミ」とは別枠。",
+      "sourceUrl": "https://monaki.jp/news/detail/100081",
+      "checkedAt": "2026-12-20T09:21:09Z"
+    },
+    {
+      "id": "monaki-jin-mirage-20270123-13",
+      "artistId": "monaki",
+      "title": "じん出演 舞台「炎の蜃気楼・幕末編」 昼公演",
+      "start": "2027-01-23T13:00:00+09:00",
+      "end": null,
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "こくみん共済 coop ホール／スペース・ゼロ（東京）",
+      "note": "じんが1月23日の昼・夜公演に日替わりゲスト出演。終演時刻は未発表。",
+      "sourceUrl": "https://monaki.jp/news/detail/100085",
+      "checkedAt": "2026-12-20T09:21:09Z"
+    },
+    {
+      "id": "monaki-jin-mirage-20270123-18",
+      "artistId": "monaki",
+      "title": "じん出演 舞台「炎の蜃気楼・幕末編」 夜公演",
+      "start": "2027-01-23T18:00:00+09:00",
+      "end": null,
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "こくみん共済 coop ホール／スペース・ゼロ（東京）",
+      "note": "じんが1月23日の昼・夜公演に日替わりゲスト出演。終演時刻は未発表。",
+      "sourceUrl": "https://monaki.jp/news/detail/100085",
+      "checkedAt": "2026-12-20T09:21:09Z"
+    },
+    {
+      "id": "monaki-jin-mirage-ticket-start",
+      "artistId": "monaki",
+      "title": "じん出演 舞台「炎の蜃気楼・幕末編」 一般先行抽選受付開始",
+      "start": "2026-12-21T19:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "",
+      "note": "S席12,500円、A席9,500円。一般先行抽選。",
+      "sourceUrl": "https://monaki.jp/news/detail/100085",
+      "checkedAt": "2026-12-20T09:21:09Z"
+    },
+    {
+      "id": "monaki-jin-mirage-ticket-close",
+      "artistId": "monaki",
+      "title": "じん出演 舞台「炎の蜃気楼・幕末編」 一般先行抽選受付締切",
+      "start": "2026-12-24T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "",
+      "note": "S席12,500円、A席9,500円。一般先行抽選。",
+      "sourceUrl": "https://monaki.jp/news/detail/100085",
+      "checkedAt": "2026-12-20T09:21:09Z"
     }
   ]
 }
