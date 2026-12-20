@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T09:21:09Z",
+  "generatedAt": "2026-12-20T11:13:37Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4707,6 +4707,32 @@
       "note": "S席12,500円、A席9,500円。一般先行抽選。",
       "sourceUrl": "https://monaki.jp/news/detail/100085",
       "checkedAt": "2026-12-20T09:21:09Z"
+    },
+    {
+      "id": "monaki-music-lab-w-20261222",
+      "artistId": "monaki",
+      "title": "RKB「Music Lab W」",
+      "start": "2026-12-23T01:31:00+09:00",
+      "end": null,
+      "category": "TV",
+      "status": "confirmed",
+      "location": "RKB（福岡・佐賀）",
+      "note": "12/22（火）深夜25:31。本人公式と放送局に掲載。TVer配信予定、配信開始時刻は未確認。 個別出演時刻は未発表。",
+      "sourceUrl": "https://monaki.jp/news/detail/100088",
+      "checkedAt": "2026-12-20T11:13:37Z"
+    },
+    {
+      "id": "juicejuice-music-lab-w-20261222",
+      "artistId": "juicejuice",
+      "title": "RKB「Music Lab W」",
+      "start": "2026-12-23T01:31:00+09:00",
+      "end": null,
+      "category": "TV",
+      "status": "possible",
+      "location": "RKB（福岡・佐賀）",
+      "note": "12/22（火）深夜25:31。放送局の当該回に出演者名掲載。本人側の告知未確認。 個別出演時刻は未発表。",
+      "sourceUrl": "https://rkb.jp/tv/mlw/",
+      "checkedAt": "2026-12-20T11:13:37Z"
     }
   ]
 }
