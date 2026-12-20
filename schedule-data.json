@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-20-1015-melodix",
-  "generatedAt": "2026-12-20T01:17:19Z",
+  "version": "official-details-2026-12-20-1215-kijima",
+  "generatedAt": "2026-12-20T03:20:39Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -16044,6 +16044,32 @@
           "checkedAt": "2026-12-20T01:17:19Z"
         }
       ],
+      "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "re-ge-stardust-kijima-20270429",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "春のスターダストスペシャルライブ in 城島高原2027",
+      "start": "2027-04-29",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "LIVE",
+      "location": "城島高原パーク ウッドパワースタジアム（大分県別府市）",
+      "note": "開場・開演時刻は未発表。チケットは2027年1月発売予定（日付未発表）。",
+      "evidence": "ラブワン公式の共演告知で確認。RE-GE本人公式の個別告知は未確認。",
+      "sourceUrl": "https://oneloveoneheart.jp/news/news-7575/",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.jp/news/news-7575/",
+          "type": "cohost",
+          "checkedAt": "2026-12-20T03:20:39Z"
+        }
+      ],
+      "checkedAt": "2026-12-20T03:20:39Z",
       "timings": [],
       "revision": 1,
       "present": true
