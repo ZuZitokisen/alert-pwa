@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-1415-ebichu-famien",
-  "dataGeneratedAt": "2026-12-20T05:15:18Z",
-  "inputSha256": "a1191d2293635ba7a5c07463ee0058ad97e1746a29b8fa72e0bd00131bcc5492",
+  "dataVersion": "official-details-2026-12-20-1815-melodix-monaki",
+  "dataGeneratedAt": "2026-12-20T09:21:09Z",
+  "inputSha256": "0b07839179aef2db0d4ffd38acccab7bf44022fe7f8266336ea33997bc594ecf",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
@@ -25366,15 +25366,16 @@
         "end": "2027-01-04T01:15:00+09:00",
         "allDay": false,
         "location": "テレビ東京系6局",
-        "publicNote": "放送局が出演を告知。記載時刻は番組全体の放送枠。個別の出演時刻は未発表。\nテレビ東京の番組公式ページの2027年出演者欄と放送枠で確認。",
-        "status": "possible",
+        "publicNote": "23:45〜翌1:15は番組の放送枠。個別の出演時刻は未発表。\n本人公式の出演告知とテレビ東京の番組情報を確認。",
+        "status": "confirmed",
         "sourceUrls": [
+          "https://toki-sen.com/contents/1140012",
           "https://www.tv-tokyo.co.jp/melodix_premium/sp2027/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-20T01:17:19Z",
-      "modified": "2026-12-20T01:17:19Z",
+      "modified": "2026-12-20T09:21:09Z",
       "lastTiming": {
         "start": "2027-01-03T23:45:00+09:00",
         "end": "2027-01-04T01:15:00+09:00",
@@ -29511,13 +29512,14 @@
         "status": "confirmed",
         "sourceUrls": [
           "https://chotokisen-fc.bitfan.id/broadcastings/9a889738050d6a9b216b0253736e191c",
-          "https://toki-sen.com/contents/1139512"
+          "https://toki-sen.com/contents/1139512",
+          "https://www.youtube.com/watch?v=IF-WfuBkxZ4"
         ],
         "sourceUrl": "https://toki-sen.com/contents/1139512"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-19T11:21:37Z",
-      "modified": "2026-12-19T11:21:37Z",
+      "modified": "2026-12-20T09:21:09Z",
       "lastTiming": {
         "start": "2026-12-20T18:00:00+09:00",
         "end": null,
@@ -30391,5 +30393,5 @@
       ]
     }
   ],
-  "integritySha256": "bef5309e90ac9ebf127d684c16f5d7e3268d2c04cd39e788bbff55bf6e3b636c"
+  "integritySha256": "a43bd5b817601f10f17757f4848c5bc2b6576966ad596a30e2aedd487b0e9afc"
 }

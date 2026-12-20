@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-20-1415-ebichu-famien",
-  "dataGeneratedAt": "2026-12-20T05:15:18Z",
+  "dataVersion": "official-details-2026-12-20-1815-melodix-monaki",
+  "dataGeneratedAt": "2026-12-20T09:21:09Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-04-25"
   },
-  "inputSha256": "a1191d2293635ba7a5c07463ee0058ad97e1746a29b8fa72e0bd00131bcc5492",
+  "inputSha256": "0b07839179aef2db0d4ffd38acccab7bf44022fe7f8266336ea33997bc594ecf",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -18,7 +18,7 @@
       "path": "calendar-feeds/tokisen-all-alerts.ics",
       "count": 320,
       "omittedUnknownDate": 10,
-      "sha256": "4814906f9c9e09559716f84fdb15d5843f64c6540df898e94b7d89a04bb67fd3"
+      "sha256": "02473abd9f1876b98977a03620e6ad1b03461783fb12f76443cbb9da5b510c61"
     },
     {
       "id": "tokisen-live",
@@ -48,7 +48,7 @@
       "path": "calendar-feeds/tokisen-media-alerts.ics",
       "count": 137,
       "omittedUnknownDate": 2,
-      "sha256": "cf133f3ed775112ba2481298e7dd938bcc599057ccd6fa4f62f964890f94a0f4"
+      "sha256": "2c2f871a034f31f13cbfc0303da726945ca8ad6c36048fd80491f20ffdfa3a78"
     },
     {
       "id": "tokisen-other",
