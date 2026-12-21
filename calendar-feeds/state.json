@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-0015-aki-birthday",
-  "dataGeneratedAt": "2026-12-20T15:17:31Z",
-  "inputSha256": "598ebb54149989328f1b2d97aba5fb6128e3af10fb35018e3a99ec82a76d58f7",
+  "dataVersion": "official-details-2026-12-21-tokisen-lottery-results",
+  "dataGeneratedAt": "2026-12-21T03:59:07Z",
+  "inputSha256": "54b3c28fa92cc8b6ebd0a75476720c258a476703aef5f13451e1d2d1763acf09",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
@@ -20256,6 +20256,70 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-asia-vip-package-20261219-pay-close\"]",
+      "uid": "public-v1-4cbc0e2186b97a317e5a4858c83208f78ee0f0d4e11eee623dab5acb1e174b53@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-asia-vip-package-20261219-pay-close",
+        "category": "benefit",
+        "title": "アジアツアー VIP付き宿泊パック 当選分の入金締切",
+        "start": "2026-12-29T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "当選した方は届いた案内で手続き。VIP券単体とは別。\nアーティスト公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1139745"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T03:59:07Z",
+      "modified": "2026-12-21T03:59:07Z",
+      "lastTiming": {
+        "start": "2026-12-29T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-asia-vip-package-20261219-result\"]",
+      "uid": "public-v1-fb3e7ab465ab197a6c083d83ad7d5793169e3e4b2c942aa57386c47905a0e95e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-asia-vip-package-20261219-result",
+        "category": "benefit",
+        "title": "アジアツアー VIP付き宿泊パック 当落連絡期限",
+        "start": "2026-12-24T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "12/24の20:00までにメールで連絡。20:00ちょうどの一斉発表ではない。\nアーティスト公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1139745"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T03:59:07Z",
+      "modified": "2026-12-21T03:59:07Z",
+      "lastTiming": {
+        "start": "2026-12-24T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-cdj-20261227-2026-12-27\"]",
       "uid": "public-v1-4547acf4c60c50d6a85597a75d0837b34b5776e27a34aeb5db413d605a4f8ec4@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -26008,6 +26072,40 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-hmv-sixshot-result\"]",
+      "uid": "public-v1-b0702f97413b95ccfd6e150144ba3dca9d30cf28fa706968b995405d8eb85018@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-hmv-sixshot-result",
+        "category": "benefit",
+        "title": "写真集「Merci」6ショット 当落発表（HMV）",
+        "start": "2026-12-25T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "15:00以降、HMV&BOOKS onlineのマイページで案内。ローチケ個別イベントとは別。\n主催者公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ],
+        "sourceUrl": "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+      },
+      "sequence": 0,
+      "created": "2026-12-21T03:59:07Z",
+      "modified": "2026-12-21T03:59:07Z",
+      "lastTiming": {
+        "start": "2026-12-25T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-lawson-event-close\"]",
       "uid": "public-v1-b98d07abd6e9babe68e4f30a411afef5a9385c7faa9243d5c01cd7d649a78ce5@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -26069,6 +26167,74 @@
       "modified": "2026-12-12T13:34:27Z",
       "lastTiming": {
         "start": "2026-12-15T10:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-lawson-event-pay-close\"]",
+      "uid": "public-v1-1309c7c580b73367d1601062521e717fb117c64101ce588ae4f5e58592d13c65@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-lawson-event-pay-close",
+        "category": "benefit",
+        "title": "写真集「Merci」個別イベント 当選分の決済締切（ローチケ）",
+        "start": "2026-12-27T23:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "カードを選択した場合は当選時自動決済。それ以外は案内に従って期限内に決済。\n主催者公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ],
+        "sourceUrl": "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+      },
+      "sequence": 0,
+      "created": "2026-12-21T03:59:07Z",
+      "modified": "2026-12-21T03:59:07Z",
+      "lastTiming": {
+        "start": "2026-12-27T23:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-merci-lawson-event-result\"]",
+      "uid": "public-v1-c0bebe9dd2c8e0c544d9ff5edfb38668a03fffc5bbd9912780179b8ab135c9bb@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-merci-lawson-event-result",
+        "category": "benefit",
+        "title": "写真集「Merci」個別イベント 当落発表予定（ローチケ）",
+        "start": "2026-12-25T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "15:00予定。通知が遅れる場合あり。支払期限は12/27 23:00。カードを選択した場合は当選時に自動決済。\n主催者公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137398?tag=all",
+          "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+        ],
+        "sourceUrl": "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html"
+      },
+      "sequence": 0,
+      "created": "2026-12-21T03:59:07Z",
+      "modified": "2026-12-21T03:59:07Z",
+      "lastTiming": {
+        "start": "2026-12-25T15:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -27013,6 +27179,70 @@
       "modified": "2026-12-12T13:34:27Z",
       "lastTiming": {
         "start": "2026-12-12T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-tour-fc-advance-pay-close\"]",
+      "uid": "public-v1-69f65b9967c87d7889f9ff69009a3cffddcb02edb8c207f3d6a65132ed6c064a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-tour-fc-advance-pay-close",
+        "category": "benefit",
+        "title": "国内ツアー FC先行 当選分の入金締切",
+        "start": "2026-12-27T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "支払い方法と状況はプレイガイドで確認。カードを選択した場合は当選時自動決済。\nアーティスト公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137259?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T03:59:07Z",
+      "modified": "2026-12-21T03:59:07Z",
+      "lastTiming": {
+        "start": "2026-12-27T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-tour-fc-advance-result\"]",
+      "uid": "public-v1-a152e36baae83d3e66b1bd221d2c2f9c0363c05c58fa3e7f9ff5f267b24b979e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-tour-fc-advance-result",
+        "category": "benefit",
+        "title": "国内ツアー FC先行 当落発表予定",
+        "start": "2026-12-23T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "12/23 15:00頃から順次（チケットぴあの受付案内）。当選分の入金期限は12/27 23:59。\nチケットぴあの受付案内・アーティスト公式の入金期間を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137259?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T03:59:07Z",
+      "modified": "2026-12-21T03:59:07Z",
+      "lastTiming": {
+        "start": "2026-12-23T15:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -30684,7 +30914,71 @@
         "tokisen-all",
         "tokisen-benefit"
       ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-yokohama-stadium-fc-advance-pay-close\"]",
+      "uid": "public-v1-5d6cd93ab70c7ce7e87433ebcef8bce4e4717a8eacfda661b85a056541cd7a3e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-yokohama-stadium-fc-advance-pay-close",
+        "category": "benefit",
+        "title": "横浜スタジアム FC先行 当選分の入金締切",
+        "start": "2026-12-27T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "支払い方法と状況はプレイガイドで確認。カードを選択した場合は当選時自動決済。\nアーティスト公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137265"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T03:59:07Z",
+      "modified": "2026-12-21T03:59:07Z",
+      "lastTiming": {
+        "start": "2026-12-27T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-yokohama-stadium-fc-advance-result\"]",
+      "uid": "public-v1-30be82f8e929040c5766f50edf85c0f0d4a65b0da87d5d6cd022eda8c4fca22a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-yokohama-stadium-fc-advance-result",
+        "category": "benefit",
+        "title": "横浜スタジアム FC先行 当落発表予定",
+        "start": "2026-12-23T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "12/23 15:00頃から順次（チケットぴあの受付案内）。当選分の入金期限は12/27 23:59。\nチケットぴあの受付案内・アーティスト公式の入金期間を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1137265"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T03:59:07Z",
+      "modified": "2026-12-21T03:59:07Z",
+      "lastTiming": {
+        "start": "2026-12-23T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
     }
   ],
-  "integritySha256": "34ffc28eb04f73fe372cd09fc136c96ac686accf16eef8d1c251df7e72a26baf"
+  "integritySha256": "6784026d08b64f14fd276fd7ce158c5497a3320691bde1bb03f6a62756c32b16"
 }
