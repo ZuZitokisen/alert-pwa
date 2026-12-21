@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-21-ebichu-live-batten-benefits",
-  "generatedAt": "2026-12-21T13:19:39Z",
+  "version": "hourly-2026-12-21T16:17:59.841Z",
+  "generatedAt": "2026-12-21T16:17:59.841Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -27930,7 +27930,7 @@
       "id": "re-ge-hourly-official-item-868",
       "source": "curated-calendar",
       "artistId": "re-ge",
-      "title": "RE-GE『ウインターフリーライブ2026〜寒い冬に、青春の灯火を〜』@東京・タワーレコード渋谷店B1F CUTUP STUDIO",
+      "title": "RE-GE『ウインターフリーライブ2026-2027〜寒い冬に、青春の灯火を〜』@東京・タワーレコード渋谷店B1F CUTUP STUDIO",
       "start": "2027-01-17",
       "end": null,
       "allDay": false,
@@ -27944,10 +27944,10 @@
         {
           "url": "https://re-ge.com/schedule/item-868/",
           "type": "artist_official",
-          "checkedAt": "2026-12-16T08:11:12.528Z"
+          "checkedAt": "2026-12-21T16:17:59.841Z"
         }
       ],
-      "checkedAt": "2026-12-16T08:11:12.528Z",
+      "checkedAt": "2026-12-21T16:17:59.841Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -27958,7 +27958,7 @@
       "id": "re-ge-hourly-official-item-869",
       "source": "curated-calendar",
       "artistId": "re-ge",
-      "title": "RE-GE『ウインターフリーライブ2026〜寒い冬に、青春の灯火を〜』＠千葉県某所",
+      "title": "RE-GE『ウインターフリーライブ2026-2027〜寒い冬に、青春の灯火を〜』＠千葉・ニッケコルトンプラザ",
       "start": "2027-01-30",
       "end": null,
       "allDay": false,
@@ -27972,10 +27972,10 @@
         {
           "url": "https://re-ge.com/schedule/item-869/",
           "type": "artist_official",
-          "checkedAt": "2026-12-16T08:11:12.528Z"
+          "checkedAt": "2026-12-21T16:17:59.841Z"
         }
       ],
-      "checkedAt": "2026-12-16T08:11:12.528Z",
+      "checkedAt": "2026-12-21T16:17:59.841Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -30631,6 +30631,100 @@
       "timings": [],
       "revision": 1,
       "present": true
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-0d4b9f72-6182-462d-abae-9886c046dbdd",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "Spotify公式リスニングパーティー",
+      "start": "2026-12-22",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/0d4b9f72-6182-462d-abae-9886c046dbdd",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T16:17:59.841Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/0d4b9f72-6182-462d-abae-9886c046dbdd",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T16:17:59.841Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T16:17:59.841Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-0d4b9f72-6182-462d-abae-9886c046dbdd"
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-839b44c9-242c-44d6-b638-bd5bb206ee1f",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "日本テレビ「THE FLOOR」（藤咲）",
+      "start": "2027-01-13",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/839b44c9-242c-44d6-b638-bd5bb206ee1f",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T16:17:59.841Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/839b44c9-242c-44d6-b638-bd5bb206ee1f",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T16:17:59.841Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T16:17:59.841Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-839b44c9-242c-44d6-b638-bd5bb206ee1f"
+    },
+    {
+      "id": "re-ge-hourly-official-item-834",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "RE-GE『ウインターフリーライブ2026-2027〜寒い冬に、青春の灯火を〜』",
+      "start": "2026-12-26",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://re-ge.com/schedule/item-834/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/schedule/item-834/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T16:17:59.841Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T16:17:59.841Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "re-ge-hourly-official-item-834"
     }
   ],
   "notes": [

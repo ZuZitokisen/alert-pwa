@@ -136,6 +136,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-b0c88ac436484a549f6006a1a832a75b822fc468afed1eafb79f23c7738b2
+ 872@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T161759Z
+CREATED:20261221T161759Z
+LAST-MODIFIED:20261221T161759Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+SUMMARY:RE-GE『ウインターフリーライブ2026-2027〜寒い冬に
+ 、青春の灯火を〜』（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://re-ge.com/schedule/
+ item-834/
+LOCATION:
+URL:https://re-ge.com/schedule/item-834/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-57738f66f1715f627a873c98e3ad2e5643c91a80cb399d91df98b0ffab311
  89a@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261217T011756Z
@@ -156,14 +177,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-4f9edb6e448af1834d9bcb445aeef169acfddb0212e2331c8d173637bee5c
  b03@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261216T081112Z
+DTSTAMP:20261221T161759Z
 CREATED:20261216T081112Z
-LAST-MODIFIED:20261216T081112Z
-SEQUENCE:0
+LAST-MODIFIED:20261221T161759Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270117
-SUMMARY:RE-GE『ウインターフリーライブ2026〜寒い冬に、青
- 春の灯火を〜』@東京・タワーレコード渋谷店B1F CUTUP STU
- DIO（時刻未定）
+SUMMARY:RE-GE『ウインターフリーライブ2026-2027〜寒い冬に
+ 、青春の灯火を〜』@東京・タワーレコード渋谷店B1F CUT
+ UP STUDIO（時刻未定）
 DESCRIPTION:時刻未定。終日開催という意味ではありません
  。\n本人公式スケジュールの日付を確認。開始・終了時
  刻と会場は自動抽出対象外。\n本人公式スケジュール詳
@@ -178,13 +199,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-110856ef4dc9d8d340c40e938bf3b9596d90f284399b4a95aa8f39c1f69ac
  7a5@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261216T081112Z
+DTSTAMP:20261221T161759Z
 CREATED:20261216T081112Z
-LAST-MODIFIED:20261216T081112Z
-SEQUENCE:0
+LAST-MODIFIED:20261221T161759Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270130
-SUMMARY:RE-GE『ウインターフリーライブ2026〜寒い冬に、青
- 春の灯火を〜』＠千葉県某所（時刻未定）
+SUMMARY:RE-GE『ウインターフリーライブ2026-2027〜寒い冬に
+ 、青春の灯火を〜』＠千葉・ニッケコルトンプラザ（
+ 時刻未定）
 DESCRIPTION:時刻未定。終日開催という意味ではありません
  。\n本人公式スケジュールの日付を確認。開始・終了時
  刻と会場は自動抽出対象外。\n本人公式スケジュール詳

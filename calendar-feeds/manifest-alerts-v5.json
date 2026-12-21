@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-ebichu-live-batten-benefits",
-  "dataGeneratedAt": "2026-12-21T13:19:39Z",
+  "dataVersion": "hourly-2026-12-21T16:17:59.841Z",
+  "dataGeneratedAt": "2026-12-21T16:17:59.841Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "c937c60a4e26277f3b6d3ecc118d61ef4fb3d0f0d0c3f9791228cdb8e8d07575",
+  "inputSha256": "7e8a2293e198c593106456bf401de492e001458af0f7f678855a252d3280a4c8",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all-alerts.ics",
-      "count": 92,
+      "count": 93,
       "omittedUnknownDate": 0,
-      "sha256": "0486924632689e333cbab4a6fd9e6a06290e10b47ebc0db152b9a78ee4cd5609"
+      "sha256": "312741baed037cfcff53982fbcc34e47e34c6fa6582469d7f3826738fb3a89e6"
     },
     {
       "id": "re-ge-live",
@@ -76,9 +76,9 @@
       "category": "live",
       "label": "RE-GE / ライブ・イベント",
       "path": "calendar-feeds/re-ge-live-alerts.ics",
-      "count": 20,
+      "count": 21,
       "omittedUnknownDate": 0,
-      "sha256": "975729203a60ab19a95bf9e325a871399b8964486ffcea704598aecb21985059"
+      "sha256": "a7598731750c3dd25a1862903d357696a517969d436d3dbde49f0d7b95efd2c8"
     },
     {
       "id": "re-ge-benefit",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
-      "count": 61,
+      "count": 63,
       "omittedUnknownDate": 0,
-      "sha256": "71aae98cf0084fc4894ca741106f4e429af5fee9c132badce40f74977e1656dc"
+      "sha256": "2fdb23b406bac820623c2af4532de7c6e5c65a36f9528d12e739a0c27988d928"
     },
     {
       "id": "oneloveoneheart-live",
@@ -196,9 +196,9 @@
       "category": "media",
       "label": "ONE LOVE ONE HEART / メディア",
       "path": "calendar-feeds/oneloveoneheart-media-alerts.ics",
-      "count": 20,
+      "count": 22,
       "omittedUnknownDate": 0,
-      "sha256": "aaf010e5f5be35dab45cb24e7518a0f80f96178f0b8bd6a89a883f10202eb26f"
+      "sha256": "af1697234ef36de858eaae3205bc7410cfade5934941a0e62265343f1b2c3bb7"
     },
     {
       "id": "oneloveoneheart-other",

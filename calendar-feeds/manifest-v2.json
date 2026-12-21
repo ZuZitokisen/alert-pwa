@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-ebichu-live-batten-benefits",
-  "dataGeneratedAt": "2026-12-21T13:19:39Z",
+  "dataVersion": "hourly-2026-12-21T16:17:59.841Z",
+  "dataGeneratedAt": "2026-12-21T16:17:59.841Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "007a36e97a8c682bc6a24c88aa86de8c149b90080a8ef9d88de055fcfeb2e75f",
+  "inputSha256": "306f56a76f3cc16356f7bf160ae2dadd8901bcb7a751d809d2be561d81a18c6c",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all.ics",
-      "count": 92,
+      "count": 93,
       "omittedUnknownDate": 0,
-      "sha256": "b4385cc3403d24fe307c396a0668db35f198b5bcbb230ed6b35f099d961022a6"
+      "sha256": "e23fb0e7b5af742b6f5b1efb464920a5229ffe7ab7ac9f1bca6506785e7fb16a"
     },
     {
       "id": "re-ge-live",
@@ -76,9 +76,9 @@
       "category": "live",
       "label": "RE-GE / ライブ・イベント",
       "path": "calendar-feeds/re-ge-live.ics",
-      "count": 20,
+      "count": 21,
       "omittedUnknownDate": 0,
-      "sha256": "7682ad628a873e25b73318a7917c4181b60070058928c2c64745bd72b507a904"
+      "sha256": "1ff8eb78cb2c681766a35078ccd8f41fb51fd5b734c425e67f6405b5280dee9f"
     },
     {
       "id": "re-ge-benefit",

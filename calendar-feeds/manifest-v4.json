@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-ebichu-live-batten-benefits",
-  "dataGeneratedAt": "2026-12-21T13:19:39Z",
+  "dataVersion": "hourly-2026-12-21T16:17:59.841Z",
+  "dataGeneratedAt": "2026-12-21T16:17:59.841Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "3b84b19caa9b0929c7186b5d404ced0622ccfb1d0118d5dea3787ccf26b87b72",
+  "inputSha256": "b0aa230f2b80e1fcd2fbf5fe99d6c5acf4fbdbee378ebbdf9bf9e05a8a866501",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all.ics",
-      "count": 92,
+      "count": 93,
       "omittedUnknownDate": 0,
-      "sha256": "b4385cc3403d24fe307c396a0668db35f198b5bcbb230ed6b35f099d961022a6"
+      "sha256": "e23fb0e7b5af742b6f5b1efb464920a5229ffe7ab7ac9f1bca6506785e7fb16a"
     },
     {
       "id": "re-ge-live",
@@ -76,9 +76,9 @@
       "category": "live",
       "label": "RE-GE / ライブ・イベント",
       "path": "calendar-feeds/re-ge-live.ics",
-      "count": 20,
+      "count": 21,
       "omittedUnknownDate": 0,
-      "sha256": "7682ad628a873e25b73318a7917c4181b60070058928c2c64745bd72b507a904"
+      "sha256": "1ff8eb78cb2c681766a35078ccd8f41fb51fd5b734c425e67f6405b5280dee9f"
     },
     {
       "id": "re-ge-benefit",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all.ics",
-      "count": 61,
+      "count": 63,
       "omittedUnknownDate": 0,
-      "sha256": "8d10089b0fad928a28b1a56659779467fc891a147f4e48449f6c0fb79beb92e6"
+      "sha256": "ada1400010943146b8df458670a39b1de9e27d1f60fa0125da8934c980d4f4e2"
     },
     {
       "id": "oneloveoneheart-live",
@@ -196,9 +196,9 @@
       "category": "media",
       "label": "ONE LOVE ONE HEART / メディア",
       "path": "calendar-feeds/oneloveoneheart-media.ics",
-      "count": 20,
+      "count": 22,
       "omittedUnknownDate": 0,
-      "sha256": "9dacd65328fd54f95924db9fcd40b00e49394366df67390a487e2446f6f7677a"
+      "sha256": "95841b6cbfbf8cd6bd5d9c858ca50790518f815cf22436bd6f0edb80389859cc"
     },
     {
       "id": "oneloveoneheart-other",
