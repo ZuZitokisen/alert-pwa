@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-batten-stream-monaki",
-  "dataGeneratedAt": "2026-12-21T07:12:51Z",
+  "dataVersion": "official-details-2026-12-21-leoh-mayama-tohoku-batten",
+  "dataGeneratedAt": "2026-12-21T11:14:50Z",
   "coverage": {
     "from": "2026-11-11",
-    "through": "2027-05-02"
+    "through": "2027-06-13"
   },
-  "inputSha256": "8243d298fb6711f353450da9ad9538c6e07bb8b6a49b72ee0cb8db69839bdd6d",
+  "inputSha256": "f75dca73ba8efe9cd9a5b07641acd53019c9557d3c5251de305d587c9b5e4513",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 336,
+      "count": 338,
       "omittedUnknownDate": 10,
-      "sha256": "363aa93a8913b2d6115cbf00183cf1bcf40dd9db94061b749f8b09835d516bfe"
+      "sha256": "a8787be28ce8a3144dc47d89f8c015b868b4960f995f6313c7b17ee2f1f58c61"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit.ics",
-      "count": 160,
+      "count": 162,
       "omittedUnknownDate": 5,
-      "sha256": "e5b825ee2c4968edc2ddce9c87e36bbde426ad5a40473c380b7766c3f9ef55c0"
+      "sha256": "4c2108a2036cefcc58d884424f861c800bacb8921633b4fe91743fb798f662dc"
     },
     {
       "id": "tokisen-media",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all.ics",
-      "count": 100,
+      "count": 111,
       "omittedUnknownDate": 0,
-      "sha256": "6b92c7c5707a0c3bacda611f3f8b3d9434e315ea1047a18a7bdad8a04c1b52c1"
+      "sha256": "507cba15dd347ad5c4c262f79d7a1361ec927577dc91b15056d3a4c8287071c5"
     },
     {
       "id": "tohokusan-live",
@@ -226,9 +226,9 @@
       "category": "live",
       "label": "いぎなり東北産 / ライブ・イベント",
       "path": "calendar-feeds/tohokusan-live.ics",
-      "count": 43,
+      "count": 44,
       "omittedUnknownDate": 0,
-      "sha256": "0a3718f72677b7aae8ba5ff2f671268a6a86d05a23a08bd29cb8fa35e43bb4ae"
+      "sha256": "43a61fc0f3628e19c3ea669f2d1f8e73f10fc5e4a2a1729650c8514a38735379"
     },
     {
       "id": "tohokusan-benefit",
@@ -236,9 +236,9 @@
       "category": "benefit",
       "label": "いぎなり東北産 / 特典会・応募",
       "path": "calendar-feeds/tohokusan-benefit.ics",
-      "count": 28,
+      "count": 37,
       "omittedUnknownDate": 0,
-      "sha256": "887436fe2f2ef7e8e95f6658c459d7549c7b704d1ba7da8b79c36c302a145662"
+      "sha256": "c3382515863936b030a3769a7b43998be19927dba7823046226d8edf2be4868c"
     },
     {
       "id": "tohokusan-media",
@@ -256,9 +256,9 @@
       "category": "other",
       "label": "いぎなり東北産 / その他",
       "path": "calendar-feeds/tohokusan-other.ics",
-      "count": 1,
+      "count": 2,
       "omittedUnknownDate": 0,
-      "sha256": "a9ca5514d0e3e242a6213ad2b6ca7e1452f33d0cf0687852f091eaeff0c1ae0b"
+      "sha256": "91450addeac42b5e7848c282545eb7c58d03ec614bf27abb9f08fba33dc793e1"
     },
     {
       "id": "ebichu-all",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all.ics",
-      "count": 175,
+      "count": 179,
       "omittedUnknownDate": 0,
-      "sha256": "2b5c25f3a96994af761f1cf71c30c3e1074e04381edb8e9e3ad3251919ce4def"
+      "sha256": "5cda1455206c0b248c2cb7b71d2c3ffc5c7ae088f3b444137278ae2edcea6033"
     },
     {
       "id": "ebichu-live",
@@ -278,7 +278,7 @@
       "path": "calendar-feeds/ebichu-live.ics",
       "count": 56,
       "omittedUnknownDate": 0,
-      "sha256": "a6d64671d790e6ad0abc18fb7a6a5ca00b925f242fe1205c073faf1b96f05128"
+      "sha256": "b0e5e483f662172769e618e9a986e88c42312da4e2a5dc8f3eb7a6021d71c98e"
     },
     {
       "id": "ebichu-benefit",
@@ -286,9 +286,9 @@
       "category": "benefit",
       "label": "私立恵比寿中学 / 特典会・応募",
       "path": "calendar-feeds/ebichu-benefit.ics",
-      "count": 59,
+      "count": 63,
       "omittedUnknownDate": 0,
-      "sha256": "a78d231e781a1148b0e6345b55a7724543b284bcaf27d3704fb3da2b267c34ca"
+      "sha256": "e2200136125627f3182783d4e3f9bce696bc45221d229b3774721ca373e0c4aa"
     },
     {
       "id": "ebichu-media",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all.ics",
-      "count": 118,
+      "count": 123,
       "omittedUnknownDate": 0,
-      "sha256": "f5bb6ae0619472ad5aee5c927c61e248dc60e8c1672d04e5f3be5fa2b18d1dec"
+      "sha256": "4a76d4f08024b2da6cbe92d6b501d7f7bed41c6d9c60cb5d8281f8fd9b3fc9bb"
     },
     {
       "id": "batten-live",
@@ -336,9 +336,9 @@
       "category": "benefit",
       "label": "ばってん少女隊 / 特典会・応募",
       "path": "calendar-feeds/batten-benefit.ics",
-      "count": 49,
+      "count": 54,
       "omittedUnknownDate": 0,
-      "sha256": "aeaa4c2c286167191a8dc2c2dc65b050ab11fbdf646b51a505cc2a816766c3c1"
+      "sha256": "946e602f36b70b2e552876f213d9799fdadea23160ce3d8f2553ffb1b85ea900"
     },
     {
       "id": "batten-media",

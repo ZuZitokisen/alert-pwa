@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-batten-stream-monaki",
-  "dataGeneratedAt": "2026-12-21T07:12:51Z",
+  "dataVersion": "official-details-2026-12-21-leoh-mayama-tohoku-batten",
+  "dataGeneratedAt": "2026-12-21T11:14:50Z",
   "coverage": {
     "from": "2026-11-11",
-    "through": "2027-05-02"
+    "through": "2027-06-13"
   },
-  "inputSha256": "3ce42e0be6aadd836911cc9272ab4cd349478c3baac62955e595e89e9256d843",
+  "inputSha256": "c2ae0d23910be2070115163d4f450ed7cba04524741f54170eb671e327130b9a",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 336,
+      "count": 338,
       "omittedUnknownDate": 10,
-      "sha256": "92d76d59412b90e4c4cb3f93bff935c71772319f7b21e72951a4d2b6dea7fd73"
+      "sha256": "cb2e59bfd6a44aa311ae718fb84456497907c6940a3cd4690a9152d77de8df08"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit-alerts.ics",
-      "count": 160,
+      "count": 162,
       "omittedUnknownDate": 5,
-      "sha256": "c52ba68282bd88e7dee16a245b3d2117553d195b8b5f8325d6fd19823360bfdd"
+      "sha256": "3f09e780be509538b1439ed831dc66ce9c9a0021935f5510f2d62b9521c1c4f2"
     },
     {
       "id": "tokisen-media",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all-alerts.ics",
-      "count": 100,
+      "count": 111,
       "omittedUnknownDate": 0,
-      "sha256": "f2ed1c4871b82a579529f82e1380aa655f051178507acc02bf33425448bb7c9e"
+      "sha256": "571d40aeb384b514cc4780f3a7d95b71ec1dc53cb43db6a7157d60e3439139a1"
     },
     {
       "id": "tohokusan-live",
@@ -226,9 +226,9 @@
       "category": "live",
       "label": "いぎなり東北産 / ライブ・イベント",
       "path": "calendar-feeds/tohokusan-live-alerts.ics",
-      "count": 43,
+      "count": 44,
       "omittedUnknownDate": 0,
-      "sha256": "3000bbcf28b28f9a9aa1be019a3ea14da21588622f9059522c35a4fdd00a65b0"
+      "sha256": "ae8076ec2e3bea3fc9013d5bcd54433f688ba58d737acb1a78bdb986487370c2"
     },
     {
       "id": "tohokusan-benefit",
@@ -236,9 +236,9 @@
       "category": "benefit",
       "label": "いぎなり東北産 / 特典会・応募",
       "path": "calendar-feeds/tohokusan-benefit-alerts.ics",
-      "count": 28,
+      "count": 37,
       "omittedUnknownDate": 0,
-      "sha256": "f941f0490948716f6b84968edaa344b7884bf0edef58918d4f710d94ecfacae5"
+      "sha256": "d80bd5f748dec9533fc0723b9a014962ca4793d550d280bdc95dcee615d56c80"
     },
     {
       "id": "tohokusan-media",
@@ -256,9 +256,9 @@
       "category": "other",
       "label": "いぎなり東北産 / その他",
       "path": "calendar-feeds/tohokusan-other-alerts.ics",
-      "count": 1,
+      "count": 2,
       "omittedUnknownDate": 0,
-      "sha256": "9abb2194869ab8a92941e59791665deb6e6b55a792f41cda5aeedbfb92d93726"
+      "sha256": "fbd6d0a45ce07e2f699b2d476775bfa363d4efef98853394d4b5f493ee2991a5"
     },
     {
       "id": "ebichu-all",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all-alerts.ics",
-      "count": 175,
+      "count": 179,
       "omittedUnknownDate": 0,
-      "sha256": "93a8ae6f7877c6090b53af99f772bfe3cadadf1ad0218c12af2055cd9b1e8f74"
+      "sha256": "d3e562e97f70452ee82df4fc7e70725c08c7057d38fdaee12deab2d8293fb640"
     },
     {
       "id": "ebichu-live",
@@ -278,7 +278,7 @@
       "path": "calendar-feeds/ebichu-live-alerts.ics",
       "count": 56,
       "omittedUnknownDate": 0,
-      "sha256": "7fc00d9181149dff10200701b33e61f4decb5a1d3b0e940b0e7f1321271ec11c"
+      "sha256": "61f683b02c523443e0ea1f22b7441312c9b4a073cf32443dc817c7353abb669e"
     },
     {
       "id": "ebichu-benefit",
@@ -286,9 +286,9 @@
       "category": "benefit",
       "label": "私立恵比寿中学 / 特典会・応募",
       "path": "calendar-feeds/ebichu-benefit-alerts.ics",
-      "count": 59,
+      "count": 63,
       "omittedUnknownDate": 0,
-      "sha256": "774b367c559ad93eef16cf78bee5b3790c1c96ea481397842587157a538a0a4e"
+      "sha256": "9b75e5be7a2a09a7ee808ca0c36a3d6c0f829cf6a5d584e9995dc70388b83638"
     },
     {
       "id": "ebichu-media",

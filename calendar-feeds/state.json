@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-batten-stream-monaki",
-  "dataGeneratedAt": "2026-12-21T07:12:51Z",
-  "inputSha256": "8243d298fb6711f353450da9ad9538c6e07bb8b6a49b72ee0cb8db69839bdd6d",
+  "dataVersion": "official-details-2026-12-21-leoh-mayama-tohoku-batten",
+  "dataGeneratedAt": "2026-12-21T11:14:50Z",
+  "inputSha256": "f75dca73ba8efe9cd9a5b07641acd53019c9557d3c5251de305d587c9b5e4513",
   "coverage": {
     "from": "2026-11-11",
-    "through": "2027-05-02"
+    "through": "2027-06-13"
   },
   "records": [
     {
@@ -3710,6 +3710,102 @@
       ]
     },
     {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-year-end-20261227-fc-booth-1\"]",
+      "uid": "public-v1-fac89cb789ad82e37080e7095aa45ae37047e8a894854241d9ba557a1ac4ae0d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-year-end-20261227-fc-booth-1",
+        "category": "benefit",
+        "title": "BATTEN END-OF-YEAR PARTY 2026 FCブース 1枠目",
+        "start": "2026-12-27T11:00:00+09:00",
+        "end": "2026-12-27T12:45:00+09:00",
+        "allDay": false,
+        "location": "EX THEATER ROPPONGI",
+        "publicNote": "ライブ中は受付なし。福袋は物販窓口。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1138203"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-27T11:00:00+09:00",
+        "end": "2026-12-27T12:45:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-year-end-20261227-fc-booth-2\"]",
+      "uid": "public-v1-54cbcf44993cc7eec5c472a4b92512d9d0f25ec1a05b2264d46e0d9c3435b897@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-year-end-20261227-fc-booth-2",
+        "category": "benefit",
+        "title": "BATTEN END-OF-YEAR PARTY 2026 FCブース 2枠目",
+        "start": "2026-12-27T13:15:00+09:00",
+        "end": "2026-12-27T14:00:00+09:00",
+        "allDay": false,
+        "location": "EX THEATER ROPPONGI",
+        "publicNote": "ライブ中は受付なし。福袋は物販窓口。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1138203"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-27T13:15:00+09:00",
+        "end": "2026-12-27T14:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-year-end-20261227-fc-booth-3\"]",
+      "uid": "public-v1-572418d8b7a83aea64cccbdc04e1bf860f697c9040106415e9d93ac0202f89b3@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-year-end-20261227-fc-booth-3",
+        "category": "benefit",
+        "title": "BATTEN END-OF-YEAR PARTY 2026 FCブース 3枠目",
+        "start": "2026-12-27T17:15:00+09:00",
+        "end": "2026-12-27T18:00:00+09:00",
+        "allDay": false,
+        "location": "EX THEATER ROPPONGI",
+        "publicNote": "ライブ中は受付なし。福袋は物販窓口。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1138203"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-27T17:15:00+09:00",
+        "end": "2026-12-27T18:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
       "key": "[\"batten\",\"curated-calendar\",\"batten-year-end-20261227-general-open\"]",
       "uid": "public-v1-53c9ee6dc087c7c06ce93dcfb4501797306a08d30017abf9af5261733238b12d@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -3734,6 +3830,70 @@
       "lastTiming": {
         "start": "2026-12-12T10:00:00+09:00",
         "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-year-end-20261227-goods-1\"]",
+      "uid": "public-v1-c0cc9cdd2abe7455b179edacac9ce00b542c00f1494276c1187d591f90ae2f15@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-year-end-20261227-goods-1",
+        "category": "benefit",
+        "title": "BATTEN END-OF-YEAR PARTY 2026 第1部先行物販",
+        "start": "2026-12-27T11:00:00+09:00",
+        "end": "2026-12-27T12:45:00+09:00",
+        "allDay": false,
+        "location": "EX THEATER ROPPONGI",
+        "publicNote": "第1部先行は第1部券、14:30頃の枠はいずれかの部の券が必要。福袋は物販窓口でFC会員証提示。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1132791"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-27T11:00:00+09:00",
+        "end": "2026-12-27T12:45:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-year-end-20261227-goods-2\"]",
+      "uid": "public-v1-b04ee1607de38d97700008436d5df6e96516af9028d0b1904be8961d458be0cf@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-year-end-20261227-goods-2",
+        "category": "benefit",
+        "title": "BATTEN END-OF-YEAR PARTY 2026 第2部先行物販・第1部終演後物販（時刻は目安）",
+        "start": "2026-12-27T14:30:00+09:00",
+        "end": "2026-12-27T16:45:00+09:00",
+        "allDay": false,
+        "location": "EX THEATER ROPPONGI",
+        "publicNote": "第1部先行は第1部券、14:30頃の枠はいずれかの部の券が必要。福袋は物販窓口でFC会員証提示。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1132791"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-27T14:30:00+09:00",
+        "end": "2026-12-27T16:45:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -6559,20 +6719,20 @@
         "source": "curated-calendar",
         "id": "ebichu-mayama-30-fantour",
         "category": "live",
-        "title": "真山りか30歳記念ファンツアー（開催予定）",
+        "title": "真山りか30歳記念ツアー「真山とまちあわせ in タイ」",
         "start": "2027-02-25",
         "end": "2027-02-28",
         "allDay": false,
-        "location": "海外（アジア圏予定）",
-        "publicNote": "2泊4日、20歳以上対象予定。詳細・旅行代金・正式申込は未発表。参加希望者数により中止の可能性あり。\n本人公式の個別告知を確認。",
+        "location": "タイ",
+        "publicNote": "2/25〜28の2泊4日。現地集合ホテルプランは2/25〜27。旅行開始時点で満20歳以上。185,000〜300,000円、燃油・諸税別。\nエビ中公式の旅行詳細発表。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://www.shiritsuebichu.jp/news/16310/"
+          "https://www.shiritsuebichu.jp/news/16331/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-30T09:14:47Z",
-      "modified": "2026-11-30T09:14:47Z",
+      "modified": "2026-12-21T11:14:50Z",
       "lastTiming": {
         "start": "2027-02-25",
         "end": "2027-02-28",
@@ -6581,6 +6741,134 @@
       "memberships": [
         "ebichu-all",
         "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-30-fantour-close\"]",
+      "uid": "public-v1-9bb4ecd3d064e71f729568afbc2d0aa2be97dfb1f1759a57be4d9fd7e57703e7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-30-fantour-close",
+        "category": "benefit",
+        "title": "「真山とまちあわせ in タイ」FC抽選受付締切",
+        "start": "2026-12-25T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "秘密結社★ブラックタイガー",
+        "publicNote": "エビ中FC会員向け。旅行開始時点で20歳以上。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16331/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-25T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-30-fantour-open\"]",
+      "uid": "public-v1-d020fa8515e4a73afd9858bb5315fc6c548a05f8656f084129c7012c39442219@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-30-fantour-open",
+        "category": "benefit",
+        "title": "「真山とまちあわせ in タイ」FC抽選受付開始",
+        "start": "2026-12-21T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "秘密結社★ブラックタイガー",
+        "publicNote": "エビ中FC会員向け。旅行開始時点で20歳以上。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16331/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-21T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-30-fantour-pay\"]",
+      "uid": "public-v1-2576bc69feb3b9eef8b5d0aeddf76e4e6bd4c89cb34458841ddd6e3038154f69@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-30-fantour-pay",
+        "category": "benefit",
+        "title": "「真山とまちあわせ in タイ」当選者入金締切",
+        "start": "2027-01-04T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "秘密結社★ブラックタイガー",
+        "publicNote": "エビ中FC会員向け。旅行開始時点で20歳以上。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16331/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2027-01-04T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-30-fantour-result\"]",
+      "uid": "public-v1-96e94dfefa7708582d0cc1a59f71baa140011214d43ed68208daf548e28570ec@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-30-fantour-result",
+        "category": "benefit",
+        "title": "「真山とまちあわせ in タイ」抽選結果発表",
+        "start": "2026-12-28T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "秘密結社★ブラックタイガー",
+        "publicNote": "エビ中FC会員向け。旅行開始時点で20歳以上。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16331/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-28T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
       ]
     },
     {
@@ -16713,6 +17001,262 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-afterparty-20261226-part1\"]",
+      "uid": "public-v1-c042626cae69e5f72edf6b9db8b095c6491f4bced601d5786d63570c2a3dd00b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-afterparty-20261226-part1",
+        "category": "benefit",
+        "title": "いぎなりアリーナ 仙台後夜特典会 第1部",
+        "start": "2026-12-26T12:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イベントホール松栄",
+        "publicNote": "12:00開場。律月ひかる・藤谷美海・伊達花彩。特典会のみ、ライブなし。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140387"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-26T12:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-afterparty-20261226-part2\"]",
+      "uid": "public-v1-f1d34a0bfe0b19cff02b9276020017f8bd6258d6dcb89f122dbeab5db563a288@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-afterparty-20261226-part2",
+        "category": "benefit",
+        "title": "いぎなりアリーナ 仙台後夜特典会 第2部",
+        "start": "2026-12-26T14:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イベントホール松栄",
+        "publicNote": "13:45開場。北美梨寧・葉月結菜・安杜羽加。特典会のみ、ライブなし。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140387"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-26T14:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-afterparty-20261226-part3\"]",
+      "uid": "public-v1-adb1eb859436fc98aa3e253f2473d094a84109849bfeb7536c78e7840b6faf19@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-afterparty-20261226-part3",
+        "category": "benefit",
+        "title": "いぎなりアリーナ 仙台後夜特典会 第3部",
+        "start": "2026-12-26T15:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イベントホール松栄",
+        "publicNote": "15:15開場。吉瀬真珠・橘花怜・桜ひなの。特典会のみ、ライブなし。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140387"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-26T15:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-afterparty-20261227-part1\"]",
+      "uid": "public-v1-9303e364473a4154bef749326380c36bc76370c2eb07da1229d5e8aecf74d6d7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-afterparty-20261227-part1",
+        "category": "benefit",
+        "title": "いぎなりアリーナ 東京後夜特典会 第1部",
+        "start": "2026-12-27T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "有明・TFTホール500",
+        "publicNote": "11:30開場。吉瀬真珠・安杜羽加・藤谷美海。特典会のみ、ライブなし。撮影はカメラ付き携帯電話のみ。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140387"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-27T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-afterparty-20261227-part2\"]",
+      "uid": "public-v1-d24ac60ebc86b09f88e4d1b643af6ac42220121aeffa2fe4f81736e809c104ea@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-afterparty-20261227-part2",
+        "category": "benefit",
+        "title": "いぎなりアリーナ 東京後夜特典会 第2部",
+        "start": "2026-12-27T13:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "有明・TFTホール500",
+        "publicNote": "13:15開場。北美梨寧・桜ひなの・伊達花彩。特典会のみ、ライブなし。撮影はカメラ付き携帯電話のみ。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140387"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-27T13:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-afterparty-20261227-part3\"]",
+      "uid": "public-v1-d0d51f79f9979469a86e0dc6881391279f15b0dcb253383d619b73a958dcab3e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-afterparty-20261227-part3",
+        "category": "benefit",
+        "title": "いぎなりアリーナ 東京後夜特典会 第3部",
+        "start": "2026-12-27T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "有明・TFTホール500",
+        "publicNote": "14:45開場。全員グループショット撮影会。特典会のみ、ライブなし。撮影はカメラ付き携帯電話のみ。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140387"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-27T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-afterparty-20261227-part4\"]",
+      "uid": "public-v1-2a61b0ae89c29b83fb1983ed2309b3156a612fad1cbda4814d4f98bcefd997f6@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-afterparty-20261227-part4",
+        "category": "benefit",
+        "title": "いぎなりアリーナ 東京後夜特典会 第4部",
+        "start": "2026-12-27T16:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "有明・TFTホール500",
+        "publicNote": "15:45開場。律月ひかる・葉月結菜・橘花怜。特典会のみ、ライブなし。撮影はカメラ付き携帯電話のみ。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140387"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-27T16:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-afterparty-general-open-20261221\"]",
+      "uid": "public-v1-5fa3b8f29bf28e842667f8ca7c3e76e6a05a6b4192d9719998afc8e6f21b9428@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-arena-afterparty-general-open-20261221",
+        "category": "benefit",
+        "title": "いぎなりアリーナ 仙台・東京後夜特典会 優先チケット一般発売",
+        "start": "2026-12-21T19:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "チケットぴあ",
+        "publicNote": "特典券3枚付き8,000円。現地の対象商品購入でも参加可（優先券の列の後）。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140387"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-21T19:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-arena-cd-sales-20261219\"]",
       "uid": "public-v1-0f5fc9324d076723e282f605ac2135df73eda026b6d73bff3cf445f7f216527d@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -17001,6 +17545,38 @@
       "memberships": [
         "tohokusan-all",
         "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-chagurock-20270612-13\"]",
+      "uid": "public-v1-0bd6042876ba9e4ff1a37a642f9705479bd4126cee44ce6f2ab0339b38780714@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-chagurock-20270612-13",
+        "category": "live",
+        "title": "CHAGU CHAGU ROCK FESTIVAL 2027（6/12〜13、東北産の出演日未発表）",
+        "start": "2027-06-12",
+        "end": "2027-06-13",
+        "allDay": false,
+        "location": "岩手・ツガワ未来館アピオ 野外特設会場",
+        "publicNote": "6/12・13はフェス全体の会期。グループの出演日・時刻は未発表。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140402"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2027-06-12",
+        "end": "2027-06-13",
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
       ]
     },
     {
@@ -19296,6 +19872,38 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-sstyle-202701-20261225\"]",
+      "uid": "public-v1-19386a2484731bfb2184751fd932a0a9013572a8a91fb7a73cea7f2f3873a635@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-sstyle-202701-20261225",
+        "category": "other",
+        "title": "「せんだいタウン情報S-style」2027年1月号 橘花怜・吉瀬真珠 掲載",
+        "start": "2026-12-25",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "「年男・年女に聞く！私のパワーの源」、770円。発売時刻未発表。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1139296"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-25",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-other"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-stadagao-20261124\"]",
       "uid": "public-v1-2cd708119a2bbc696549f6df62d49d76e87c91c3041bbc448c98526eaf8655eb@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -19395,6 +20003,38 @@
       "memberships": [
         "tohokusan-all",
         "tohokusan-live"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-suiyonton-20270106-cancel\"]",
+      "uid": "public-v1-ddce10bc5d41f98ed58dee978a0bedcc388943d64adf9d4a65df1b8cf1430834@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-suiyonton-20270106-cancel",
+        "category": "benefit",
+        "title": "1/6 水ヨントン お休み",
+        "start": "2027-01-06",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1/1〜7メンバー冬休みのため。開催・通知対象ではない。\nアーティスト公式告知に掲載。",
+        "status": "cancelled",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140393"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2027-01-06",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
       ]
     },
     {
@@ -22182,6 +22822,70 @@
       "created": "2026-11-11T09:32:46.032709Z",
       "modified": "2026-11-11T09:32:46.032709Z",
       "lastTiming": null,
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-leoh-vol3-parka-benefit-close\"]",
+      "uid": "public-v1-814a5eccf8189cc8eeba1676fe2d00d3c50e42caa1c668cd1defa18095e7da00@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-leoh-vol3-parka-benefit-close",
+        "category": "benefit",
+        "title": "坂井仁香「Leoh vol.3」パーカー受注・購入特典対象注文 締切",
+        "start": "2027-01-05T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MAILIVIS",
+        "publicNote": "在庫商品は残数があれば特典なしで販売継続。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1139586?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2027-01-05T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-leoh-vol3-sale-open\"]",
+      "uid": "public-v1-07b00ab6533b6671a7f920129e029ebe91d52a5e1118c71a7c4805b6d36e7c59@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-leoh-vol3-sale-open",
+        "category": "benefit",
+        "title": "坂井仁香「Leoh vol.3」通販開始",
+        "start": "2026-12-22T19:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MAILIVIS",
+        "publicNote": "パーカーは受注、アクセサリーは在庫限り。\nアーティスト公式告知に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1139586?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T11:14:50Z",
+      "modified": "2026-12-21T11:14:50Z",
+      "lastTiming": {
+        "start": "2026-12-22T19:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
       "memberships": [
         "tokisen-all",
         "tokisen-benefit"
@@ -31077,5 +31781,5 @@
       ]
     }
   ],
-  "integritySha256": "90bc02504f2cfb1404f22b0b82060cc8643c36200e821b8fb71c9efdf1dc110e"
+  "integritySha256": "8dd13fb32ee42e423314bd8cf24d196ca3768737ab658d11fe179f36b8466d94"
 }

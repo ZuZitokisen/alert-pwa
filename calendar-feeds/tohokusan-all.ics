@@ -114,6 +114,147 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-c042626cae69e5f72edf6b9db8b095c6491f4bced601d5786d63570c2a3dd
+ 00b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T111450Z
+CREATED:20261221T111450Z
+LAST-MODIFIED:20261221T111450Z
+SEQUENCE:0
+DTSTART:20261226T033000Z
+SUMMARY:いぎなりアリーナ 仙台後夜特典会 第1部
+DESCRIPTION:12:00開場。律月ひかる・藤谷美海・伊達花彩。
+ 特典会のみ、ライブなし。\nアーティスト公式告知に掲
+ 載。\nhttps://madeintohoku.com/contents/1140387
+LOCATION:イベントホール松栄
+URL:https://madeintohoku.com/contents/1140387
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f1d34a0bfe0b19cff02b9276020017f8bd6258d6dcb89f122dbeab5db563a
+ 288@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T111450Z
+CREATED:20261221T111450Z
+LAST-MODIFIED:20261221T111450Z
+SEQUENCE:0
+DTSTART:20261226T050000Z
+SUMMARY:いぎなりアリーナ 仙台後夜特典会 第2部
+DESCRIPTION:13:45開場。北美梨寧・葉月結菜・安杜羽加。特
+ 典会のみ、ライブなし。\nアーティスト公式告知に掲載
+ 。\nhttps://madeintohoku.com/contents/1140387
+LOCATION:イベントホール松栄
+URL:https://madeintohoku.com/contents/1140387
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-adb1eb859436fc98aa3e253f2473d094a84109849bfeb7536c78e7840b6fa
+ f19@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T111450Z
+CREATED:20261221T111450Z
+LAST-MODIFIED:20261221T111450Z
+SEQUENCE:0
+DTSTART:20261226T063000Z
+SUMMARY:いぎなりアリーナ 仙台後夜特典会 第3部
+DESCRIPTION:15:15開場。吉瀬真珠・橘花怜・桜ひなの。特典
+ 会のみ、ライブなし。\nアーティスト公式告知に掲載。
+ \nhttps://madeintohoku.com/contents/1140387
+LOCATION:イベントホール松栄
+URL:https://madeintohoku.com/contents/1140387
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9303e364473a4154bef749326380c36bc76370c2eb07da1229d5e8aecf74d
+ 6d7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T111450Z
+CREATED:20261221T111450Z
+LAST-MODIFIED:20261221T111450Z
+SEQUENCE:0
+DTSTART:20261227T030000Z
+SUMMARY:いぎなりアリーナ 東京後夜特典会 第1部
+DESCRIPTION:11:30開場。吉瀬真珠・安杜羽加・藤谷美海。特
+ 典会のみ、ライブなし。撮影はカメラ付き携帯電話の
+ み。\nアーティスト公式告知に掲載。\nhttps://madeintohoku.c
+ om/contents/1140387
+LOCATION:有明・TFTホール500
+URL:https://madeintohoku.com/contents/1140387
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-d24ac60ebc86b09f88e4d1b643af6ac42220121aeffa2fe4f81736e809c10
+ 4ea@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T111450Z
+CREATED:20261221T111450Z
+LAST-MODIFIED:20261221T111450Z
+SEQUENCE:0
+DTSTART:20261227T043000Z
+SUMMARY:いぎなりアリーナ 東京後夜特典会 第2部
+DESCRIPTION:13:15開場。北美梨寧・桜ひなの・伊達花彩。特
+ 典会のみ、ライブなし。撮影はカメラ付き携帯電話の
+ み。\nアーティスト公式告知に掲載。\nhttps://madeintohoku.c
+ om/contents/1140387
+LOCATION:有明・TFTホール500
+URL:https://madeintohoku.com/contents/1140387
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-d0d51f79f9979469a86e0dc6881391279f15b0dcb253383d619b73a958dca
+ b3e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T111450Z
+CREATED:20261221T111450Z
+LAST-MODIFIED:20261221T111450Z
+SEQUENCE:0
+DTSTART:20261227T060000Z
+SUMMARY:いぎなりアリーナ 東京後夜特典会 第3部
+DESCRIPTION:14:45開場。全員グループショット撮影会。特典
+ 会のみ、ライブなし。撮影はカメラ付き携帯電話のみ
+ 。\nアーティスト公式告知に掲載。\nhttps://madeintohoku.com/
+ contents/1140387
+LOCATION:有明・TFTホール500
+URL:https://madeintohoku.com/contents/1140387
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-2a61b0ae89c29b83fb1983ed2309b3156a612fad1cbda4814d4f98bcefd99
+ 7f6@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T111450Z
+CREATED:20261221T111450Z
+LAST-MODIFIED:20261221T111450Z
+SEQUENCE:0
+DTSTART:20261227T070000Z
+SUMMARY:いぎなりアリーナ 東京後夜特典会 第4部
+DESCRIPTION:15:45開場。律月ひかる・葉月結菜・橘花怜。特
+ 典会のみ、ライブなし。撮影はカメラ付き携帯電話の
+ み。\nアーティスト公式告知に掲載。\nhttps://madeintohoku.c
+ om/contents/1140387
+LOCATION:有明・TFTホール500
+URL:https://madeintohoku.com/contents/1140387
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5fa3b8f29bf28e842667f8ca7c3e76e6a05a6b4192d9719998afc8e6f21b9
+ 428@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T111450Z
+CREATED:20261221T111450Z
+LAST-MODIFIED:20261221T111450Z
+SEQUENCE:0
+DTSTART:20261221T100000Z
+SUMMARY:いぎなりアリーナ 仙台・東京後夜特典会 優先チ
+ ケット一般発売
+DESCRIPTION:特典券3枚付き8\,000円。現地の対象商品購入で
+ も参加可（優先券の列の後）。\nアーティスト公式告知
+ に掲載。\nhttps://madeintohoku.com/contents/1140387
+LOCATION:チケットぴあ
+URL:https://madeintohoku.com/contents/1140387
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-0f5fc9324d076723e282f605ac2135df73eda026b6d73bff3cf445f7f2165
  27d@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261210T092507Z
@@ -289,6 +430,26 @@ DESCRIPTION:開場14:00、開演15:00、終演後列が途切れ次第終
 LOCATION:あすと長町 杜の広場公園（ゼビオアリーナ仙台
  隣接）
 URL:https://madeintohoku.com/contents/1135811
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-0bd6042876ba9e4ff1a37a642f9705479bd4126cee44ce6f2ab0339b38780
+ 714@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T111450Z
+CREATED:20261221T111450Z
+LAST-MODIFIED:20261221T111450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:CHAGU CHAGU ROCK FESTIVAL 2027（6/12〜13、東北産の出演日
+ 未発表）（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n6/12・13はフェス全体の会期。グループの出演日・時
+ 刻は未発表。\nアーティスト公式告知に掲載。\nhttps://ma
+ deintohoku.com/contents/1140402
+LOCATION:岩手・ツガワ未来館アピオ 野外特設会場
+URL:https://madeintohoku.com/contents/1140402
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1602,6 +1763,25 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-19386a2484731bfb2184751fd932a0a9013572a8a91fb7a73cea7f2f3873a
+ 635@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T111450Z
+CREATED:20261221T111450Z
+LAST-MODIFIED:20261221T111450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+SUMMARY:「せんだいタウン情報S-style」2027年1月号 橘花怜・
+ 吉瀬真珠 掲載（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n「年男・年女に聞く！私のパワーの源」、770円。発
+ 売時刻未発表。\nアーティスト公式告知に掲載。\nhttps:/
+ /madeintohoku.com/contents/1139296
+LOCATION:
+URL:https://madeintohoku.com/contents/1139296
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-2cd708119a2bbc696549f6df62d49d76e87c91c3041bbc448c98526eaf865
  5eb@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T211740Z
@@ -1669,6 +1849,24 @@ DESCRIPTION:アリーナ外周屋外イベント、入場無料。メンバ
 LOCATION:あすと長町 杜の広場公園
 URL:https://madeintohoku.com/pages/iginari-arena
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ddce10bc5d41f98ed58dee978a0bedcc388943d64adf9d4a65df1b8cf1430
+ 834@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T111450Z
+CREATED:20261221T111450Z
+LAST-MODIFIED:20261221T111450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+SUMMARY:1/6 水ヨントン お休み（中止）（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n1/1〜7メンバー冬休みのため。開催・通知対象では
+ ない。\nアーティスト公式告知に掲載。\nhttps://madeintohok
+ u.com/contents/1140393
+LOCATION:
+URL:https://madeintohoku.com/contents/1140393
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
