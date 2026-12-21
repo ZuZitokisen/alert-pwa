@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-leoh-mayama-tohoku-batten",
-  "dataGeneratedAt": "2026-12-21T11:14:50Z",
+  "dataVersion": "official-details-2026-12-21-ebichu-live-batten-benefits",
+  "dataGeneratedAt": "2026-12-21T13:19:39Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "40fb9c4c15070664a010d01c4de3ebace83a9180815307002fb7ccd20b02e6cc",
+  "inputSha256": "fa16a9d75f569d062f98e296d1dc0349c11060becb5cd024e3f6d168f90a0e6b",
   "feeds": [
     {
       "id": "tokisen-all",

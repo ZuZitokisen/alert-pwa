@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-21-leoh-mayama-tohoku-batten",
-  "generatedAt": "2026-12-21T11:14:50Z",
+  "version": "official-details-2026-12-21-ebichu-live-batten-benefits",
+  "generatedAt": "2026-12-21T13:19:39Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -15332,7 +15332,7 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "EX THEATER ROPPONGI",
-      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。",
+      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。 2部はニコニコ生放送で18:30から独占生中継。後半はプレミアム会員限定。",
       "evidence": "私立恵比寿中学の公式サイトで確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16089/",
       "sources": [
@@ -15342,7 +15342,7 @@
           "checkedAt": "2026-11-26T13:14:54Z"
         }
       ],
-      "checkedAt": "2026-11-26T13:14:54Z",
+      "checkedAt": "2026-12-21T13:19:39Z",
       "timings": [
         {
           "kind": "doors_open",
@@ -31555,7 +31555,7 @@
       "status": "confirmed",
       "category": "EVENT",
       "location": "恵比寿 The Garden Hall",
-      "note": "12:15開場、13:00開演。柳美舞は欠席。一般4,000円、前方8,000円、別途ドリンク代。ばってん少女隊の出演は16:30〜17:00。公演全体の終演時刻は未確認。",
+      "note": "12:15開場、13:00開演。柳美舞は欠席。一般4,000円、前方8,000円、別途ドリンク代。ばってん少女隊の出演は16:30〜17:00。公演全体の終演時刻は未確認。 後半3組（Ma’Scar’Piece・ばってん少女隊・LINKL PLANET）の特典会枠は17:30〜19:00。",
       "evidence": "本人側の公式発表で確認。",
       "sourceUrl": "https://battengirls.com/contents/1139093",
       "sources": [
@@ -31573,9 +31573,14 @@
           "url": "https://eplus.jp/linklplanet/",
           "type": "ticket_official",
           "checkedAt": "2026-12-17T05:11:51.005Z"
+        },
+        {
+          "url": "https://linkl-planet.uniera-label.jp/news/info/1048/",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-21T13:19:39Z"
         }
       ],
-      "checkedAt": "2026-12-19T11:21:37Z",
+      "checkedAt": "2026-12-21T13:19:39Z",
       "timings": [
         {
           "label": "開場",
@@ -31599,6 +31604,18 @@
           "label": "ばってん少女隊の出演終了",
           "kind": "artist_performance_end",
           "at": "2027-01-16T17:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "benefit_start",
+          "label": "後半3組の特典会枠 開始",
+          "at": "2027-01-16T17:30:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "benefit_end",
+          "label": "後半3組の特典会枠 終了",
+          "at": "2027-01-16T19:00:00+09:00",
           "status": "confirmed"
         }
       ],
@@ -34400,6 +34417,58 @@
         }
       ],
       "checkedAt": "2026-12-21T11:14:50Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "ebichu-tonchiki-christmas-20261226-part2-nico",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部 ニコニコ生中継",
+      "start": "2026-12-26T18:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "ニコニコ生放送",
+      "note": "第2部のみ。後半はニコニコプレミアム会員限定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/watch/lv352012904",
+      "evidence": "アーティスト公式に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16089/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16089/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T13:19:39Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T13:19:39Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "ebichu-bubka-sakuragi-20261225",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「BUBKA」2月号 桜木心菜 掲載",
+      "start": "2026-12-25",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "MEMO",
+      "location": "",
+      "note": "発売時刻未発表。",
+      "evidence": "アーティスト公式に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16344/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16344/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T13:19:39Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T13:19:39Z",
       "timings": [],
       "revision": 1,
       "present": true
