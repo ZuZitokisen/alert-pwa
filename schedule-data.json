@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-21-batten-stream-monaki",
-  "generatedAt": "2026-12-21T07:12:51Z",
+  "version": "official-details-2026-12-21-leoh-mayama-tohoku-batten",
+  "generatedAt": "2026-12-21T11:14:50Z",
   "coverage": {
     "from": "2026-11-11",
-    "through": "2027-05-02"
+    "through": "2027-06-13"
   },
   "events": [
     {
@@ -16586,6 +16586,58 @@
       "revision": 1,
       "present": true,
       "groupId": "rege-anniversary-20270221"
+    },
+    {
+      "id": "tokisen-leoh-vol3-sale-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "坂井仁香「Leoh vol.3」通販開始",
+      "start": "2026-12-22T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "MAILIVIS",
+      "note": "パーカーは受注、アクセサリーは在庫限り。",
+      "evidence": "アーティスト公式告知に掲載。",
+      "sourceUrl": "https://toki-sen.com/contents/1139586?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1139586?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T11:14:50Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T11:14:50Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-leoh-vol3-parka-benefit-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "坂井仁香「Leoh vol.3」パーカー受注・購入特典対象注文 締切",
+      "start": "2027-01-05T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "MAILIVIS",
+      "note": "在庫商品は残数があれば特典なしで販売継続。",
+      "evidence": "アーティスト公式告知に掲載。",
+      "sourceUrl": "https://toki-sen.com/contents/1139586?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1139586?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T11:14:50Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T11:14:50Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [
