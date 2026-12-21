@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-21-0015-aki-birthday",
-  "generatedAt": "2026-12-20T15:17:31Z",
+  "version": "official-details-2026-12-21-tokisen-lottery-results",
+  "generatedAt": "2026-12-21T03:59:07Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
@@ -18472,6 +18472,273 @@
       "present": true,
       "groupId": "tokisen-aki-22nd-points",
       "deadline": "2026-12-30T23:59:00+09:00"
+    },
+    {
+      "id": "tokisen-mirai-tour-fc-advance-result",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "国内ツアー FC先行 当落発表予定",
+      "start": "2026-12-23T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "12/23 15:00頃から順次（チケットぴあの受付案内）。当選分の入金期限は12/27 23:59。",
+      "evidence": "チケットぴあの受付案内・アーティスト公式の入金期間を照合。",
+      "sourceUrl": "https://toki-sen.com/contents/1137259?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1137259?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T03:59:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T03:59:07Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "mirai-tour-fc-advance"
+    },
+    {
+      "id": "tokisen-yokohama-stadium-fc-advance-result",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "横浜スタジアム FC先行 当落発表予定",
+      "start": "2026-12-23T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "12/23 15:00頃から順次（チケットぴあの受付案内）。当選分の入金期限は12/27 23:59。",
+      "evidence": "チケットぴあの受付案内・アーティスト公式の入金期間を照合。",
+      "sourceUrl": "https://toki-sen.com/contents/1137265",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1137265",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T03:59:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T03:59:07Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "yokohama-stadium-fc-advance"
+    },
+    {
+      "id": "tokisen-asia-vip-package-20261219-result",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "アジアツアー VIP付き宿泊パック 当落連絡期限",
+      "start": "2026-12-24T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "12/24の20:00までにメールで連絡。20:00ちょうどの一斉発表ではない。",
+      "evidence": "アーティスト公式で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1139745",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1139745",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T03:59:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T03:59:07Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-asia-vip-package-20261219"
+    },
+    {
+      "id": "tokisen-merci-lawson-event-result",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "写真集「Merci」個別イベント 当落発表予定（ローチケ）",
+      "start": "2026-12-25T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "15:00予定。通知が遅れる場合あり。支払期限は12/27 23:00。カードを選択した場合は当選時に自動決済。",
+      "evidence": "主催者公式で確認。",
+      "sourceUrl": "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html",
+      "sources": [
+        {
+          "url": "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-21T03:59:07Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1137398?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T03:59:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T03:59:07Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-merci-lawson-event"
+    },
+    {
+      "id": "tokisen-merci-hmv-sixshot-result",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "写真集「Merci」6ショット 当落発表（HMV）",
+      "start": "2026-12-25T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "15:00以降、HMV&BOOKS onlineのマイページで案内。ローチケ個別イベントとは別。",
+      "evidence": "主催者公式で確認。",
+      "sourceUrl": "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html",
+      "sources": [
+        {
+          "url": "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-21T03:59:07Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1137398?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T03:59:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T03:59:07Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-merci-hmv-sixshot"
+    },
+    {
+      "id": "tokisen-merci-lawson-event-pay-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "写真集「Merci」個別イベント 当選分の決済締切（ローチケ）",
+      "start": "2026-12-27T23:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "カードを選択した場合は当選時自動決済。それ以外は案内に従って期限内に決済。",
+      "evidence": "主催者公式で確認。",
+      "sourceUrl": "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html",
+      "sources": [
+        {
+          "url": "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-21T03:59:07Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1137398?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T03:59:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T03:59:07Z",
+      "timings": [],
+      "deadline": "2026-12-27T23:00:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-merci-lawson-event"
+    },
+    {
+      "id": "tokisen-mirai-tour-fc-advance-pay-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "国内ツアー FC先行 当選分の入金締切",
+      "start": "2026-12-27T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "支払い方法と状況はプレイガイドで確認。カードを選択した場合は当選時自動決済。",
+      "evidence": "アーティスト公式で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1137259?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1137259?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T03:59:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T03:59:07Z",
+      "timings": [],
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "mirai-tour-fc-advance"
+    },
+    {
+      "id": "tokisen-yokohama-stadium-fc-advance-pay-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "横浜スタジアム FC先行 当選分の入金締切",
+      "start": "2026-12-27T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "支払い方法と状況はプレイガイドで確認。カードを選択した場合は当選時自動決済。",
+      "evidence": "アーティスト公式で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1137265",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1137265",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T03:59:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T03:59:07Z",
+      "timings": [],
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "yokohama-stadium-fc-advance"
+    },
+    {
+      "id": "tokisen-asia-vip-package-20261219-pay-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "アジアツアー VIP付き宿泊パック 当選分の入金締切",
+      "start": "2026-12-29T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "当選した方は届いた案内で手続き。VIP券単体とは別。",
+      "evidence": "アーティスト公式で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1139745",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1139745",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T03:59:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T03:59:07Z",
+      "timings": [],
+      "deadline": "2026-12-29T15:00:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-asia-vip-package-20261219"
     }
   ],
   "notes": [
