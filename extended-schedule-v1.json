@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T23:18:10Z",
+  "generatedAt": "2026-12-21T05:16:07Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4631,19 +4631,6 @@
       "checkedAt": "2026-12-19T17:18:32Z"
     },
     {
-      "id": "juicejuice-melodix-special-20270103",
-      "artistId": "juicejuice",
-      "title": "テレビ東京系「プレミアMelodiX!スペシャル2027」",
-      "start": "2027-01-03T23:45:00+09:00",
-      "end": "2027-01-04T01:15:00+09:00",
-      "category": "TV",
-      "status": "possible",
-      "location": "テレビ東京系6局",
-      "note": "放送局が出演を告知。記載時刻は番組全体の放送枠。個別の出演時刻は未発表。",
-      "sourceUrl": "https://www.tv-tokyo.co.jp/melodix_premium/sp2027/",
-      "checkedAt": "2026-12-20T01:17:19Z"
-    },
-    {
       "id": "monaki-ariyoshinokabe-20261221",
       "artistId": "monaki",
       "title": "日本テレビ「有吉の壁」復活SP",
@@ -4722,19 +4709,6 @@
       "checkedAt": "2026-12-20T11:13:37Z"
     },
     {
-      "id": "juicejuice-music-lab-w-20261222",
-      "artistId": "juicejuice",
-      "title": "RKB「Music Lab W」",
-      "start": "2026-12-23T01:31:00+09:00",
-      "end": null,
-      "category": "TV",
-      "status": "possible",
-      "location": "RKB（福岡・佐賀）",
-      "note": "12/22（火）深夜25:31。放送局の当該回に出演者名掲載。本人側の告知未確認。 個別出演時刻は未発表。",
-      "sourceUrl": "https://rkb.jp/tv/mlw/",
-      "checkedAt": "2026-12-20T11:13:37Z"
-    },
-    {
       "id": "akb48-mt-20261220-archive",
       "artistId": "akb48",
       "title": "12/20「M.T.に捧ぐ」公演 アーカイブ配信開始",
@@ -4772,6 +4746,45 @@
       "note": "12/18 24時から30日間限定配信。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26121802/",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/503547687",
       "checkedAt": "2026-12-20T23:18:10Z"
+    },
+    {
+      "id": "monaki-talking-chidori-20261225-oyone",
+      "artistId": "monaki",
+      "title": "TBS「トーキング千鳥！」おヨネ出演",
+      "start": "2026-12-25T21:30:00+09:00",
+      "end": "2026-12-25T23:04:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "TBSテレビ",
+      "note": "国民調査バラエティ第4弾。時刻は番組枠。",
+      "sourceUrl": "https://monaki.jp/news/detail/100117",
+      "checkedAt": "2026-12-21T05:16:07Z"
+    },
+    {
+      "id": "akb48-vr-square-enroll-close-20270228",
+      "artistId": "akb48",
+      "title": "VR SQUARE「AKB48+チャンネル」新規登録・1日視聴券販売終了",
+      "start": "2027-02-28T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "VR SQUARE",
+      "note": "月額料金の課金もこの時点で終了。登録中の利用者は3/31まで視聴可。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504129341",
+      "checkedAt": "2026-12-21T05:16:07Z"
+    },
+    {
+      "id": "akb48-vr-square-archive-close-20270331",
+      "artistId": "akb48",
+      "title": "VR SQUARE「AKB48+チャンネル」終了・全アーカイブ配信終了",
+      "start": "2027-03-31T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "VR SQUARE",
+      "note": "対象はVR SQUAREのAKB48+チャンネルで、他サービスの配信終了ではない。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504129341",
+      "checkedAt": "2026-12-21T05:16:07Z"
     }
   ]
 }
