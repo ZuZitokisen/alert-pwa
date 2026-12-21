@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-batten-stream-monaki",
-  "dataGeneratedAt": "2026-12-21T07:12:51Z",
+  "dataVersion": "official-details-2026-12-21-leoh-mayama-tohoku-batten",
+  "dataGeneratedAt": "2026-12-21T11:14:50Z",
   "coverage": {
     "from": "2026-11-11",
-    "through": "2027-05-02"
+    "through": "2027-06-13"
   },
-  "inputSha256": "fb6cd8da76d196186ced4bd5df0f3adb5e82a6e58bcb98e9478368bac2fef719",
+  "inputSha256": "e87e1a2f5a35dbe8cb9afcdb752b7c8407c2a5741b97747de27ef7b56b0c4591",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 336,
+      "count": 338,
       "omittedUnknownDate": 10,
-      "sha256": "363aa93a8913b2d6115cbf00183cf1bcf40dd9db94061b749f8b09835d516bfe"
+      "sha256": "a8787be28ce8a3144dc47d89f8c015b868b4960f995f6313c7b17ee2f1f58c61"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit.ics",
-      "count": 160,
+      "count": 162,
       "omittedUnknownDate": 5,
-      "sha256": "e5b825ee2c4968edc2ddce9c87e36bbde426ad5a40473c380b7766c3f9ef55c0"
+      "sha256": "4c2108a2036cefcc58d884424f861c800bacb8921633b4fe91743fb798f662dc"
     },
     {
       "id": "tokisen-media",

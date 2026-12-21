@@ -24,4 +24,23 @@ URL:https://madeintohoku.com/contents/1129175
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-19386a2484731bfb2184751fd932a0a9013572a8a91fb7a73cea7f2f3873a
+ 635@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T111450Z
+CREATED:20261221T111450Z
+LAST-MODIFIED:20261221T111450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+SUMMARY:「せんだいタウン情報S-style」2027年1月号 橘花怜・
+ 吉瀬真珠 掲載（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n「年男・年女に聞く！私のパワーの源」、770円。発
+ 売時刻未発表。\nアーティスト公式告知に掲載。\nhttps:/
+ /madeintohoku.com/contents/1139296
+LOCATION:
+URL:https://madeintohoku.com/contents/1139296
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
