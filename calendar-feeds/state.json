@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-tokisen-lottery-results",
-  "dataGeneratedAt": "2026-12-21T03:59:07Z",
-  "inputSha256": "54b3c28fa92cc8b6ebd0a75476720c258a476703aef5f13451e1d2d1763acf09",
+  "dataVersion": "official-details-2026-12-21-date-only-loader-fix",
+  "dataGeneratedAt": "2026-12-21T04:03:47Z",
+  "inputSha256": "4a23025a98f88015b8a1eb760952c302c334680b01c55a469eed6346f8bf6f70",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
@@ -18889,7 +18889,7 @@
         "title": "いぎなり東北産 NHK大阪ホール公演",
         "start": "2027-05-02",
         "end": null,
-        "allDay": true,
+        "allDay": false,
         "location": "NHK大阪ホール",
         "publicNote": "公演タイトルは後日発表。開場／開演時刻・受付詳細は記載なし。\n本人公式の個別開催告知に日付と会場が明記。",
         "status": "confirmed",
@@ -18897,13 +18897,13 @@
           "https://madeintohoku.com/contents/1140002"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-20T11:13:37Z",
-      "modified": "2026-12-20T11:13:37Z",
+      "modified": "2026-12-21T04:03:47Z",
       "lastTiming": {
         "start": "2027-05-02",
         "end": null,
-        "allDay": true
+        "allDay": false
       },
       "memberships": [
         "tohokusan-all",
@@ -30980,5 +30980,5 @@
       ]
     }
   ],
-  "integritySha256": "6784026d08b64f14fd276fd7ce158c5497a3320691bde1bb03f6a62756c32b16"
+  "integritySha256": "d99b612880998ffeb111566c6308a58323733938ab82b4fa3e7a9d7f353f1b39"
 }

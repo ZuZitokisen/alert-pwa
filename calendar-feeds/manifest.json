@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-tokisen-lottery-results",
-  "dataGeneratedAt": "2026-12-21T03:59:07Z",
+  "dataVersion": "official-details-2026-12-21-date-only-loader-fix",
+  "dataGeneratedAt": "2026-12-21T04:03:47Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
   },
-  "inputSha256": "cc93d9488320f16ae90fd052bbfeb2911f4bbc69aea6ba2f8cedac43af8aa8fd",
+  "inputSha256": "de380980f5177d04804b24b600f9fbe13de54ee3ac67f9f02ace375a457c9301",
   "feeds": [
     {
       "id": "tokisen-all",

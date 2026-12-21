@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-tokisen-lottery-results",
-  "dataGeneratedAt": "2026-12-21T03:59:07Z",
+  "dataVersion": "official-details-2026-12-21-date-only-loader-fix",
+  "dataGeneratedAt": "2026-12-21T04:03:47Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
   },
-  "inputSha256": "3714a1bdd1cdbadf6a872853770bfe8517378275c31629ae1ca17c365149cc54",
+  "inputSha256": "def63360e33d6a1c85232379d9f0b98a2ebdf543c670b6ebbca80901217a8cda",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -218,7 +218,7 @@
       "path": "calendar-feeds/tohokusan-all-alerts.ics",
       "count": 100,
       "omittedUnknownDate": 0,
-      "sha256": "f7435ce53327d02792e718e7d5d34754bf7562056cfad00158963ba7e6742041"
+      "sha256": "f2ed1c4871b82a579529f82e1380aa655f051178507acc02bf33425448bb7c9e"
     },
     {
       "id": "tohokusan-live",
@@ -228,7 +228,7 @@
       "path": "calendar-feeds/tohokusan-live-alerts.ics",
       "count": 43,
       "omittedUnknownDate": 0,
-      "sha256": "2b39e1d65e5ac3936eda6e220b495a49bb7d27944903587e0e6f439504ddaaab"
+      "sha256": "3000bbcf28b28f9a9aa1be019a3ea14da21588622f9059522c35a4fdd00a65b0"
     },
     {
       "id": "tohokusan-benefit",
