@@ -1439,15 +1439,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-54ca5b9705990b5e03b22a1402e5893377944626b0df8034377d99284fd31
  d4b@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261126T131454Z
+DTSTAMP:20261221T131939Z
 CREATED:20261121T031233Z
-LAST-MODIFIED:20261126T131454Z
-SEQUENCE:1
+LAST-MODIFIED:20261221T131939Z
+SEQUENCE:2
 DTSTART:20261226T093000Z
 SUMMARY:えびちゅうのトンチキ☆クリスマス！ 第2部
 DESCRIPTION:11/26公式発表：両公演チケット完売。公演中止
- ではありません。\n私立恵比寿中学の公式サイトで確認
- 。\nhttps://www.shiritsuebichu.jp/news/16089/
+ ではありません。 2部はニコニコ生放送で18:30から独占
+ 生中継。後半はプレミアム会員限定。\n私立恵比寿中学
+ の公式サイトで確認。\nhttps://www.shiritsuebichu.jp/news/16089/
 LOCATION:EX THEATER ROPPONGI
 URL:https://www.shiritsuebichu.jp/news/16089/
 STATUS:CONFIRMED

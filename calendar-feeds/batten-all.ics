@@ -1295,17 +1295,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-27108d14fe83464bfc950269668b654cc016a0d610593f73977f555b43923
  920@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T112137Z
+DTSTAMP:20261221T131939Z
 CREATED:20261217T032005Z
-LAST-MODIFIED:20261219T112137Z
-SEQUENCE:2
+LAST-MODIFIED:20261221T131939Z
+SEQUENCE:3
 DTSTART:20270116T040000Z
 SUMMARY:LINKL PLANET Presents MIXING BUILD Vol.2
 DESCRIPTION:12:15開場、13:00開演。柳美舞は欠席。一般4\,000
  円、前方8\,000円、別途ドリンク代。ばってん少女隊の
- 出演は16:30〜17:00。公演全体の終演時刻は未確認。\n本
- 人側の公式発表で確認。\nhttps://battengirls.com/contents/113909
- 3\nhttps://battengirls.com/contents/1139094\nhttps://eplus.jp/linklplanet/
+ 出演は16:30〜17:00。公演全体の終演時刻は未確認。 後半
+ 3組（Ma’Scar’Piece・ばってん少女隊・LINKL PLANET）の特
+ 典会枠は17:30〜19:00。\n本人側の公式発表で確認。\nhttps:
+ //battengirls.com/contents/1139093\nhttps://battengirls.com/contents/11390
+ 94\nhttps://eplus.jp/linklplanet/\nhttps://linkl-planet.uniera-label.jp/ne
+ ws/info/1048/
 LOCATION:恵比寿 The Garden Hall
 URL:https://battengirls.com/contents/1139093
 STATUS:CONFIRMED

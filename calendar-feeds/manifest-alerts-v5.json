@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-leoh-mayama-tohoku-batten",
-  "dataGeneratedAt": "2026-12-21T11:14:50Z",
+  "dataVersion": "official-details-2026-12-21-ebichu-live-batten-benefits",
+  "dataGeneratedAt": "2026-12-21T13:19:39Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "c2ae0d23910be2070115163d4f450ed7cba04524741f54170eb671e327130b9a",
+  "inputSha256": "c937c60a4e26277f3b6d3ecc118d61ef4fb3d0f0d0c3f9791228cdb8e8d07575",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all-alerts.ics",
-      "count": 179,
+      "count": 181,
       "omittedUnknownDate": 0,
-      "sha256": "d3e562e97f70452ee82df4fc7e70725c08c7057d38fdaee12deab2d8293fb640"
+      "sha256": "6b43805f347b7df9fa329b7a2cf20bbb4e546894c59fe098d6e3c5962b17fbb4"
     },
     {
       "id": "ebichu-live",
@@ -278,7 +278,7 @@
       "path": "calendar-feeds/ebichu-live-alerts.ics",
       "count": 56,
       "omittedUnknownDate": 0,
-      "sha256": "61f683b02c523443e0ea1f22b7441312c9b4a073cf32443dc817c7353abb669e"
+      "sha256": "7e9854ed7c82a1bd08384253539c3de0336ddf3a86da620e7e828d55bf6a7593"
     },
     {
       "id": "ebichu-benefit",
@@ -296,9 +296,9 @@
       "category": "media",
       "label": "私立恵比寿中学 / メディア",
       "path": "calendar-feeds/ebichu-media-alerts.ics",
-      "count": 58,
+      "count": 59,
       "omittedUnknownDate": 0,
-      "sha256": "0db44b699ede8e9d1a34608470045d5ce7a533fbc2922913ebd6250f0ab03cba"
+      "sha256": "7ab59b20fc45a1b973cd26065ead0aa43114dcdb6667707f290f56a7bdb85f49"
     },
     {
       "id": "ebichu-other",
@@ -306,9 +306,9 @@
       "category": "other",
       "label": "私立恵比寿中学 / その他",
       "path": "calendar-feeds/ebichu-other-alerts.ics",
-      "count": 2,
+      "count": 3,
       "omittedUnknownDate": 0,
-      "sha256": "a697c90de215dd2ecb91c2118c433fb6f2298ce8b6837eea1eabd2700e78e69f"
+      "sha256": "6cb21dbf2988dad4d000982bc5102c7df03d3fe34d830af07d209865a187d066"
     }
   ],
   "alertOffsetMinutes": 60

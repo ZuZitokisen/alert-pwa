@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-leoh-mayama-tohoku-batten",
-  "dataGeneratedAt": "2026-12-21T11:14:50Z",
-  "inputSha256": "f75dca73ba8efe9cd9a5b07641acd53019c9557d3c5251de305d587c9b5e4513",
+  "dataVersion": "official-details-2026-12-21-ebichu-live-batten-benefits",
+  "dataGeneratedAt": "2026-12-21T13:19:39Z",
+  "inputSha256": "aa36e91b919edd2f490c3c3d1f1329b67c0e900a1de354623f310e36bd1df16d",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -2348,17 +2348,18 @@
         "end": null,
         "allDay": false,
         "location": "恵比寿 The Garden Hall",
-        "publicNote": "12:15開場、13:00開演。柳美舞は欠席。一般4,000円、前方8,000円、別途ドリンク代。ばってん少女隊の出演は16:30〜17:00。公演全体の終演時刻は未確認。\n本人側の公式発表で確認。",
+        "publicNote": "12:15開場、13:00開演。柳美舞は欠席。一般4,000円、前方8,000円、別途ドリンク代。ばってん少女隊の出演は16:30〜17:00。公演全体の終演時刻は未確認。 後半3組（Ma’Scar’Piece・ばってん少女隊・LINKL PLANET）の特典会枠は17:30〜19:00。\n本人側の公式発表で確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://battengirls.com/contents/1139093",
           "https://battengirls.com/contents/1139094",
-          "https://eplus.jp/linklplanet/"
+          "https://eplus.jp/linklplanet/",
+          "https://linkl-planet.uniera-label.jp/news/info/1048/"
         ]
       },
-      "sequence": 2,
+      "sequence": 3,
       "created": "2026-12-17T03:20:05.955Z",
-      "modified": "2026-12-19T11:21:37Z",
+      "modified": "2026-12-21T13:19:39Z",
       "lastTiming": {
         "start": "2027-01-16T13:00:00+09:00",
         "end": null,
@@ -4347,6 +4348,38 @@
       "memberships": [
         "ebichu-all",
         "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-bubka-sakuragi-20261225\"]",
+      "uid": "public-v1-24ae6d23934255d8346ac1d549d698c18dc14e9ae100b0e53460f8f5be558722@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-bubka-sakuragi-20261225",
+        "category": "other",
+        "title": "「BUBKA」2月号 桜木心菜 掲載",
+        "start": "2026-12-25",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "発売時刻未発表。\nアーティスト公式に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16344/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T13:19:39Z",
+      "modified": "2026-12-21T13:19:39Z",
+      "lastTiming": {
+        "start": "2026-12-25",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-other"
       ]
     },
     {
@@ -9780,15 +9813,15 @@
         "end": null,
         "allDay": false,
         "location": "EX THEATER ROPPONGI",
-        "publicNote": "11/26公式発表：両公演チケット完売。公演中止ではありません。\n私立恵比寿中学の公式サイトで確認。",
+        "publicNote": "11/26公式発表：両公演チケット完売。公演中止ではありません。 2部はニコニコ生放送で18:30から独占生中継。後半はプレミアム会員限定。\n私立恵比寿中学の公式サイトで確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://www.shiritsuebichu.jp/news/16089/"
         ]
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-11-21T03:12:33Z",
-      "modified": "2026-11-26T13:14:54Z",
+      "modified": "2026-12-21T13:19:39Z",
       "lastTiming": {
         "start": "2026-12-26T18:30:00+09:00",
         "end": null,
@@ -9797,6 +9830,38 @@
       "memberships": [
         "ebichu-all",
         "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-tonchiki-christmas-20261226-part2-nico\"]",
+      "uid": "public-v1-e436e675f1197820263699bb2ef508cdd4e24500f65cdf2b6967008150d3ffa0@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-tonchiki-christmas-20261226-part2-nico",
+        "category": "media",
+        "title": "えびちゅうのトンチキ☆クリスマス！ 第2部 ニコニコ生中継",
+        "start": "2026-12-26T18:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ニコニコ生放送",
+        "publicNote": "第2部のみ。後半はニコニコプレミアム会員限定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/watch/lv352012904\nアーティスト公式に掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16089/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T13:19:39Z",
+      "modified": "2026-12-21T13:19:39Z",
+      "lastTiming": {
+        "start": "2026-12-26T18:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
       ]
     },
     {
@@ -31781,5 +31846,5 @@
       ]
     }
   ],
-  "integritySha256": "8dd13fb32ee42e423314bd8cf24d196ca3768737ab658d11fe179f36b8466d94"
+  "integritySha256": "37f2ca91e47510ded4762ce07ebc49dcd19f0f4c3c5bd24bdc63faf49893af2c"
 }

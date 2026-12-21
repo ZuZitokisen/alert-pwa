@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-leoh-mayama-tohoku-batten",
-  "dataGeneratedAt": "2026-12-21T11:14:50Z",
+  "dataVersion": "official-details-2026-12-21-ebichu-live-batten-benefits",
+  "dataGeneratedAt": "2026-12-21T13:19:39Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "c2ae0d23910be2070115163d4f450ed7cba04524741f54170eb671e327130b9a",
+  "inputSha256": "c937c60a4e26277f3b6d3ecc118d61ef4fb3d0f0d0c3f9791228cdb8e8d07575",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all.ics",
-      "count": 179,
+      "count": 181,
       "omittedUnknownDate": 0,
-      "sha256": "5cda1455206c0b248c2cb7b71d2c3ffc5c7ae088f3b444137278ae2edcea6033"
+      "sha256": "724e07ba520ee2a0a573faaf8c23a60ac8a3c1ad99d1f96719aa0fa66d64ed2f"
     },
     {
       "id": "ebichu-live",
@@ -278,7 +278,7 @@
       "path": "calendar-feeds/ebichu-live.ics",
       "count": 56,
       "omittedUnknownDate": 0,
-      "sha256": "b0e5e483f662172769e618e9a986e88c42312da4e2a5dc8f3eb7a6021d71c98e"
+      "sha256": "3fbc3001bfbb524fd3253a7529b5cf75699c55403af84ad7c1364dd7acb844b5"
     },
     {
       "id": "ebichu-benefit",
@@ -296,9 +296,9 @@
       "category": "media",
       "label": "私立恵比寿中学 / メディア",
       "path": "calendar-feeds/ebichu-media.ics",
-      "count": 58,
+      "count": 59,
       "omittedUnknownDate": 0,
-      "sha256": "e8e3f5612239b4f3c2d3dbc92742a7043dff5453beaa6d149fd42b26bd2eafae"
+      "sha256": "e1eecc3d89dc6a3e3c1dad670f48f04d13ff24d325a354e473df8fcc2a56aa7e"
     },
     {
       "id": "ebichu-other",
@@ -306,9 +306,9 @@
       "category": "other",
       "label": "私立恵比寿中学 / その他",
       "path": "calendar-feeds/ebichu-other.ics",
-      "count": 2,
+      "count": 3,
       "omittedUnknownDate": 0,
-      "sha256": "1ce81845aabfa238887f1bbbba009b3142f9b50a864ab67b8bace8580f426b04"
+      "sha256": "1ec4a79785235f53303aa73382378bbabb6af298fba25559c9ad4a07fd97e4f8"
     }
   ]
 }
