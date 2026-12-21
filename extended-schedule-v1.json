@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T09:15:53Z",
+  "generatedAt": "2026-12-21T17:15:00Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4811,6 +4811,97 @@
       "note": "12/23 Zepp DiverCity (TOKYO)、12/25 Zepp Osaka Baysideが対象。2階指定席7,700円（ドリンク代別）、若干数。",
       "sourceUrl": "https://monaki.jp/news/detail/100146",
       "checkedAt": "2026-12-21T09:15:53Z"
+    },
+    {
+      "id": "monaki-asaichi-kohaku-20261223",
+      "artistId": "monaki",
+      "title": "モナキ NHK総合「あさイチ」紅白スペシャル",
+      "start": "2026-12-23T08:15:00+09:00",
+      "end": "2026-12-23T09:55:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "NHK総合",
+      "note": "時刻は番組の放送枠。出演する時刻は未発表。NHK ONEで同時・見逃し配信予定。",
+      "sourceUrl": "https://monaki.jp/news/detail/100205",
+      "checkedAt": "2026-12-21T17:15:00Z"
+    },
+    {
+      "id": "morningmusume-helloshop-osaka-51-store-open",
+      "artistId": "morningmusume",
+      "title": "ハロショ大阪二人会 第五十一席 岡村ほまれ＆井上春華 店頭先着受付開始",
+      "start": "2026-12-28T18:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "ハロショ大阪店",
+      "note": "対象商品を店頭で予約・入金した方に参加券を先着配布。イベント終了まで（定数に達し次第終了）。各部2,800円、各回1人1枚。",
+      "sourceUrl": "https://helloproject.com/morningmusume/event/5011b50e0a9ad733f93c3d4b8926b8208549248a1596d59b0194c3df8edfa8d7/",
+      "checkedAt": "2026-12-21T17:15:00Z"
+    },
+    {
+      "id": "morningmusume-helloshop-osaka-51-stream-open",
+      "artistId": "morningmusume",
+      "title": "ハロショ大阪二人会 第五十一席 岡村ほまれ＆井上春華 配信チケット販売開始",
+      "start": "2026-12-28T18:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "HELLO! PROJECT STREAM",
+      "note": "各部2,500円（別途手数料）。販売は2月19日20:00まで。質問投稿は1月19日18:00まで。",
+      "sourceUrl": "https://helloproject.com/morningmusume/event/5011b50e0a9ad733f93c3d4b8926b8208549248a1596d59b0194c3df8edfa8d7/",
+      "checkedAt": "2026-12-21T17:15:00Z"
+    },
+    {
+      "id": "morningmusume-helloshop-osaka-51-part1",
+      "artistId": "morningmusume",
+      "title": "ハロショ大阪二人会 第五十一席 岡村ほまれ＆井上春華 第1部",
+      "start": "2027-01-22T18:20:00+09:00",
+      "end": null,
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "ハロー！プロジェクト オフィシャルショップ大阪店4F",
+      "note": "テーマ：岡村ほまれと井上春華が語るモーニング娘。’27。集合18:05、入場18:10。",
+      "sourceUrl": "https://helloproject.com/morningmusume/event/5011b50e0a9ad733f93c3d4b8926b8208549248a1596d59b0194c3df8edfa8d7/",
+      "checkedAt": "2026-12-21T17:15:00Z"
+    },
+    {
+      "id": "morningmusume-helloshop-osaka-51-part2",
+      "artistId": "morningmusume",
+      "title": "ハロショ大阪二人会 第五十一席 岡村ほまれ＆井上春華 第2部",
+      "start": "2027-01-22T19:50:00+09:00",
+      "end": null,
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "ハロー！プロジェクト オフィシャルショップ大阪店4F",
+      "note": "テーマ：岡村ほまれと井上春華があなたの質問にお答えします！ 集合19:35、入場19:40。",
+      "sourceUrl": "https://helloproject.com/morningmusume/event/5011b50e0a9ad733f93c3d4b8926b8208549248a1596d59b0194c3df8edfa8d7/",
+      "checkedAt": "2026-12-21T17:15:00Z"
+    },
+    {
+      "id": "morningmusume-helloshop-osaka-51-stream",
+      "artistId": "morningmusume",
+      "title": "ハロショ大阪二人会 第五十一席 岡村ほまれ＆井上春華 配信開始",
+      "start": "2027-02-05T18:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "HELLO! PROJECT STREAM",
+      "note": "両部のアーカイブは2月19日23:59まで視聴可。配信チケット販売は同日20:00まで。",
+      "sourceUrl": "https://helloproject.com/morningmusume/event/5011b50e0a9ad733f93c3d4b8926b8208549248a1596d59b0194c3df8edfa8d7/",
+      "checkedAt": "2026-12-21T17:15:00Z"
+    },
+    {
+      "id": "morningmusume-helloshop-osaka-51-stream-close",
+      "artistId": "morningmusume",
+      "title": "ハロショ大阪二人会 第五十一席 岡村ほまれ＆井上春華 配信チケット販売締切",
+      "start": "2027-02-19T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "HELLO! PROJECT STREAM",
+      "note": "視聴期限は同日23:59。",
+      "sourceUrl": "https://helloproject.com/morningmusume/event/5011b50e0a9ad733f93c3d4b8926b8208549248a1596d59b0194c3df8edfa8d7/",
+      "checkedAt": "2026-12-21T17:15:00Z"
     }
   ]
 }
