@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-talking-chidori-vr-square",
-  "dataGeneratedAt": "2026-12-21T05:16:07Z",
-  "inputSha256": "dde65db0bde82079037f8b32b734a460936059bea6564e8e4b3b0a4b6cd44a31",
+  "dataVersion": "official-details-2026-12-21-batten-stream-monaki",
+  "dataGeneratedAt": "2026-12-21T07:12:51Z",
+  "inputSha256": "8243d298fb6711f353450da9ad9538c6e07bb8b6a49b72ee0cb8db69839bdd6d",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
@@ -2851,6 +2851,38 @@
       "modified": "2026-11-30T03:20:05Z",
       "lastTiming": {
         "start": "2026-12-27T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-nantokanarussho-8-20261226\"]",
+      "uid": "public-v1-8e2f70cb975358fc2950eaf7b4d8d6cea9de783eba79778bcafbc837a833d84c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-nantokanarussho-8-20261226",
+        "category": "media",
+        "title": "「ばってん少女隊のなんとかなるっしょー」第8回 生配信",
+        "start": "2026-12-26T19:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ニコニコチャンネル+",
+        "publicNote": "出演：上田理子・蒼井りるあ・日南心那。終了時刻未発表。\nアーティスト公式に配信日時と出演者を掲載。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1075369"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T07:12:51Z",
+      "modified": "2026-12-21T07:12:51Z",
+      "lastTiming": {
+        "start": "2026-12-26T19:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -31045,5 +31077,5 @@
       ]
     }
   ],
-  "integritySha256": "ea6601e2edbe1529ad793eac93321bb7522059109a3687db396a7632c96e3eb6"
+  "integritySha256": "90bc02504f2cfb1404f22b0b82060cc8643c36200e821b8fb71c9efdf1dc110e"
 }

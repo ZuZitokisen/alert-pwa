@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-talking-chidori-vr-square",
-  "dataGeneratedAt": "2026-12-21T05:16:07Z",
+  "dataVersion": "official-details-2026-12-21-batten-stream-monaki",
+  "dataGeneratedAt": "2026-12-21T07:12:51Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
   },
-  "inputSha256": "dde65db0bde82079037f8b32b734a460936059bea6564e8e4b3b0a4b6cd44a31",
+  "inputSha256": "8243d298fb6711f353450da9ad9538c6e07bb8b6a49b72ee0cb8db69839bdd6d",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all.ics",
-      "count": 117,
+      "count": 118,
       "omittedUnknownDate": 0,
-      "sha256": "685ffe9010a535eddfe2a5893aa149d1c8dd52fcd3a9004890d93edbae0e7b62"
+      "sha256": "f5bb6ae0619472ad5aee5c927c61e248dc60e8c1672d04e5f3be5fa2b18d1dec"
     },
     {
       "id": "batten-live",
@@ -346,9 +346,9 @@
       "category": "media",
       "label": "ばってん少女隊 / メディア",
       "path": "calendar-feeds/batten-media.ics",
-      "count": 30,
+      "count": 31,
       "omittedUnknownDate": 0,
-      "sha256": "5b8d1df0076cfaeafa78d7603bdd3b6ca9b23eb59830d1b498d3a7fc14361909"
+      "sha256": "124213039333a2ef723505336c85205a9ccd4644cb5c2380610591d177831c1c"
     },
     {
       "id": "batten-other",
