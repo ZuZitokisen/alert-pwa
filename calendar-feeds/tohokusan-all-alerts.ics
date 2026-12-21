@@ -2076,15 +2076,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-ba7b06149c32ef23e84ade000aab777c884efed16a0bb9de267e5e3981283
  313@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261220T111337Z
+DTSTAMP:20261221T040347Z
 CREATED:20261220T111337Z
-LAST-MODIFIED:20261220T111337Z
-SEQUENCE:0
+LAST-MODIFIED:20261221T040347Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270502
-SUMMARY:いぎなり東北産 NHK大阪ホール公演
-DESCRIPTION:公演タイトルは後日発表。開場／開演時刻・受
- 付詳細は記載なし。\n本人公式の個別開催告知に日付と
- 会場が明記。\nhttps://madeintohoku.com/contents/1140002
+SUMMARY:いぎなり東北産 NHK大阪ホール公演（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公演タイトルは後日発表。開場／開演時刻・受付詳
+ 細は記載なし。\n本人公式の個別開催告知に日付と会場
+ が明記。\nhttps://madeintohoku.com/contents/1140002
 LOCATION:NHK大阪ホール
 URL:https://madeintohoku.com/contents/1140002
 STATUS:CONFIRMED
