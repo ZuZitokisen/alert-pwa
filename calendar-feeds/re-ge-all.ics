@@ -484,6 +484,30 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-3099821ce8db6bb9d98ca95596ed6bdc94e6df51cca374b4e1cbc5e0b6156
+ 223@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T044322Z
+CREATED:20261221T044322Z
+LAST-MODIFIED:20261221T044322Z
+SEQUENCE:0
+DTSTART:20261224T060000Z
+SUMMARY:RE-GE 1st Anniversary Live プレリク先行 当落発表予定（
+ ローチケ）
+DESCRIPTION:12/24 15:00頃。ローチケのプレリク先行（Lコード
+ 75318）。12/25の一般先着とは別。入金期限は未確認。\n
+ ローチケ受付詳細で発表予定日時を確認。アーティス
+ ト公式の公演・受付期間と一致。\nhttps://l-tike.com/order/?g
+ BaseVenueCd=32324&gCarrierCd=01&gEntryMthd=03&gLcode=75318&gPfKey=20261027
+ 000002322798%2C20261027000002322796&gPfName=%EF%BC%B2%EF%BC%A5%EF%BC%8D%EF
+ %BC%A7%EF%BC%A5&gScheduleNo=2\nhttps://re-ge.com/news/item-779/
+LOCATION:
+URL:https://l-tike.com/order/?gBaseVenueCd=32324&gCarrierCd=01&gEntryMthd=0
+ 3&gLcode=75318&gPfKey=20261027000002322798%2C20261027000002322796&gPfName=
+ %EF%BC%B2%EF%BC%A5%EF%BC%8D%EF%BC%A7%EF%BC%A5&gScheduleNo=2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b6cfe6e38fac64b085f8b4d57dfe6508b25b0aaccd2bd2f0392ef567637d0
  2ea@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261116T033812Z
