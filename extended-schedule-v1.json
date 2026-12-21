@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T07:12:51Z",
+  "generatedAt": "2026-12-21T09:15:53Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4798,6 +4798,19 @@
       "note": "公式スケジュールに4人のコメント出演。開始はRKBの12/22深夜25:31を採用（アーティスト側の25:29と差あり）。終了・個別出演時刻は未確定。 https://rkb.jp/tv/mlw/",
       "sourceUrl": "https://helloproject.com/juicejuice/schedule/",
       "checkedAt": "2026-12-21T07:12:51Z"
+    },
+    {
+      "id": "monaki-christmas-extra-seats-20261222",
+      "artistId": "monaki",
+      "title": "「クリスマスやで☆しらんけど」東京・大阪公演 機材開放席 発売",
+      "start": "2026-12-22T18:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "チケットぴあ",
+      "note": "12/23 Zepp DiverCity (TOKYO)、12/25 Zepp Osaka Baysideが対象。2階指定席7,700円（ドリンク代別）、若干数。",
+      "sourceUrl": "https://monaki.jp/news/detail/100146",
+      "checkedAt": "2026-12-21T09:15:53Z"
     }
   ]
 }
