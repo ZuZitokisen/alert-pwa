@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-0015-aki-birthday",
-  "dataGeneratedAt": "2026-12-20T15:17:31Z",
+  "dataVersion": "official-details-2026-12-21-tokisen-lottery-results",
+  "dataGeneratedAt": "2026-12-21T03:59:07Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
   },
-  "inputSha256": "c94b7a2fdcad5ba8e43d2d7d0f4a003860a0a0aabbf78b599b26cd7382bce845",
+  "inputSha256": "100789c9b7748ffa1128af87e0526b0313702063b36395c49d9c1b691a513d97",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 327,
+      "count": 336,
       "omittedUnknownDate": 10,
-      "sha256": "1bcb372775ce03419cd7076e4c02af3d4a3fb8317d78f6535d5b999e032dbda6"
+      "sha256": "363aa93a8913b2d6115cbf00183cf1bcf40dd9db94061b749f8b09835d516bfe"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit.ics",
-      "count": 151,
+      "count": 160,
       "omittedUnknownDate": 5,
-      "sha256": "c8c89736d8e48334606fc8e825091404f51b345a0ada8a8031c350ee2a4ad296"
+      "sha256": "e5b825ee2c4968edc2ddce9c87e36bbde426ad5a40473c380b7766c3f9ef55c0"
     },
     {
       "id": "tokisen-media",
