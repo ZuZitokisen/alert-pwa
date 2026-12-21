@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-talking-chidori-vr-square",
-  "dataGeneratedAt": "2026-12-21T05:16:07Z",
+  "dataVersion": "official-details-2026-12-21-batten-stream-monaki",
+  "dataGeneratedAt": "2026-12-21T07:12:51Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
   },
-  "inputSha256": "bc546d7c7b18c3bf578ba1bc2c771040533ffed4139b42a87afc8d9ca6bf194b",
+  "inputSha256": "bd3c4a4d51adfa0f6a2a1ba7c4ff9a730570af5499d2c357f37452a1961f64ad",
   "feeds": [
     {
       "id": "tokisen-all",
