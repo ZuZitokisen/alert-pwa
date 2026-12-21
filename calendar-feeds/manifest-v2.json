@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-rege-lottery-result",
-  "dataGeneratedAt": "2026-12-21T04:43:22Z",
+  "dataVersion": "official-details-2026-12-21-talking-chidori-vr-square",
+  "dataGeneratedAt": "2026-12-21T05:16:07Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
   },
-  "inputSha256": "c4913aa9ed3b1b0e0549cc808878da861472d80b39a4ba8e6e5e424fb966a81d",
+  "inputSha256": "5863110b18d8a96364b1f85c74dabb50bfb8ada9ddf6be19b26fe782d0a634ef",
   "feeds": [
     {
       "id": "tokisen-all",
