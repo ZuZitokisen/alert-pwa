@@ -479,6 +479,25 @@ DESCRIPTION:「拝啓 大人の少年たちよ／運命響同体」Spotify
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-78ec46cbfafe0b5dfef580cbdaca673f1454e8253631ba4780de2af80354f
+ d16@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261221T051607Z
+CREATED:20261221T051607Z
+LAST-MODIFIED:20261221T051607Z
+SEQUENCE:0
+DTSTART:20261225T123000Z
+DTEND:20261225T140400Z
+SUMMARY:TBS「トーキング千鳥！」藤咲碧羽出演（かも？）
+DESCRIPTION:藤咲碧羽の出演はTBS番組表とTBS番組記事に記載
+ 。アーティスト側の個別告知は未確認。時刻は番組枠
+ 。\n放送局の番組表で確認、本人側告知未確認。\nhttps:/
+ /www.tbs.co.jp/tv/20261225_CAF5.html
+LOCATION:TBSテレビ
+URL:https://www.tbs.co.jp/tv/20261225_CAF5.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-ae8ee9b35e96b307ef51b59bd72ea862e7f0fe33e4e9335185109a67ed376
  c54@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261118T062010Z

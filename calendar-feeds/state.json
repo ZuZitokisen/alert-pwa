@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-rege-lottery-result",
-  "dataGeneratedAt": "2026-12-21T04:43:22Z",
-  "inputSha256": "2ed6d4bf8bf419ab2be54bbfd71326b7e38830bf42ab5ceb44a39ce336c30627",
+  "dataVersion": "official-details-2026-12-21-talking-chidori-vr-square",
+  "dataGeneratedAt": "2026-12-21T05:16:07Z",
+  "inputSha256": "dde65db0bde82079037f8b32b734a460936059bea6564e8e4b3b0a4b6cd44a31",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
@@ -11517,6 +11517,38 @@
       "memberships": [
         "oneloveoneheart-all",
         "oneloveoneheart-live"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-talking-chidori-20261225-fujisaki\"]",
+      "uid": "public-v1-78ec46cbfafe0b5dfef580cbdaca673f1454e8253631ba4780de2af80354fd16@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-talking-chidori-20261225-fujisaki",
+        "category": "media",
+        "title": "TBS「トーキング千鳥！」藤咲碧羽出演",
+        "start": "2026-12-25T21:30:00+09:00",
+        "end": "2026-12-25T23:04:00+09:00",
+        "allDay": false,
+        "location": "TBSテレビ",
+        "publicNote": "藤咲碧羽の出演はTBS番組表とTBS番組記事に記載。アーティスト側の個別告知は未確認。時刻は番組枠。\n放送局の番組表で確認、本人側告知未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.tbs.co.jp/tv/20261225_CAF5.html"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T05:16:07Z",
+      "modified": "2026-12-21T05:16:07Z",
+      "lastTiming": {
+        "start": "2026-12-25T21:30:00+09:00",
+        "end": "2026-12-25T23:04:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-media"
       ]
     },
     {
@@ -31013,5 +31045,5 @@
       ]
     }
   ],
-  "integritySha256": "5b40da67e6a429c8c9c56cfd07650444058df73b6e375fc5fe27e42e9fa31c15"
+  "integritySha256": "ea6601e2edbe1529ad793eac93321bb7522059109a3687db396a7632c96e3eb6"
 }

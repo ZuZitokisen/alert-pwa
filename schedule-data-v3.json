@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-21-rege-lottery-result",
-  "generatedAt": "2026-12-21T04:43:22Z",
+  "version": "official-details-2026-12-21-talking-chidori-vr-square",
+  "generatedAt": "2026-12-21T05:16:07Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
@@ -20821,6 +20821,32 @@
       "revision": 1,
       "present": true,
       "groupId": "rege-anniversary-20270221"
+    },
+    {
+      "id": "oneloveoneheart-talking-chidori-20261225-fujisaki",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "TBS「トーキング千鳥！」藤咲碧羽出演",
+      "start": "2026-12-25T21:30:00+09:00",
+      "end": "2026-12-25T23:04:00+09:00",
+      "allDay": false,
+      "status": "possible",
+      "category": "TV",
+      "location": "TBSテレビ",
+      "note": "藤咲碧羽の出演はTBS番組表とTBS番組記事に記載。アーティスト側の個別告知は未確認。時刻は番組枠。",
+      "evidence": "放送局の番組表で確認、本人側告知未確認。",
+      "sourceUrl": "https://www.tbs.co.jp/tv/20261225_CAF5.html",
+      "sources": [
+        {
+          "url": "https://www.tbs.co.jp/tv/20261225_CAF5.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-21T05:16:07Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T05:16:07Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [

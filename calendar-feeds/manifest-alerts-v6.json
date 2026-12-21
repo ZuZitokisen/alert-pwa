@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-rege-lottery-result",
-  "dataGeneratedAt": "2026-12-21T04:43:22Z",
+  "dataVersion": "official-details-2026-12-21-talking-chidori-vr-square",
+  "dataGeneratedAt": "2026-12-21T05:16:07Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
   },
-  "inputSha256": "2ed6d4bf8bf419ab2be54bbfd71326b7e38830bf42ab5ceb44a39ce336c30627",
+  "inputSha256": "dde65db0bde82079037f8b32b734a460936059bea6564e8e4b3b0a4b6cd44a31",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
-      "count": 60,
+      "count": 61,
       "omittedUnknownDate": 0,
-      "sha256": "40c8a6985399cd3bae3beef9e00f75ad498b08659de3072dc4a16474867a1cfd"
+      "sha256": "71aae98cf0084fc4894ca741106f4e429af5fee9c132badce40f74977e1656dc"
     },
     {
       "id": "oneloveoneheart-live",
@@ -196,9 +196,9 @@
       "category": "media",
       "label": "ONE LOVE ONE HEART / メディア",
       "path": "calendar-feeds/oneloveoneheart-media-alerts.ics",
-      "count": 19,
+      "count": 20,
       "omittedUnknownDate": 0,
-      "sha256": "88f848bc7f35db279271606fb1372645d9c1dc6e722924614e857bb68b21672e"
+      "sha256": "aaf010e5f5be35dab45cb24e7518a0f80f96178f0b8bd6a89a883f10202eb26f"
     },
     {
       "id": "oneloveoneheart-other",
