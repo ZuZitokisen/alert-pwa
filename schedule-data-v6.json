@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-21-talking-chidori-vr-square",
-  "generatedAt": "2026-12-21T05:16:07Z",
+  "version": "official-details-2026-12-21-batten-stream-monaki",
+  "generatedAt": "2026-12-21T07:12:51Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
@@ -33798,6 +33798,32 @@
         }
       ],
       "checkedAt": "2026-12-21T05:16:07Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-nantokanarussho-8-20261226",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "「ばってん少女隊のなんとかなるっしょー」第8回 生配信",
+      "start": "2026-12-26T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "ニコニコチャンネル+",
+      "note": "出演：上田理子・蒼井りるあ・日南心那。終了時刻未発表。",
+      "evidence": "アーティスト公式に配信日時と出演者を掲載。",
+      "sourceUrl": "https://battengirls.com/contents/1075369",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1075369",
+          "type": "artist_official",
+          "checkedAt": "2026-12-21T07:12:51Z"
+        }
+      ],
+      "checkedAt": "2026-12-21T07:12:51Z",
       "timings": [],
       "revision": 1,
       "present": true

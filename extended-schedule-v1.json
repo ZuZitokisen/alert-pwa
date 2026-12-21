@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T05:16:07Z",
+  "generatedAt": "2026-12-21T07:12:51Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -284,9 +284,9 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "Zepp DiverCity (TOKYO)",
-      "note": "会場物販：13:00〜17:30、開場後〜19:00、終演後。チケットなし可。 https://monaki.jp/news/detail/99019",
+      "note": "会場物販：13:00〜17:30、開場後〜19:00、終演後。チケットなし可。 https://monaki.jp/news/detail/99019 当日来場のFC会員は場内QRからモバくじ（1会員1公演1回、当日入会も対象）。当選品は当日会場引換。 https://monaki.jp/news/detail/99949",
       "sourceUrl": "https://monaki.jp/live_information/detail/44593",
-      "checkedAt": "2026-12-09T09:16:10Z"
+      "checkedAt": "2026-12-21T07:12:51Z"
     },
     {
       "id": "monaki-christmas-2026-12-25",
@@ -297,9 +297,9 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "Zepp Osaka Bayside",
-      "note": "会場物販：13:00〜17:30、開場後〜19:00、終演後。チケットなし可。 https://monaki.jp/news/detail/99019",
+      "note": "会場物販：13:00〜17:30、開場後〜19:00、終演後。チケットなし可。 https://monaki.jp/news/detail/99019 当日来場のFC会員は場内QRからモバくじ（1会員1公演1回、当日入会も対象）。当選品は当日会場引換。 https://monaki.jp/news/detail/99949",
       "sourceUrl": "https://monaki.jp/live_information/detail/44594",
-      "checkedAt": "2026-12-09T09:16:10Z"
+      "checkedAt": "2026-12-21T07:12:51Z"
     },
     {
       "id": "monaki-cdj-2026-12-27",
@@ -4785,6 +4785,19 @@
       "note": "対象はVR SQUAREのAKB48+チャンネルで、他サービスの配信終了ではない。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504129341",
       "checkedAt": "2026-12-21T05:16:07Z"
+    },
+    {
+      "id": "juicejuice-music-lab-w-20261222",
+      "artistId": "juicejuice",
+      "title": "RKB「Music Lab W」井上玲音・松永里愛・遠藤彩加里・川嶋美楓",
+      "start": "2026-12-23T01:31:00+09:00",
+      "end": null,
+      "category": "TV",
+      "status": "confirmed",
+      "location": "RKB（福岡・佐賀）",
+      "note": "公式スケジュールに4人のコメント出演。開始はRKBの12/22深夜25:31を採用（アーティスト側の25:29と差あり）。終了・個別出演時刻は未確定。 https://rkb.jp/tv/mlw/",
+      "sourceUrl": "https://helloproject.com/juicejuice/schedule/",
+      "checkedAt": "2026-12-21T07:12:51Z"
     }
   ]
 }
