@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-date-only-loader-fix",
-  "dataGeneratedAt": "2026-12-21T04:03:47Z",
+  "dataVersion": "official-details-2026-12-21-rege-lottery-result",
+  "dataGeneratedAt": "2026-12-21T04:43:22Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
   },
-  "inputSha256": "def63360e33d6a1c85232379d9f0b98a2ebdf543c670b6ebbca80901217a8cda",
+  "inputSha256": "ae258cef48ab0a736bae1fc657a6cd986104a87626d626de113abfd66c7f3ef5",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all-alerts.ics",
-      "count": 91,
+      "count": 92,
       "omittedUnknownDate": 0,
-      "sha256": "63d3f673cee3cbb90834a94f25503fd399eebfc501061af0ec80af2c8423eece"
+      "sha256": "0486924632689e333cbab4a6fd9e6a06290e10b47ebc0db152b9a78ee4cd5609"
     },
     {
       "id": "re-ge-live",
@@ -86,9 +86,9 @@
       "category": "benefit",
       "label": "RE-GE / 特典会・応募",
       "path": "calendar-feeds/re-ge-benefit-alerts.ics",
-      "count": 49,
+      "count": 50,
       "omittedUnknownDate": 0,
-      "sha256": "14f5b531c46dc98a22227a9e046cbeb16a3fe782d55a6c5bccc3aaf6ca18c69d"
+      "sha256": "2467dbfd75f802182578b90a2cb2ab010596fada6a4bec591edf107d741dbec4"
     },
     {
       "id": "re-ge-media",

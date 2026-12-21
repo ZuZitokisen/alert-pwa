@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-21-date-only-loader-fix",
-  "dataGeneratedAt": "2026-12-21T04:03:47Z",
-  "inputSha256": "4a23025a98f88015b8a1eb760952c302c334680b01c55a469eed6346f8bf6f70",
+  "dataVersion": "official-details-2026-12-21-rege-lottery-result",
+  "dataGeneratedAt": "2026-12-21T04:43:22Z",
+  "inputSha256": "2ed6d4bf8bf419ab2be54bbfd71326b7e38830bf42ab5ceb44a39ce336c30627",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-05-02"
@@ -12373,6 +12373,39 @@
       "memberships": [
         "re-ge-all",
         "re-ge-live"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"rege-anniversary-20270221-prereserve-result\"]",
+      "uid": "public-v1-3099821ce8db6bb9d98ca95596ed6bdc94e6df51cca374b4e1cbc5e0b6156223@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "rege-anniversary-20270221-prereserve-result",
+        "category": "benefit",
+        "title": "RE-GE 1st Anniversary Live プレリク先行 当落発表予定（ローチケ）",
+        "start": "2026-12-24T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "12/24 15:00頃。ローチケのプレリク先行（Lコード75318）。12/25の一般先着とは別。入金期限は未確認。\nローチケ受付詳細で発表予定日時を確認。アーティスト公式の公演・受付期間と一致。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://l-tike.com/order/?gBaseVenueCd=32324&gCarrierCd=01&gEntryMthd=03&gLcode=75318&gPfKey=20261027000002322798%2C20261027000002322796&gPfName=%EF%BC%B2%EF%BC%A5%EF%BC%8D%EF%BC%A7%EF%BC%A5&gScheduleNo=2",
+          "https://re-ge.com/news/item-779/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-21T04:43:22Z",
+      "modified": "2026-12-21T04:43:22Z",
+      "lastTiming": {
+        "start": "2026-12-24T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-benefit"
       ]
     },
     {
@@ -30980,5 +31013,5 @@
       ]
     }
   ],
-  "integritySha256": "d99b612880998ffeb111566c6308a58323733938ab82b4fa3e7a9d7f353f1b39"
+  "integritySha256": "5b40da67e6a429c8c9c56cfd07650444058df73b6e375fc5fe27e42e9fa31c15"
 }
