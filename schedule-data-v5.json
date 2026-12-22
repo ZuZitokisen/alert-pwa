@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-22-asia-ebichu-batten",
-  "generatedAt": "2026-12-22T11:15:00Z",
+  "version": "official-details-2026-12-22-kokubo-rirua",
+  "generatedAt": "2026-12-22T13:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -15291,24 +15291,29 @@
       "id": "ebichu-tonchiki-christmas-20261226-part1",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "えびちゅうのトンチキ☆クリスマス！ 第1部",
+      "title": "えびちゅうのトンチキ☆クリスマス！ 第1部（小久保柚乃 出演見合わせ）",
       "start": "2026-12-26T15:00:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "EX THEATER ROPPONGI",
-      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。",
-      "evidence": "私立恵比寿中学の公式サイトで確認。",
+      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。",
+      "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16089/",
       "sources": [
         {
           "url": "https://www.shiritsuebichu.jp/news/16089/",
           "type": "artist_official",
           "checkedAt": "2026-11-26T13:14:54Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16347/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-22T13:15:00Z"
         }
       ],
-      "checkedAt": "2026-11-26T13:14:54Z",
+      "checkedAt": "2026-12-22T13:15:00Z",
       "timings": [
         {
           "kind": "doors_open",
@@ -15325,24 +15330,29 @@
       "id": "ebichu-tonchiki-christmas-20261226-part2",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部",
+      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部（小久保柚乃 出演見合わせ）",
       "start": "2026-12-26T18:30:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "EX THEATER ROPPONGI",
-      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。 2部はニコニコ生放送で18:30から独占生中継。後半はプレミアム会員限定。",
-      "evidence": "私立恵比寿中学の公式サイトで確認。",
+      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。 2部はニコニコ生放送で18:30から独占生中継。後半はプレミアム会員限定。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。",
+      "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16089/",
       "sources": [
         {
           "url": "https://www.shiritsuebichu.jp/news/16089/",
           "type": "artist_official",
           "checkedAt": "2026-11-26T13:14:54Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16347/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-22T13:15:00Z"
         }
       ],
-      "checkedAt": "2026-12-21T13:19:39Z",
+      "checkedAt": "2026-12-22T13:15:00Z",
       "timings": [
         {
           "kind": "doors_open",
@@ -16555,15 +16565,15 @@
       "id": "ebichu-idol-xmas-fes-20261224",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "Idol Xmas Fes 2026",
+      "title": "Idol Xmas Fes 2026（小久保柚乃 出演見合わせ）",
       "start": "2026-12-24T15:00:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "横浜アリーナ",
-      "note": "13:30開場、15:00はフェス全体の開演。エビ中の出演時刻は未発表。中山莉子は出演見合わせ。",
-      "evidence": "私立恵比寿中学の公表日程。主催発表も確認。",
+      "note": "13:30開場、15:00はフェス全体の開演。エビ中の出演時刻は未発表。中山莉子は出演見合わせ。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。",
+      "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16167/",
       "sources": [
         {
@@ -16580,9 +16590,14 @@
           "url": "https://idol-xmas-fes.com/",
           "type": "organizer_official",
           "checkedAt": "2026-11-21T17:18:04.733Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16347/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-22T13:15:00Z"
         }
       ],
-      "checkedAt": "2026-11-21T17:18:04.733Z",
+      "checkedAt": "2026-12-22T13:15:00Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -16592,15 +16607,15 @@
       "id": "ebichu-huis-ten-bosch-finale-20261227",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "グランドフィナーレナイト スペシャルライブ",
+      "title": "グランドフィナーレナイト スペシャルライブ（小久保柚乃 出演見合わせ）",
       "start": "2026-12-27",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "ハウステンボス",
-      "note": "開始・終了は未確定。中山莉子は出演見合わせ。",
-      "evidence": "私立恵比寿中学の公表日程。主催発表も確認。",
+      "note": "開始・終了は未確定。中山莉子は出演見合わせ。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。",
+      "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/media/96427/",
       "sources": [
         {
@@ -16617,9 +16632,14 @@
           "url": "https://www.huistenbosch.co.jp/event/countdown/2026-2027/?mode=pc",
           "type": "organizer_official",
           "checkedAt": "2026-11-21T17:18:04.733Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16347/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-22T13:15:00Z"
         }
       ],
-      "checkedAt": "2026-11-21T17:18:04.733Z",
+      "checkedAt": "2026-12-22T13:15:00Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -30613,24 +30633,29 @@
       "id": "ebichu-tonchiki-christmas-20261226-part2-nico",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部 ニコニコ生中継",
+      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部 ニコニコ生中継（小久保柚乃 出演見合わせ）",
       "start": "2026-12-26T18:30:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "STREAM",
       "location": "ニコニコ生放送",
-      "note": "第2部のみ。後半はニコニコプレミアム会員限定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/watch/lv352012904",
-      "evidence": "アーティスト公式に掲載。",
+      "note": "第2部のみ。後半はニコニコプレミアム会員限定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/watch/lv352012904 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。",
+      "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16089/",
       "sources": [
         {
           "url": "https://www.shiritsuebichu.jp/news/16089/",
           "type": "artist_official",
           "checkedAt": "2026-12-21T13:19:39Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16347/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-22T13:15:00Z"
         }
       ],
-      "checkedAt": "2026-12-21T13:19:39Z",
+      "checkedAt": "2026-12-22T13:15:00Z",
       "timings": [],
       "revision": 1,
       "present": true
