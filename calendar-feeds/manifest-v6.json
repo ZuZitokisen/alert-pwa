@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-22-asia-ebichu-batten",
-  "dataGeneratedAt": "2026-12-22T11:15:00Z",
+  "dataVersion": "official-details-2026-12-22-kokubo-rirua",
+  "dataGeneratedAt": "2026-12-22T13:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "ef0d14b28cc921ba4a376c2d30df6952270bffd52b45c3a4127a566c220ec692",
+  "inputSha256": "ceb09e8563050ccb3082d24d070070787c2a1afd052dcfe46a08526b615c37ea",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -268,7 +268,7 @@
       "path": "calendar-feeds/ebichu-all.ics",
       "count": 182,
       "omittedUnknownDate": 0,
-      "sha256": "870e7416839b410caa3e677d73106cfaf1e04bfe932868b3e7c6ef2165efdb35"
+      "sha256": "9cdf862b21d4c025eb8cd4c0fe3b04ebc142c6eebec3018617b8a5328c1d67bb"
     },
     {
       "id": "ebichu-live",
@@ -278,7 +278,7 @@
       "path": "calendar-feeds/ebichu-live.ics",
       "count": 57,
       "omittedUnknownDate": 0,
-      "sha256": "74990cda890afb76b2b19d0d79ce230679b0c12bbe899eb9857e6f86ffdd1447"
+      "sha256": "6dc01fc7047585c0a769a54cef3cc56b970d0e12d52f80c4bd949460edac6d7f"
     },
     {
       "id": "ebichu-benefit",
@@ -298,7 +298,7 @@
       "path": "calendar-feeds/ebichu-media.ics",
       "count": 59,
       "omittedUnknownDate": 0,
-      "sha256": "e1eecc3d89dc6a3e3c1dad670f48f04d13ff24d325a354e473df8fcc2a56aa7e"
+      "sha256": "9b59129407c532fa0e7d9fe78ad597bab08d83f6dc1c26d468a33bb34c5569f8"
     },
     {
       "id": "ebichu-other",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all.ics",
-      "count": 125,
+      "count": 126,
       "omittedUnknownDate": 0,
-      "sha256": "50956bf7d94034514d0a30545b434dd619dffe37b1f01335dd3cecc9ac32422e"
+      "sha256": "de3b9c5373680cf33b9fe4f5646ed6ed2b22487781181633ce6d1b653ad755fc"
     },
     {
       "id": "batten-live",
@@ -336,9 +336,9 @@
       "category": "benefit",
       "label": "ばってん少女隊 / 特典会・応募",
       "path": "calendar-feeds/batten-benefit.ics",
-      "count": 54,
+      "count": 55,
       "omittedUnknownDate": 0,
-      "sha256": "946e602f36b70b2e552876f213d9799fdadea23160ce3d8f2553ffb1b85ea900"
+      "sha256": "d499c160e3a2bc6fb38aa65634a3dace34b5f72e3a9b8a4245c05318767d03c2"
     },
     {
       "id": "batten-media",

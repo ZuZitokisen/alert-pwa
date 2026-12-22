@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-22-asia-ebichu-batten",
-  "dataGeneratedAt": "2026-12-22T11:15:00Z",
+  "dataVersion": "official-details-2026-12-22-kokubo-rirua",
+  "dataGeneratedAt": "2026-12-22T13:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "4cdc44b840606ee50e23936453891bc07ef69320a45e1ddeedba0e38d9ea80df",
+  "inputSha256": "4e907b2ce68819043093088653a953941d19d04a74474cc766b11ccd1050761d",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -268,7 +268,7 @@
       "path": "calendar-feeds/ebichu-all-alerts.ics",
       "count": 182,
       "omittedUnknownDate": 0,
-      "sha256": "a4e98424cb5564b5e8aef6b75503b7fcf3405483a876ae0bfce107c9dcb6e18d"
+      "sha256": "a8c12f3e397a09b4ad5d333108fdef78b54a72370fc9276cd853c44b331bf0c8"
     },
     {
       "id": "ebichu-live",
@@ -278,7 +278,7 @@
       "path": "calendar-feeds/ebichu-live-alerts.ics",
       "count": 57,
       "omittedUnknownDate": 0,
-      "sha256": "075e7b918f6fff86daf33b793924ca6895be1435a4022a4ec9d38bad7fd6e246"
+      "sha256": "8546a8551d2688bd64e452b07951a9e94cd6f0b305541e39f78871ae59e28398"
     },
     {
       "id": "ebichu-benefit",
@@ -298,7 +298,7 @@
       "path": "calendar-feeds/ebichu-media-alerts.ics",
       "count": 59,
       "omittedUnknownDate": 0,
-      "sha256": "7ab59b20fc45a1b973cd26065ead0aa43114dcdb6667707f290f56a7bdb85f49"
+      "sha256": "d51fda5cad31badb29357ef41836540a946c97c91e2ddccb571c314468994ff7"
     },
     {
       "id": "ebichu-other",

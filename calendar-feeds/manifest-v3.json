@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-22-asia-ebichu-batten",
-  "dataGeneratedAt": "2026-12-22T11:15:00Z",
+  "dataVersion": "official-details-2026-12-22-kokubo-rirua",
+  "dataGeneratedAt": "2026-12-22T13:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "4aec52176b5db2f0e73895bea21a5a89a19072441b24309d0578bb2e4d9883a8",
+  "inputSha256": "d3e4ef9dbc6b409d10bf32310cd50c8f57efb1a0398ed803101167deb94809ab",
   "feeds": [
     {
       "id": "tokisen-all",
