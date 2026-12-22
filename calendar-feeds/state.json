@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-21T16:17:59.841Z",
-  "dataGeneratedAt": "2026-12-21T16:17:59.841Z",
-  "inputSha256": "cc960e1efa138aefdf94b57df0593b3c47b9d2a0cb1993ef89d9440fc0a45ae7",
+  "dataVersion": "hourly-2026-12-22T04:18:25.781Z",
+  "dataGeneratedAt": "2026-12-22T04:18:25.781Z",
+  "inputSha256": "868e4397c7a9f69e5ed4766233810463e161808b6a1119ab66b49d8ca228a6b0",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -10292,6 +10292,40 @@
       "modified": "2026-12-16T18:01:20.371Z",
       "lastTiming": {
         "start": "2026-12-25",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-media"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-hourly-fc-52b30955-7fb4-4cf1-aaa2-d8803321ca7e\"]",
+      "uid": "public-v1-ffb5085b722b6ca8ab132b7ad811247d3698926fd35024f7b670cddd31c032cb@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-hourly-fc-52b30955-7fb4-4cf1-aaa2-d8803321ca7e",
+        "category": "media",
+        "title": "フジテレビ「ホンマでっか!?TV」（藤咲）",
+        "start": "2026-12-23",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。\n本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "https://oneloveoneheart.officialfc.jp/schedules/52b30955-7fb4-4cf1-aaa2-d8803321ca7e"
+        ],
+        "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/52b30955-7fb4-4cf1-aaa2-d8803321ca7e"
+      },
+      "sequence": 0,
+      "created": "2026-12-22T04:18:25.781Z",
+      "modified": "2026-12-22T04:18:25.781Z",
+      "lastTiming": {
+        "start": "2026-12-23",
         "end": null,
         "allDay": false
       },
@@ -31946,5 +31980,5 @@
       ]
     }
   ],
-  "integritySha256": "ec4f54d5e08889eb7d8fa9b504e559a9e894b11b28f326aed16ebcedc1ec1fe0"
+  "integritySha256": "de63e9e30a455cb7d05daba8fe7237ee312018ace223e3232dd8b59334cf6d02"
 }

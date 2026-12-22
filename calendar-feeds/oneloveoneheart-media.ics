@@ -160,6 +160,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-ffb5085b722b6ca8ab132b7ad811247d3698926fd35024f7b670cddd31c03
+ 2cb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T041825Z
+CREATED:20261222T041825Z
+LAST-MODIFIED:20261222T041825Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261223
+SUMMARY:フジテレビ「ホンマでっか!?TV」（藤咲）（時刻未
+ 定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
+ 場詳細は未確認。一覧内部時刻は管理用の場合がある
+ ため採用していません。\n本人公式FCの一般公開カレン
+ ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
+ alfc.jp/calendars/2026/12\nhttps://oneloveoneheart.officialfc.jp/schedules
+ /52b30955-7fb4-4cf1-aaa2-d8803321ca7e
+LOCATION:
+URL:https://oneloveoneheart.officialfc.jp/schedules/52b30955-7fb4-4cf1-aaa2
+ -d8803321ca7e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b032da1b32382db561911859e8b3f081217b87fd7185ec4b46539422017f2
  c48@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261205T105059Z

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-21T16:17:59.841Z",
-  "generatedAt": "2026-12-21T16:17:59.841Z",
+  "version": "hourly-2026-12-22T04:18:25.781Z",
+  "generatedAt": "2026-12-22T04:18:25.781Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -30725,6 +30725,39 @@
       "revision": 1,
       "present": true,
       "groupId": "re-ge-hourly-official-item-834"
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-52b30955-7fb4-4cf1-aaa2-d8803321ca7e",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "フジテレビ「ホンマでっか!?TV」（藤咲）",
+      "start": "2026-12-23",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/52b30955-7fb4-4cf1-aaa2-d8803321ca7e",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
+          "type": "artist_official",
+          "checkedAt": "2026-12-22T04:18:25.781Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/52b30955-7fb4-4cf1-aaa2-d8803321ca7e",
+          "type": "artist_official",
+          "checkedAt": "2026-12-22T04:18:25.781Z"
+        }
+      ],
+      "checkedAt": "2026-12-22T04:18:25.781Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-52b30955-7fb4-4cf1-aaa2-d8803321ca7e"
     }
   ],
   "notes": [
