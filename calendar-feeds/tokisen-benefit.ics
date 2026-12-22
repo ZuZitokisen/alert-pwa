@@ -150,45 +150,97 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-1baaa880d54801bfcea6b23fb51e77b71e1acb0ffc74771254abbe6204646
  08c@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T151750Z
+DTSTAMP:20261222T111500Z
 CREATED:20261219T151750Z
-LAST-MODIFIED:20261219T151750Z
-SEQUENCE:0
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:1
 DTSTART:20261223T030000Z
-SUMMARY:アジアツアー バンコク 現地一般販売開始（かも
- ？）
-DESCRIPTION:タイ現地10:00（日本12:00）開始。日本在住者向
- けVIPのFC抽選は別。\n現地主催・販売元による案内。日
- 本在住者向けVIP抽選の日程ではありません。\nhttps://tick
- etmaster.co.th/activity/detail/27th_tokimeki\nhttps://www.livenationtero.c
- o.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-yo
- u-bangkok-tickets-edp1732624
+SUMMARY:アジアツアー バンコク 現地一般販売開始
+DESCRIPTION:タイ現地10:00（日本12:00）開始。一般チケット
+ 販売。日本在住者向けVIPは別途FC抽選予定。\n本人公式
+ と現地主催の案内で確認。\nhttps://ticketmaster.co.th/activity/
+ detail/27th_tokimeki\nhttps://toki-sen.com/contents/1140730?tag=all\nhttps
+ ://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-to
+ ur-2027-forever-with-you-bangkok-tickets-edp1732624
 LOCATION:タイ・オンライン販売
-URL:https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen
- -asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624
-STATUS:TENTATIVE
+URL:https://toki-sen.com/contents/1140730?tag=all
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-56772d468b593e7c0516b6e4399a8879f4db5e1ef06572d8d009c586e881d
  c34@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T151750Z
+DTSTAMP:20261222T111500Z
 CREATED:20261219T151750Z
-LAST-MODIFIED:20261219T151750Z
-SEQUENCE:0
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:1
 DTSTART:20261222T030000Z
-SUMMARY:アジアツアー バンコク 現地先行販売開始（かも
- ？）
-DESCRIPTION:タイ現地10:00–22:00（日本12:00〜翌日0:00）。Live 
- Nation Tero先行。日本在住者向けVIPのFC抽選は別。\n現地
- 主催・販売元による案内。日本在住者向けVIP抽選の日
- 程ではありません。\nhttps://ticketmaster.co.th/activity/detail/27
- th_tokimeki\nhttps://www.livenationtero.co.th/en/event/cho-tokimeki-senden
- bu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624
+SUMMARY:アジアツアー バンコク 現地先行販売開始
+DESCRIPTION:タイ現地10:00〜22:00（日本12:00〜翌0:00）。主催
+ 者先行。日本在住者向けVIPは別途FC抽選予定。\n本人公
+ 式と現地主催の案内で確認。\nhttps://ticketmaster.co.th/activi
+ ty/detail/27th_tokimeki\nhttps://toki-sen.com/contents/1140730?tag=all\nht
+ tps://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia
+ -tour-2027-forever-with-you-bangkok-tickets-edp1732624
 LOCATION:タイ・オンライン販売
-URL:https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen
- -asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624
-STATUS:TENTATIVE
+URL:https://toki-sen.com/contents/1140730?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-d4c722624a85f5f710dd397054751422c4c03a453f72b4fb474d0191b5534
+ 3d9@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T111500Z
+CREATED:20261222T111500Z
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:0
+DTSTART:20270108T040000Z
+SUMMARY:アジアツアー 香港 一般チケット販売開始
+DESCRIPTION:公式記載12:00、現地時刻として日本13:00に換算
+ （販売元の個別ページは未確認）。 一般チケットと日
+ 本在住者向けFC限定VIP抽選は別。販売先：https://zaiko.io/e
+ n\nアーティスト公式の個別告知で確認。\nhttps://toki-sen.c
+ om/contents/1140730?tag=all
+LOCATION:オンライン販売
+URL:https://toki-sen.com/contents/1140730?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f750583f4cea21f5287862818c257c3e732cc24bce72c4bfe68ef9eb701a4
+ 425@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T111500Z
+CREATED:20261222T111500Z
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:0
+DTSTART:20270106T090000Z
+SUMMARY:アジアツアー ソウル 一般チケット販売開始
+DESCRIPTION:公式記載 現地18:00（日本18:00）開始。 一般チケ
+ ットと日本在住者向けFC限定VIP抽選は別。販売先：https:
+ //ticket.yes24.com\nアーティスト公式の個別告知で確認。\nh
+ ttps://toki-sen.com/contents/1140730?tag=all
+LOCATION:オンライン販売
+URL:https://toki-sen.com/contents/1140730?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-da9f01381e4a83c9e21f16372729b84d454bf06faaf4ffa4644af3f3127b2
+ f0d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T111500Z
+CREATED:20261222T111500Z
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:0
+DTSTART:20270105T040000Z
+SUMMARY:アジアツアー シンガポール 一般チケット販売開
+ 始
+DESCRIPTION:公式記載 現地12:00（日本13:00）開始。 一般チケ
+ ットと日本在住者向けFC限定VIP抽選は別。販売先：https:
+ //ticketmaster.sg/activity/detail/27sg_tokisen\nアーティスト公式
+ の個別告知で確認。\nhttps://toki-sen.com/contents/1140730?tag=all
+LOCATION:オンライン販売
+URL:https://toki-sen.com/contents/1140730?tag=all
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

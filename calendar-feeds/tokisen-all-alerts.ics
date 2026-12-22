@@ -230,65 +230,170 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-1baaa880d54801bfcea6b23fb51e77b71e1acb0ffc74771254abbe6204646
  08c@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T151750Z
+DTSTAMP:20261222T111500Z
 CREATED:20261219T151750Z
-LAST-MODIFIED:20261219T151750Z
-SEQUENCE:0
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:1
 DTSTART:20261223T030000Z
-SUMMARY:アジアツアー バンコク 現地一般販売開始（かも
- ？）
-DESCRIPTION:タイ現地10:00（日本12:00）開始。日本在住者向
- けVIPのFC抽選は別。\n現地主催・販売元による案内。日
- 本在住者向けVIP抽選の日程ではありません。\nhttps://tick
- etmaster.co.th/activity/detail/27th_tokimeki\nhttps://www.livenationtero.c
- o.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-yo
- u-bangkok-tickets-edp1732624
+SUMMARY:アジアツアー バンコク 現地一般販売開始
+DESCRIPTION:タイ現地10:00（日本12:00）開始。一般チケット
+ 販売。日本在住者向けVIPは別途FC抽選予定。\n本人公式
+ と現地主催の案内で確認。\nhttps://ticketmaster.co.th/activity/
+ detail/27th_tokimeki\nhttps://toki-sen.com/contents/1140730?tag=all\nhttps
+ ://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-to
+ ur-2027-forever-with-you-bangkok-tickets-edp1732624
 LOCATION:タイ・オンライン販売
-URL:https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen
- -asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624
-STATUS:TENTATIVE
+URL:https://toki-sen.com/contents/1140730?tag=all
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT4H
+DESCRIPTION:アジアツアー バンコク 現地一般販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:アジアツアー バンコク 現地一般販売開始
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-56772d468b593e7c0516b6e4399a8879f4db5e1ef06572d8d009c586e881d
  c34@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T151750Z
+DTSTAMP:20261222T111500Z
 CREATED:20261219T151750Z
-LAST-MODIFIED:20261219T151750Z
-SEQUENCE:0
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:1
 DTSTART:20261222T030000Z
-SUMMARY:アジアツアー バンコク 現地先行販売開始（かも
- ？）
-DESCRIPTION:タイ現地10:00–22:00（日本12:00〜翌日0:00）。Live 
- Nation Tero先行。日本在住者向けVIPのFC抽選は別。\n現地
- 主催・販売元による案内。日本在住者向けVIP抽選の日
- 程ではありません。\nhttps://ticketmaster.co.th/activity/detail/27
- th_tokimeki\nhttps://www.livenationtero.co.th/en/event/cho-tokimeki-senden
- bu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624
+SUMMARY:アジアツアー バンコク 現地先行販売開始
+DESCRIPTION:タイ現地10:00〜22:00（日本12:00〜翌0:00）。主催
+ 者先行。日本在住者向けVIPは別途FC抽選予定。\n本人公
+ 式と現地主催の案内で確認。\nhttps://ticketmaster.co.th/activi
+ ty/detail/27th_tokimeki\nhttps://toki-sen.com/contents/1140730?tag=all\nht
+ tps://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia
+ -tour-2027-forever-with-you-bangkok-tickets-edp1732624
 LOCATION:タイ・オンライン販売
-URL:https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen
- -asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624
-STATUS:TENTATIVE
+URL:https://toki-sen.com/contents/1140730?tag=all
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT4H
+DESCRIPTION:アジアツアー バンコク 現地先行販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:アジアツアー バンコク 現地先行販売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-d4c722624a85f5f710dd397054751422c4c03a453f72b4fb474d0191b5534
+ 3d9@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T111500Z
+CREATED:20261222T111500Z
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:0
+DTSTART:20270108T040000Z
+SUMMARY:アジアツアー 香港 一般チケット販売開始
+DESCRIPTION:公式記載12:00、現地時刻として日本13:00に換算
+ （販売元の個別ページは未確認）。 一般チケットと日
+ 本在住者向けFC限定VIP抽選は別。販売先：https://zaiko.io/e
+ n\nアーティスト公式の個別告知で確認。\nhttps://toki-sen.c
+ om/contents/1140730?tag=all
+LOCATION:オンライン販売
+URL:https://toki-sen.com/contents/1140730?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:アジアツアー 香港 一般チケット販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:アジアツアー 香港 一般チケット販売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f750583f4cea21f5287862818c257c3e732cc24bce72c4bfe68ef9eb701a4
+ 425@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T111500Z
+CREATED:20261222T111500Z
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:0
+DTSTART:20270106T090000Z
+SUMMARY:アジアツアー ソウル 一般チケット販売開始
+DESCRIPTION:公式記載 現地18:00（日本18:00）開始。 一般チケ
+ ットと日本在住者向けFC限定VIP抽選は別。販売先：https:
+ //ticket.yes24.com\nアーティスト公式の個別告知で確認。\nh
+ ttps://toki-sen.com/contents/1140730?tag=all
+LOCATION:オンライン販売
+URL:https://toki-sen.com/contents/1140730?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10H
+DESCRIPTION:アジアツアー ソウル 一般チケット販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:アジアツアー ソウル 一般チケット販売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-da9f01381e4a83c9e21f16372729b84d454bf06faaf4ffa4644af3f3127b2
+ f0d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T111500Z
+CREATED:20261222T111500Z
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:0
+DTSTART:20270105T040000Z
+SUMMARY:アジアツアー シンガポール 一般チケット販売開
+ 始
+DESCRIPTION:公式記載 現地12:00（日本13:00）開始。 一般チケ
+ ットと日本在住者向けFC限定VIP抽選は別。販売先：https:
+ //ticketmaster.sg/activity/detail/27sg_tokisen\nアーティスト公式
+ の個別告知で確認。\nhttps://toki-sen.com/contents/1140730?tag=all
+LOCATION:オンライン販売
+URL:https://toki-sen.com/contents/1140730?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:アジアツアー シンガポール 一般チケット販売
+ 開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:アジアツアー シンガポール 一般チケット販売
+ 開始
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-0194d33366cc9cb8c6d7679ec1926a59a51c6c9716d0d149add5c07d66368
  54e@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T151750Z
+DTSTAMP:20261222T111500Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261219T151750Z
-SEQUENCE:2
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:3
 DTSTART:20270219T130000Z
 SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
-DESCRIPTION:タイ現地20:00開演（日本22:00）。終演時刻未発
- 表。主催はLIVE NATION TERO。日本在住者向けVIP枠はFC抽選
- を別途案内予定。\n開催日・会場は本人公式、開演は現
- 地主催・販売元を照合。\nhttps://ticketmaster.co.th/activity/det
- ail/27th_tokimeki\nhttps://toki-sen.com/contents/1134966\nhttps://www.live
- nationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-for
- ever-with-you-bangkok-tickets-edp1732624
+DESCRIPTION:タイ現地18:30開場／20:00開演。表示時刻は日本
+ 時間。終演未発表。現地VIPは開催国・近隣諸国地域在
+ 住者対象、日本在住者向けVIP単体はFCで別途抽選販売予
+ 定。\nアーティスト公式の開場・開演時刻を確認。\nhttp
+ s://ticketmaster.co.th/activity/detail/27th_tokimeki\nhttps://toki-sen.com
+ /contents/1134966\nhttps://toki-sen.com/contents/1140730?tag=all\nhttps://
+ www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-
+ 2027-forever-with-you-bangkok-tickets-edp1732624
 LOCATION:バンコク・SiamPic Hall（Siam Square One 7F）
-URL:https://toki-sen.com/contents/1134966
+URL:https://toki-sen.com/contents/1140730?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -305,133 +410,121 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-06b667ca180575d37f219bfb6fc00cdeb437792c004a7ef3e05c2aaba8c03
  4a3@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261222T111500Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270221T080000Z
-DTEND:20270221T120000Z
-SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
-DESCRIPTION:現地開催日。主催：ASTELLAR EXPERIENCE。開演・チ
- ケット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00
- （日本時間17:00〜21:00）。開演・終演時刻は公式未発表
- で、表示用の仮設定です。公式発表後に置換します。
- 仮終演を実際の終演・セットリスト調査の開始基準と
- は扱いません。\nアーティスト公式ニュースで開催日・
- 会場を確認。\n開催日確定・開演／終演時刻仮設定\nhttp
- s://toki-sen.com/contents/1134966
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:2
+DTSTART:20270221T103000Z
+SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
+DESCRIPTION:シンガポール現地17:00開場／18:30開演。表示時
+ 刻は日本時間。終演未発表。現地VIPは開催国・近隣諸
+ 国地域在住者対象、日本在住者向けVIP単体はFCで別途抽
+ 選販売予定。\nアーティスト公式の開場・開演時刻を確
+ 認。\nhttps://toki-sen.com/contents/1134966\nhttps://toki-sen.com/conten
+ ts/1140730?tag=all
 LOCATION:シンガポール・SOTA Drama Theatre
-URL:https://toki-sen.com/contents/1134966
+URL:https://toki-sen.com/contents/1140730?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT9H
-DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
+TRIGGER:-PT11H30M
+DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
-DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
+DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-a8c48cba9572b99bcb0af956db6705e5ebea3ac639995b47378364605217a
  8ab@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261222T111500Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270226T080000Z
-DTEND:20270226T120000Z
-SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
-DESCRIPTION:現地開催日。主催：PUFFIN ENTERTAINMENT。開演・チ
- ケット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00
- （日本時間17:00〜21:00）。開演・終演時刻は公式未発表
- で、表示用の仮設定です。公式発表後に置換します。
- 仮終演を実際の終演・セットリスト調査の開始基準と
- は扱いません。\nアーティスト公式ニュースで開催日・
- 会場を確認。\n開催日確定・開演／終演時刻仮設定\nhttp
- s://toki-sen.com/contents/1134966
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:2
+DTSTART:20270226T120000Z
+SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
+DESCRIPTION:香港現地19:00開場／20:00開演。表示時刻は日本
+ 時間。終演未発表。現地VIPは開催国・近隣諸国地域在
+ 住者対象、日本在住者向けVIP単体はFCで別途抽選販売予
+ 定。\nアーティスト公式の開場・開演時刻を確認。\nhttp
+ s://toki-sen.com/contents/1134966\nhttps://toki-sen.com/contents/1140730?t
+ ag=all
 LOCATION:香港・TIDES
-URL:https://toki-sen.com/contents/1134966
+URL:https://toki-sen.com/contents/1140730?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT9H
-DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
+TRIGGER:-PT13H
+DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
-DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
+DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-06b2a2642e3632a765672a8df0d43ee437e1b6a6ba845f6dbd51449de429f
  f82@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261222T111500Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270228T080000Z
-DTEND:20270228T120000Z
-SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
-DESCRIPTION:現地開催日。主催：SUPER DOME。開演・チケット
- 詳細は後日発表。 【時刻仮設定】現地16:00〜20:00（日本
- 時間17:00〜21:00）。開演・終演時刻は公式未発表で、表
- 示用の仮設定です。公式発表後に置換します。仮終演
- を実際の終演・セットリスト調査の開始基準とは扱い
- ません。\nアーティスト公式ニュースで開催日・会場を
- 確認。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-
- sen.com/contents/1134966
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:2
+DTSTART:20270228T110000Z
+SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
+DESCRIPTION:台北現地18:00開場／19:00開演。表示時刻は日本
+ 時間。終演未発表。現地VIPは開催国・近隣諸国地域在
+ 住者対象、日本在住者向けVIP単体はFCで別途抽選販売予
+ 定。\nアーティスト公式の開場・開演時刻を確認。\nhttp
+ s://toki-sen.com/contents/1134966\nhttps://toki-sen.com/contents/1140730?t
+ ag=all
 LOCATION:台北・TICC
-URL:https://toki-sen.com/contents/1134966
+URL:https://toki-sen.com/contents/1140730?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT9H
-DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
+TRIGGER:-PT12H
+DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
-DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
+DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-6836799011113e8765674119992728fad781f8e90826465b34ffab3faf608
  f89@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261206T063028Z
+DTSTAMP:20261222T111500Z
 CREATED:20261206T031858Z
-LAST-MODIFIED:20261206T063028Z
-SEQUENCE:1
-DTSTART:20270306T070000Z
-DTEND:20270306T110000Z
-SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
-DESCRIPTION:現地開催日。主催：RUIENM。開演・チケット詳細
- は後日発表。 【時刻仮設定】現地16:00〜20:00（日本時間
- 16:00〜20:00）。開演・終演時刻は公式未発表で、表示用
- の仮設定です。公式発表後に置換します。仮終演を実
- 際の終演・セットリスト調査の開始基準とは扱いませ
- ん。\nアーティスト公式ニュースで開催日・会場を確認
- 。\n開催日確定・開演／終演時刻仮設定\nhttps://toki-sen.co
- m/contents/1134966
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:2
+DTSTART:20270306T100000Z
+SUMMARY:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
+DESCRIPTION:韓国現地18:00開場／19:00開演。表示時刻は日本
+ 時間。終演未発表。現地VIPは開催国・近隣諸国地域在
+ 住者対象、日本在住者向けVIP単体はFCで別途抽選販売予
+ 定。\nアーティスト公式の開場・開演時刻を確認。\nhttp
+ s://toki-sen.com/contents/1134966\nhttps://toki-sen.com/contents/1140730?t
+ ag=all
 LOCATION:ソウル・YES24 WANDERLOCH HALL
-URL:https://toki-sen.com/contents/1134966
+URL:https://toki-sen.com/contents/1140730?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-TRIGGER:-PT8H
-DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
+TRIGGER:-PT11H
+DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
-DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）
+DESCRIPTION:TOKISEN ASIA TOUR 2027 FOREVER WITH YOU
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

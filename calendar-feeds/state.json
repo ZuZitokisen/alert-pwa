@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-22-sdd-radiko-daifugo",
-  "dataGeneratedAt": "2026-12-22T09:15:00Z",
-  "inputSha256": "8037555a21119aaf5d81555348686c2a662ee01b29a4d29ac9e1f356b1ab7894",
+  "dataVersion": "official-details-2026-12-22-asia-ebichu-batten",
+  "dataGeneratedAt": "2026-12-22T11:15:00Z",
+  "inputSha256": "ef0d14b28cc921ba4a376c2d30df6952270bffd52b45c3a4127a566c220ec692",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -3967,6 +3967,70 @@
       ]
     },
     {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-year-end-20261227-stream-1\"]",
+      "uid": "public-v1-f4f87994f06c7516f41c689581122c306babbb945932d209114ffb5fda8cfda3@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-year-end-20261227-stream-1",
+        "category": "media",
+        "title": "BATTEN END-OF-YEAR PARTY 2026 第1部 ニコニコ独占生中継",
+        "start": "2026-12-27T14:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ニコニコ生放送",
+        "publicNote": "後半はニコニコプレミアム会員限定。 終了時刻は未発表。視聴：https://live.nicovideo.jp/watch/lv352010715\nアーティスト公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1107970"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-22T11:15:00Z",
+      "modified": "2026-12-22T11:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-27T14:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-year-end-20261227-stream-2\"]",
+      "uid": "public-v1-1291bcffe4eda2a06b4187f53e7b58e0cfef4258554623900a700fd5d3be454c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-year-end-20261227-stream-2",
+        "category": "media",
+        "title": "BATTEN END-OF-YEAR PARTY 2026 第2部 ニコニコ独占生中継",
+        "start": "2026-12-27T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ニコニコ生放送",
+        "publicNote": "後半はニコドルチャンネル会員限定。 終了時刻は未発表。視聴：https://live.nicovideo.jp/watch/lv352010716\nアーティスト公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1107970"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-22T11:15:00Z",
+      "modified": "2026-12-22T11:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-27T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
       "key": "[\"batten\",\"curated-calendar\",\"batten-year-end-advance-deadline-20261124\"]",
       "uid": "public-v1-014d90a265b10084b19ab454460a38c19cd298a400bbfc3d41aedac00bed850b@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -4786,6 +4850,38 @@
       "lastTiming": {
         "start": "2026-11-23T18:30:00+09:00",
         "end": "2026-11-23T19:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-chime-siren-20270422\"]",
+      "uid": "public-v1-2471a7006c2aa46b663fcb9e9b13617db7580596d9c0a2b83797c1906e162bc7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-chime-siren-20270422",
+        "category": "live",
+        "title": "私立恵比寿中学 × SILENT SIREN「チャイムとサイレン」",
+        "start": "2027-04-22T18:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "Zepp Haneda (TOKYO)",
+        "publicNote": "開場17:30、開演18:30。1階スタンディング・2階指定席 各8,000円＋ドリンク代。販売日程・終演未発表。主催：TOKYO MX。\nアーティスト公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16346/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-22T11:15:00Z",
+      "modified": "2026-12-22T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-04-22T18:30:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -10308,25 +10404,26 @@
         "source": "curated-calendar",
         "id": "oneloveoneheart-hourly-fc-52b30955-7fb4-4cf1-aaa2-d8803321ca7e",
         "category": "media",
-        "title": "フジテレビ「ホンマでっか!?TV」（藤咲）",
-        "start": "2026-12-23",
-        "end": null,
+        "title": "フジテレビ「ホンマでっか!?TV」藤咲碧羽出演",
+        "start": "2026-12-23T21:00:00+09:00",
+        "end": "2026-12-23T22:48:00+09:00",
         "allDay": false,
-        "location": "",
-        "publicNote": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。\n本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+        "location": "フジテレビ",
+        "publicNote": "2時間SPの番組枠。藤咲碧羽は後半ブロック出演予定、個別時刻未発表。\nアーティスト公式とフジテレビの個別放送枠を確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7599/",
           "https://oneloveoneheart.officialfc.jp/calendars/2026/12",
-          "https://oneloveoneheart.officialfc.jp/schedules/52b30955-7fb4-4cf1-aaa2-d8803321ca7e"
-        ],
-        "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/52b30955-7fb4-4cf1-aaa2-d8803321ca7e"
+          "https://oneloveoneheart.officialfc.jp/schedules/52b30955-7fb4-4cf1-aaa2-d8803321ca7e",
+          "https://www.fujitv.co.jp/honma-dekka/"
+        ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-22T04:18:25.781Z",
-      "modified": "2026-12-22T04:18:25.781Z",
+      "modified": "2026-12-22T11:15:00Z",
       "lastTiming": {
-        "start": "2026-12-23",
-        "end": null,
+        "start": "2026-12-23T21:00:00+09:00",
+        "end": "2026-12-23T22:48:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -11975,6 +12072,38 @@
       ]
     },
     {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-sound-forest-202701\"]",
+      "uid": "public-v1-d4ddf0f8d6a7eb2472bedcfa404d7605ffe90eae84a6a0a5cfc3c32a482b4bd5@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-sound-forest-202701",
+        "category": "media",
+        "title": "FM FUJI「SOUND FOREST」パワープレイ期間（拝啓 大人の少年たちよ）",
+        "start": "2027-01-01",
+        "end": "2027-01-31",
+        "allDay": false,
+        "location": "FM FUJI",
+        "publicNote": "1/1〜1/31、各番組でオンエア。個別の放送時刻は未発表。\nアーティスト公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7592/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-22T11:15:00Z",
+      "modified": "2026-12-22T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-01",
+        "end": "2027-01-31",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-media"
+      ]
+    },
+    {
       "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-spotify-listening-party-20261222\"]",
       "uid": "public-v1-90007538bde9c731f843ad088a00b423b9ae21579a538f03828d15a34e67e467@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -12101,6 +12230,38 @@
       "memberships": [
         "oneloveoneheart-all",
         "oneloveoneheart-media"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-batten-year-end-20261227-stream-2\"]",
+      "uid": "public-v1-ea5f520fb23b9ce8b5007e15ef8a2f89f6e4621d7b2e7e082b86b210aaeaec48@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-batten-year-end-20261227-stream-2",
+        "category": "media",
+        "title": "BATTEN CROSSING VS RE-GE ニコニコ独占生中継",
+        "start": "2026-12-27T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ニコニコ生放送",
+        "publicNote": "第2部にRE-GE出演。後半はニコドルチャンネル会員限定。終了未発表。視聴：https://live.nicovideo.jp/watch/lv352010716\n共演先ばってん少女隊の公式配信告知、RE-GE本人側の配信告知は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1107970"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-22T11:15:00Z",
+      "modified": "2026-12-22T11:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-27T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-media"
       ]
     },
     {
@@ -20971,17 +21132,18 @@
         "end": null,
         "allDay": false,
         "location": "タイ・オンライン販売",
-        "publicNote": "タイ現地10:00（日本12:00）開始。日本在住者向けVIPのFC抽選は別。\n現地主催・販売元による案内。日本在住者向けVIP抽選の日程ではありません。",
-        "status": "possible",
+        "publicNote": "タイ現地10:00（日本12:00）開始。一般チケット販売。日本在住者向けVIPは別途FC抽選予定。\n本人公式と現地主催の案内で確認。",
+        "status": "confirmed",
         "sourceUrls": [
           "https://ticketmaster.co.th/activity/detail/27th_tokimeki",
+          "https://toki-sen.com/contents/1140730?tag=all",
           "https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624"
         ],
-        "sourceUrl": "https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624"
+        "sourceUrl": "https://toki-sen.com/contents/1140730?tag=all"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-19T15:17:50Z",
-      "modified": "2026-12-19T15:17:50Z",
+      "modified": "2026-12-22T11:15:00Z",
       "lastTiming": {
         "start": "2026-12-23T12:00:00+09:00",
         "end": null,
@@ -21005,19 +21167,116 @@
         "end": null,
         "allDay": false,
         "location": "タイ・オンライン販売",
-        "publicNote": "タイ現地10:00–22:00（日本12:00〜翌日0:00）。Live Nation Tero先行。日本在住者向けVIPのFC抽選は別。\n現地主催・販売元による案内。日本在住者向けVIP抽選の日程ではありません。",
-        "status": "possible",
+        "publicNote": "タイ現地10:00〜22:00（日本12:00〜翌0:00）。主催者先行。日本在住者向けVIPは別途FC抽選予定。\n本人公式と現地主催の案内で確認。",
+        "status": "confirmed",
         "sourceUrls": [
           "https://ticketmaster.co.th/activity/detail/27th_tokimeki",
+          "https://toki-sen.com/contents/1140730?tag=all",
           "https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624"
         ],
-        "sourceUrl": "https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624"
+        "sourceUrl": "https://toki-sen.com/contents/1140730?tag=all"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-19T15:17:50Z",
-      "modified": "2026-12-19T15:17:50Z",
+      "modified": "2026-12-22T11:15:00Z",
       "lastTiming": {
         "start": "2026-12-22T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-asia-hongkong-general-sale\"]",
+      "uid": "public-v1-d4c722624a85f5f710dd397054751422c4c03a453f72b4fb474d0191b55343d9@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-asia-hongkong-general-sale",
+        "category": "benefit",
+        "title": "アジアツアー 香港 一般チケット販売開始",
+        "start": "2027-01-08T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オンライン販売",
+        "publicNote": "公式記載12:00、現地時刻として日本13:00に換算（販売元の個別ページは未確認）。 一般チケットと日本在住者向けFC限定VIP抽選は別。販売先：https://zaiko.io/en\nアーティスト公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140730?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-22T11:15:00Z",
+      "modified": "2026-12-22T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-08T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-asia-seoul-general-sale\"]",
+      "uid": "public-v1-f750583f4cea21f5287862818c257c3e732cc24bce72c4bfe68ef9eb701a4425@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-asia-seoul-general-sale",
+        "category": "benefit",
+        "title": "アジアツアー ソウル 一般チケット販売開始",
+        "start": "2027-01-06T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オンライン販売",
+        "publicNote": "公式記載 現地18:00（日本18:00）開始。 一般チケットと日本在住者向けFC限定VIP抽選は別。販売先：https://ticket.yes24.com\nアーティスト公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140730?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-22T11:15:00Z",
+      "modified": "2026-12-22T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-06T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-asia-singapore-general-sale\"]",
+      "uid": "public-v1-da9f01381e4a83c9e21f16372729b84d454bf06faaf4ffa4644af3f3127b2f0d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-asia-singapore-general-sale",
+        "category": "benefit",
+        "title": "アジアツアー シンガポール 一般チケット販売開始",
+        "start": "2027-01-05T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オンライン販売",
+        "publicNote": "公式記載 現地12:00（日本13:00）開始。 一般チケットと日本在住者向けFC限定VIP抽選は別。販売先：https://ticketmaster.sg/activity/detail/27sg_tokisen\nアーティスト公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140730?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-22T11:15:00Z",
+      "modified": "2026-12-22T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-05T13:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -21039,18 +21298,19 @@
         "end": null,
         "allDay": false,
         "location": "バンコク・SiamPic Hall（Siam Square One 7F）",
-        "publicNote": "タイ現地20:00開演（日本22:00）。終演時刻未発表。主催はLIVE NATION TERO。日本在住者向けVIP枠はFC抽選を別途案内予定。\n開催日・会場は本人公式、開演は現地主催・販売元を照合。",
+        "publicNote": "タイ現地18:30開場／20:00開演。表示時刻は日本時間。終演未発表。現地VIPは開催国・近隣諸国地域在住者対象、日本在住者向けVIP単体はFCで別途抽選販売予定。\nアーティスト公式の開場・開演時刻を確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://ticketmaster.co.th/activity/detail/27th_tokimeki",
           "https://toki-sen.com/contents/1134966",
+          "https://toki-sen.com/contents/1140730?tag=all",
           "https://www.livenationtero.co.th/en/event/cho-tokimeki-sendenbu-tokisen-asia-tour-2027-forever-with-you-bangkok-tickets-edp1732624"
         ],
-        "sourceUrl": "https://toki-sen.com/contents/1134966"
+        "sourceUrl": "https://toki-sen.com/contents/1140730?tag=all"
       },
-      "sequence": 2,
+      "sequence": 3,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-19T15:17:50Z",
+      "modified": "2026-12-22T11:15:00Z",
       "lastTiming": {
         "start": "2027-02-19T22:00:00+09:00",
         "end": null,
@@ -21069,23 +21329,25 @@
         "source": "curated-calendar",
         "id": "tokisen-asia-tour-20270221",
         "category": "live",
-        "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）",
-        "start": "2027-02-21T17:00:00+09:00",
-        "end": "2027-02-21T21:00:00+09:00",
+        "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
+        "start": "2027-02-21T19:30:00+09:00",
+        "end": null,
         "allDay": false,
         "location": "シンガポール・SOTA Drama Theatre",
-        "publicNote": "現地開催日。主催：ASTELLAR EXPERIENCE。開演・チケット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00（日本時間17:00〜21:00）。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "publicNote": "シンガポール現地17:00開場／18:30開演。表示時刻は日本時間。終演未発表。現地VIPは開催国・近隣諸国地域在住者対象、日本在住者向けVIP単体はFCで別途抽選販売予定。\nアーティスト公式の開場・開演時刻を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1134966"
-        ]
+          "https://toki-sen.com/contents/1134966",
+          "https://toki-sen.com/contents/1140730?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1140730?tag=all"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-22T11:15:00Z",
       "lastTiming": {
-        "start": "2027-02-21T17:00:00+09:00",
-        "end": "2027-02-21T21:00:00+09:00",
+        "start": "2027-02-21T19:30:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -21101,23 +21363,25 @@
         "source": "curated-calendar",
         "id": "tokisen-asia-tour-20270226",
         "category": "live",
-        "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）",
-        "start": "2027-02-26T17:00:00+09:00",
-        "end": "2027-02-26T21:00:00+09:00",
+        "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
+        "start": "2027-02-26T21:00:00+09:00",
+        "end": null,
         "allDay": false,
         "location": "香港・TIDES",
-        "publicNote": "現地開催日。主催：PUFFIN ENTERTAINMENT。開演・チケット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00（日本時間17:00〜21:00）。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "publicNote": "香港現地19:00開場／20:00開演。表示時刻は日本時間。終演未発表。現地VIPは開催国・近隣諸国地域在住者対象、日本在住者向けVIP単体はFCで別途抽選販売予定。\nアーティスト公式の開場・開演時刻を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1134966"
-        ]
+          "https://toki-sen.com/contents/1134966",
+          "https://toki-sen.com/contents/1140730?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1140730?tag=all"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-22T11:15:00Z",
       "lastTiming": {
-        "start": "2027-02-26T17:00:00+09:00",
-        "end": "2027-02-26T21:00:00+09:00",
+        "start": "2027-02-26T21:00:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -21133,23 +21397,25 @@
         "source": "curated-calendar",
         "id": "tokisen-asia-tour-20270228",
         "category": "live",
-        "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）",
-        "start": "2027-02-28T17:00:00+09:00",
-        "end": "2027-02-28T21:00:00+09:00",
+        "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
+        "start": "2027-02-28T20:00:00+09:00",
+        "end": null,
         "allDay": false,
         "location": "台北・TICC",
-        "publicNote": "現地開催日。主催：SUPER DOME。開演・チケット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00（日本時間17:00〜21:00）。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "publicNote": "台北現地18:00開場／19:00開演。表示時刻は日本時間。終演未発表。現地VIPは開催国・近隣諸国地域在住者対象、日本在住者向けVIP単体はFCで別途抽選販売予定。\nアーティスト公式の開場・開演時刻を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1134966"
-        ]
+          "https://toki-sen.com/contents/1134966",
+          "https://toki-sen.com/contents/1140730?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1140730?tag=all"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-22T11:15:00Z",
       "lastTiming": {
-        "start": "2027-02-28T17:00:00+09:00",
-        "end": "2027-02-28T21:00:00+09:00",
+        "start": "2027-02-28T20:00:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -21165,23 +21431,25 @@
         "source": "curated-calendar",
         "id": "tokisen-asia-tour-20270306",
         "category": "live",
-        "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU（時刻仮）",
-        "start": "2027-03-06T16:00:00+09:00",
-        "end": "2027-03-06T20:00:00+09:00",
+        "title": "TOKISEN ASIA TOUR 2027 FOREVER WITH YOU",
+        "start": "2027-03-06T19:00:00+09:00",
+        "end": null,
         "allDay": false,
         "location": "ソウル・YES24 WANDERLOCH HALL",
-        "publicNote": "現地開催日。主催：RUIENM。開演・チケット詳細は後日発表。 【時刻仮設定】現地16:00〜20:00（日本時間16:00〜20:00）。開演・終演時刻は公式未発表で、表示用の仮設定です。公式発表後に置換します。仮終演を実際の終演・セットリスト調査の開始基準とは扱いません。\nアーティスト公式ニュースで開催日・会場を確認。\n開催日確定・開演／終演時刻仮設定",
+        "publicNote": "韓国現地18:00開場／19:00開演。表示時刻は日本時間。終演未発表。現地VIPは開催国・近隣諸国地域在住者対象、日本在住者向けVIP単体はFCで別途抽選販売予定。\nアーティスト公式の開場・開演時刻を確認。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://toki-sen.com/contents/1134966"
-        ]
+          "https://toki-sen.com/contents/1134966",
+          "https://toki-sen.com/contents/1140730?tag=all"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1140730?tag=all"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-06T06:30:28Z",
+      "modified": "2026-12-22T11:15:00Z",
       "lastTiming": {
-        "start": "2027-03-06T16:00:00+09:00",
-        "end": "2027-03-06T20:00:00+09:00",
+        "start": "2027-03-06T19:00:00+09:00",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -32077,5 +32345,5 @@
       ]
     }
   ],
-  "integritySha256": "7b4204961f933bd5cea0355a299997c9468f37880e74a042fc43a773b310e493"
+  "integritySha256": "e1dae52aa95223fb4ed004e313043ef5a7ba3a6712d5da45324f7d51ebcee039"
 }
