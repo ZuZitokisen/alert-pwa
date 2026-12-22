@@ -4,6 +4,25 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:RE-GE / 全予定
 BEGIN:VEVENT
+UID:public-v1-ea5f520fb23b9ce8b5007e15ef8a2f89f6e4621d7b2e7e082b86b210aaeae
+ c48@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T111500Z
+CREATED:20261222T111500Z
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:0
+DTSTART:20261227T090000Z
+SUMMARY:BATTEN CROSSING VS RE-GE ニコニコ独占生中継（かも？）
+DESCRIPTION:第2部にRE-GE出演。後半はニコドルチャンネル会
+ 員限定。終了未発表。視聴：https://live.nicovideo.jp/watch/lv3
+ 52010716\n共演先ばってん少女隊の公式配信告知、RE-GE本
+ 人側の配信告知は未確認。\nhttps://battengirls.com/contents/110
+ 7970
+LOCATION:ニコニコ生放送
+URL:https://battengirls.com/contents/1107970
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-1e48f365e9f5be327007a63b397f2f4a51d023b1513f2eaf6ca82dedfcdad
  16c@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261130T112130Z

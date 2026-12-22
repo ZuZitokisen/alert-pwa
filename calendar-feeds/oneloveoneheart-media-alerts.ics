@@ -182,25 +182,33 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-ffb5085b722b6ca8ab132b7ad811247d3698926fd35024f7b670cddd31c03
  2cb@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261222T041825Z
+DTSTAMP:20261222T111500Z
 CREATED:20261222T041825Z
-LAST-MODIFIED:20261222T041825Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261223
-SUMMARY:フジテレビ「ホンマでっか!?TV」（藤咲）（時刻未
- 定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
- 場詳細は未確認。一覧内部時刻は管理用の場合がある
- ため採用していません。\n本人公式FCの一般公開カレン
- ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
- alfc.jp/calendars/2026/12\nhttps://oneloveoneheart.officialfc.jp/schedules
- /52b30955-7fb4-4cf1-aaa2-d8803321ca7e
-LOCATION:
-URL:https://oneloveoneheart.officialfc.jp/schedules/52b30955-7fb4-4cf1-aaa2
- -d8803321ca7e
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:1
+DTSTART:20261223T120000Z
+DTEND:20261223T134800Z
+SUMMARY:フジテレビ「ホンマでっか!?TV」藤咲碧羽出演
+DESCRIPTION:2時間SPの番組枠。藤咲碧羽は後半ブロック出演
+ 予定、個別時刻未発表。\nアーティスト公式とフジテレ
+ ビの個別放送枠を確認。\nhttps://oneloveoneheart.jp/news/news-75
+ 99/\nhttps://oneloveoneheart.officialfc.jp/calendars/2026/12\nhttps://onel
+ oveoneheart.officialfc.jp/schedules/52b30955-7fb4-4cf1-aaa2-d8803321ca7e\n
+ https://www.fujitv.co.jp/honma-dekka/
+LOCATION:フジテレビ
+URL:https://oneloveoneheart.jp/news/news-7599/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:フジテレビ「ホンマでっか!?TV」藤咲碧羽出演
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:フジテレビ「ホンマでっか!?TV」藤咲碧羽出演
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-b032da1b32382db561911859e8b3f081217b87fd7185ec4b46539422017f2
@@ -533,6 +541,26 @@ DESCRIPTION:全国無料・登録不要、タイムフリー対象外。ラ
 LOCATION:radikoオリジナルチャンネル
 URL:https://prtimes.com/main/html/rd/p/000000163.000007490.html
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-d4ddf0f8d6a7eb2472bedcfa404d7605ffe90eae84a6a0a5cfc3c32a482b4
+ bd5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T111500Z
+CREATED:20261222T111500Z
+LAST-MODIFIED:20261222T111500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270131
+SUMMARY:FM FUJI「SOUND FOREST」パワープレイ期間（拝啓 大人
+ の少年たちよ）（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n1/1〜1/31、各番組でオンエア。個別の放送時刻は未
+ 発表。\nアーティスト公式の個別告知で確認。\nhttps://on
+ eloveoneheart.jp/news/news-7592/
+LOCATION:FM FUJI
+URL:https://oneloveoneheart.jp/news/news-7592/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-22-sdd-radiko-daifugo",
-  "dataGeneratedAt": "2026-12-22T09:15:00Z",
+  "dataVersion": "official-details-2026-12-22-asia-ebichu-batten",
+  "dataGeneratedAt": "2026-12-22T11:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "8037555a21119aaf5d81555348686c2a662ee01b29a4d29ac9e1f356b1ab7894",
+  "inputSha256": "ef0d14b28cc921ba4a376c2d30df6952270bffd52b45c3a4127a566c220ec692",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 340,
+      "count": 343,
       "omittedUnknownDate": 10,
-      "sha256": "8c6650228eba7a72a2ba9479e23b34099fea35fc7b8ffab60d904bc0ef6627ee"
+      "sha256": "c69e2c37310b98cce9cbc93f9cd528b17cb9d0267598311b67f493fb9b4d7fd5"
     },
     {
       "id": "tokisen-live",
@@ -28,7 +28,7 @@
       "path": "calendar-feeds/tokisen-live-alerts.ics",
       "count": 34,
       "omittedUnknownDate": 3,
-      "sha256": "d64643367aaefcf53b6b9ccfda74d72b7902eafed7cea2eda877b7e74f121bac"
+      "sha256": "0e0446b53a1434cd0e7368755be67690856d1f1dc295a5f39aa87089bdc95976"
     },
     {
       "id": "tokisen-benefit",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit-alerts.ics",
-      "count": 162,
+      "count": 165,
       "omittedUnknownDate": 5,
-      "sha256": "3f09e780be509538b1439ed831dc66ce9c9a0021935f5510f2d62b9521c1c4f2"
+      "sha256": "f54acd1432aef137a5510e2717986bd4ef4cc0f21c7cb55869453e2687140581"
     },
     {
       "id": "tokisen-media",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all-alerts.ics",
-      "count": 93,
+      "count": 94,
       "omittedUnknownDate": 0,
-      "sha256": "312741baed037cfcff53982fbcc34e47e34c6fa6582469d7f3826738fb3a89e6"
+      "sha256": "016b3d938277988e2c9fdc6ba9309c6fd5b80128ac168da334e0623cdd158913"
     },
     {
       "id": "re-ge-live",
@@ -96,9 +96,9 @@
       "category": "media",
       "label": "RE-GE / メディア",
       "path": "calendar-feeds/re-ge-media-alerts.ics",
-      "count": 22,
+      "count": 23,
       "omittedUnknownDate": 0,
-      "sha256": "66267100409faf33890bb46cea27f858eca5e869a9d9cb3bb510b02bcadb406c"
+      "sha256": "967d96ad407797e1005ee105f2554acc428286a87e3d155ad10e016bbdbe02bc"
     },
     {
       "id": "re-ge-other",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
-      "count": 65,
+      "count": 66,
       "omittedUnknownDate": 0,
-      "sha256": "b1817bb27767acfcdc7292a8964f5f049c698fab1c5b082c178fd2d39eeded7d"
+      "sha256": "20688f95225dae699381211594e7c8ef5e4a8fbadb831ffa6907b0cd768aed0b"
     },
     {
       "id": "oneloveoneheart-live",
@@ -196,9 +196,9 @@
       "category": "media",
       "label": "ONE LOVE ONE HEART / メディア",
       "path": "calendar-feeds/oneloveoneheart-media-alerts.ics",
-      "count": 24,
+      "count": 25,
       "omittedUnknownDate": 0,
-      "sha256": "7ce6cf3991f4801c81eb2a289f459ddb80c9dccbd439bb1d48b80b0832b78a29"
+      "sha256": "1c377682d60d2b63d5e73c943621b89189351d0e881dbce3035f019e0a7aaa31"
     },
     {
       "id": "oneloveoneheart-other",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all-alerts.ics",
-      "count": 181,
+      "count": 182,
       "omittedUnknownDate": 0,
-      "sha256": "6b43805f347b7df9fa329b7a2cf20bbb4e546894c59fe098d6e3c5962b17fbb4"
+      "sha256": "a4e98424cb5564b5e8aef6b75503b7fcf3405483a876ae0bfce107c9dcb6e18d"
     },
     {
       "id": "ebichu-live",
@@ -276,9 +276,9 @@
       "category": "live",
       "label": "私立恵比寿中学 / ライブ・イベント",
       "path": "calendar-feeds/ebichu-live-alerts.ics",
-      "count": 56,
+      "count": 57,
       "omittedUnknownDate": 0,
-      "sha256": "7e9854ed7c82a1bd08384253539c3de0336ddf3a86da620e7e828d55bf6a7593"
+      "sha256": "075e7b918f6fff86daf33b793924ca6895be1435a4022a4ec9d38bad7fd6e246"
     },
     {
       "id": "ebichu-benefit",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all-alerts.ics",
-      "count": 123,
+      "count": 125,
       "omittedUnknownDate": 0,
-      "sha256": "e9b70a9f53bbef6a40ef0557f2b6b86eccfcf23c09b780e28f7652a1a7a27a4f"
+      "sha256": "ee50c8d27456ab179049ef29c015b8b51c642aa4b43116dac35a42f125036998"
     },
     {
       "id": "batten-live",
@@ -346,9 +346,9 @@
       "category": "media",
       "label": "ばってん少女隊 / メディア",
       "path": "calendar-feeds/batten-media-alerts.ics",
-      "count": 31,
+      "count": 33,
       "omittedUnknownDate": 0,
-      "sha256": "a08df19de1e2c342dc55c9e31e6d83c610141e3537a7be02e837bf9f6d90c83c"
+      "sha256": "289224cc80990179823cc3bb121d8eaebea0edb5aa55c212a6f3f05659a3dd31"
     },
     {
       "id": "batten-other",
