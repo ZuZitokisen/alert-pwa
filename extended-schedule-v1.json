@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T05:15:00Z",
+  "generatedAt": "2026-12-22T07:15:00Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4076,13 +4076,13 @@
       "artistId": "monaki",
       "title": "愛と言う名のGloryDay 個別オンライントーク会 開催",
       "start": "2027-01-22T16:00:00+09:00",
-      "end": null,
+      "end": "2027-01-22T20:00:00+09:00",
       "category": "EVENT",
       "status": "confirmed",
       "location": "WithLIVE",
-      "note": "じん、おヨネ、ケンケン、サカイJr.の個別枠（各300名、1枠約30秒）。メンバー別時刻・終了未発表。",
+      "note": "じん、おヨネ、ケンケン、サカイJr.の個別枠（各300名、1枠約30秒）。20:00終了予定。個別予約時刻とは異なる。",
       "sourceUrl": "https://monaki.jp/news/detail/99337",
-      "checkedAt": "2026-12-11T03:21:19Z"
+      "checkedAt": "2026-12-22T07:15:00Z"
     },
     {
       "id": "akb48-eizo-20261211-19th-day2-noon",
@@ -4993,6 +4993,32 @@
       "status": "confirmed",
       "sourceUrl": "https://monaki.jp/news/detail/100228",
       "checkedAt": "2026-12-22T05:15:00Z"
+    },
+    {
+      "id": "monaki-jin-mirage-ticket-result",
+      "artistId": "monaki",
+      "title": "じん出演 舞台「炎の蜃気楼・幕末編」 一般先行抽選 当落発表予定",
+      "start": "2026-12-29T18:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "こりっちチケット",
+      "note": "主催公式の当落発表時刻。メール通知。入金期限は未確認。 主催公式：https://mirage-stage.jp/",
+      "sourceUrl": "https://monaki.jp/news/detail/100085",
+      "checkedAt": "2026-12-22T07:15:00Z"
+    },
+    {
+      "id": "monaki-jin-mirage-ticket-general",
+      "artistId": "monaki",
+      "title": "じん出演 舞台「炎の蜃気楼・幕末編」 一般先着発売開始",
+      "start": "2027-01-06T19:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "こりっちチケット",
+      "note": "こりっちチケットで一般先着発売。 主催公式：https://mirage-stage.jp/",
+      "sourceUrl": "https://monaki.jp/news/detail/100085",
+      "checkedAt": "2026-12-22T07:15:00Z"
     }
   ]
 }
