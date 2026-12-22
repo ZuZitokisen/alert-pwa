@@ -6178,6 +6178,35 @@ DESCRIPTION:国内ツアー FC先行 当落発表予定
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-f6ba63234e056067ac34190f9887d59bc502f75e8e2626bdc6ca79c9b7893
+ 43d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T091500Z
+CREATED:20261222T091500Z
+LAST-MODIFIED:20261222T091500Z
+SEQUENCE:0
+DTSTART:20261231T120000Z
+DTEND:20261231T144500Z
+SUMMARY:日本テレビ系「年末大富豪バトル」
+DESCRIPTION:番組の放送枠。個別出番・見逃し配信は未発表
+ 。\n本人公式の出演告知および日本テレビ公式番組一覧
+ で放送枠を確認。\nhttps://toki-sen.com/contents/1138798\nhttps://w
+ ww.ntv.co.jp/variety/
+LOCATION:日本テレビ系列
+URL:https://toki-sen.com/contents/1138798
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:日本テレビ系「年末大富豪バトル」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:日本テレビ系「年末大富豪バトル」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-a0c1d92a1f467c1dd10a9580541c41b1e0e63b6a72c130e884b242349cb5b
  d26@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261111T093246Z
@@ -8226,6 +8255,26 @@ DESCRIPTION:時刻未定。終日開催という意味ではありません
  //fmosaka.net/sdd/live_sdd_2027/index.html
 LOCATION:
 URL:https://fmosaka.net/sdd/live_sdd_2027/index.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5569a66c94b637c99fa97235ae7766c7b511e8bab7d20ee1be64cac75bcd0
+ 6f9@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T091500Z
+CREATED:20261222T091500Z
+LAST-MODIFIED:20261222T091500Z
+SEQUENCE:0
+DTSTART:20270110T060000Z
+SUMMARY:LIVE SDD 2027 radiko音声生配信（かも？）
+DESCRIPTION:全国無料・登録不要、タイムフリー対象外。ラ
+ イブ本編は16:00開演、音声配信は15:00からライブ終了ま
+ で。個別出番・終了時刻は未発表。聴取：https://radiko.jp
+ /r_seasons/10034408\n配信元radiko公式で出演者を確認。アー
+ ティスト個別の配信告知は未確認。\nhttps://prtimes.com/main
+ /html/rd/p/000000163.000007490.html
+LOCATION:radikoオリジナルチャンネル
+URL:https://prtimes.com/main/html/rd/p/000000163.000007490.html
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

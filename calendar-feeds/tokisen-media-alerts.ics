@@ -3443,6 +3443,35 @@ DESCRIPTION:テレビ東京系「プレミアMelodiX!スペシャル2027」
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-f6ba63234e056067ac34190f9887d59bc502f75e8e2626bdc6ca79c9b7893
+ 43d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T091500Z
+CREATED:20261222T091500Z
+LAST-MODIFIED:20261222T091500Z
+SEQUENCE:0
+DTSTART:20261231T120000Z
+DTEND:20261231T144500Z
+SUMMARY:日本テレビ系「年末大富豪バトル」
+DESCRIPTION:番組の放送枠。個別出番・見逃し配信は未発表
+ 。\n本人公式の出演告知および日本テレビ公式番組一覧
+ で放送枠を確認。\nhttps://toki-sen.com/contents/1138798\nhttps://w
+ ww.ntv.co.jp/variety/
+LOCATION:日本テレビ系列
+URL:https://toki-sen.com/contents/1138798
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:日本テレビ系「年末大富豪バトル」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:日本テレビ系「年末大富豪バトル」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-fcc1370b74e36b2ffa2685d01e45a1e528f486a8b293c7a41e2dbdaf687fd
  15a@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261203T091854Z
@@ -3505,6 +3534,26 @@ ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:ROCK IN JAPAN特番 DAY4（超とき宣19:25頃）
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5569a66c94b637c99fa97235ae7766c7b511e8bab7d20ee1be64cac75bcd0
+ 6f9@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T091500Z
+CREATED:20261222T091500Z
+LAST-MODIFIED:20261222T091500Z
+SEQUENCE:0
+DTSTART:20270110T060000Z
+SUMMARY:LIVE SDD 2027 radiko音声生配信（かも？）
+DESCRIPTION:全国無料・登録不要、タイムフリー対象外。ラ
+ イブ本編は16:00開演、音声配信は15:00からライブ終了ま
+ で。個別出番・終了時刻は未発表。聴取：https://radiko.jp
+ /r_seasons/10034408\n配信元radiko公式で出演者を確認。アー
+ ティスト個別の配信告知は未確認。\nhttps://prtimes.com/main
+ /html/rd/p/000000163.000007490.html
+LOCATION:radikoオリジナルチャンネル
+URL:https://prtimes.com/main/html/rd/p/000000163.000007490.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-8d7bacff3afa720511d72dcc44a7d5ae0c921029e342c43faaae07910e3ee
