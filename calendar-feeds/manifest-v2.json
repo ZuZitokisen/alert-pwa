@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-22T04:18:25.781Z",
-  "dataGeneratedAt": "2026-12-22T04:18:25.781Z",
+  "dataVersion": "official-details-2026-12-22-sdd-radiko-daifugo",
+  "dataGeneratedAt": "2026-12-22T09:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "870abb50781035d7ca4b118a49fdbd0f7bd42bed3b82ba55d145ccad3ffd292a",
+  "inputSha256": "b587967f7e8c3c9575f372feb0a8d051f34f3637afad989c4832693ce46feb91",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 338,
+      "count": 340,
       "omittedUnknownDate": 10,
-      "sha256": "a8787be28ce8a3144dc47d89f8c015b868b4960f995f6313c7b17ee2f1f58c61"
+      "sha256": "139fe791d777242c0de812835abf4f6d5578b253094447612124c4587bd7626e"
     },
     {
       "id": "tokisen-live",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media.ics",
-      "count": 138,
+      "count": 140,
       "omittedUnknownDate": 2,
-      "sha256": "3c727bff3798ac73ab5fa4ebad4c68e5be1c09bfc51d64f7a6d63b28c782ee02"
+      "sha256": "2e4ed60e6a53d4c6865419842fad863bd94da2e5139c51f279833a07fe3c612d"
     },
     {
       "id": "tokisen-other",

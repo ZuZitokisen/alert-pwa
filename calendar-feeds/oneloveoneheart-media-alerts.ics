@@ -516,6 +516,26 @@ DESCRIPTION:ラブワンワンボウルキッチン（BOYS）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-e3a1b12f5da72e18dd1ed0efdec07e5eb79707eabd837e133ed41fe02a3e9
+ df9@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T091500Z
+CREATED:20261222T091500Z
+LAST-MODIFIED:20261222T091500Z
+SEQUENCE:0
+DTSTART:20270110T060000Z
+SUMMARY:LIVE SDD 2027 radiko音声生配信（かも？）
+DESCRIPTION:全国無料・登録不要、タイムフリー対象外。ラ
+ イブ本編は16:00開演、音声配信は15:00からライブ終了ま
+ で。個別出番・終了時刻は未発表。聴取：https://radiko.jp
+ /r_seasons/10034408\n配信元radiko公式で出演者を確認。アー
+ ティスト個別の配信告知は未確認。\nhttps://prtimes.com/main
+ /html/rd/p/000000163.000007490.html
+LOCATION:radikoオリジナルチャンネル
+URL:https://prtimes.com/main/html/rd/p/000000163.000007490.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-90007538bde9c731f843ad088a00b423b9ae21579a538f03828d15a34e67e
  467@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261219T151750Z

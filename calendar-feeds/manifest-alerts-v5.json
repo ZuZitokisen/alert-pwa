@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-22T04:18:25.781Z",
-  "dataGeneratedAt": "2026-12-22T04:18:25.781Z",
+  "dataVersion": "official-details-2026-12-22-sdd-radiko-daifugo",
+  "dataGeneratedAt": "2026-12-22T09:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "77fa92b6e8c585315fdf182bdac318d22791c95ada45b142a1fcafae0644e49e",
+  "inputSha256": "040bf638c21d41f65ac99a1949ca2f98e9d95335f608015bc7250294600387e6",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 338,
+      "count": 340,
       "omittedUnknownDate": 10,
-      "sha256": "cb2e59bfd6a44aa311ae718fb84456497907c6940a3cd4690a9152d77de8df08"
+      "sha256": "8c6650228eba7a72a2ba9479e23b34099fea35fc7b8ffab60d904bc0ef6627ee"
     },
     {
       "id": "tokisen-live",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media-alerts.ics",
-      "count": 138,
+      "count": 140,
       "omittedUnknownDate": 2,
-      "sha256": "15b6f4bc640c2f9946562b20fa4e93fa125c81a10b91a23935a0c26168aed2d0"
+      "sha256": "e2acb19e74c517901d356236b5c1d82074aecfbee4e8fc166c4cb6a05fa9d45f"
     },
     {
       "id": "tokisen-other",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
-      "count": 64,
+      "count": 65,
       "omittedUnknownDate": 0,
-      "sha256": "9aacf88eff871f459ba5db40b86d8bda9d49e45beb481610bf72eaae2a40f967"
+      "sha256": "b1817bb27767acfcdc7292a8964f5f049c698fab1c5b082c178fd2d39eeded7d"
     },
     {
       "id": "oneloveoneheart-live",
@@ -196,9 +196,9 @@
       "category": "media",
       "label": "ONE LOVE ONE HEART / メディア",
       "path": "calendar-feeds/oneloveoneheart-media-alerts.ics",
-      "count": 23,
+      "count": 24,
       "omittedUnknownDate": 0,
-      "sha256": "afe50d48aae14e0833cae72c61843e7e7edbe7949bbc72e5cb698df35b7efa61"
+      "sha256": "7ce6cf3991f4801c81eb2a289f459ddb80c9dccbd439bb1d48b80b0832b78a29"
     },
     {
       "id": "oneloveoneheart-other",
