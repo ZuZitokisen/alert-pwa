@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T07:15:00Z",
+  "generatedAt": "2026-12-22T11:15:00Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -3651,9 +3651,9 @@
       "category": "EVENT",
       "status": "confirmed",
       "location": "Zepp DiverCity (TOKYO)",
-      "note": "当日チケットなしでも購入可。開場後〜19:00、終演後も販売予定。時間変更・在庫切れあり。",
+      "note": "当日チケットなしでも購入可。開場後〜19:00、終演後も販売予定。時間変更・在庫切れあり。 「愛と言う名のGloryDay」対象CD予約1枚につきランダム生写真1枚、数量限定。CD予約特典は先行販売のみチケットなし利用可。公式：https://monaki.jp/news/detail/100276",
       "sourceUrl": "https://monaki.jp/news/detail/99019",
-      "checkedAt": "2026-12-09T09:16:10Z"
+      "checkedAt": "2026-12-22T11:15:00Z"
     },
     {
       "id": "monaki-christmas-goods-2026-12-25",
@@ -3664,9 +3664,9 @@
       "category": "EVENT",
       "status": "confirmed",
       "location": "Zepp Osaka Bayside",
-      "note": "当日チケットなしでも購入可。開場後〜19:00、終演後も販売予定。時間変更・在庫切れあり。",
+      "note": "当日チケットなしでも購入可。開場後〜19:00、終演後も販売予定。時間変更・在庫切れあり。 「愛と言う名のGloryDay」対象CD予約1枚につきランダム生写真1枚、数量限定。CD予約特典は先行販売のみチケットなし利用可。公式：https://monaki.jp/news/detail/100276",
       "sourceUrl": "https://monaki.jp/news/detail/99019",
-      "checkedAt": "2026-12-09T09:16:10Z"
+      "checkedAt": "2026-12-22T11:15:00Z"
     },
     {
       "id": "akb48-theater-mt-20261217",
