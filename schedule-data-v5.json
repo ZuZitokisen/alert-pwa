@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-22T04:18:25.781Z",
-  "generatedAt": "2026-12-22T04:18:25.781Z",
+  "version": "official-details-2026-12-22-sdd-radiko-daifugo",
+  "generatedAt": "2026-12-22T09:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -30758,6 +30758,89 @@
       "revision": 1,
       "present": true,
       "groupId": "oneloveoneheart-hourly-fc-52b30955-7fb4-4cf1-aaa2-d8803321ca7e"
+    },
+    {
+      "id": "tokisen-sdd-radiko-20270110",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "LIVE SDD 2027 radiko音声生配信",
+      "start": "2027-01-10T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "STREAM",
+      "location": "radikoオリジナルチャンネル",
+      "note": "全国無料・登録不要、タイムフリー対象外。ライブ本編は16:00開演、音声配信は15:00からライブ終了まで。個別出番・終了時刻は未発表。聴取：https://radiko.jp/r_seasons/10034408",
+      "evidence": "配信元radiko公式で出演者を確認。アーティスト個別の配信告知は未確認。",
+      "sourceUrl": "https://prtimes.com/main/html/rd/p/000000163.000007490.html",
+      "sources": [
+        {
+          "url": "https://prtimes.com/main/html/rd/p/000000163.000007490.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-22T09:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-22T09:15:00Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "oneloveoneheart-sdd-radiko-20270110",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "LIVE SDD 2027 radiko音声生配信",
+      "start": "2027-01-10T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "STREAM",
+      "location": "radikoオリジナルチャンネル",
+      "note": "全国無料・登録不要、タイムフリー対象外。ライブ本編は16:00開演、音声配信は15:00からライブ終了まで。個別出番・終了時刻は未発表。聴取：https://radiko.jp/r_seasons/10034408",
+      "evidence": "配信元radiko公式で出演者を確認。アーティスト個別の配信告知は未確認。",
+      "sourceUrl": "https://prtimes.com/main/html/rd/p/000000163.000007490.html",
+      "sources": [
+        {
+          "url": "https://prtimes.com/main/html/rd/p/000000163.000007490.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-22T09:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-22T09:15:00Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-nenmatsu-daifugo-battle-20261231",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "日本テレビ系「年末大富豪バトル」",
+      "start": "2026-12-31T21:00:00+09:00",
+      "end": "2026-12-31T23:45:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "日本テレビ系列",
+      "note": "番組の放送枠。個別出番・見逃し配信は未発表。",
+      "evidence": "本人公式の出演告知および日本テレビ公式番組一覧で放送枠を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1138798",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1138798",
+          "type": "artist_official",
+          "checkedAt": "2026-12-22T09:15:00Z"
+        },
+        {
+          "url": "https://www.ntv.co.jp/variety/",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-22T09:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-22T09:15:00Z",
+      "timings": [],
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [
