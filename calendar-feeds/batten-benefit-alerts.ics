@@ -1192,6 +1192,34 @@ DESCRIPTION:上田理子 26th Anniversary 生誕グッズ販売開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-1c3cc19986ab561947e00cab6b680779eaf3d5a755a1103ce2c93b387ff9e
+ b3e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261222T131500Z
+CREATED:20261222T131500Z
+LAST-MODIFIED:20261222T131500Z
+SEQUENCE:0
+DTSTART:20261223T110000Z
+SUMMARY:蒼井りるあ 20th Anniversary 生誕グッズ通販開始
+DESCRIPTION:ベースボールシャツ、うちわ、チャーム、アク
+ リルスタンド、サインチェキ、生写真など。販売終了
+ 日は未発表。\nアーティスト公式物販告知で確認。\nhttp
+ s://battengirls.com/contents/1140793
+LOCATION:ばってん少女隊公式ストア
+URL:https://battengirls.com/contents/1140793
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:蒼井りるあ 20th Anniversary 生誕グッズ通販開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:蒼井りるあ 20th Anniversary 生誕グッズ通販開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-d0ac252e01b4e7d8280028ce5746261f9af684a890d4bfef6bc0dd15d5045
  ef3@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261126T171406Z

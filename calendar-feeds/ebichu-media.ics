@@ -1089,17 +1089,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-e436e675f1197820263699bb2ef508cdd4e24500f65cdf2b6967008150d3f
  fa0@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261221T131939Z
+DTSTAMP:20261222T131500Z
 CREATED:20261221T131939Z
-LAST-MODIFIED:20261221T131939Z
-SEQUENCE:0
+LAST-MODIFIED:20261222T131500Z
+SEQUENCE:1
 DTSTART:20261226T093000Z
 SUMMARY:えびちゅうのトンチキ☆クリスマス！ 第2部 ニコ
- ニコ生中継
+ ニコ生中継（小久保柚乃 出演見合わせ）
 DESCRIPTION:第2部のみ。後半はニコニコプレミアム会員限
  定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/wat
- ch/lv352012904\nアーティスト公式に掲載。\nhttps://www.shiritsu
- ebichu.jp/news/16089/
+ ch/lv352012904 12/22公式発表：小久保柚乃は当該公演への出
+ 演を見合わせ。公演全体の中止発表ではありません。\n
+ 出演見合わせは本人側公式発表。既存の公演情報と区
+ 別。\nhttps://www.shiritsuebichu.jp/news/16089/\nhttps://www.shiritsuebi
+ chu.jp/news/16347/
 LOCATION:ニコニコ生放送
 URL:https://www.shiritsuebichu.jp/news/16089/
 STATUS:CONFIRMED

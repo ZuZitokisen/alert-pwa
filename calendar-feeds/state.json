@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-22-asia-ebichu-batten",
-  "dataGeneratedAt": "2026-12-22T11:15:00Z",
-  "inputSha256": "ef0d14b28cc921ba4a376c2d30df6952270bffd52b45c3a4127a566c220ec692",
+  "dataVersion": "official-details-2026-12-22-kokubo-rirua",
+  "dataGeneratedAt": "2026-12-22T13:15:00Z",
+  "inputSha256": "ceb09e8563050ccb3082d24d070070787c2a1afd052dcfe46a08526b615c37ea",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -3219,6 +3219,38 @@
       ]
     },
     {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-rirua-20th-goods-online-20261223\"]",
+      "uid": "public-v1-1c3cc19986ab561947e00cab6b680779eaf3d5a755a1103ce2c93b387ff9eb3e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-rirua-20th-goods-online-20261223",
+        "category": "benefit",
+        "title": "蒼井りるあ 20th Anniversary 生誕グッズ通販開始",
+        "start": "2026-12-23T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ばってん少女隊公式ストア",
+        "publicNote": "ベースボールシャツ、うちわ、チャーム、アクリルスタンド、サインチェキ、生写真など。販売終了日は未発表。\nアーティスト公式物販告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1140793"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-22T13:15:00Z",
+      "modified": "2026-12-22T13:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-23T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
       "key": "[\"batten\",\"curated-calendar\",\"batten-rirua-birthday-20261216\"]",
       "uid": "public-v1-280a1ef0f0f206163e42103e61d87f9d220a35ba11acf274aaef63419fcc9d99@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -6178,23 +6210,24 @@
         "source": "curated-calendar",
         "id": "ebichu-huis-ten-bosch-finale-20261227",
         "category": "live",
-        "title": "グランドフィナーレナイト スペシャルライブ",
+        "title": "グランドフィナーレナイト スペシャルライブ（小久保柚乃 出演見合わせ）",
         "start": "2026-12-27",
         "end": null,
         "allDay": false,
         "location": "ハウステンボス",
-        "publicNote": "開始・終了は未確定。中山莉子は出演見合わせ。\n私立恵比寿中学の公表日程。主催発表も確認。",
+        "publicNote": "開始・終了は未確定。中山莉子は出演見合わせ。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
         "status": "confirmed",
         "sourceUrls": [
           "https://www.huistenbosch.co.jp/event/countdown/2026-2027/?mode=pc",
           "https://www.shiritsuebichu.jp/media/96427/",
-          "https://www.shiritsuebichu.jp/news/16283/"
+          "https://www.shiritsuebichu.jp/news/16283/",
+          "https://www.shiritsuebichu.jp/news/16347/"
         ],
         "sourceUrl": "https://www.shiritsuebichu.jp/media/96427/"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-21T17:18:04.733Z",
-      "modified": "2026-11-21T17:18:04.733Z",
+      "modified": "2026-12-22T13:15:00Z",
       "lastTiming": {
         "start": "2026-12-27",
         "end": null,
@@ -6213,23 +6246,24 @@
         "source": "curated-calendar",
         "id": "ebichu-idol-xmas-fes-20261224",
         "category": "live",
-        "title": "Idol Xmas Fes 2026",
+        "title": "Idol Xmas Fes 2026（小久保柚乃 出演見合わせ）",
         "start": "2026-12-24T15:00:00+09:00",
         "end": null,
         "allDay": false,
         "location": "横浜アリーナ",
-        "publicNote": "13:30開場、15:00はフェス全体の開演。エビ中の出演時刻は未発表。中山莉子は出演見合わせ。\n私立恵比寿中学の公表日程。主催発表も確認。",
+        "publicNote": "13:30開場、15:00はフェス全体の開演。エビ中の出演時刻は未発表。中山莉子は出演見合わせ。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
         "status": "confirmed",
         "sourceUrls": [
           "https://idol-xmas-fes.com/",
           "https://www.shiritsuebichu.jp/news/16167/",
-          "https://www.shiritsuebichu.jp/news/16283/"
+          "https://www.shiritsuebichu.jp/news/16283/",
+          "https://www.shiritsuebichu.jp/news/16347/"
         ],
         "sourceUrl": "https://www.shiritsuebichu.jp/news/16167/"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-11-21T17:18:04.733Z",
-      "modified": "2026-11-21T17:18:04.733Z",
+      "modified": "2026-12-22T13:15:00Z",
       "lastTiming": {
         "start": "2026-12-24T15:00:00+09:00",
         "end": null,
@@ -9872,20 +9906,21 @@
         "source": "curated-calendar",
         "id": "ebichu-tonchiki-christmas-20261226-part1",
         "category": "live",
-        "title": "えびちゅうのトンチキ☆クリスマス！ 第1部",
+        "title": "えびちゅうのトンチキ☆クリスマス！ 第1部（小久保柚乃 出演見合わせ）",
         "start": "2026-12-26T15:00:00+09:00",
         "end": null,
         "allDay": false,
         "location": "EX THEATER ROPPONGI",
-        "publicNote": "11/26公式発表：両公演チケット完売。公演中止ではありません。\n私立恵比寿中学の公式サイトで確認。",
+        "publicNote": "11/26公式発表：両公演チケット完売。公演中止ではありません。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://www.shiritsuebichu.jp/news/16089/"
+          "https://www.shiritsuebichu.jp/news/16089/",
+          "https://www.shiritsuebichu.jp/news/16347/"
         ]
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-11-21T03:12:33Z",
-      "modified": "2026-11-26T13:14:54Z",
+      "modified": "2026-12-22T13:15:00Z",
       "lastTiming": {
         "start": "2026-12-26T15:00:00+09:00",
         "end": null,
@@ -9904,20 +9939,21 @@
         "source": "curated-calendar",
         "id": "ebichu-tonchiki-christmas-20261226-part2",
         "category": "live",
-        "title": "えびちゅうのトンチキ☆クリスマス！ 第2部",
+        "title": "えびちゅうのトンチキ☆クリスマス！ 第2部（小久保柚乃 出演見合わせ）",
         "start": "2026-12-26T18:30:00+09:00",
         "end": null,
         "allDay": false,
         "location": "EX THEATER ROPPONGI",
-        "publicNote": "11/26公式発表：両公演チケット完売。公演中止ではありません。 2部はニコニコ生放送で18:30から独占生中継。後半はプレミアム会員限定。\n私立恵比寿中学の公式サイトで確認。",
+        "publicNote": "11/26公式発表：両公演チケット完売。公演中止ではありません。 2部はニコニコ生放送で18:30から独占生中継。後半はプレミアム会員限定。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://www.shiritsuebichu.jp/news/16089/"
+          "https://www.shiritsuebichu.jp/news/16089/",
+          "https://www.shiritsuebichu.jp/news/16347/"
         ]
       },
-      "sequence": 2,
+      "sequence": 3,
       "created": "2026-11-21T03:12:33Z",
-      "modified": "2026-12-21T13:19:39Z",
+      "modified": "2026-12-22T13:15:00Z",
       "lastTiming": {
         "start": "2026-12-26T18:30:00+09:00",
         "end": null,
@@ -9936,20 +9972,21 @@
         "source": "curated-calendar",
         "id": "ebichu-tonchiki-christmas-20261226-part2-nico",
         "category": "media",
-        "title": "えびちゅうのトンチキ☆クリスマス！ 第2部 ニコニコ生中継",
+        "title": "えびちゅうのトンチキ☆クリスマス！ 第2部 ニコニコ生中継（小久保柚乃 出演見合わせ）",
         "start": "2026-12-26T18:30:00+09:00",
         "end": null,
         "allDay": false,
         "location": "ニコニコ生放送",
-        "publicNote": "第2部のみ。後半はニコニコプレミアム会員限定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/watch/lv352012904\nアーティスト公式に掲載。",
+        "publicNote": "第2部のみ。後半はニコニコプレミアム会員限定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/watch/lv352012904 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://www.shiritsuebichu.jp/news/16089/"
+          "https://www.shiritsuebichu.jp/news/16089/",
+          "https://www.shiritsuebichu.jp/news/16347/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-21T13:19:39Z",
-      "modified": "2026-12-21T13:19:39Z",
+      "modified": "2026-12-22T13:15:00Z",
       "lastTiming": {
         "start": "2026-12-26T18:30:00+09:00",
         "end": null,
@@ -32345,5 +32382,5 @@
       ]
     }
   ],
-  "integritySha256": "e1dae52aa95223fb4ed004e313043ef5a7ba3a6712d5da45324f7d51ebcee039"
+  "integritySha256": "d665bd3b524d590f5babecaa482d786cbade1d084adf43e54e2bf08612dbb920"
 }

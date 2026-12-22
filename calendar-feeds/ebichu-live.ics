@@ -367,18 +367,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-5968ba9a5f21918efbcb81ebe957c6cdb648b3066c57621662c88061a1071
  cee@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261121T171804Z
+DTSTAMP:20261222T131500Z
 CREATED:20261121T171804Z
-LAST-MODIFIED:20261121T171804Z
-SEQUENCE:0
+LAST-MODIFIED:20261222T131500Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261227
-SUMMARY:グランドフィナーレナイト スペシャルライブ（時
- 刻未定）
+SUMMARY:グランドフィナーレナイト スペシャルライブ（小
+ 久保柚乃 出演見合わせ）（時刻未定）
 DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n開始・終了は未確定。中山莉子は出演見合わせ。\n
- 私立恵比寿中学の公表日程。主催発表も確認。\nhttps://w
+ 。\n開始・終了は未確定。中山莉子は出演見合わせ。 12
+ /22公式発表：小久保柚乃は当該公演への出演を見合わ
+ せ。公演全体の中止発表ではありません。\n出演見合わ
+ せは本人側公式発表。既存の公演情報と区別。\nhttps://w
  ww.huistenbosch.co.jp/event/countdown/2026-2027/?mode=pc\nhttps://www.shir
- itsuebichu.jp/media/96427/\nhttps://www.shiritsuebichu.jp/news/16283/
+ itsuebichu.jp/media/96427/\nhttps://www.shiritsuebichu.jp/news/16283/\nhtt
+ ps://www.shiritsuebichu.jp/news/16347/
 LOCATION:ハウステンボス
 URL:https://www.shiritsuebichu.jp/media/96427/
 STATUS:CONFIRMED
@@ -387,17 +390,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-993ee9f4b4b2236bb8e1a5331080e01040c8ccf721c0d487c6ed21bf0c351
  027@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261121T171804Z
+DTSTAMP:20261222T131500Z
 CREATED:20261121T171804Z
-LAST-MODIFIED:20261121T171804Z
-SEQUENCE:0
+LAST-MODIFIED:20261222T131500Z
+SEQUENCE:1
 DTSTART:20261224T060000Z
-SUMMARY:Idol Xmas Fes 2026
+SUMMARY:Idol Xmas Fes 2026（小久保柚乃 出演見合わせ）
 DESCRIPTION:13:30開場、15:00はフェス全体の開演。エビ中の
- 出演時刻は未発表。中山莉子は出演見合わせ。\n私立恵
- 比寿中学の公表日程。主催発表も確認。\nhttps://idol-xmas-
- fes.com/\nhttps://www.shiritsuebichu.jp/news/16167/\nhttps://www.shiritsue
- bichu.jp/news/16283/
+ 出演時刻は未発表。中山莉子は出演見合わせ。 12/22公
+ 式発表：小久保柚乃は当該公演への出演を見合わせ。
+ 公演全体の中止発表ではありません。\n出演見合わせは
+ 本人側公式発表。既存の公演情報と区別。\nhttps://idol-xm
+ as-fes.com/\nhttps://www.shiritsuebichu.jp/news/16167/\nhttps://www.shirit
+ suebichu.jp/news/16283/\nhttps://www.shiritsuebichu.jp/news/16347/
 LOCATION:横浜アリーナ
 URL:https://www.shiritsuebichu.jp/news/16167/
 STATUS:CONFIRMED
@@ -1032,15 +1037,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-15bd5b19a408b2791cd0d1d42633f17bf847ae36b24ddd12856d59b9ca6be
  cc3@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261126T131454Z
+DTSTAMP:20261222T131500Z
 CREATED:20261121T031233Z
-LAST-MODIFIED:20261126T131454Z
-SEQUENCE:1
+LAST-MODIFIED:20261222T131500Z
+SEQUENCE:2
 DTSTART:20261226T060000Z
-SUMMARY:えびちゅうのトンチキ☆クリスマス！ 第1部
+SUMMARY:えびちゅうのトンチキ☆クリスマス！ 第1部（小
+ 久保柚乃 出演見合わせ）
 DESCRIPTION:11/26公式発表：両公演チケット完売。公演中止
- ではありません。\n私立恵比寿中学の公式サイトで確認
- 。\nhttps://www.shiritsuebichu.jp/news/16089/
+ ではありません。 12/22公式発表：小久保柚乃は当該公
+ 演への出演を見合わせ。公演全体の中止発表ではあり
+ ません。\n出演見合わせは本人側公式発表。既存の公演
+ 情報と区別。\nhttps://www.shiritsuebichu.jp/news/16089/\nhttps://www
+ .shiritsuebichu.jp/news/16347/
 LOCATION:EX THEATER ROPPONGI
 URL:https://www.shiritsuebichu.jp/news/16089/
 STATUS:CONFIRMED
@@ -1049,16 +1058,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-54ca5b9705990b5e03b22a1402e5893377944626b0df8034377d99284fd31
  d4b@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261221T131939Z
+DTSTAMP:20261222T131500Z
 CREATED:20261121T031233Z
-LAST-MODIFIED:20261221T131939Z
-SEQUENCE:2
+LAST-MODIFIED:20261222T131500Z
+SEQUENCE:3
 DTSTART:20261226T093000Z
-SUMMARY:えびちゅうのトンチキ☆クリスマス！ 第2部
+SUMMARY:えびちゅうのトンチキ☆クリスマス！ 第2部（小
+ 久保柚乃 出演見合わせ）
 DESCRIPTION:11/26公式発表：両公演チケット完売。公演中止
  ではありません。 2部はニコニコ生放送で18:30から独占
- 生中継。後半はプレミアム会員限定。\n私立恵比寿中学
- の公式サイトで確認。\nhttps://www.shiritsuebichu.jp/news/16089/
+ 生中継。後半はプレミアム会員限定。 12/22公式発表：
+ 小久保柚乃は当該公演への出演を見合わせ。公演全体
+ の中止発表ではありません。\n出演見合わせは本人側公
+ 式発表。既存の公演情報と区別。\nhttps://www.shiritsuebichu.
+ jp/news/16089/\nhttps://www.shiritsuebichu.jp/news/16347/
 LOCATION:EX THEATER ROPPONGI
 URL:https://www.shiritsuebichu.jp/news/16089/
 STATUS:CONFIRMED
