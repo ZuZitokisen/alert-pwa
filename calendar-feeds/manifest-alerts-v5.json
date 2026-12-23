@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-23T10:16:03.521Z",
-  "dataGeneratedAt": "2026-12-23T10:16:03.521Z",
+  "dataVersion": "official-details-2026-12-23-tour-mms-sg",
+  "dataGeneratedAt": "2026-12-23T11:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "c7745ef7756d3e58ae4705fd717cd30e47be6d5b5146bb02ce38e52ad0eb4f7e",
+  "inputSha256": "376ad6b652db5f4b49a75ec24a56f621e1d49ca8a13105b1d2c09cc080950f9c",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 349,
+      "count": 355,
       "omittedUnknownDate": 10,
-      "sha256": "e88c37187213afe38f826362aae38bd22972ca6e8cafae9fdfd19e17b6f2808f"
+      "sha256": "b46d9ab184b9dc292e2e39cf650402d35c968675bf82ecc95da6484ae2436ac3"
     },
     {
       "id": "tokisen-live",
@@ -28,7 +28,7 @@
       "path": "calendar-feeds/tokisen-live-alerts.ics",
       "count": 35,
       "omittedUnknownDate": 3,
-      "sha256": "9d8a77a6e1df9fffe30bfd7a926c2e2450b03784db0e6526efbc41410ea90f4b"
+      "sha256": "19934a6444edac646ff3a25c18767b0deb2c1109d094141a7a8a1d83abdac3bb"
     },
     {
       "id": "tokisen-benefit",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit-alerts.ics",
-      "count": 169,
+      "count": 175,
       "omittedUnknownDate": 5,
-      "sha256": "ea5bab740cabc41cb90a2484956fcaae9adf590a252abee7ac2c568e744cb549"
+      "sha256": "c6d11d014dcaff7a6d8ead13aa0e81d2cf24a3621c4128cac7b8aa228389c6a8"
     },
     {
       "id": "tokisen-media",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all-alerts.ics",
-      "count": 95,
+      "count": 99,
       "omittedUnknownDate": 0,
-      "sha256": "6c2e0d3384216fa0047939c5938c58419e7649e0539f4ee875a0dfc1d6d0a554"
+      "sha256": "3e3fa54a6a1d549b6ada9a4db470d76b7ab60999ec355be9aea26e309238ea54"
     },
     {
       "id": "re-ge-live",
@@ -78,7 +78,7 @@
       "path": "calendar-feeds/re-ge-live-alerts.ics",
       "count": 22,
       "omittedUnknownDate": 0,
-      "sha256": "c8c83b91fd50c74a23df4f0deb9fc11795966abaf355f2722ef107b39bc4dc4e"
+      "sha256": "084a55b0390b35575c181e1ef388478f9cb3c4bb10daa86433217a03ba6b04a5"
     },
     {
       "id": "re-ge-benefit",
@@ -86,9 +86,9 @@
       "category": "benefit",
       "label": "RE-GE / 特典会・応募",
       "path": "calendar-feeds/re-ge-benefit-alerts.ics",
-      "count": 50,
+      "count": 54,
       "omittedUnknownDate": 0,
-      "sha256": "2467dbfd75f802182578b90a2cb2ab010596fada6a4bec591edf107d741dbec4"
+      "sha256": "c30a1e8db676e101947ff59eb723cee526387411e18e9c4362695a18840fbb2d"
     },
     {
       "id": "re-ge-media",
@@ -118,7 +118,7 @@
       "path": "calendar-feeds/straightangeli-all-alerts.ics",
       "count": 58,
       "omittedUnknownDate": 0,
-      "sha256": "47a6b7c09c48a1c9758b3f82e8319dc727da63886994e1c4d9ea2db3894337d3"
+      "sha256": "a3eea92ee6ed028d6876b119014bffcd3e03428e81d46489a217cd6a1723fef1"
     },
     {
       "id": "straightangeli-live",
@@ -128,7 +128,7 @@
       "path": "calendar-feeds/straightangeli-live-alerts.ics",
       "count": 14,
       "omittedUnknownDate": 0,
-      "sha256": "2e954dad48577982a903b501aae7539936ec4353a16b131cd804132b8c6117aa"
+      "sha256": "32ec7eaa7aae57f158115cd70780a595a0e06742639f08fa739733b34fe517b6"
     },
     {
       "id": "straightangeli-benefit",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all-alerts.ics",
-      "count": 189,
+      "count": 190,
       "omittedUnknownDate": 0,
-      "sha256": "df7f36c29253de1fb7720fa27f458cb72314d54a348a88c2f7ee76a508048034"
+      "sha256": "491015bfe6557a60712db36476b564d842a36272851c29b3ffbbeb3cd381bd6f"
     },
     {
       "id": "ebichu-live",
@@ -296,9 +296,9 @@
       "category": "media",
       "label": "私立恵比寿中学 / メディア",
       "path": "calendar-feeds/ebichu-media-alerts.ics",
-      "count": 60,
+      "count": 61,
       "omittedUnknownDate": 0,
-      "sha256": "891f29567eafe6e8ff9e82a817a0df10598baf7d4ae4e524e1b90f5c32128625"
+      "sha256": "2cb56f9dd5216a1cc25210a3d3e989057b6a5c30cecb7187a734cd48b5a26c0a"
     },
     {
       "id": "ebichu-other",
