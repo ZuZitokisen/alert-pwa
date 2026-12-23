@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-22-kokubo-rirua",
-  "generatedAt": "2026-12-22T13:15:00Z",
+  "version": "official-details-2026-12-23-famien-lifecycle",
+  "generatedAt": "2026-12-23T01:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -32686,17 +32686,22 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "forTUNE music",
-      "note": "公式案内で申込期間を確認。サイン会の開催表記に日付・曜日の不一致があるため開催枠は未掲載。",
-      "evidence": "本人側の公式発表で確認。",
+      "note": "販売元と公式告知で受付を確認。1/20は第1部18:30、第2部21:00。結果は12/24 18:00以降順次、支払い方法選択期限は12/25 23:00。",
+      "evidence": "本人側公式と販売元の受付スケジュールで確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16340/",
       "sources": [
         {
           "url": "https://www.shiritsuebichu.jp/news/16340/",
           "type": "artist_official",
           "checkedAt": "2026-12-19T13:17:06Z"
+        },
+        {
+          "url": "https://www.fortunemusic.jp/ebichu_202702/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T01:15:00Z"
         }
       ],
-      "checkedAt": "2026-12-19T13:17:06Z",
+      "checkedAt": "2026-12-23T01:15:00Z",
       "timings": [
         {
           "label": "抽選受付開始",
@@ -32733,17 +32738,22 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "forTUNE music",
-      "note": "公式案内で申込期間を確認。サイン会の開催表記に日付・曜日の不一致があるため開催枠は未掲載。",
-      "evidence": "本人側の公式発表で確認。",
+      "note": "販売元と公式告知で受付を確認。1/20は第1部18:30、第2部21:00。結果は12/24 18:00以降順次、支払い方法選択期限は12/25 23:00。",
+      "evidence": "本人側公式と販売元の受付スケジュールで確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16340/",
       "sources": [
         {
           "url": "https://www.shiritsuebichu.jp/news/16340/",
           "type": "artist_official",
           "checkedAt": "2026-12-19T13:17:06Z"
+        },
+        {
+          "url": "https://www.fortunemusic.jp/ebichu_202702/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T01:15:00Z"
         }
       ],
-      "checkedAt": "2026-12-19T13:17:06Z",
+      "checkedAt": "2026-12-23T01:15:00Z",
       "timings": [
         {
           "label": "抽選受付開始",
@@ -32780,17 +32790,22 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "forTUNE music",
-      "note": "公式案内で申込期間を確認。サイン会の開催表記に日付・曜日の不一致があるため開催枠は未掲載。",
-      "evidence": "本人側の公式発表で確認。",
+      "note": "販売元と公式告知で受付を確認。1/20は第1部18:30、第2部21:00。結果は1/7 18:00以降順次、支払い方法選択期限は1/8 23:00。",
+      "evidence": "本人側公式と販売元の受付スケジュールで確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16340/",
       "sources": [
         {
           "url": "https://www.shiritsuebichu.jp/news/16340/",
           "type": "artist_official",
           "checkedAt": "2026-12-19T13:17:06Z"
+        },
+        {
+          "url": "https://www.fortunemusic.jp/ebichu_202702/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T01:15:00Z"
         }
       ],
-      "checkedAt": "2026-12-19T13:17:06Z",
+      "checkedAt": "2026-12-23T01:15:00Z",
       "timings": [
         {
           "label": "抽選受付開始",
@@ -32827,17 +32842,22 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "forTUNE music",
-      "note": "公式案内で申込期間を確認。サイン会の開催表記に日付・曜日の不一致があるため開催枠は未掲載。",
-      "evidence": "本人側の公式発表で確認。",
+      "note": "販売元と公式告知で受付を確認。1/20は第1部18:30、第2部21:00。結果は1/7 18:00以降順次、支払い方法選択期限は1/8 23:00。",
+      "evidence": "本人側公式と販売元の受付スケジュールで確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16340/",
       "sources": [
         {
           "url": "https://www.shiritsuebichu.jp/news/16340/",
           "type": "artist_official",
           "checkedAt": "2026-12-19T13:17:06Z"
+        },
+        {
+          "url": "https://www.fortunemusic.jp/ebichu_202702/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T01:15:00Z"
         }
       ],
-      "checkedAt": "2026-12-19T13:17:06Z",
+      "checkedAt": "2026-12-23T01:15:00Z",
       "timings": [
         {
           "label": "抽選受付開始",
@@ -35033,6 +35053,138 @@
       "deadline": null,
       "revision": 1,
       "present": true
+    },
+    {
+      "id": "ebichu-famien-2026-sign-lottery-1-result",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「FAMIEN 2026」オンライン個別サイン会 第1次 当落発表（順次）",
+      "start": "2026-12-24T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "forTUNE music",
+      "note": "18:00以降、メールまたはMy Pageで順次発表。",
+      "evidence": "本人側公式と販売元の受付スケジュールで確認。",
+      "sourceUrl": "https://www.fortunemusic.jp/ebichu_202702/",
+      "sources": [
+        {
+          "url": "https://www.fortunemusic.jp/ebichu_202702/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T01:15:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16340/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T01:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-23T01:15:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-famien-2026-sign-lottery-1"
+    },
+    {
+      "id": "ebichu-famien-2026-sign-lottery-1-payment-selection",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「FAMIEN 2026」オンライン個別サイン会 第1次 支払い方法選択期限",
+      "start": "2026-12-25T23:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "forTUNE music",
+      "note": "当選者のみ。支払い方法と配送先の選択期限。決済方法ごとの入金完了期限とは区別。",
+      "evidence": "本人側公式と販売元の受付スケジュールで確認。",
+      "sourceUrl": "https://www.fortunemusic.jp/ebichu_202702/",
+      "sources": [
+        {
+          "url": "https://www.fortunemusic.jp/ebichu_202702/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T01:15:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16340/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T01:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-23T01:15:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-famien-2026-sign-lottery-1"
+    },
+    {
+      "id": "ebichu-famien-2026-sign-lottery-2-result",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「FAMIEN 2026」オンライン個別サイン会 第2次 当落発表（順次）",
+      "start": "2027-01-07T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "forTUNE music",
+      "note": "18:00以降、メールまたはMy Pageで順次発表。販売元の2027年の受付スケジュールで確認。",
+      "evidence": "本人側公式と販売元の受付スケジュールで確認。",
+      "sourceUrl": "https://www.fortunemusic.jp/ebichu_202702/",
+      "sources": [
+        {
+          "url": "https://www.fortunemusic.jp/ebichu_202702/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T01:15:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16340/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T01:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-23T01:15:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-famien-2026-sign-lottery-2"
+    },
+    {
+      "id": "ebichu-famien-2026-sign-lottery-2-payment-selection",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「FAMIEN 2026」オンライン個別サイン会 第2次 支払い方法選択期限",
+      "start": "2027-01-08T23:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "forTUNE music",
+      "note": "当選者のみ。支払い方法と配送先の選択期限。決済方法ごとの入金完了期限とは区別。",
+      "evidence": "本人側公式と販売元の受付スケジュールで確認。",
+      "sourceUrl": "https://www.fortunemusic.jp/ebichu_202702/",
+      "sources": [
+        {
+          "url": "https://www.fortunemusic.jp/ebichu_202702/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T01:15:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16340/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T01:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-23T01:15:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-famien-2026-sign-lottery-2"
     }
   ],
   "notes": [
