@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-23-tour-mms-sg",
-  "dataGeneratedAt": "2026-12-23T11:15:00Z",
+  "dataVersion": "official-details-2026-12-23-tohoku-straight",
+  "dataGeneratedAt": "2026-12-23T13:18:38.710Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "276c535fcabcb242e661b41bed0c794d1984c2aa6953303ffd3292c96ebeeec0",
+  "inputSha256": "de0034c5bbc14b3c411d6ea68fec0cc975120add8e88aec6425cf17e1c3991e6",
   "feeds": [
     {
       "id": "tokisen-all",
