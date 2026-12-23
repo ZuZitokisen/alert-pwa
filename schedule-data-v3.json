@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-23-tour-mms-sg",
-  "generatedAt": "2026-12-23T11:15:00Z",
+  "version": "official-details-2026-12-23-tohoku-straight",
+  "generatedAt": "2026-12-23T13:18:38.710Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -21564,16 +21564,21 @@
       "source": "curated-calendar",
       "artistId": "straightangeli",
       "title": "【M.M.S】Massive Music Showcase Vol.3",
-      "start": "2027-01-25",
-      "end": null,
+      "start": "2027-01-25T18:00:00+09:00",
+      "end": "2027-01-25T18:25:00+09:00",
       "allDay": false,
       "status": "confirmed",
-      "category": "EVENT",
-      "location": "",
-      "note": "本人公式スケジュールの日付を自動取得。同名公演のRE-GE公式発表では東京・LIQUIDROOM、開場17:00・開演18:00。Straight Angeli側の詳細記事は未取得。https://re-ge.com/news/item-883/",
-      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
-      "sourceUrl": "https://straight-angeli.com/schedule/item-1411/",
+      "category": "LIVE",
+      "location": "東京・LIQUIDROOM",
+      "note": "公演開場17:00・開演18:00。Straight Angeli ライブ18:00〜18:25、特典会18:40〜19:40 会場A。一般12/23 20:00〜1/24 23:59、アップグレード1/18 20:00〜1/24 23:59（先着）。https://w.pia.jp/t/mmsc",
+      "evidence": "本人公式ニュースで出演時間を確認。",
+      "sourceUrl": "https://straight-angeli.com/news/item-1408/",
       "sources": [
+        {
+          "url": "https://straight-angeli.com/news/item-1408/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T13:18:38.710Z"
+        },
         {
           "url": "https://straight-angeli.com/schedule/item-1411/",
           "type": "artist_official",
@@ -21585,8 +21590,19 @@
           "checkedAt": "2026-12-23T11:15:00Z"
         }
       ],
-      "checkedAt": "2026-12-23T11:15:00Z",
-      "timings": [],
+      "checkedAt": "2026-12-23T13:18:38.710Z",
+      "timings": [
+        {
+          "label": "開場",
+          "kind": "doors_open",
+          "at": "2027-01-25T17:00:00+09:00"
+        },
+        {
+          "label": "出演開始",
+          "kind": "event_start",
+          "at": "2027-01-25T18:00:00+09:00"
+        }
+      ],
       "deadline": null,
       "revision": 1,
       "present": true,
@@ -21871,6 +21887,34 @@
         }
       ],
       "groupId": "tokisen-asia-singapore-vip-polaroid"
+    },
+    {
+      "source": "curated-calendar",
+      "end": "2027-01-25T19:40:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "LIQUIDROOM 会場A",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "checkedAt": "2026-12-23T13:18:38.710Z",
+      "evidence": "本人公式発表で確認。",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/news/item-1408/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T13:18:38.710Z"
+        }
+      ],
+      "id": "straightangeli-mms-vol3-benefit-20270125",
+      "artistId": "straightangeli",
+      "title": "M.M.S Vol.3 Straight Angeli 特典会",
+      "start": "2027-01-25T18:40:00+09:00",
+      "note": "ライブ18:00〜18:25。",
+      "sourceUrl": "https://straight-angeli.com/news/item-1408/",
+      "groupId": "straightangeli-hourly-official-item-1411"
     }
   ],
   "notes": [
