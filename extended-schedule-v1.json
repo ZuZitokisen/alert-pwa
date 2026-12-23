@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T09:16:00Z",
+  "generatedAt": "2026-12-23T11:15:00Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -5578,6 +5578,19 @@
       "note": "本人公式スケジュールの検索掲載および段原瑠々公式ブログで告知。番組全体の生放送枠。タイムテーブル12/31正午発表予定。放送局公式 https://topics.tbs.co.jp/article/detail/?id=23333　本人公式ブログ https://ameblo.jp/juicejuice-official/entry-12988155205.html",
       "sourceUrl": "https://helloproject.com/juicejuice/schedule/",
       "checkedAt": "2026-12-23T09:16:00Z"
+    },
+    {
+      "id": "monaki-loveit-20261224",
+      "artistId": "monaki",
+      "title": "TBS「ラヴィット！」モナキ生出演",
+      "start": "2026-12-24T08:00:00+09:00",
+      "end": null,
+      "category": "TV",
+      "status": "confirmed",
+      "location": "TBS",
+      "note": "番組開始8:00。個別出演・終了時刻は本人公式未記載。",
+      "sourceUrl": "https://monaki.jp/news/detail/100468",
+      "checkedAt": "2026-12-23T11:15:00Z"
     }
   ]
 }
