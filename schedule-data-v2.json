@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-23-momoiro-yuno-goods",
-  "generatedAt": "2026-12-23T05:15:00Z",
+  "version": "official-yokohama-fc-second-2026-12-23",
+  "generatedAt": "2026-12-23T07:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -19160,6 +19160,118 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-momoiro-utagassen-20261231"
+    },
+    {
+      "id": "tokisen-yokohama-stadium-fc-second-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "横浜スタジアム FC2次先行抽選 受付開始",
+      "start": "2026-12-23T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "4/24・25、指定席・着席指定席13,000円、各公演4枚まで。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59。公式ニュースでは当落発表の時刻は明示されていない。申込：https://toki-sen.com/contents/1140828",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1140837?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1140837?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T07:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-23T07:15:00Z",
+      "timings": [],
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-yokohama-stadium-fc-second"
+    },
+    {
+      "id": "tokisen-yokohama-stadium-fc-second-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "横浜スタジアム FC2次先行抽選 受付締切",
+      "start": "2027-01-05T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "4/24・25、指定席・着席指定席13,000円、各公演4枚まで。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59。公式ニュースでは当落発表の時刻は明示されていない。申込：https://toki-sen.com/contents/1140828",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1140837?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1140837?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T07:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-23T07:15:00Z",
+      "timings": [],
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-yokohama-stadium-fc-second"
+    },
+    {
+      "id": "tokisen-yokohama-stadium-fc-second-pay-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "横浜スタジアム FC2次先行 当選分の入金期間開始",
+      "start": "2027-01-09T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "4/24・25、指定席・着席指定席13,000円、各公演4枚まで。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59。公式ニュースでは当落発表の時刻は明示されていない。申込：https://toki-sen.com/contents/1140828",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1140837?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1140837?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T07:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-23T07:15:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-yokohama-stadium-fc-second"
+    },
+    {
+      "id": "tokisen-yokohama-stadium-fc-second-pay-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "横浜スタジアム FC2次先行 当選分の入金締切",
+      "start": "2027-01-13T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "4/24・25、指定席・着席指定席13,000円、各公演4枚まで。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59。公式ニュースでは当落発表の時刻は明示されていない。申込：https://toki-sen.com/contents/1140828",
+      "evidence": "アーティスト公式ニュースで確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1140837?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1140837?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T07:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-23T07:15:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-yokohama-stadium-fc-second"
     }
   ],
   "notes": [
