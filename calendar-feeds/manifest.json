@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-23-famien-lifecycle",
-  "dataGeneratedAt": "2026-12-23T01:15:00Z",
+  "dataVersion": "official-details-2026-12-23-mayama-stream",
+  "dataGeneratedAt": "2026-12-23T03:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "fd6ef92f88b2cb8b520626ab3bd27043985b8ec42a6e797681217e5b1e7031ad",
+  "inputSha256": "616b3238212e847ff6c3b5020f00d793fbc088f0f4cd0d33b16cb9d6a5177f7c",
   "feeds": [
     {
       "id": "tokisen-all",

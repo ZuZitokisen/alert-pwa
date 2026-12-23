@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-23-famien-lifecycle",
-  "generatedAt": "2026-12-23T01:15:00Z",
+  "version": "official-details-2026-12-23-mayama-stream",
+  "generatedAt": "2026-12-23T03:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -31256,6 +31256,33 @@
       "revision": 1,
       "present": true,
       "groupId": "ebichu-famien-2026-sign-lottery-2"
+    },
+    {
+      "id": "ebichu-mayama-anime300-20261223",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "真山りかのアニメ300％",
+      "start": "2026-12-23T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "ニコニコ生放送",
+      "note": "真山りか出演。終了時刻未発表。番組 https://ch.nicovideo.jp/mayama300",
+      "evidence": "私立恵比寿中学公式の個別スケジュールで確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/97515/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97515/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T03:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-23T03:15:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [
