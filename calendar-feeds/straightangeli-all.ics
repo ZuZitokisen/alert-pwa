@@ -665,22 +665,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-af03f75235af360dd4aa54f2f36a18deca5f52c7e98b155f1914fe712fbc3
  82d@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261223T111500Z
+DTSTAMP:20261223T131838Z
 CREATED:20261223T101603Z
-LAST-MODIFIED:20261223T111500Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270125
-SUMMARY:【M.M.S】Massive Music Showcase Vol.3（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n本人公式スケジュールの日付を自動取得。同名公演
- のRE-GE公式発表では東京・LIQUIDROOM、開場17:00・開演18:00
- 。Straight Angeli側の詳細記事は未取得。https://re-ge.com/news/
- item-883/\n本人公式スケジュール詳細のイベント日付属性
- ・見出し・カテゴリ。公開日を開催日として使用して
- いません。\nhttps://re-ge.com/news/item-883/\nhttps://straight-angeli
- .com/schedule/item-1411/
-LOCATION:
-URL:https://straight-angeli.com/schedule/item-1411/
+LAST-MODIFIED:20261223T131838Z
+SEQUENCE:2
+DTSTART:20270125T090000Z
+DTEND:20270125T092500Z
+SUMMARY:【M.M.S】Massive Music Showcase Vol.3
+DESCRIPTION:公演開場17:00・開演18:00。Straight Angeli ライブ18:0
+ 0〜18:25、特典会18:40〜19:40 会場A。一般12/23 20:00〜1/24 23:5
+ 9、アップグレード1/18 20:00〜1/24 23:59（先着）。https://w.p
+ ia.jp/t/mmsc\n本人公式ニュースで出演時間を確認。\nhttps:/
+ /re-ge.com/news/item-883/\nhttps://straight-angeli.com/news/item-1408/\nht
+ tps://straight-angeli.com/schedule/item-1411/
+LOCATION:東京・LIQUIDROOM
+URL:https://straight-angeli.com/news/item-1408/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -719,6 +718,23 @@ DESCRIPTION:公式表記は1月5日(火)深夜。新曲がEDテーマに採
  nhttps://straight-angeli.com/news/item-1372/
 LOCATION:テレ東系列
 URL:https://straight-angeli.com/news/item-1372/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-3902f8b3d9db677680082ed1ce13638064069c78df7f63c6a2d00a11a399c
+ 52c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T131838Z
+CREATED:20261223T131838Z
+LAST-MODIFIED:20261223T131838Z
+SEQUENCE:0
+DTSTART:20270125T094000Z
+DTEND:20270125T104000Z
+SUMMARY:M.M.S Vol.3 Straight Angeli 特典会
+DESCRIPTION:ライブ18:00〜18:25。\n本人公式発表で確認。\nhttp
+ s://straight-angeli.com/news/item-1408/
+LOCATION:LIQUIDROOM 会場A
+URL:https://straight-angeli.com/news/item-1408/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

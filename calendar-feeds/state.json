@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-23-tour-mms-sg",
-  "dataGeneratedAt": "2026-12-23T11:15:00Z",
-  "inputSha256": "ad13e9456ea5c95af167f0d8622d4496268c9660b0010b4429d2fabec5aa53cd",
+  "dataVersion": "official-details-2026-12-23-tohoku-straight",
+  "dataGeneratedAt": "2026-12-23T13:18:38.710Z",
+  "inputSha256": "2f1241916080ad793c2c70ade2ba755a144c4c3a2f0aac28735ffb903509ada2",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -16797,24 +16797,25 @@
         "id": "straightangeli-hourly-official-item-1411",
         "category": "live",
         "title": "【M.M.S】Massive Music Showcase Vol.3",
-        "start": "2027-01-25",
-        "end": null,
+        "start": "2027-01-25T18:00:00+09:00",
+        "end": "2027-01-25T18:25:00+09:00",
         "allDay": false,
-        "location": "",
-        "publicNote": "本人公式スケジュールの日付を自動取得。同名公演のRE-GE公式発表では東京・LIQUIDROOM、開場17:00・開演18:00。Straight Angeli側の詳細記事は未取得。https://re-ge.com/news/item-883/\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "location": "東京・LIQUIDROOM",
+        "publicNote": "公演開場17:00・開演18:00。Straight Angeli ライブ18:00〜18:25、特典会18:40〜19:40 会場A。一般12/23 20:00〜1/24 23:59、アップグレード1/18 20:00〜1/24 23:59（先着）。https://w.pia.jp/t/mmsc\n本人公式ニュースで出演時間を確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://re-ge.com/news/item-883/",
+          "https://straight-angeli.com/news/item-1408/",
           "https://straight-angeli.com/schedule/item-1411/"
         ],
-        "sourceUrl": "https://straight-angeli.com/schedule/item-1411/"
+        "sourceUrl": "https://straight-angeli.com/news/item-1408/"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-23T10:16:03.521Z",
-      "modified": "2026-12-23T11:15:00Z",
+      "modified": "2026-12-23T13:18:38.710Z",
       "lastTiming": {
-        "start": "2027-01-25",
-        "end": null,
+        "start": "2027-01-25T18:00:00+09:00",
+        "end": "2027-01-25T18:25:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -16888,6 +16889,38 @@
       "memberships": [
         "straightangeli-all",
         "straightangeli-media"
+      ]
+    },
+    {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-mms-vol3-benefit-20270125\"]",
+      "uid": "public-v1-3902f8b3d9db677680082ed1ce13638064069c78df7f63c6a2d00a11a399c52c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-mms-vol3-benefit-20270125",
+        "category": "benefit",
+        "title": "M.M.S Vol.3 Straight Angeli 特典会",
+        "start": "2027-01-25T18:40:00+09:00",
+        "end": "2027-01-25T19:40:00+09:00",
+        "allDay": false,
+        "location": "LIQUIDROOM 会場A",
+        "publicNote": "ライブ18:00〜18:25。\n本人公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://straight-angeli.com/news/item-1408/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T13:18:38.710Z",
+      "modified": "2026-12-23T13:18:38.710Z",
+      "lastTiming": {
+        "start": "2027-01-25T18:40:00+09:00",
+        "end": "2027-01-25T19:40:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-benefit"
       ]
     },
     {
@@ -17694,6 +17727,70 @@
       "memberships": [
         "straightangeli-all",
         "straightangeli-media"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-afterparty-goods-2026-12-26\"]",
+      "uid": "public-v1-4628737e4380b58e7434fff2a6ac291603d831ca9eb44a7d9d5c05cbcc44d1f6@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-afterparty-goods-2026-12-26",
+        "category": "benefit",
+        "title": "いぎなりアリーナ 仙台後夜特典会 当日物販開始",
+        "start": "2026-12-26T10:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イベントホール松栄",
+        "publicNote": "10:00開場。生写真3セット3,000円で特典券1枚。なくなり次第終了。優先チケットなしでも現地購入で特典会参加可、優先列の後に案内。\n本人公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140387"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T13:18:38.710Z",
+      "modified": "2026-12-23T13:18:38.710Z",
+      "lastTiming": {
+        "start": "2026-12-26T10:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-afterparty-goods-2026-12-27\"]",
+      "uid": "public-v1-cb5556beee0d6b0aadcc73449b54aff83dea1118da643461f289395c452314b1@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-afterparty-goods-2026-12-27",
+        "category": "benefit",
+        "title": "いぎなりアリーナ 東京後夜特典会 当日物販開始",
+        "start": "2026-12-27T10:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "TFTホール500",
+        "publicNote": "10:00開場。生写真3セット3,000円で特典券1枚。なくなり次第終了。優先チケットなしでも現地購入で特典会参加可、優先列の後に案内。\n本人公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1140387"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T13:18:38.710Z",
+      "modified": "2026-12-23T13:18:38.710Z",
+      "lastTiming": {
+        "start": "2026-12-27T10:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
       ]
     },
     {
@@ -20151,6 +20248,38 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-koshien-ome-20270221\"]",
+      "uid": "public-v1-64576a4f2381ff008e0400e04359334c6657d0fc4bc20c5ad3809c804889829e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-koshien-ome-20270221",
+        "category": "live",
+        "title": "優勝おめでとうイベント2026",
+        "start": "2027-02-21",
+        "end": null,
+        "allDay": false,
+        "location": "和歌山城ホール 小ホール",
+        "publicNote": "2回公演予定。開演・受付詳細は後日発表。\n本人公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/pages/koshien_ome"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T13:18:38.710Z",
+      "modified": "2026-12-23T13:18:38.710Z",
+      "lastTiming": {
+        "start": "2027-02-21",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-letter-eligibility-20261123\"]",
       "uid": "public-v1-95a68cdc0d669736028edafb94b3fd1cfedbe4b7f337eb503e56bf83e09f7aba@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -20927,6 +21056,38 @@
       "memberships": [
         "tohokusan-all",
         "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-tachibana-110-campaign-20270108\"]",
+      "uid": "public-v1-57d738f896171c3283f64e03e7230a77492703fdb095b97125a35acdc0f9786f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-tachibana-110-campaign-20270108",
+        "category": "live",
+        "title": "橘花怜「110番の日」一日警察署長 広報キャンペーン",
+        "start": "2027-01-08T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "仙台 AER アトリウム・広場",
+        "publicNote": "15時開始、おおむね40分の予定。終了時刻は目安。\n本人公式発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1141155"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T13:18:38.710Z",
+      "modified": "2026-12-23T13:18:38.710Z",
+      "lastTiming": {
+        "start": "2027-01-08T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
       ]
     },
     {
@@ -33234,5 +33395,5 @@
       ]
     }
   ],
-  "integritySha256": "5e17952f5456e4615867f86c8fa29440088cc23f8bf2ebec57b344ea126fbc3d"
+  "integritySha256": "15220cd4dca9e350299cd4a0b55c90128abe2f45095d743fdc2f9fe4e55d15b1"
 }

@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-23-tour-mms-sg",
-  "dataGeneratedAt": "2026-12-23T11:15:00Z",
+  "dataVersion": "official-details-2026-12-23-tohoku-straight",
+  "dataGeneratedAt": "2026-12-23T13:18:38.710Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "376ad6b652db5f4b49a75ec24a56f621e1d49ca8a13105b1d2c09cc080950f9c",
+  "inputSha256": "e85becd938c66043ab9bbaa70b0b62ee16dbb60cfdda46262fff13cbdaae90a4",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all.ics",
-      "count": 58,
+      "count": 59,
       "omittedUnknownDate": 0,
-      "sha256": "e05899451efd7b162d90d7b15d47db12033f55a9576d106709fd47a19f089ca2"
+      "sha256": "774dbe2b2fb53fc8c44cde9e6972233e40bd1750cbc96dcc969f7eb95ff7ffaa"
     },
     {
       "id": "straightangeli-live",
@@ -128,7 +128,7 @@
       "path": "calendar-feeds/straightangeli-live.ics",
       "count": 14,
       "omittedUnknownDate": 0,
-      "sha256": "5b5136b918d5b0a00c644b2837c45f57eea6c0b45a064adca6cad04b97486ef5"
+      "sha256": "103127a6eb7418b42fd762533b20d234575ea3e8e520a9b8713b0d78b1d74d63"
     },
     {
       "id": "straightangeli-benefit",
@@ -136,9 +136,9 @@
       "category": "benefit",
       "label": "Straight Angeli / 特典会・応募",
       "path": "calendar-feeds/straightangeli-benefit.ics",
-      "count": 17,
+      "count": 18,
       "omittedUnknownDate": 0,
-      "sha256": "8cda994e67924fcd32ce8e5d9b0b841fe9512e1b9d5185e198dba1943af52f51"
+      "sha256": "756711ea40c942b3ceb0e87d1e8bf930d5b80ba16938ac8e390ed946e35e07d6"
     },
     {
       "id": "straightangeli-media",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all.ics",
-      "count": 111,
+      "count": 115,
       "omittedUnknownDate": 0,
-      "sha256": "507cba15dd347ad5c4c262f79d7a1361ec927577dc91b15056d3a4c8287071c5"
+      "sha256": "3970e060cf8c2030dd030af88185cdf845861dfd343a52429796e1ee65b15c86"
     },
     {
       "id": "tohokusan-live",
@@ -226,9 +226,9 @@
       "category": "live",
       "label": "いぎなり東北産 / ライブ・イベント",
       "path": "calendar-feeds/tohokusan-live.ics",
-      "count": 44,
+      "count": 46,
       "omittedUnknownDate": 0,
-      "sha256": "43a61fc0f3628e19c3ea669f2d1f8e73f10fc5e4a2a1729650c8514a38735379"
+      "sha256": "e7ab429818125e15fe45375a75586690029d96597112a33b7fb82178e3d51466"
     },
     {
       "id": "tohokusan-benefit",
@@ -236,9 +236,9 @@
       "category": "benefit",
       "label": "いぎなり東北産 / 特典会・応募",
       "path": "calendar-feeds/tohokusan-benefit.ics",
-      "count": 37,
+      "count": 39,
       "omittedUnknownDate": 0,
-      "sha256": "c3382515863936b030a3769a7b43998be19927dba7823046226d8edf2be4868c"
+      "sha256": "d15a42a794f1d2646fb53cd7b56acdbfdb236ff05b30b0aee5734eb69071e940"
     },
     {
       "id": "tohokusan-media",
