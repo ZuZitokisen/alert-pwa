@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-23-momoiro-yuno-goods",
-  "dataGeneratedAt": "2026-12-23T05:15:00Z",
-  "inputSha256": "fd63571ee55b448549a5868b8c9f3726de1be41777b65c420d6ad01816be45ab",
+  "dataVersion": "official-yokohama-fc-second-2026-12-23",
+  "dataGeneratedAt": "2026-12-23T07:15:00Z",
+  "inputSha256": "bb09ac9749b25cc778d59491851b739d5c73301c93adab48d7109a343a93fb8d",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -32684,7 +32684,135 @@
         "tokisen-all",
         "tokisen-benefit"
       ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-yokohama-stadium-fc-second-close\"]",
+      "uid": "public-v1-8182433dd8cb62e0bca7fe5961c92ba646064ed6d481d974dff6b286352afd14@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-yokohama-stadium-fc-second-close",
+        "category": "benefit",
+        "title": "横浜スタジアム FC2次先行抽選 受付締切",
+        "start": "2027-01-05T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "4/24・25、指定席・着席指定席13,000円、各公演4枚まで。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59。公式ニュースでは当落発表の時刻は明示されていない。申込：https://toki-sen.com/contents/1140828\nアーティスト公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140837?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T07:15:00Z",
+      "modified": "2026-12-23T07:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-05T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-yokohama-stadium-fc-second-open\"]",
+      "uid": "public-v1-c9667e5015805b80b914cb3dd4979f53a14d9d5db618365a7c85bac9a04dd73e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-yokohama-stadium-fc-second-open",
+        "category": "benefit",
+        "title": "横浜スタジアム FC2次先行抽選 受付開始",
+        "start": "2026-12-23T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "4/24・25、指定席・着席指定席13,000円、各公演4枚まで。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59。公式ニュースでは当落発表の時刻は明示されていない。申込：https://toki-sen.com/contents/1140828\nアーティスト公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140837?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T07:15:00Z",
+      "modified": "2026-12-23T07:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-23T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-yokohama-stadium-fc-second-pay-close\"]",
+      "uid": "public-v1-8738922370f20281dcc54cbf4303d14dc555d0ce6629ae5390eb33723c8e849e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-yokohama-stadium-fc-second-pay-close",
+        "category": "benefit",
+        "title": "横浜スタジアム FC2次先行 当選分の入金締切",
+        "start": "2027-01-13T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "4/24・25、指定席・着席指定席13,000円、各公演4枚まで。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59。公式ニュースでは当落発表の時刻は明示されていない。申込：https://toki-sen.com/contents/1140828\nアーティスト公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140837?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T07:15:00Z",
+      "modified": "2026-12-23T07:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-13T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-yokohama-stadium-fc-second-pay-open\"]",
+      "uid": "public-v1-c54ea7d6a1e76dd91e91ce8bd09390bb8171cc474dd0344c51c849254846d4d7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-yokohama-stadium-fc-second-pay-open",
+        "category": "benefit",
+        "title": "横浜スタジアム FC2次先行 当選分の入金期間開始",
+        "start": "2027-01-09T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "4/24・25、指定席・着席指定席13,000円、各公演4枚まで。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59。公式ニュースでは当落発表の時刻は明示されていない。申込：https://toki-sen.com/contents/1140828\nアーティスト公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140837?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T07:15:00Z",
+      "modified": "2026-12-23T07:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-09T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
     }
   ],
-  "integritySha256": "39bd22de088b29fc8cf9ab3b2dd627d18315b08d9d9efbb2e0d33581ecb62881"
+  "integritySha256": "4a3e5b4f10a0a535e1a78943d198c190e13b17d60c1cfebc264922f4bc528e70"
 }
