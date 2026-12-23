@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T05:15:00Z",
+  "generatedAt": "2026-12-23T09:16:00Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -5487,6 +5487,97 @@
       "end": null,
       "status": "confirmed",
       "checkedAt": "2026-12-23T05:15:00Z"
+    },
+    {
+      "id": "juicejuice-nonstop-kayousai-20261223",
+      "artistId": "juicejuice",
+      "title": "フジテレビ「ノンストップ！」歌謡祭",
+      "start": "2026-12-23T09:00:00+09:00",
+      "end": "2026-12-23T11:30:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "フジテレビ",
+      "note": "番組全体の生放送枠。個別歌唱時刻未発表。放送局公式 https://www.fujitv.co.jp/nonstop/kayousai/",
+      "sourceUrl": "https://helloproject.com/juicejuice/",
+      "checkedAt": "2026-12-23T09:16:00Z"
+    },
+    {
+      "id": "juicejuice-music-station-super-live-20261225",
+      "artistId": "juicejuice",
+      "title": "テレビ朝日「ミュージックステーション SUPER LIVE 2026」",
+      "start": "2026-12-25T16:30:00+09:00",
+      "end": "2026-12-25T23:10:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "テレビ朝日系",
+      "note": "番組全体の生放送枠。個別出演時刻未発表。 https://post.tv-asahi.co.jp/post-905110/",
+      "sourceUrl": "https://helloproject.com/juicejuice/",
+      "checkedAt": "2026-12-23T09:16:00Z"
+    },
+    {
+      "id": "juicejuice-gift-digest-20261226",
+      "artistId": "juicejuice",
+      "title": "とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト",
+      "start": "2026-12-26T00:40:00+09:00",
+      "end": "2026-12-26T02:00:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "テレビ朝日",
+      "note": "12/25深夜24:40〜26:00、実日付12/26。関東地区のみ。放送後TVer・ABEMA・テレ朝動画無料見逃し予定（終了日時未発表）。主催者公式 https://gift-idol.jp/special.html",
+      "sourceUrl": "https://helloproject.com/juicejuice/",
+      "checkedAt": "2026-12-23T09:16:00Z"
+    },
+    {
+      "id": "morningmusume-gift-digest-20261226",
+      "artistId": "morningmusume",
+      "title": "とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト",
+      "start": "2026-12-26T00:40:00+09:00",
+      "end": "2026-12-26T02:00:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "テレビ朝日",
+      "note": "12/25深夜24:40〜26:00、実日付12/26。関東地区のみ。放送後TVer・ABEMA・テレ朝動画無料見逃し予定（終了日時未発表）。主催者公式 https://gift-idol.jp/special.html",
+      "sourceUrl": "https://helloproject.com/morningmusume/",
+      "checkedAt": "2026-12-23T09:16:00Z"
+    },
+    {
+      "id": "juicejuice-endo-bokuao-radio-20261226",
+      "artistId": "juicejuice",
+      "title": "ニッポン放送「僕が見たかった青空 君と奏でるラジオ」遠藤彩加里",
+      "start": "2026-12-26T21:40:00+09:00",
+      "end": "2026-12-26T22:00:00+09:00",
+      "category": "RADIO",
+      "status": "confirmed",
+      "location": "ニッポン放送",
+      "note": "本人公式の個別枠とカレンダーリンクの日付を確認。",
+      "sourceUrl": "https://helloproject.com/juicejuice/",
+      "checkedAt": "2026-12-23T09:16:00Z"
+    },
+    {
+      "id": "juicejuice-inoue-ohasta-20261228",
+      "artistId": "juicejuice",
+      "title": "テレビ東京「おはスタ」30周年特番 井上玲音",
+      "start": "2026-12-28T08:00:00+09:00",
+      "end": "2026-12-28T09:00:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "テレビ東京系",
+      "note": "本人公式スケジュールおよび制作会社発表で確認。 https://prtimes.jp/main/html/rd/p/000002102.000002610.html",
+      "sourceUrl": "https://helloproject.com/juicejuice/",
+      "checkedAt": "2026-12-23T09:16:00Z"
+    },
+    {
+      "id": "juicejuice-cdtv-countdown-20261231",
+      "artistId": "juicejuice",
+      "title": "CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027",
+      "start": "2026-12-31T23:45:00+09:00",
+      "end": "2027-01-01T05:00:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "TBS系",
+      "note": "本人公式スケジュールの検索掲載および段原瑠々公式ブログで告知。番組全体の生放送枠。タイムテーブル12/31正午発表予定。放送局公式 https://topics.tbs.co.jp/article/detail/?id=23333　本人公式ブログ https://ameblo.jp/juicejuice-official/entry-12988155205.html",
+      "sourceUrl": "https://helloproject.com/juicejuice/schedule/",
+      "checkedAt": "2026-12-23T09:16:00Z"
     }
   ]
 }
