@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-22-kokubo-rirua",
-  "dataGeneratedAt": "2026-12-22T13:15:00Z",
+  "dataVersion": "official-details-2026-12-23-famien-lifecycle",
+  "dataGeneratedAt": "2026-12-23T01:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "d3e4ef9dbc6b409d10bf32310cd50c8f57efb1a0398ed803101167deb94809ab",
+  "inputSha256": "3ef6d527f61930570b88da3f8a52290a06b77f15d7bcee0e15b5fc4bfc67faad",
   "feeds": [
     {
       "id": "tokisen-all",

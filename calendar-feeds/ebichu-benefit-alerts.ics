@@ -91,17 +91,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-411daa438fe7596e16573344d3f75f67fa83dc2a6fadeb9b82015011cbc20
  27d@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T131706Z
+DTSTAMP:20261223T011500Z
 CREATED:20261219T131706Z
-LAST-MODIFIED:20261219T131706Z
-SEQUENCE:0
+LAST-MODIFIED:20261223T011500Z
+SEQUENCE:1
 DTSTART:20261224T050000Z
 SUMMARY:「FAMIEN 2026」オンライン個別サイン会 第1次抽選受
  付締切
-DESCRIPTION:公式案内で申込期間を確認。サイン会の開催表
- 記に日付・曜日の不一致があるため開催枠は未掲載。\n
- 本人側の公式発表で確認。\nhttps://www.shiritsuebichu.jp/news/1
- 6340/
+DESCRIPTION:販売元と公式告知で受付を確認。1/20は第1部18:3
+ 0、第2部21:00。結果は12/24 18:00以降順次、支払い方法選
+ 択期限は12/25 23:00。\n本人側公式と販売元の受付スケジ
+ ュールで確認。\nhttps://www.fortunemusic.jp/ebichu_202702/\nhttps:/
+ /www.shiritsuebichu.jp/news/16340/
 LOCATION:forTUNE music
 URL:https://www.shiritsuebichu.jp/news/16340/
 STATUS:CONFIRMED
@@ -120,19 +121,82 @@ DESCRIPTION:「FAMIEN 2026」オンライン個別サイン会 第1次抽
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-f9f37605a7e4bc4a64c7fd76caee1f5162891818309740deab66156dd7c9a
+ 7e7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T011500Z
+CREATED:20261223T011500Z
+LAST-MODIFIED:20261223T011500Z
+SEQUENCE:0
+DTSTART:20261225T140000Z
+SUMMARY:「FAMIEN 2026」オンライン個別サイン会 第1次 支払
+ い方法選択期限
+DESCRIPTION:当選者のみ。支払い方法と配送先の選択期限。
+ 決済方法ごとの入金完了期限とは区別。\n本人側公式と
+ 販売元の受付スケジュールで確認。\nhttps://www.fortunemusic
+ .jp/ebichu_202702/\nhttps://www.shiritsuebichu.jp/news/16340/
+LOCATION:forTUNE music
+URL:https://www.fortunemusic.jp/ebichu_202702/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:「FAMIEN 2026」オンライン個別サイン会 第1次 支
+ 払い方法選択期限
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「FAMIEN 2026」オンライン個別サイン会 第1次 支
+ 払い方法選択期限
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-6db0a343b19858680668a212dd1cdab1a75b931803b48df626f132b16c007
+ c99@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T011500Z
+CREATED:20261223T011500Z
+LAST-MODIFIED:20261223T011500Z
+SEQUENCE:0
+DTSTART:20261224T090000Z
+SUMMARY:「FAMIEN 2026」オンライン個別サイン会 第1次 当落
+ 発表（順次）
+DESCRIPTION:18:00以降、メールまたはMy Pageで順次発表。\n本
+ 人側公式と販売元の受付スケジュールで確認。\nhttps://w
+ ww.fortunemusic.jp/ebichu_202702/\nhttps://www.shiritsuebichu.jp/news/1634
+ 0/
+LOCATION:forTUNE music
+URL:https://www.fortunemusic.jp/ebichu_202702/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10H
+DESCRIPTION:「FAMIEN 2026」オンライン個別サイン会 第1次 当
+ 落発表（順次）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「FAMIEN 2026」オンライン個別サイン会 第1次 当
+ 落発表（順次）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b0e9740be0fbf6da136312fcf283ea59b67afd371aeadead59b51c8dbd2c7
  071@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T131706Z
+DTSTAMP:20261223T011500Z
 CREATED:20261219T131706Z
-LAST-MODIFIED:20261219T131706Z
-SEQUENCE:0
+LAST-MODIFIED:20261223T011500Z
+SEQUENCE:1
 DTSTART:20261222T090000Z
 SUMMARY:「FAMIEN 2026」オンライン個別サイン会 第1次抽選受
  付開始
-DESCRIPTION:公式案内で申込期間を確認。サイン会の開催表
- 記に日付・曜日の不一致があるため開催枠は未掲載。\n
- 本人側の公式発表で確認。\nhttps://www.shiritsuebichu.jp/news/1
- 6340/
+DESCRIPTION:販売元と公式告知で受付を確認。1/20は第1部18:3
+ 0、第2部21:00。結果は12/24 18:00以降順次、支払い方法選
+ 択期限は12/25 23:00。\n本人側公式と販売元の受付スケジ
+ ュールで確認。\nhttps://www.fortunemusic.jp/ebichu_202702/\nhttps:/
+ /www.shiritsuebichu.jp/news/16340/
 LOCATION:forTUNE music
 URL:https://www.shiritsuebichu.jp/news/16340/
 STATUS:CONFIRMED
@@ -153,17 +217,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-a8563f19d1b894a93010795c47431eca2e4aaedc614dec99b6c60d01d469e
  a67@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T131706Z
+DTSTAMP:20261223T011500Z
 CREATED:20261219T131706Z
-LAST-MODIFIED:20261219T131706Z
-SEQUENCE:0
+LAST-MODIFIED:20261223T011500Z
+SEQUENCE:1
 DTSTART:20270107T050000Z
 SUMMARY:「FAMIEN 2026」オンライン個別サイン会 第2次抽選受
  付締切
-DESCRIPTION:公式案内で申込期間を確認。サイン会の開催表
- 記に日付・曜日の不一致があるため開催枠は未掲載。\n
- 本人側の公式発表で確認。\nhttps://www.shiritsuebichu.jp/news/1
- 6340/
+DESCRIPTION:販売元と公式告知で受付を確認。1/20は第1部18:3
+ 0、第2部21:00。結果は1/7 18:00以降順次、支払い方法選択
+ 期限は1/8 23:00。\n本人側公式と販売元の受付スケジュー
+ ルで確認。\nhttps://www.fortunemusic.jp/ebichu_202702/\nhttps://www.s
+ hiritsuebichu.jp/news/16340/
 LOCATION:forTUNE music
 URL:https://www.shiritsuebichu.jp/news/16340/
 STATUS:CONFIRMED
@@ -182,19 +247,82 @@ DESCRIPTION:「FAMIEN 2026」オンライン個別サイン会 第2次抽
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-99b863ffc46deb27c7ff4325b20202eb2503a691e224c87bda7819ffd5717
+ f5a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T011500Z
+CREATED:20261223T011500Z
+LAST-MODIFIED:20261223T011500Z
+SEQUENCE:0
+DTSTART:20270108T140000Z
+SUMMARY:「FAMIEN 2026」オンライン個別サイン会 第2次 支払
+ い方法選択期限
+DESCRIPTION:当選者のみ。支払い方法と配送先の選択期限。
+ 決済方法ごとの入金完了期限とは区別。\n本人側公式と
+ 販売元の受付スケジュールで確認。\nhttps://www.fortunemusic
+ .jp/ebichu_202702/\nhttps://www.shiritsuebichu.jp/news/16340/
+LOCATION:forTUNE music
+URL:https://www.fortunemusic.jp/ebichu_202702/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:「FAMIEN 2026」オンライン個別サイン会 第2次 支
+ 払い方法選択期限
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「FAMIEN 2026」オンライン個別サイン会 第2次 支
+ 払い方法選択期限
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-662ff39dbe7d65a1828f97beca42db914aa42a7502f0b209eaf1ae9c56757
+ 48c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T011500Z
+CREATED:20261223T011500Z
+LAST-MODIFIED:20261223T011500Z
+SEQUENCE:0
+DTSTART:20270107T090000Z
+SUMMARY:「FAMIEN 2026」オンライン個別サイン会 第2次 当落
+ 発表（順次）
+DESCRIPTION:18:00以降、メールまたはMy Pageで順次発表。販売
+ 元の2027年の受付スケジュールで確認。\n本人側公式と
+ 販売元の受付スケジュールで確認。\nhttps://www.fortunemusic
+ .jp/ebichu_202702/\nhttps://www.shiritsuebichu.jp/news/16340/
+LOCATION:forTUNE music
+URL:https://www.fortunemusic.jp/ebichu_202702/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10H
+DESCRIPTION:「FAMIEN 2026」オンライン個別サイン会 第2次 当
+ 落発表（順次）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「FAMIEN 2026」オンライン個別サイン会 第2次 当
+ 落発表（順次）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-4aaf7e846af79d6a17cca6f147865a6ca93ba4fa8be3a6af7346c94fbc0ef
  963@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T131706Z
+DTSTAMP:20261223T011500Z
 CREATED:20261219T131706Z
-LAST-MODIFIED:20261219T131706Z
-SEQUENCE:0
+LAST-MODIFIED:20261223T011500Z
+SEQUENCE:1
 DTSTART:20270105T090000Z
 SUMMARY:「FAMIEN 2026」オンライン個別サイン会 第2次抽選受
  付開始
-DESCRIPTION:公式案内で申込期間を確認。サイン会の開催表
- 記に日付・曜日の不一致があるため開催枠は未掲載。\n
- 本人側の公式発表で確認。\nhttps://www.shiritsuebichu.jp/news/1
- 6340/
+DESCRIPTION:販売元と公式告知で受付を確認。1/20は第1部18:3
+ 0、第2部21:00。結果は1/7 18:00以降順次、支払い方法選択
+ 期限は1/8 23:00。\n本人側公式と販売元の受付スケジュー
+ ルで確認。\nhttps://www.fortunemusic.jp/ebichu_202702/\nhttps://www.s
+ hiritsuebichu.jp/news/16340/
 LOCATION:forTUNE music
 URL:https://www.shiritsuebichu.jp/news/16340/
 STATUS:CONFIRMED
