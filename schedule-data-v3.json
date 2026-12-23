@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-yokohama-fc-second-2026-12-23",
-  "generatedAt": "2026-12-23T07:15:00Z",
+  "version": "hourly-2026-12-23T10:16:03.521Z",
+  "generatedAt": "2026-12-23T10:16:03.521Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -21509,6 +21509,62 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-yokohama-stadium-fc-second"
+    },
+    {
+      "id": "re-ge-hourly-official-item-885",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "【M.M.S】Massive Music Showcase Vol.3",
+      "start": "2027-01-25",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://re-ge.com/schedule/item-885/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/schedule/item-885/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T10:16:03.521Z"
+        }
+      ],
+      "checkedAt": "2026-12-23T10:16:03.521Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "re-ge-hourly-official-item-885"
+    },
+    {
+      "id": "straightangeli-hourly-official-item-1411",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "【M.M.S】Massive Music Showcase Vol.3",
+      "start": "2027-01-25",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://straight-angeli.com/schedule/item-1411/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/schedule/item-1411/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T10:16:03.521Z"
+        }
+      ],
+      "checkedAt": "2026-12-23T10:16:03.521Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-hourly-official-item-1411"
     }
   ],
   "notes": [

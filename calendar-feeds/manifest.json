@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-yokohama-fc-second-2026-12-23",
-  "dataGeneratedAt": "2026-12-23T07:15:00Z",
+  "dataVersion": "hourly-2026-12-23T10:16:03.521Z",
+  "dataGeneratedAt": "2026-12-23T10:16:03.521Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "2deb1d9a8c7946c2a132a63dc5d5c2498e1b8bd7e38b9ba8e7b5cfb2b59fdbbb",
+  "inputSha256": "5357bf42d4d59ab6e1176bd4966744f7fc31f96d00783220e704264bcb4b38bc",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all.ics",
-      "count": 94,
+      "count": 95,
       "omittedUnknownDate": 0,
-      "sha256": "788ae449021ab19fd30887ce56631538a65c4e3e146f8be2811d630e70506a51"
+      "sha256": "c66f1d162a7cf18e423af52bfd30fc8cdd3a2191fa8d2f89f4e32c7bb51f6fc7"
     },
     {
       "id": "re-ge-live",
@@ -76,9 +76,9 @@
       "category": "live",
       "label": "RE-GE / ライブ・イベント",
       "path": "calendar-feeds/re-ge-live.ics",
-      "count": 21,
+      "count": 22,
       "omittedUnknownDate": 0,
-      "sha256": "1ff8eb78cb2c681766a35078ccd8f41fb51fd5b734c425e67f6405b5280dee9f"
+      "sha256": "343831610a54acb5c30875c9c5a8cacd85859b0127133f81e6ae40b57c77a3f8"
     },
     {
       "id": "re-ge-benefit",

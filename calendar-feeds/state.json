@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-yokohama-fc-second-2026-12-23",
-  "dataGeneratedAt": "2026-12-23T07:15:00Z",
-  "inputSha256": "bb09ac9749b25cc778d59491851b739d5c73301c93adab48d7109a343a93fb8d",
+  "dataVersion": "hourly-2026-12-23T10:16:03.521Z",
+  "dataGeneratedAt": "2026-12-23T10:16:03.521Z",
+  "inputSha256": "976158e8f1585354385efb7c839db80fc12726f03f2c28232e8ff9829422adbb",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -12931,6 +12931,38 @@
       ]
     },
     {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-hourly-official-item-885\"]",
+      "uid": "public-v1-d288e4ba1a20d55f71e7e98c3db997e179b0fa0f3a96cab18a139e253c0f1aa5@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-hourly-official-item-885",
+        "category": "live",
+        "title": "【M.M.S】Massive Music Showcase Vol.3",
+        "start": "2027-01-25",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/schedule/item-885/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T10:16:03.521Z",
+      "modified": "2026-12-23T10:16:03.521Z",
+      "lastTiming": {
+        "start": "2027-01-25",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-live"
+      ]
+    },
+    {
       "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-momoiro-utagassen-20261231-live\"]",
       "uid": "public-v1-0482ba6945b40db483468d1755bb81d87f008f656723f31cd42d575a4cae186a@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -16587,6 +16619,38 @@
       "modified": "2026-12-14T15:46:30.460Z",
       "lastTiming": {
         "start": "2027-01-09",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-live"
+      ]
+    },
+    {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-hourly-official-item-1411\"]",
+      "uid": "public-v1-af03f75235af360dd4aa54f2f36a18deca5f52c7e98b155f1914fe712fbc382d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-hourly-official-item-1411",
+        "category": "live",
+        "title": "【M.M.S】Massive Music Showcase Vol.3",
+        "start": "2027-01-25",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://straight-angeli.com/schedule/item-1411/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T10:16:03.521Z",
+      "modified": "2026-12-23T10:16:03.521Z",
+      "lastTiming": {
+        "start": "2027-01-25",
         "end": null,
         "allDay": false
       },
@@ -32814,5 +32878,5 @@
       ]
     }
   ],
-  "integritySha256": "4a3e5b4f10a0a535e1a78943d198c190e13b17d60c1cfebc264922f4bc528e70"
+  "integritySha256": "90f9caa278a022a78ef25308ce15108639f28a2099331a6555f89d6233f1e304"
 }

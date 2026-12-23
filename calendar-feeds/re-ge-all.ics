@@ -257,6 +257,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-d288e4ba1a20d55f71e7e98c3db997e179b0fa0f3a96cab18a139e253c0f1
+ aa5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T101603Z
+CREATED:20261223T101603Z
+LAST-MODIFIED:20261223T101603Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270125
+SUMMARY:【M.M.S】Massive Music Showcase Vol.3（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://re-ge.com/schedule/
+ item-885/
+LOCATION:
+URL:https://re-ge.com/schedule/item-885/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-0482ba6945b40db483468d1755bb81d87f008f656723f31cd42d575a4cae1
  86a@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261204T072054Z

@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-yokohama-fc-second-2026-12-23",
-  "dataGeneratedAt": "2026-12-23T07:15:00Z",
+  "dataVersion": "hourly-2026-12-23T10:16:03.521Z",
+  "dataGeneratedAt": "2026-12-23T10:16:03.521Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "bb09ac9749b25cc778d59491851b739d5c73301c93adab48d7109a343a93fb8d",
+  "inputSha256": "976158e8f1585354385efb7c839db80fc12726f03f2c28232e8ff9829422adbb",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all-alerts.ics",
-      "count": 94,
+      "count": 95,
       "omittedUnknownDate": 0,
-      "sha256": "016b3d938277988e2c9fdc6ba9309c6fd5b80128ac168da334e0623cdd158913"
+      "sha256": "6c2e0d3384216fa0047939c5938c58419e7649e0539f4ee875a0dfc1d6d0a554"
     },
     {
       "id": "re-ge-live",
@@ -76,9 +76,9 @@
       "category": "live",
       "label": "RE-GE / ライブ・イベント",
       "path": "calendar-feeds/re-ge-live-alerts.ics",
-      "count": 21,
+      "count": 22,
       "omittedUnknownDate": 0,
-      "sha256": "a7598731750c3dd25a1862903d357696a517969d436d3dbde49f0d7b95efd2c8"
+      "sha256": "c8c83b91fd50c74a23df4f0deb9fc11795966abaf355f2722ef107b39bc4dc4e"
     },
     {
       "id": "re-ge-benefit",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all-alerts.ics",
-      "count": 57,
+      "count": 58,
       "omittedUnknownDate": 0,
-      "sha256": "4cacdb6a23984c2921076f15ac7d86f701e14a5b06aa25b358bdb7eca13de7f1"
+      "sha256": "47a6b7c09c48a1c9758b3f82e8319dc727da63886994e1c4d9ea2db3894337d3"
     },
     {
       "id": "straightangeli-live",
@@ -126,9 +126,9 @@
       "category": "live",
       "label": "Straight Angeli / ライブ・イベント",
       "path": "calendar-feeds/straightangeli-live-alerts.ics",
-      "count": 13,
+      "count": 14,
       "omittedUnknownDate": 0,
-      "sha256": "65669be6c516168ebba8a79f2d113f0fa9b9dd1921aa71aef8476f4b4c79c79c"
+      "sha256": "2e954dad48577982a903b501aae7539936ec4353a16b131cd804132b8c6117aa"
     },
     {
       "id": "straightangeli-benefit",

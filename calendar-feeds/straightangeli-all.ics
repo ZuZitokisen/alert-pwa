@@ -663,6 +663,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-af03f75235af360dd4aa54f2f36a18deca5f52c7e98b155f1914fe712fbc3
+ 82d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T101603Z
+CREATED:20261223T101603Z
+LAST-MODIFIED:20261223T101603Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270125
+SUMMARY:【M.M.S】Massive Music Showcase Vol.3（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://straight-angeli.com
+ /schedule/item-1411/
+LOCATION:
+URL:https://straight-angeli.com/schedule/item-1411/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b2fd06c612f6aff9de289b4d0a47f31c7e250e24d7073e4b35b673e60cfd9
  4bb@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261128T111519Z
