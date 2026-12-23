@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T03:15:00Z",
+  "generatedAt": "2026-12-23T05:15:00Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -284,9 +284,9 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "Zepp DiverCity (TOKYO)",
-      "note": "会場物販：13:00〜17:30、開場後〜19:00、終演後。チケットなし可。 https://monaki.jp/news/detail/99019 当日来場のFC会員は場内QRからモバくじ（1会員1公演1回、当日入会も対象）。当選品は当日会場引換。 https://monaki.jp/news/detail/99949",
+      "note": "会場物販：13:00〜17:30、開場後〜19:00、終演後。チケットなし可。 https://monaki.jp/news/detail/99019 当日来場のFC会員は場内QRからモバくじ（1会員1公演1回、当日入会も対象）。当選品は当日会場引換。 https://monaki.jp/news/detail/99949 当日券：18:00販売開始、2階指定8,200円・ドリンク代別、1人1枚、若干数。公式 https://monaki.jp/news/detail/100394",
       "sourceUrl": "https://monaki.jp/live_information/detail/44593",
-      "checkedAt": "2026-12-21T07:12:51Z"
+      "checkedAt": "2026-12-23T05:15:00Z"
     },
     {
       "id": "monaki-christmas-2026-12-25",
@@ -5461,6 +5461,32 @@
       "note": "連載「なるティメットコレクション」。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504195341",
       "checkedAt": "2026-12-22T17:11:30.330Z"
+    },
+    {
+      "id": "monaki-christmas-tokyo-20261223-day-ticket",
+      "artistId": "monaki",
+      "title": "「クリスマスやで☆しらんけど」当日券販売開始（東京）",
+      "start": "2026-12-23T18:00:00+09:00",
+      "category": "REMIND",
+      "location": "Zepp DiverCity (TOKYO) 当日券販売窓口",
+      "note": "2階指定8,200円、ドリンク代別。1人1枚まで、現金・Airペイ対応、若干数。売り切れ次第終了。19:00開演。",
+      "sourceUrl": "https://monaki.jp/news/detail/100394",
+      "end": null,
+      "status": "confirmed",
+      "checkedAt": "2026-12-23T05:15:00Z"
+    },
+    {
+      "id": "akb48-ito-spa-cover-20270106",
+      "artistId": "akb48",
+      "title": "伊藤百花表紙「週刊SPA! 1/20号」発売",
+      "start": "2027-01-06",
+      "category": "MEMO",
+      "location": "",
+      "note": "発売時刻未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504581407",
+      "end": null,
+      "status": "confirmed",
+      "checkedAt": "2026-12-23T05:15:00Z"
     }
   ]
 }
