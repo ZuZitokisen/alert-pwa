@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-23-mayama-stream",
-  "dataGeneratedAt": "2026-12-23T03:15:00Z",
-  "inputSha256": "4b1d127a6be9f8bcc9bf9f25d50eef715316346935a3f763aded45bfae3bfcfa",
+  "dataVersion": "official-details-2026-12-23-momoiro-yuno-goods",
+  "dataGeneratedAt": "2026-12-23T05:15:00Z",
+  "inputSha256": "fd63571ee55b448549a5868b8c9f3726de1be41777b65c420d6ad01816be45ab",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -10265,6 +10265,70 @@
       "memberships": [
         "ebichu-all",
         "ebichu-other"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-yuno-birthday-goods-2026-close\"]",
+      "uid": "public-v1-2bcd0ee053690c9c6ef092f6856179d9a9154ec533a585a616d283d0e02033d8@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-yuno-birthday-goods-2026-close",
+        "category": "benefit",
+        "title": "小久保柚乃 生誕グッズ・生誕生写真 受注締切",
+        "start": "2026-12-27T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MAILIVIS",
+        "publicNote": "受注最終日。事後通販予定なし。 https://mailivis.jp/shop/r/r2-ebichu/\n本人側公式ニュースで受注期間を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16345/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T05:15:00Z",
+      "modified": "2026-12-23T05:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-27T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-yuno-birthday-goods-2026-open\"]",
+      "uid": "public-v1-3ff17ff6f28b5a526795beaa6ca045361b8bfd690b87842c8038bc000d7d72ba@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-yuno-birthday-goods-2026-open",
+        "category": "benefit",
+        "title": "小久保柚乃 生誕グッズ・生誕生写真 受注販売開始",
+        "start": "2026-12-23T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MAILIVIS",
+        "publicNote": "フルグラフィックTシャツ・生写真。受注期間内に購入可。現場販売は若干数、事後通販予定なし。 https://mailivis.jp/shop/r/r2-ebichu/\n本人側公式ニュースで受注期間を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16345/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T05:15:00Z",
+      "modified": "2026-12-23T05:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-23T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
       ]
     },
     {
@@ -28761,6 +28825,74 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-momoiro-utagassen-20261231-live\"]",
+      "uid": "public-v1-bd648ce7cfba99a74172547bbcfdb33837e7ce83229b208efa695d0b01861f37@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-momoiro-utagassen-20261231-live",
+        "category": "live",
+        "title": "第10回 ももいろ歌合戦",
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false,
+        "location": "有明アリーナ",
+        "publicNote": "開場11:30、開演13:00、終演20:30予定（当初発表より前倒し）。とき宣の個別出番時刻は未発表。\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140674?tag=all",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T05:15:00Z",
+      "modified": "2026-12-23T05:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-31",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-live"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-momoiro-utagassen-20261231-stream\"]",
+      "uid": "public-v1-d1791c31515dc08cab03bb9d989812d2332425480ca08b8de588b212b3ef2a75@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-momoiro-utagassen-20261231-stream",
+        "category": "media",
+        "title": "第10回 ももいろ歌合戦 ABEMA生放送",
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
+        "allDay": false,
+        "location": "ABEMA SPECIAL",
+        "publicNote": "ABEMAの現時点での放送枠は11:30〜19:10。無料生放送・変更の場合あり。とき宣の個別出番未発表。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\n本人側の公式発表および主催公式で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq",
+          "https://toki-sen.com/contents/1140674?tag=all",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1140674?tag=all"
+      },
+      "sequence": 0,
+      "created": "2026-12-23T05:15:00Z",
+      "modified": "2026-12-23T05:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-31T11:30:00+09:00",
+        "end": "2026-12-31T19:10:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-nenmatsu-daifugo-battle-20261231\"]",
       "uid": "public-v1-f6ba63234e056067ac34190f9887d59bc502f75e8e2626bdc6ca79c9b789343d@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -32554,5 +32686,5 @@
       ]
     }
   ],
-  "integritySha256": "b7bda0fe55573874480d7d2e962cbaeaf00d5fe49ffd6c0b340e80e011582200"
+  "integritySha256": "39bd22de088b29fc8cf9ab3b2dd627d18315b08d9d9efbb2e0d33581ecb62881"
 }

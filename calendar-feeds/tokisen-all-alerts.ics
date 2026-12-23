@@ -6271,6 +6271,56 @@ DESCRIPTION:国内ツアー FC先行 当落発表予定
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-bd648ce7cfba99a74172547bbcfdb33837e7ce83229b208efa695d0b01861
+ f37@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T051500Z
+CREATED:20261223T051500Z
+LAST-MODIFIED:20261223T051500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+SUMMARY:第10回 ももいろ歌合戦（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開場11:30、開演13:00、終演20:30予定（当初発表より前
+ 倒し）。とき宣の個別出番時刻は未発表。\n本人側の公
+ 式発表および主催公式で確認。\nhttps://toki-sen.com/contents/
+ 1140674?tag=all\nhttps://www.momoclo.net/momoiroutagassen_10/
+LOCATION:有明アリーナ
+URL:https://toki-sen.com/contents/1140674?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-d1791c31515dc08cab03bb9d989812d2332425480ca08b8de588b212b3ef2
+ a75@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T051500Z
+CREATED:20261223T051500Z
+LAST-MODIFIED:20261223T051500Z
+SEQUENCE:0
+DTSTART:20261231T023000Z
+DTEND:20261231T101000Z
+SUMMARY:第10回 ももいろ歌合戦 ABEMA生放送
+DESCRIPTION:ABEMAの現時点での放送枠は11:30〜19:10。無料生放
+ 送・変更の場合あり。とき宣の個別出番未発表。https://
+ abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\n本人側の公式
+ 発表および主催公式で確認。\nhttps://abema.tv/channels/abema-s
+ pecial/slots/91MzCRtoMFbnXq\nhttps://toki-sen.com/contents/1140674?tag=all
+ \nhttps://www.momoclo.net/momoiroutagassen_10/
+LOCATION:ABEMA SPECIAL
+URL:https://toki-sen.com/contents/1140674?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H30M
+DESCRIPTION:第10回 ももいろ歌合戦 ABEMA生放送
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 ABEMA生放送
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-f6ba63234e056067ac34190f9887d59bc502f75e8e2626bdc6ca79c9b7893
  43d@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261222T091500Z
