@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-23-tohoku-straight",
-  "generatedAt": "2026-12-23T13:18:38.710Z",
+  "version": "official-details-2026-12-24-ema-monaki",
+  "generatedAt": "2026-12-23T15:13:52.544Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -15291,14 +15291,14 @@
       "id": "ebichu-tonchiki-christmas-20261226-part1",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "えびちゅうのトンチキ☆クリスマス！ 第1部（小久保柚乃 出演見合わせ）",
+      "title": "えびちゅうのトンチキ☆クリスマス！ 第1部（小久保柚乃・桜井えま 出演見合わせ）",
       "start": "2026-12-26T15:00:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "EX THEATER ROPPONGI",
-      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。",
+      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。",
       "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16089/",
       "sources": [
@@ -15311,9 +15311,14 @@
           "url": "https://www.shiritsuebichu.jp/news/16347/",
           "type": "artist_official",
           "checkedAt": "2026-12-22T13:15:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16350/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-22T13:15:00Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [
         {
           "kind": "doors_open",
@@ -15330,14 +15335,14 @@
       "id": "ebichu-tonchiki-christmas-20261226-part2",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部（小久保柚乃 出演見合わせ）",
+      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部（小久保柚乃・桜井えま 出演見合わせ）",
       "start": "2026-12-26T18:30:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "EX THEATER ROPPONGI",
-      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。 2部はニコニコ生放送で18:30から独占生中継。後半はプレミアム会員限定。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。",
+      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。 2部はニコニコ生放送で18:30から独占生中継。後半はプレミアム会員限定。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。",
       "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16089/",
       "sources": [
@@ -15350,9 +15355,14 @@
           "url": "https://www.shiritsuebichu.jp/news/16347/",
           "type": "artist_official",
           "checkedAt": "2026-12-22T13:15:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16350/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-22T13:15:00Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [
         {
           "kind": "doors_open",
@@ -16565,14 +16575,14 @@
       "id": "ebichu-idol-xmas-fes-20261224",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "Idol Xmas Fes 2026（小久保柚乃 出演見合わせ）",
+      "title": "Idol Xmas Fes 2026（小久保柚乃・桜井えま 出演見合わせ）",
       "start": "2026-12-24T15:00:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "横浜アリーナ",
-      "note": "13:30開場、15:00はフェス全体の開演。エビ中の出演時刻は未発表。中山莉子は出演見合わせ。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。",
+      "note": "13:30開場、15:00はフェス全体の開演。エビ中の出演時刻は未発表。中山莉子は出演見合わせ。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。",
       "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16167/",
       "sources": [
@@ -16595,9 +16605,14 @@
           "url": "https://www.shiritsuebichu.jp/news/16347/",
           "type": "artist_official",
           "checkedAt": "2026-12-22T13:15:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16350/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-22T13:15:00Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -16607,14 +16622,14 @@
       "id": "ebichu-huis-ten-bosch-finale-20261227",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "グランドフィナーレナイト スペシャルライブ（小久保柚乃 出演見合わせ）",
+      "title": "グランドフィナーレナイト スペシャルライブ（小久保柚乃・桜井えま 出演見合わせ）",
       "start": "2026-12-27",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "ハウステンボス",
-      "note": "開始・終了は未確定。中山莉子は出演見合わせ。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。",
+      "note": "開始・終了は未確定。中山莉子は出演見合わせ。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。",
       "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/media/96427/",
       "sources": [
@@ -16637,9 +16652,14 @@
           "url": "https://www.shiritsuebichu.jp/news/16347/",
           "type": "artist_official",
           "checkedAt": "2026-12-22T13:15:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16350/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-22T13:15:00Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -25928,7 +25948,7 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "",
-      "note": "予定日・時刻未発表。当選者のみ通知。",
+      "note": "12/22予定・時刻未発表。当選者のみ通知。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
@@ -25936,9 +25956,14 @@
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
           "checkedAt": "2026-12-09T07:22:05Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -25990,7 +26015,7 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "",
-      "note": "予定日・時刻未発表。当選者のみ通知。",
+      "note": "1/5予定・時刻未発表。当選者のみ通知。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
@@ -25998,9 +26023,14 @@
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
           "checkedAt": "2026-12-09T07:22:05Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -26052,7 +26082,7 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "",
-      "note": "予定日・時刻未発表。当選者のみ通知。",
+      "note": "1/19予定・時刻未発表。当選者のみ通知。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
@@ -26060,9 +26090,14 @@
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
           "checkedAt": "2026-12-09T07:22:05Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -26108,7 +26143,7 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "",
-      "note": "予定日・時刻未発表。当選者のみ通知。",
+      "note": "1/26予定・時刻未発表。当選者のみ通知。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
@@ -26116,9 +26151,14 @@
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
           "checkedAt": "2026-12-09T07:22:05Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -30658,14 +30698,14 @@
       "id": "ebichu-tonchiki-christmas-20261226-part2-nico",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部 ニコニコ生中継（小久保柚乃 出演見合わせ）",
+      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部 ニコニコ生中継（小久保柚乃・桜井えま 出演見合わせ）",
       "start": "2026-12-26T18:30:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "STREAM",
       "location": "ニコニコ生放送",
-      "note": "第2部のみ。後半はニコニコプレミアム会員限定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/watch/lv352012904 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。",
+      "note": "第2部のみ。後半はニコニコプレミアム会員限定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/watch/lv352012904 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。",
       "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16089/",
       "sources": [
@@ -30678,9 +30718,14 @@
           "url": "https://www.shiritsuebichu.jp/news/16347/",
           "type": "artist_official",
           "checkedAt": "2026-12-22T13:15:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16350/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-22T13:15:00Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [],
       "revision": 1,
       "present": true
