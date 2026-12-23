@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-23-momoiro-yuno-goods",
-  "dataGeneratedAt": "2026-12-23T05:15:00Z",
+  "dataVersion": "official-yokohama-fc-second-2026-12-23",
+  "dataGeneratedAt": "2026-12-23T07:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "9a7a98c065cb4bdaadebb4da772968121a2e655c2cb164ce4d453436c572a8b9",
+  "inputSha256": "b369666522c19e9bf35f77e589569d09de80f13c201eeced076a1712173d8e0b",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 345,
+      "count": 349,
       "omittedUnknownDate": 10,
-      "sha256": "e40dfa7c0f4e975c4e9a5b7a22124c708c558d8eecdfc13df86c56df44837d05"
+      "sha256": "e88c37187213afe38f826362aae38bd22972ca6e8cafae9fdfd19e17b6f2808f"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit-alerts.ics",
-      "count": 165,
+      "count": 169,
       "omittedUnknownDate": 5,
-      "sha256": "f54acd1432aef137a5510e2717986bd4ef4cc0f21c7cb55869453e2687140581"
+      "sha256": "ea5bab740cabc41cb90a2484956fcaae9adf590a252abee7ac2c568e744cb549"
     },
     {
       "id": "tokisen-media",

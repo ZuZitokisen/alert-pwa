@@ -3050,4 +3050,84 @@ URL:https://toki-sen.com/contents/1137265
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-8182433dd8cb62e0bca7fe5961c92ba646064ed6d481d974dff6b286352af
+ d14@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T071500Z
+CREATED:20261223T071500Z
+LAST-MODIFIED:20261223T071500Z
+SEQUENCE:0
+DTSTART:20270105T145900Z
+SUMMARY:横浜スタジアム FC2次先行抽選 受付締切
+DESCRIPTION:4/24・25、指定席・着席指定席13\,000円、各公演4
+ 枚まで。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59
+ 。公式ニュースでは当落発表の時刻は明示されていな
+ い。申込：https://toki-sen.com/contents/1140828\nアーティスト
+ 公式ニュースで確認。\nhttps://toki-sen.com/contents/1140837?tag=
+ all
+LOCATION:
+URL:https://toki-sen.com/contents/1140837?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-c9667e5015805b80b914cb3dd4979f53a14d9d5db618365a7c85bac9a04dd
+ 73e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T071500Z
+CREATED:20261223T071500Z
+LAST-MODIFIED:20261223T071500Z
+SEQUENCE:0
+DTSTART:20261223T060000Z
+SUMMARY:横浜スタジアム FC2次先行抽選 受付開始
+DESCRIPTION:4/24・25、指定席・着席指定席13\,000円、各公演4
+ 枚まで。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59
+ 。公式ニュースでは当落発表の時刻は明示されていな
+ い。申込：https://toki-sen.com/contents/1140828\nアーティスト
+ 公式ニュースで確認。\nhttps://toki-sen.com/contents/1140837?tag=
+ all
+LOCATION:
+URL:https://toki-sen.com/contents/1140837?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-8738922370f20281dcc54cbf4303d14dc555d0ce6629ae5390eb33723c8e8
+ 49e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T071500Z
+CREATED:20261223T071500Z
+LAST-MODIFIED:20261223T071500Z
+SEQUENCE:0
+DTSTART:20270113T145900Z
+SUMMARY:横浜スタジアム FC2次先行 当選分の入金締切
+DESCRIPTION:4/24・25、指定席・着席指定席13\,000円、各公演4
+ 枚まで。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59
+ 。公式ニュースでは当落発表の時刻は明示されていな
+ い。申込：https://toki-sen.com/contents/1140828\nアーティスト
+ 公式ニュースで確認。\nhttps://toki-sen.com/contents/1140837?tag=
+ all
+LOCATION:
+URL:https://toki-sen.com/contents/1140837?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-c54ea7d6a1e76dd91e91ce8bd09390bb8171cc474dd0344c51c849254846d
+ 4d7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T071500Z
+CREATED:20261223T071500Z
+LAST-MODIFIED:20261223T071500Z
+SEQUENCE:0
+DTSTART:20270109T060000Z
+SUMMARY:横浜スタジアム FC2次先行 当選分の入金期間開始
+DESCRIPTION:4/24・25、指定席・着席指定席13\,000円、各公演4
+ 枚まで。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59
+ 。公式ニュースでは当落発表の時刻は明示されていな
+ い。申込：https://toki-sen.com/contents/1140828\nアーティスト
+ 公式ニュースで確認。\nhttps://toki-sen.com/contents/1140837?tag=
+ all
+LOCATION:
+URL:https://toki-sen.com/contents/1140837?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
