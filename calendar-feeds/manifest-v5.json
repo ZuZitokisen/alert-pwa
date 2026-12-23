@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-23-tohoku-straight",
-  "dataGeneratedAt": "2026-12-23T13:18:38.710Z",
+  "dataVersion": "official-details-2026-12-24-ema-monaki",
+  "dataGeneratedAt": "2026-12-23T15:13:52.544Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "e85becd938c66043ab9bbaa70b0b62ee16dbb60cfdda46262fff13cbdaae90a4",
+  "inputSha256": "55de7915e2aa33a3a5079777872897ecd56ebc14778496c6a075532890ad5538",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -18,7 +18,7 @@
       "path": "calendar-feeds/tokisen-all.ics",
       "count": 355,
       "omittedUnknownDate": 10,
-      "sha256": "94429047fdd83756a2728eee559e23bca32ae2cf9a898d5da5d6cfabbb35ff79"
+      "sha256": "6407e97d6369a36aa77a210b358fe36438bdcb23b7f76e92cc08b73053dbb07d"
     },
     {
       "id": "tokisen-live",
@@ -38,7 +38,7 @@
       "path": "calendar-feeds/tokisen-benefit.ics",
       "count": 175,
       "omittedUnknownDate": 5,
-      "sha256": "423a138eeb2649101c40ed0dbc618266980fcb4f24b19341b5d81f068bc7d9c7"
+      "sha256": "c293a7590075839def7aa35735899c2487b51112e64bc5ae315c34fe01eb4ac9"
     },
     {
       "id": "tokisen-media",
@@ -268,7 +268,7 @@
       "path": "calendar-feeds/ebichu-all.ics",
       "count": 190,
       "omittedUnknownDate": 0,
-      "sha256": "a76dc84bb46b02652298aa5598a315ca15e2af43313c5d4ce3ee05df4573455a"
+      "sha256": "9f777cc8d87423f5f60df1575d6e06ca38f31a9900df77f4ef597d6f6b5b4450"
     },
     {
       "id": "ebichu-live",
@@ -278,7 +278,7 @@
       "path": "calendar-feeds/ebichu-live.ics",
       "count": 57,
       "omittedUnknownDate": 0,
-      "sha256": "6dc01fc7047585c0a769a54cef3cc56b970d0e12d52f80c4bd949460edac6d7f"
+      "sha256": "52ac15619e06f4640c9bcff7f21708c60b61cf3d3263bb07785cdfb8405d0304"
     },
     {
       "id": "ebichu-benefit",
@@ -298,7 +298,7 @@
       "path": "calendar-feeds/ebichu-media.ics",
       "count": 61,
       "omittedUnknownDate": 0,
-      "sha256": "278a36a82e29b36863af72f12d0c76911b054a701f04d60689f0cd8b1c2d2433"
+      "sha256": "4d66f5ae637591f230de7efa29bd33f885428d6277de6866c14ce0107eb4e0e4"
     },
     {
       "id": "ebichu-other",

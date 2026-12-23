@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-23-tohoku-straight",
-  "dataGeneratedAt": "2026-12-23T13:18:38.710Z",
-  "inputSha256": "2f1241916080ad793c2c70ade2ba755a144c4c3a2f0aac28735ffb903509ada2",
+  "dataVersion": "official-details-2026-12-24-ema-monaki",
+  "dataGeneratedAt": "2026-12-23T15:13:52.544Z",
+  "inputSha256": "6da6911e36c3a0d25fa97605c3473bc6335f7a99bf8d172822896b43e214daf0",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -6350,24 +6350,25 @@
         "source": "curated-calendar",
         "id": "ebichu-huis-ten-bosch-finale-20261227",
         "category": "live",
-        "title": "グランドフィナーレナイト スペシャルライブ（小久保柚乃 出演見合わせ）",
+        "title": "グランドフィナーレナイト スペシャルライブ（小久保柚乃・桜井えま 出演見合わせ）",
         "start": "2026-12-27",
         "end": null,
         "allDay": false,
         "location": "ハウステンボス",
-        "publicNote": "開始・終了は未確定。中山莉子は出演見合わせ。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
+        "publicNote": "開始・終了は未確定。中山莉子は出演見合わせ。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
         "status": "confirmed",
         "sourceUrls": [
           "https://www.huistenbosch.co.jp/event/countdown/2026-2027/?mode=pc",
           "https://www.shiritsuebichu.jp/media/96427/",
           "https://www.shiritsuebichu.jp/news/16283/",
-          "https://www.shiritsuebichu.jp/news/16347/"
+          "https://www.shiritsuebichu.jp/news/16347/",
+          "https://www.shiritsuebichu.jp/news/16350/"
         ],
         "sourceUrl": "https://www.shiritsuebichu.jp/media/96427/"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-11-21T17:18:04.733Z",
-      "modified": "2026-12-22T13:15:00Z",
+      "modified": "2026-12-23T15:13:52.544Z",
       "lastTiming": {
         "start": "2026-12-27",
         "end": null,
@@ -6386,24 +6387,25 @@
         "source": "curated-calendar",
         "id": "ebichu-idol-xmas-fes-20261224",
         "category": "live",
-        "title": "Idol Xmas Fes 2026（小久保柚乃 出演見合わせ）",
+        "title": "Idol Xmas Fes 2026（小久保柚乃・桜井えま 出演見合わせ）",
         "start": "2026-12-24T15:00:00+09:00",
         "end": null,
         "allDay": false,
         "location": "横浜アリーナ",
-        "publicNote": "13:30開場、15:00はフェス全体の開演。エビ中の出演時刻は未発表。中山莉子は出演見合わせ。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
+        "publicNote": "13:30開場、15:00はフェス全体の開演。エビ中の出演時刻は未発表。中山莉子は出演見合わせ。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
         "status": "confirmed",
         "sourceUrls": [
           "https://idol-xmas-fes.com/",
           "https://www.shiritsuebichu.jp/news/16167/",
           "https://www.shiritsuebichu.jp/news/16283/",
-          "https://www.shiritsuebichu.jp/news/16347/"
+          "https://www.shiritsuebichu.jp/news/16347/",
+          "https://www.shiritsuebichu.jp/news/16350/"
         ],
         "sourceUrl": "https://www.shiritsuebichu.jp/news/16167/"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-11-21T17:18:04.733Z",
-      "modified": "2026-12-22T13:15:00Z",
+      "modified": "2026-12-23T15:13:52.544Z",
       "lastTiming": {
         "start": "2026-12-24T15:00:00+09:00",
         "end": null,
@@ -10110,21 +10112,22 @@
         "source": "curated-calendar",
         "id": "ebichu-tonchiki-christmas-20261226-part1",
         "category": "live",
-        "title": "えびちゅうのトンチキ☆クリスマス！ 第1部（小久保柚乃 出演見合わせ）",
+        "title": "えびちゅうのトンチキ☆クリスマス！ 第1部（小久保柚乃・桜井えま 出演見合わせ）",
         "start": "2026-12-26T15:00:00+09:00",
         "end": null,
         "allDay": false,
         "location": "EX THEATER ROPPONGI",
-        "publicNote": "11/26公式発表：両公演チケット完売。公演中止ではありません。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
+        "publicNote": "11/26公式発表：両公演チケット完売。公演中止ではありません。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
         "status": "confirmed",
         "sourceUrls": [
           "https://www.shiritsuebichu.jp/news/16089/",
-          "https://www.shiritsuebichu.jp/news/16347/"
+          "https://www.shiritsuebichu.jp/news/16347/",
+          "https://www.shiritsuebichu.jp/news/16350/"
         ]
       },
-      "sequence": 2,
+      "sequence": 3,
       "created": "2026-11-21T03:12:33Z",
-      "modified": "2026-12-22T13:15:00Z",
+      "modified": "2026-12-23T15:13:52.544Z",
       "lastTiming": {
         "start": "2026-12-26T15:00:00+09:00",
         "end": null,
@@ -10143,21 +10146,22 @@
         "source": "curated-calendar",
         "id": "ebichu-tonchiki-christmas-20261226-part2",
         "category": "live",
-        "title": "えびちゅうのトンチキ☆クリスマス！ 第2部（小久保柚乃 出演見合わせ）",
+        "title": "えびちゅうのトンチキ☆クリスマス！ 第2部（小久保柚乃・桜井えま 出演見合わせ）",
         "start": "2026-12-26T18:30:00+09:00",
         "end": null,
         "allDay": false,
         "location": "EX THEATER ROPPONGI",
-        "publicNote": "11/26公式発表：両公演チケット完売。公演中止ではありません。 2部はニコニコ生放送で18:30から独占生中継。後半はプレミアム会員限定。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
+        "publicNote": "11/26公式発表：両公演チケット完売。公演中止ではありません。 2部はニコニコ生放送で18:30から独占生中継。後半はプレミアム会員限定。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
         "status": "confirmed",
         "sourceUrls": [
           "https://www.shiritsuebichu.jp/news/16089/",
-          "https://www.shiritsuebichu.jp/news/16347/"
+          "https://www.shiritsuebichu.jp/news/16347/",
+          "https://www.shiritsuebichu.jp/news/16350/"
         ]
       },
-      "sequence": 3,
+      "sequence": 4,
       "created": "2026-11-21T03:12:33Z",
-      "modified": "2026-12-22T13:15:00Z",
+      "modified": "2026-12-23T15:13:52.544Z",
       "lastTiming": {
         "start": "2026-12-26T18:30:00+09:00",
         "end": null,
@@ -10176,21 +10180,22 @@
         "source": "curated-calendar",
         "id": "ebichu-tonchiki-christmas-20261226-part2-nico",
         "category": "media",
-        "title": "えびちゅうのトンチキ☆クリスマス！ 第2部 ニコニコ生中継（小久保柚乃 出演見合わせ）",
+        "title": "えびちゅうのトンチキ☆クリスマス！ 第2部 ニコニコ生中継（小久保柚乃・桜井えま 出演見合わせ）",
         "start": "2026-12-26T18:30:00+09:00",
         "end": null,
         "allDay": false,
         "location": "ニコニコ生放送",
-        "publicNote": "第2部のみ。後半はニコニコプレミアム会員限定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/watch/lv352012904 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
+        "publicNote": "第2部のみ。後半はニコニコプレミアム会員限定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/watch/lv352012904 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。\n出演見合わせは本人側公式発表。既存の公演情報と区別。",
         "status": "confirmed",
         "sourceUrls": [
           "https://www.shiritsuebichu.jp/news/16089/",
-          "https://www.shiritsuebichu.jp/news/16347/"
+          "https://www.shiritsuebichu.jp/news/16347/",
+          "https://www.shiritsuebichu.jp/news/16350/"
         ]
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-21T13:19:39Z",
-      "modified": "2026-12-22T13:15:00Z",
+      "modified": "2026-12-23T15:13:52.544Z",
       "lastTiming": {
         "start": "2026-12-26T18:30:00+09:00",
         "end": null,
@@ -28410,15 +28415,17 @@
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "予定日・時刻未発表。当選者のみ通知。\n本人公式発表にて確認。",
+        "publicNote": "12/22予定・時刻未発表。当選者のみ通知。\n本人公式発表にて確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://shop.mu-mo.net/st/special/chotokisen0401/",
           "https://toki-sen.com/contents/1136209"
-        ]
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1136209"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-09T07:22:05Z",
-      "modified": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-23T15:13:52.544Z",
       "lastTiming": {
         "start": "2026-12-22",
         "end": null,
@@ -28474,15 +28481,17 @@
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "予定日・時刻未発表。当選者のみ通知。\n本人公式発表にて確認。",
+        "publicNote": "1/5予定・時刻未発表。当選者のみ通知。\n本人公式発表にて確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://shop.mu-mo.net/st/special/chotokisen0401/",
           "https://toki-sen.com/contents/1136209"
-        ]
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1136209"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-09T07:22:05Z",
-      "modified": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-23T15:13:52.544Z",
       "lastTiming": {
         "start": "2027-01-05",
         "end": null,
@@ -28538,15 +28547,17 @@
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "予定日・時刻未発表。当選者のみ通知。\n本人公式発表にて確認。",
+        "publicNote": "1/19予定・時刻未発表。当選者のみ通知。\n本人公式発表にて確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://shop.mu-mo.net/st/special/chotokisen0401/",
           "https://toki-sen.com/contents/1136209"
-        ]
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1136209"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-09T07:22:05Z",
-      "modified": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-23T15:13:52.544Z",
       "lastTiming": {
         "start": "2027-01-19",
         "end": null,
@@ -28602,15 +28613,17 @@
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "予定日・時刻未発表。当選者のみ通知。\n本人公式発表にて確認。",
+        "publicNote": "1/26予定・時刻未発表。当選者のみ通知。\n本人公式発表にて確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://shop.mu-mo.net/st/special/chotokisen0401/",
           "https://toki-sen.com/contents/1136209"
-        ]
+        ],
+        "sourceUrl": "https://toki-sen.com/contents/1136209"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-09T07:22:05Z",
-      "modified": "2026-12-09T07:22:05Z",
+      "modified": "2026-12-23T15:13:52.544Z",
       "lastTiming": {
         "start": "2027-01-26",
         "end": null,
@@ -33395,5 +33408,5 @@
       ]
     }
   ],
-  "integritySha256": "15220cd4dca9e350299cd4a0b55c90128abe2f45095d743fdc2f9fe4e55d15b1"
+  "integritySha256": "4d0596861b74fd3dda86aa141cf2fe456e9fe0c2bc808a4701250b394291ce30"
 }
