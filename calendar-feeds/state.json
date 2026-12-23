@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-23T10:16:03.521Z",
-  "dataGeneratedAt": "2026-12-23T10:16:03.521Z",
-  "inputSha256": "976158e8f1585354385efb7c839db80fc12726f03f2c28232e8ff9829422adbb",
+  "dataVersion": "official-details-2026-12-23-tour-mms-sg",
+  "dataGeneratedAt": "2026-12-23T11:15:00Z",
+  "inputSha256": "ad13e9456ea5c95af167f0d8622d4496268c9660b0010b4429d2fabec5aa53cd",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -6619,6 +6619,38 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-kazami-tbs-sports-20261231\"]",
+      "uid": "public-v1-257e9cf86c40f3525876e11760ab209403859cde5cb6aa00ced1d0f8f1fb9127@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-kazami-tbs-sports-20261231",
+        "category": "media",
+        "title": "TBS「大晦日オールスター体育祭」風見和香",
+        "start": "2026-12-31T17:00:00+09:00",
+        "end": "2026-12-31T23:45:00+09:00",
+        "allDay": false,
+        "location": "TBS",
+        "publicNote": "赤坂5丁目ガチマラソンに出演。番組全体の放送枠、個別出演時刻未発表。\n本人公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16349/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T11:15:00Z",
+      "modified": "2026-12-23T11:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-31T17:00:00+09:00",
+        "end": "2026-12-31T23:45:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-kemono-friends-202612-a1\"]",
       "uid": "public-v1-784de01d5d0e8d829e5b2fef142c1e01e52d566a87bcad72d65bbce90699d346@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -12939,21 +12971,22 @@
         "id": "re-ge-hourly-official-item-885",
         "category": "live",
         "title": "【M.M.S】Massive Music Showcase Vol.3",
-        "start": "2027-01-25",
+        "start": "2027-01-25T18:00:00+09:00",
         "end": null,
         "allDay": false,
-        "location": "",
-        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "location": "東京・LIQUIDROOM",
+        "publicNote": "1/25 LIQUIDROOM、開場17:00・開演18:00。一般3,500円、アップグレード5,000円、当日4,500円。一般12/23 20:00〜1/24 23:59、アップグレード1/18 20:00〜1/24 23:59（いずれも先着）。https://w.pia.jp/t/mmsc/\n本人公式ニュースでイベント全体の開場・開演時刻と会場を確認。出演時刻・終演未発表。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://re-ge.com/news/item-883/",
           "https://re-ge.com/schedule/item-885/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-23T10:16:03.521Z",
-      "modified": "2026-12-23T10:16:03.521Z",
+      "modified": "2026-12-23T11:15:00Z",
       "lastTiming": {
-        "start": "2027-01-25",
+        "start": "2027-01-25T18:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -13902,6 +13935,134 @@
       "modified": "2026-11-27T07:14:26Z",
       "lastTiming": {
         "start": "2026-11-27T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-benefit"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"rege-mms-vol3-general-close\"]",
+      "uid": "public-v1-de73571eca9ccc0a7996312fcfa70fc2e6584faf92225ef2b85c976b649aecc7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "rege-mms-vol3-general-close",
+        "category": "benefit",
+        "title": "M.M.S Vol.3 一般先着販売締切",
+        "start": "2027-01-24T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "チケットぴあ",
+        "publicNote": "1/25 LIQUIDROOM、開場17:00・開演18:00。一般3,500円、アップグレード5,000円、当日4,500円。一般12/23 20:00〜1/24 23:59、アップグレード1/18 20:00〜1/24 23:59（いずれも先着）。https://w.pia.jp/t/mmsc/\n本人公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-883/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T11:15:00Z",
+      "modified": "2026-12-23T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-24T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-benefit"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"rege-mms-vol3-general-open\"]",
+      "uid": "public-v1-38fc5b25b456d59d99fb094c94a1f60a0793bd981a9b7e428cf54979bcc4dd7b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "rege-mms-vol3-general-open",
+        "category": "benefit",
+        "title": "M.M.S Vol.3 一般先着販売開始",
+        "start": "2026-12-23T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "チケットぴあ",
+        "publicNote": "1/25 LIQUIDROOM、開場17:00・開演18:00。一般3,500円、アップグレード5,000円、当日4,500円。一般12/23 20:00〜1/24 23:59、アップグレード1/18 20:00〜1/24 23:59（いずれも先着）。https://w.pia.jp/t/mmsc/\n本人公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-883/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T11:15:00Z",
+      "modified": "2026-12-23T11:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-23T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-benefit"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"rege-mms-vol3-upgrade-close\"]",
+      "uid": "public-v1-6724235926ff885a3d9ff7a20fcf2d16ea1856729a380de004af5177a9ce59aa@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "rege-mms-vol3-upgrade-close",
+        "category": "benefit",
+        "title": "M.M.S Vol.3 アップグレード先着販売締切",
+        "start": "2027-01-24T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "チケットぴあ",
+        "publicNote": "1/25 LIQUIDROOM、開場17:00・開演18:00。一般3,500円、アップグレード5,000円、当日4,500円。一般12/23 20:00〜1/24 23:59、アップグレード1/18 20:00〜1/24 23:59（いずれも先着）。https://w.pia.jp/t/mmsc/\n本人公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-883/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T11:15:00Z",
+      "modified": "2026-12-23T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-24T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-benefit"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"rege-mms-vol3-upgrade-open\"]",
+      "uid": "public-v1-22f903061529a588b06ac458697b116bfe741eb5d8a27e9119607af7cf5dea98@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "rege-mms-vol3-upgrade-open",
+        "category": "benefit",
+        "title": "M.M.S Vol.3 アップグレード先着販売開始",
+        "start": "2027-01-18T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "チケットぴあ",
+        "publicNote": "1/25 LIQUIDROOM、開場17:00・開演18:00。一般3,500円、アップグレード5,000円、当日4,500円。一般12/23 20:00〜1/24 23:59、アップグレード1/18 20:00〜1/24 23:59（いずれも先着）。https://w.pia.jp/t/mmsc/\n本人公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-883/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T11:15:00Z",
+      "modified": "2026-12-23T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-18T20:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -16640,15 +16801,17 @@
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "publicNote": "本人公式スケジュールの日付を自動取得。同名公演のRE-GE公式発表では東京・LIQUIDROOM、開場17:00・開演18:00。Straight Angeli側の詳細記事は未取得。https://re-ge.com/news/item-883/\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://re-ge.com/news/item-883/",
           "https://straight-angeli.com/schedule/item-1411/"
-        ]
+        ],
+        "sourceUrl": "https://straight-angeli.com/schedule/item-1411/"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-23T10:16:03.521Z",
-      "modified": "2026-12-23T10:16:03.521Z",
+      "modified": "2026-12-23T11:15:00Z",
       "lastTiming": {
         "start": "2027-01-25",
         "end": null,
@@ -21623,6 +21786,70 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-asia-singapore-vip-polaroid-close\"]",
+      "uid": "public-v1-cef4b11aaab11f5fc928c234b26b3745abb2ccaebf4a6d96d8e3472af89608c1@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-asia-singapore-vip-polaroid-close",
+        "category": "benefit",
+        "title": "シンガポール VIP購入者ポラロイド抽選 応募締切",
+        "start": "2027-02-15T00:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "現地VIP購入者向け抽選、10名。現地2/14 23:59＝日本2/15 00:59締切。当選者のみ現地2/19までメール（時刻未発表）。日本在住者向けFC VIP券購入者にも適用されるか未確認。本体VIP抽選とは別。\n公式販売元Ticketmaster SGに現地時刻明記。本人公式の別抽選告知未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://ticketmaster.sg/activity/detail/27sg_tokisen"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T11:15:00Z",
+      "modified": "2026-12-23T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-02-15T00:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-asia-singapore-vip-polaroid-result\"]",
+      "uid": "public-v1-eaca2d1ffa8e568d6a6aeca9d14c76ef516d0f76e8f746ad32f26a5cd6a83634@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-asia-singapore-vip-polaroid-result",
+        "category": "benefit",
+        "title": "シンガポール VIP購入者ポラロイド抽選 当選通知期限（現地日）",
+        "start": "2027-02-19",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "現地VIP購入者向け抽選、10名。現地2/14 23:59＝日本2/15 00:59締切。当選者のみ現地2/19までメール（時刻未発表）。日本在住者向けFC VIP券購入者にも適用されるか未確認。本体VIP抽選とは別。 カレンダーは現地の日付のみ。日本時間の日付・時刻は確定できない。\n公式販売元の当選者のみメール通知期限。本人公式未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://ticketmaster.sg/activity/detail/27sg_tokisen"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T11:15:00Z",
+      "modified": "2026-12-23T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-02-19",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-asia-tour-20270219\"]",
       "uid": "public-v1-0194d33366cc9cb8c6d7679ec1926a59a51c6c9716d0d149add5c07d6636854e@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -21671,17 +21898,18 @@
         "end": null,
         "allDay": false,
         "location": "シンガポール・SOTA Drama Theatre",
-        "publicNote": "シンガポール現地17:00開場／18:30開演。表示時刻は日本時間。終演未発表。現地VIPは開催国・近隣諸国地域在住者対象、日本在住者向けVIP単体はFCで別途抽選販売予定。\nアーティスト公式の開場・開演時刻を確認。",
+        "publicNote": "シンガポール現地17:00開場／18:30開演。表示時刻は日本時間。終演未発表。現地VIPは開催国・近隣諸国地域在住者対象、日本在住者向けVIP単体はFCで別途抽選販売予定。 販売元発表：現地VIP購入者向け抽選、10名。現地2/14 23:59＝日本2/15 00:59締切。当選者のみ現地2/19までメール（時刻未発表）。日本在住者向けFC VIP券購入者にも適用されるか未確認。本体VIP抽選とは別。 https://ticketmaster.sg/activity/detail/27sg_tokisen\nアーティスト公式の開場・開演時刻を確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://ticketmaster.sg/activity/detail/27sg_tokisen",
           "https://toki-sen.com/contents/1134966",
           "https://toki-sen.com/contents/1140730?tag=all"
         ],
         "sourceUrl": "https://toki-sen.com/contents/1140730?tag=all"
       },
-      "sequence": 2,
+      "sequence": 3,
       "created": "2026-12-06T03:18:58Z",
-      "modified": "2026-12-22T11:15:00Z",
+      "modified": "2026-12-23T11:15:00Z",
       "lastTiming": {
         "start": "2027-02-21T19:30:00+09:00",
         "end": null,
@@ -28889,6 +29117,134 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-tour-fc-second-close\"]",
+      "uid": "public-v1-d91ca4ddb5160a050b2531f05d191aad8e1d693da7de43c9d15c414c56f71be4@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-tour-fc-second-close",
+        "category": "benefit",
+        "title": "国内ツアー FC2次先行抽選 受付締切",
+        "start": "2027-01-05T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "指定席・着席指定席10,800円。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59。当落発表時刻は公式ニュースに明示なし。申込：https://toki-sen.com/contents/1140824\n本人公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140834?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T11:15:00Z",
+      "modified": "2026-12-23T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-05T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-tour-fc-second-open\"]",
+      "uid": "public-v1-0c439ad473c99b92739d7059e88df570592f3c4f3518b5583fdfdf05370d4a2d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-tour-fc-second-open",
+        "category": "benefit",
+        "title": "国内ツアー FC2次先行抽選 受付開始",
+        "start": "2026-12-23T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "指定席・着席指定席10,800円。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59。当落発表時刻は公式ニュースに明示なし。申込：https://toki-sen.com/contents/1140824\n本人公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140834?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T11:15:00Z",
+      "modified": "2026-12-23T11:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-23T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-tour-fc-second-pay-close\"]",
+      "uid": "public-v1-aa5848f1529476e2dbe3b85521967868071d40fa3ca2b66ef95e3e745bfa4154@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-tour-fc-second-pay-close",
+        "category": "benefit",
+        "title": "国内ツアー FC2次先行 当選分の入金締切",
+        "start": "2027-01-13T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "指定席・着席指定席10,800円。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59。当落発表時刻は公式ニュースに明示なし。申込：https://toki-sen.com/contents/1140824\n本人公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140834?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T11:15:00Z",
+      "modified": "2026-12-23T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-13T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mirai-tour-fc-second-pay-open\"]",
+      "uid": "public-v1-42aec2b78e6be9df772c0d589c95e80f7f0b82ecaa93a5e36a7936f8c452216b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mirai-tour-fc-second-pay-open",
+        "category": "benefit",
+        "title": "国内ツアー FC2次先行 当選分の入金期間開始",
+        "start": "2027-01-09T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "指定席・着席指定席10,800円。受付12/23 15:00〜1/5 23:59、入金1/9 15:00〜1/13 23:59。当落発表時刻は公式ニュースに明示なし。申込：https://toki-sen.com/contents/1140824\n本人公式ニュースで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140834?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T11:15:00Z",
+      "modified": "2026-12-23T11:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-09T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-momoiro-utagassen-20261231-live\"]",
       "uid": "public-v1-bd648ce7cfba99a74172547bbcfdb33837e7ce83229b208efa695d0b01861f37@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -32878,5 +33234,5 @@
       ]
     }
   ],
-  "integritySha256": "90f9caa278a022a78ef25308ce15108639f28a2099331a6555f89d6233f1e304"
+  "integritySha256": "5e17952f5456e4615867f86c8fa29440088cc23f8bf2ebec57b344ea126fbc3d"
 }

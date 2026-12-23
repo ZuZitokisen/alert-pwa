@@ -318,18 +318,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-af03f75235af360dd4aa54f2f36a18deca5f52c7e98b155f1914fe712fbc3
  82d@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261223T101603Z
+DTSTAMP:20261223T111500Z
 CREATED:20261223T101603Z
-LAST-MODIFIED:20261223T101603Z
-SEQUENCE:0
+LAST-MODIFIED:20261223T111500Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270125
 SUMMARY:【M.M.S】Massive Music Showcase Vol.3（時刻未定）
 DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n本人公式スケジュールの日付を確認。開始・終了時
- 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
- 細のイベント日付属性・見出し・カテゴリ。公開日を
- 開催日として使用していません。\nhttps://straight-angeli.com
- /schedule/item-1411/
+ 。\n本人公式スケジュールの日付を自動取得。同名公演
+ のRE-GE公式発表では東京・LIQUIDROOM、開場17:00・開演18:00
+ 。Straight Angeli側の詳細記事は未取得。https://re-ge.com/news/
+ item-883/\n本人公式スケジュール詳細のイベント日付属性
+ ・見出し・カテゴリ。公開日を開催日として使用して
+ いません。\nhttps://re-ge.com/news/item-883/\nhttps://straight-angeli
+ .com/schedule/item-1411/
 LOCATION:
 URL:https://straight-angeli.com/schedule/item-1411/
 STATUS:CONFIRMED

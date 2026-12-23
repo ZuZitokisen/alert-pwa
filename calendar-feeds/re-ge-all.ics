@@ -259,20 +259,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-d288e4ba1a20d55f71e7e98c3db997e179b0fa0f3a96cab18a139e253c0f1
  aa5@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261223T101603Z
+DTSTAMP:20261223T111500Z
 CREATED:20261223T101603Z
-LAST-MODIFIED:20261223T101603Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270125
-SUMMARY:【M.M.S】Massive Music Showcase Vol.3（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n本人公式スケジュールの日付を確認。開始・終了時
- 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
- 細のイベント日付属性・見出し・カテゴリ。公開日を
- 開催日として使用していません。\nhttps://re-ge.com/schedule/
- item-885/
-LOCATION:
-URL:https://re-ge.com/schedule/item-885/
+LAST-MODIFIED:20261223T111500Z
+SEQUENCE:1
+DTSTART:20270125T090000Z
+SUMMARY:【M.M.S】Massive Music Showcase Vol.3
+DESCRIPTION:1/25 LIQUIDROOM、開場17:00・開演18:00。一般3\,500円
+ 、アップグレード5\,000円、当日4\,500円。一般12/23 20:00〜
+ 1/24 23:59、アップグレード1/18 20:00〜1/24 23:59（いずれも
+ 先着）。https://w.pia.jp/t/mmsc/\n本人公式ニュースでイベン
+ ト全体の開場・開演時刻と会場を確認。出演時刻・終
+ 演未発表。\nhttps://re-ge.com/news/item-883/\nhttps://re-ge.com/sched
+ ule/item-885/
+LOCATION:東京・LIQUIDROOM
+URL:https://re-ge.com/news/item-883/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -815,6 +816,82 @@ DESCRIPTION:先行抽選はカード決済のみ。https://tiget.net/events
  s/item-835/
 LOCATION:TIGET
 URL:https://re-ge.com/news/item-835/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-de73571eca9ccc0a7996312fcfa70fc2e6584faf92225ef2b85c976b649ae
+ cc7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T111500Z
+CREATED:20261223T111500Z
+LAST-MODIFIED:20261223T111500Z
+SEQUENCE:0
+DTSTART:20270124T145900Z
+SUMMARY:M.M.S Vol.3 一般先着販売締切
+DESCRIPTION:1/25 LIQUIDROOM、開場17:00・開演18:00。一般3\,500円
+ 、アップグレード5\,000円、当日4\,500円。一般12/23 20:00〜
+ 1/24 23:59、アップグレード1/18 20:00〜1/24 23:59（いずれも
+ 先着）。https://w.pia.jp/t/mmsc/\n本人公式ニュースで確認。
+ \nhttps://re-ge.com/news/item-883/
+LOCATION:チケットぴあ
+URL:https://re-ge.com/news/item-883/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-38fc5b25b456d59d99fb094c94a1f60a0793bd981a9b7e428cf54979bcc4d
+ d7b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T111500Z
+CREATED:20261223T111500Z
+LAST-MODIFIED:20261223T111500Z
+SEQUENCE:0
+DTSTART:20261223T110000Z
+SUMMARY:M.M.S Vol.3 一般先着販売開始
+DESCRIPTION:1/25 LIQUIDROOM、開場17:00・開演18:00。一般3\,500円
+ 、アップグレード5\,000円、当日4\,500円。一般12/23 20:00〜
+ 1/24 23:59、アップグレード1/18 20:00〜1/24 23:59（いずれも
+ 先着）。https://w.pia.jp/t/mmsc/\n本人公式ニュースで確認。
+ \nhttps://re-ge.com/news/item-883/
+LOCATION:チケットぴあ
+URL:https://re-ge.com/news/item-883/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-6724235926ff885a3d9ff7a20fcf2d16ea1856729a380de004af5177a9ce5
+ 9aa@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T111500Z
+CREATED:20261223T111500Z
+LAST-MODIFIED:20261223T111500Z
+SEQUENCE:0
+DTSTART:20270124T145900Z
+SUMMARY:M.M.S Vol.3 アップグレード先着販売締切
+DESCRIPTION:1/25 LIQUIDROOM、開場17:00・開演18:00。一般3\,500円
+ 、アップグレード5\,000円、当日4\,500円。一般12/23 20:00〜
+ 1/24 23:59、アップグレード1/18 20:00〜1/24 23:59（いずれも
+ 先着）。https://w.pia.jp/t/mmsc/\n本人公式ニュースで確認。
+ \nhttps://re-ge.com/news/item-883/
+LOCATION:チケットぴあ
+URL:https://re-ge.com/news/item-883/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-22f903061529a588b06ac458697b116bfe741eb5d8a27e9119607af7cf5de
+ a98@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T111500Z
+CREATED:20261223T111500Z
+LAST-MODIFIED:20261223T111500Z
+SEQUENCE:0
+DTSTART:20270118T110000Z
+SUMMARY:M.M.S Vol.3 アップグレード先着販売開始
+DESCRIPTION:1/25 LIQUIDROOM、開場17:00・開演18:00。一般3\,500円
+ 、アップグレード5\,000円、当日4\,500円。一般12/23 20:00〜
+ 1/24 23:59、アップグレード1/18 20:00〜1/24 23:59（いずれも
+ 先着）。https://w.pia.jp/t/mmsc/\n本人公式ニュースで確認。
+ \nhttps://re-ge.com/news/item-883/
+LOCATION:チケットぴあ
+URL:https://re-ge.com/news/item-883/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
