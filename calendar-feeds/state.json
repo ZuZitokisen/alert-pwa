@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-23-famien-lifecycle",
-  "dataGeneratedAt": "2026-12-23T01:15:00Z",
-  "inputSha256": "03220a6069642d202c158e7d623e65ee3aa3de1c86d39e8d5b087efd3bd3322a",
+  "dataVersion": "official-details-2026-12-23-mayama-stream",
+  "dataGeneratedAt": "2026-12-23T03:15:00Z",
+  "inputSha256": "4b1d127a6be9f8bcc9bf9f25d50eef715316346935a3f763aded45bfae3bfcfa",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -7204,6 +7204,38 @@
       "memberships": [
         "ebichu-all",
         "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mayama-anime300-20261223\"]",
+      "uid": "public-v1-6b6ae630814f145a838834dc63462cea04a138df533cab7f2e0e4f86c278744c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mayama-anime300-20261223",
+        "category": "media",
+        "title": "真山りかのアニメ300％",
+        "start": "2026-12-23T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ニコニコ生放送",
+        "publicNote": "真山りか出演。終了時刻未発表。番組 https://ch.nicovideo.jp/mayama300\n私立恵比寿中学公式の個別スケジュールで確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/97515/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-23T03:15:00Z",
+      "modified": "2026-12-23T03:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-23T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
       ]
     },
     {
@@ -32522,5 +32554,5 @@
       ]
     }
   ],
-  "integritySha256": "3a6f2ff83acc864d670e80d81f41e3896ed9f42aca59d3f6c5e3918b53179bc6"
+  "integritySha256": "b7bda0fe55573874480d7d2e962cbaeaf00d5fe49ffd6c0b340e80e011582200"
 }
