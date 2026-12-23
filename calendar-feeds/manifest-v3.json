@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-23-mayama-stream",
-  "dataGeneratedAt": "2026-12-23T03:15:00Z",
+  "dataVersion": "official-details-2026-12-23-momoiro-yuno-goods",
+  "dataGeneratedAt": "2026-12-23T05:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "10d4f1b1ace64753d54d5b3f7ed0ca8c4f7baf0badebd8109f9f3586f4961a52",
+  "inputSha256": "70538b85fc45accb6ae66b2e90e91d2277f4f7595c47dcf1f971a366bc0b0448",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 343,
+      "count": 345,
       "omittedUnknownDate": 10,
-      "sha256": "cc1f8c7fb6f6d8151070ce813b8d7a9d90ac65a7d374952c70f975fbc68a2b83"
+      "sha256": "bf7d12f956145044eef050b8369fb06ea665a73216b9d2536532ce383dee53c0"
     },
     {
       "id": "tokisen-live",
@@ -26,9 +26,9 @@
       "category": "live",
       "label": "超ときめき♡宣伝部 / ライブ・イベント",
       "path": "calendar-feeds/tokisen-live.ics",
-      "count": 34,
+      "count": 35,
       "omittedUnknownDate": 3,
-      "sha256": "591d2eb4e3e6b2e62eb05ba891adbf3abfb5f3a352b5d1c4495d72836a0f0816"
+      "sha256": "493db6db95fc75536d544fd4d6a6666d6b27ef4e637e6f35ff8c4e732f650f37"
     },
     {
       "id": "tokisen-benefit",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media.ics",
-      "count": 140,
+      "count": 141,
       "omittedUnknownDate": 2,
-      "sha256": "2e4ed60e6a53d4c6865419842fad863bd94da2e5139c51f279833a07fe3c612d"
+      "sha256": "4b2ba20523e31b7a43c6c369584c7516968b18d4d268dbeced0588cc84767b11"
     },
     {
       "id": "tokisen-other",

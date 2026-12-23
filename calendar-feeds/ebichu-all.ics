@@ -3511,4 +3511,40 @@ URL:https://www.shiritsuebichu.jp/media/96402/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-2bcd0ee053690c9c6ef092f6856179d9a9154ec533a585a616d283d0e0203
+ 3d8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T051500Z
+CREATED:20261223T051500Z
+LAST-MODIFIED:20261223T051500Z
+SEQUENCE:0
+DTSTART:20261227T145900Z
+SUMMARY:小久保柚乃 生誕グッズ・生誕生写真 受注締切
+DESCRIPTION:受注最終日。事後通販予定なし。 https://mailivis.
+ jp/shop/r/r2-ebichu/\n本人側公式ニュースで受注期間を確認
+ 。\nhttps://www.shiritsuebichu.jp/news/16345/
+LOCATION:MAILIVIS
+URL:https://www.shiritsuebichu.jp/news/16345/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-3ff17ff6f28b5a526795beaa6ca045361b8bfd690b87842c8038bc000d7d7
+ 2ba@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T051500Z
+CREATED:20261223T051500Z
+LAST-MODIFIED:20261223T051500Z
+SEQUENCE:0
+DTSTART:20261223T030000Z
+SUMMARY:小久保柚乃 生誕グッズ・生誕生写真 受注販売開
+ 始
+DESCRIPTION:フルグラフィックTシャツ・生写真。受注期間
+ 内に購入可。現場販売は若干数、事後通販予定なし。 h
+ ttps://mailivis.jp/shop/r/r2-ebichu/\n本人側公式ニュースで受注
+ 期間を確認。\nhttps://www.shiritsuebichu.jp/news/16345/
+LOCATION:MAILIVIS
+URL:https://www.shiritsuebichu.jp/news/16345/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

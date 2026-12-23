@@ -427,6 +427,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-bd648ce7cfba99a74172547bbcfdb33837e7ce83229b208efa695d0b01861
+ f37@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261223T051500Z
+CREATED:20261223T051500Z
+LAST-MODIFIED:20261223T051500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+SUMMARY:第10回 ももいろ歌合戦（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n開場11:30、開演13:00、終演20:30予定（当初発表より前
+ 倒し）。とき宣の個別出番時刻は未発表。\n本人側の公
+ 式発表および主催公式で確認。\nhttps://toki-sen.com/contents/
+ 1140674?tag=all\nhttps://www.momoclo.net/momoiroutagassen_10/
+LOCATION:有明アリーナ
+URL:https://toki-sen.com/contents/1140674?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-a0c1d92a1f467c1dd10a9580541c41b1e0e63b6a72c130e884b242349cb5b
  d26@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261111T093246Z
