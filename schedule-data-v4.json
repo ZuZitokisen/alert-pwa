@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-23-tohoku-straight",
-  "generatedAt": "2026-12-23T13:18:38.710Z",
+  "version": "official-details-2026-12-24-ema-monaki",
+  "generatedAt": "2026-12-23T15:13:52.544Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -20751,7 +20751,7 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "",
-      "note": "予定日・時刻未発表。当選者のみ通知。",
+      "note": "12/22予定・時刻未発表。当選者のみ通知。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
@@ -20759,9 +20759,14 @@
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
           "checkedAt": "2026-12-09T07:22:05Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -20813,7 +20818,7 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "",
-      "note": "予定日・時刻未発表。当選者のみ通知。",
+      "note": "1/5予定・時刻未発表。当選者のみ通知。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
@@ -20821,9 +20826,14 @@
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
           "checkedAt": "2026-12-09T07:22:05Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -20875,7 +20885,7 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "",
-      "note": "予定日・時刻未発表。当選者のみ通知。",
+      "note": "1/19予定・時刻未発表。当選者のみ通知。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
@@ -20883,9 +20893,14 @@
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
           "checkedAt": "2026-12-09T07:22:05Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -20931,7 +20946,7 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "",
-      "note": "予定日・時刻未発表。当選者のみ通知。",
+      "note": "1/26予定・時刻未発表。当選者のみ通知。",
       "evidence": "本人公式発表にて確認。",
       "sourceUrl": "https://toki-sen.com/contents/1136209",
       "sources": [
@@ -20939,9 +20954,14 @@
           "url": "https://toki-sen.com/contents/1136209",
           "type": "artist_official",
           "checkedAt": "2026-12-09T07:22:05Z"
+        },
+        {
+          "url": "https://shop.mu-mo.net/st/special/chotokisen0401/",
+          "type": "seller_official",
+          "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-09T07:22:05Z",
+      "checkedAt": "2026-12-23T15:13:52.544Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
