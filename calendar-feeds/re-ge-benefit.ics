@@ -472,6 +472,58 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-f598d9808e6cd9bf511985ab78df2d038087212747f52f06806c90891fb58
+ 60c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261224T211837Z
+CREATED:20261224T211837Z
+LAST-MODIFIED:20261224T211837Z
+SEQUENCE:0
+DTSTART:20261222T145900Z
+SUMMARY:12/26 RE-GE Lucky5エリア FC抽選受付締切
+DESCRIPTION:RE-GE BASE有料会員本人のみ。\nアーティスト公式
+ 詳細に記載。\nhttps://re-ge.com/news/item-858/
+LOCATION:
+URL:https://re-ge.com/news/item-858/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-7947dabcc7f95211107258c9e572c8328705f3d330aa2307de3b4102497dc
+ 321@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261224T211837Z
+CREATED:20261224T211837Z
+LAST-MODIFIED:20261224T211837Z
+SEQUENCE:0
+DTSTART:20261224T090000Z
+SUMMARY:12/26 RE-GE Lucky5エリア 当選発表（順次）
+DESCRIPTION:当選者のみメール通知、落選連絡なし。入場券
+ は当日対象商品購入時に当選メール・デジタル会員証
+ ・本人確認書類原本提示で受取。別途入金期限は告知
+ なし。\nアーティスト公式詳細に記載。\nhttps://re-ge.com/n
+ ews/item-858/
+LOCATION:
+URL:https://re-ge.com/news/item-858/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-028cea36c3775b3d4df61eb211c6bbf490dc1f07887a3fbd360f908ed96c4
+ 195@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261224T211837Z
+CREATED:20261224T211837Z
+LAST-MODIFIED:20261224T211837Z
+SEQUENCE:0
+DTSTART:20261214T120000Z
+SUMMARY:12/26 RE-GE Lucky5エリア FC抽選受付開始
+DESCRIPTION:RE-GE BASE有料会員本人のみ。1人1回。抽選受付は
+ 12/22 23:59終了。\nアーティスト公式詳細に記載。\nhttps://
+ re-ge.com/news/item-858/
+LOCATION:
+URL:https://re-ge.com/news/item-858/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-de73571eca9ccc0a7996312fcfa70fc2e6584faf92225ef2b85c976b649ae
  cc7@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261223T111500Z
@@ -1015,6 +1067,25 @@ DESCRIPTION:規定枚数に達し次第配券終了。特典会は18:00か
  ttps://re-ge.com/news/item-766/\nhttps://re-ge.com/schedule/item-770/
 LOCATION:HMV&BOOKS SHIBUYA 6F 特設レジ
 URL:https://re-ge.com/schedule/item-770/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-aaac20229198007d2ea0e0e5084c5632d962a4ba434d110c65fdc1f97ce0c
+ f7e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261224T211837Z
+CREATED:20261224T211837Z
+LAST-MODIFIED:20261224T211837Z
+SEQUENCE:0
+DTSTART:20261226T010000Z
+SUMMARY:RE-GE ウインターフリーライブ2026-2027〜寒い冬に、
+ 青春の灯火を〜 生写真販売開始
+DESCRIPTION:各部の優先入場券・特典券は先着配布、入場券
+ は1会計各部1枚まで。対象生写真1セット1\,000円につき
+ 特典券1枚。販売終了未発表。\nアーティスト公式詳細
+ に記載。\nhttps://re-ge.com/news/item-857/
+LOCATION:東京・汐留シオサイト 地下歩道
+URL:https://re-ge.com/news/item-857/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
