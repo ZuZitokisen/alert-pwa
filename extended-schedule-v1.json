@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T07:11:56Z",
+  "generatedAt": "2026-12-24T09:18:27Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6293,6 +6293,32 @@
       "note": "公式表記：2027-01-25 24:15〜25:15（深夜、実際の暦日は翌日）。放送日時変更の可能性あり。https://www.kfb.co.jp/special/kfb_drama/index.html",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504826192",
       "checkedAt": "2026-12-24T07:11:56Z"
+    },
+    {
+      "id": "akb48-yamane-fc-card-campaign-open-20261224",
+      "artistId": "akb48",
+      "title": "山根涼羽 ソロFC年額会員証プレゼントキャンペーン開始",
+      "start": "2026-12-24T17:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "山根涼羽ソロファンクラブ",
+      "note": "期間内の年額会員登録者限定・直筆サイン入りリアル会員証カードのプレゼント。年額6,600円、月額550円は対象外。https://zunchan.officialfc.jp/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504844288",
+      "checkedAt": "2026-12-24T09:18:27Z"
+    },
+    {
+      "id": "akb48-yamane-fc-card-campaign-close-20261224",
+      "artistId": "akb48",
+      "title": "山根涼羽 ソロFC年額会員証プレゼントキャンペーン締切",
+      "start": "2027-01-31T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "山根涼羽ソロファンクラブ",
+      "note": "期間内の年額会員登録者限定・直筆サイン入りリアル会員証カードのプレゼント。年額6,600円、月額550円は対象外。https://zunchan.officialfc.jp/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504844288",
+      "checkedAt": "2026-12-24T09:18:27Z"
     }
   ]
 }
