@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-25-idolfile43",
-  "generatedAt": "2026-12-24T15:19:22Z",
+  "version": "official-details-2026-12-25-rege-winter",
+  "generatedAt": "2026-12-24T21:18:37Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -12217,24 +12217,34 @@
       "id": "rege-winter-free-live-20261226",
       "source": "curated-calendar",
       "artistId": "re-ge",
-      "title": "RE-GE ウインターフリーライブ2026〜寒い冬に、青春の灯火を〜",
-      "start": "2026-12-26",
+      "title": "RE-GE ウインターフリーライブ2026-2027〜寒い冬に、青春の灯火を〜 第1部",
+      "start": "2026-12-26T12:00:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "東京・汐留シオサイト 地下歩道",
-      "note": "開催日と会場を発表。開始時刻などの詳細は後日発表。",
-      "evidence": "アーティスト公式の告知本文に記載。",
-      "sourceUrl": "https://re-ge.com/news/item-832/",
+      "note": "優先入場11:45。ミニライブ・特典会。個別お話し券1枚、2ショット（1ショット可）3枚、動画付き全員お見送り3枚。フリー入場は余裕がある場合のみ。終演時刻未発表。",
+      "evidence": "12/14公式詳細とスケジュールで確認。",
+      "sourceUrl": "https://re-ge.com/news/item-857/",
       "sources": [
+        {
+          "url": "https://re-ge.com/news/item-857/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-24T21:18:37Z"
+        },
+        {
+          "url": "https://re-ge.com/schedule/item-834/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-24T21:18:37Z"
+        },
         {
           "url": "https://re-ge.com/news/item-832/",
           "type": "artist_official",
-          "checkedAt": "2026-11-22T15:14:35Z"
+          "checkedAt": "2026-12-24T21:18:37Z"
         }
       ],
-      "checkedAt": "2026-11-22T15:14:35Z",
+      "checkedAt": "2026-12-24T21:18:37Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -18888,24 +18898,29 @@
       "id": "re-ge-hourly-official-item-834",
       "source": "curated-calendar",
       "artistId": "re-ge",
-      "title": "RE-GE『ウインターフリーライブ2026-2027〜寒い冬に、青春の灯火を〜』",
-      "start": "2026-12-26",
+      "title": "RE-GE ウインターフリーライブ2026-2027〜寒い冬に、青春の灯火を〜 第2部",
+      "start": "2026-12-26T15:00:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
-      "category": "EVENT",
-      "location": "",
-      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
-      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "category": "LIVE",
+      "location": "東京・汐留シオサイト 地下歩道",
+      "note": "優先入場14:45。ミニライブ・特典会。個別お話し券1枚、2ショット（1ショット可）3枚、集合ショット4枚。フリー入場は余裕がある場合のみ。終演時刻未発表。",
+      "evidence": "12/14公式詳細とスケジュールで確認。",
       "sourceUrl": "https://re-ge.com/schedule/item-834/",
       "sources": [
         {
           "url": "https://re-ge.com/schedule/item-834/",
           "type": "artist_official",
-          "checkedAt": "2026-12-21T16:17:59.841Z"
+          "checkedAt": "2026-12-24T21:18:37Z"
+        },
+        {
+          "url": "https://re-ge.com/news/item-857/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-24T21:18:37Z"
         }
       ],
-      "checkedAt": "2026-12-21T16:17:59.841Z",
+      "checkedAt": "2026-12-24T21:18:37Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -19797,6 +19812,118 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-ray-february-20261223"
+    },
+    {
+      "id": "rege-winter-free-live-20261226-goods-start",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "RE-GE ウインターフリーライブ2026-2027〜寒い冬に、青春の灯火を〜 生写真販売開始",
+      "start": "2026-12-26T10:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "東京・汐留シオサイト 地下歩道",
+      "note": "各部の優先入場券・特典券は先着配布、入場券は1会計各部1枚まで。対象生写真1セット1,000円につき特典券1枚。販売終了未発表。",
+      "evidence": "アーティスト公式詳細に記載。",
+      "sourceUrl": "https://re-ge.com/news/item-857/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-857/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-24T21:18:37Z"
+        }
+      ],
+      "checkedAt": "2026-12-24T21:18:37Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-winter-free-live-20261226-goods-start"
+    },
+    {
+      "id": "rege-lucky5-20261226-start",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "12/26 RE-GE Lucky5エリア FC抽選受付開始",
+      "start": "2026-12-14T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "RE-GE BASE有料会員本人のみ。1人1回。抽選受付は12/22 23:59終了。",
+      "evidence": "アーティスト公式詳細に記載。",
+      "sourceUrl": "https://re-ge.com/news/item-858/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-858/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-24T21:18:37Z"
+        }
+      ],
+      "checkedAt": "2026-12-24T21:18:37Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-lucky5-20261226-start"
+    },
+    {
+      "id": "rege-lucky5-20261226-close",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "12/26 RE-GE Lucky5エリア FC抽選受付締切",
+      "start": "2026-12-22T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "RE-GE BASE有料会員本人のみ。",
+      "evidence": "アーティスト公式詳細に記載。",
+      "sourceUrl": "https://re-ge.com/news/item-858/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-858/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-24T21:18:37Z"
+        }
+      ],
+      "checkedAt": "2026-12-24T21:18:37Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-lucky5-20261226-close"
+    },
+    {
+      "id": "rege-lucky5-20261226-result",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "12/26 RE-GE Lucky5エリア 当選発表（順次）",
+      "start": "2026-12-24T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "当選者のみメール通知、落選連絡なし。入場券は当日対象商品購入時に当選メール・デジタル会員証・本人確認書類原本提示で受取。別途入金期限は告知なし。",
+      "evidence": "アーティスト公式詳細に記載。",
+      "sourceUrl": "https://re-ge.com/news/item-858/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-858/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-24T21:18:37Z"
+        }
+      ],
+      "checkedAt": "2026-12-24T21:18:37Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-lucky5-20261226-result"
     }
   ],
   "notes": [
