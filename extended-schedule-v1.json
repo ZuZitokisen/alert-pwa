@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T05:13:37Z",
+  "generatedAt": "2026-12-24T07:11:56Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6163,6 +6163,136 @@
       "note": "ダウンロード・ストリーミング配信。サービスごとに配信時刻が異なる場合あり。https://nex-tone.link/A00254368",
       "sourceUrl": "https://helloproject.com/juicejuice/news/21451/",
       "checkedAt": "2026-12-24T05:13:37Z"
+    },
+    {
+      "id": "akb48-oishii-futari-aab-20261226",
+      "artistId": "akb48",
+      "title": "大賀彩姫 ドラマ「おいしいふたり」秋田朝日放送（AAB）",
+      "start": "2026-12-27T01:15:00+09:00",
+      "end": "2026-12-27T02:15:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "秋田朝日放送（AAB）",
+      "note": "公式表記：2026-12-26 25:15〜26:15（深夜、実際の暦日は翌日）。放送日時変更の可能性あり。https://www.kfb.co.jp/special/kfb_drama/index.html",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504826192",
+      "checkedAt": "2026-12-24T07:11:56Z"
+    },
+    {
+      "id": "akb48-oishii-futari-yts-20261228",
+      "artistId": "akb48",
+      "title": "大賀彩姫 ドラマ「おいしいふたり」山形テレビ（YTS）",
+      "start": "2026-12-29T01:55:00+09:00",
+      "end": "2026-12-29T02:50:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "山形テレビ（YTS）",
+      "note": "公式表記：2026-12-28 25:55〜26:50（深夜、実際の暦日は翌日）。放送日時変更の可能性あり。https://www.kfb.co.jp/special/kfb_drama/index.html",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504826192",
+      "checkedAt": "2026-12-24T07:11:56Z"
+    },
+    {
+      "id": "akb48-oishii-futari-khb-20261229",
+      "artistId": "akb48",
+      "title": "大賀彩姫 ドラマ「おいしいふたり」東日本放送（khb）",
+      "start": "2026-12-30T02:10:00+09:00",
+      "end": "2026-12-30T03:05:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "東日本放送（khb）",
+      "note": "公式表記：2026-12-29 26:10〜27:05（深夜、実際の暦日は翌日）。放送日時変更の可能性あり。https://www.kfb.co.jp/special/kfb_drama/index.html",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504826192",
+      "checkedAt": "2026-12-24T07:11:56Z"
+    },
+    {
+      "id": "akb48-oishii-futari-abn-20261230",
+      "artistId": "akb48",
+      "title": "大賀彩姫 ドラマ「おいしいふたり」長野朝日放送（abn）",
+      "start": "2026-12-31T00:50:00+09:00",
+      "end": "2026-12-31T01:50:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "長野朝日放送（abn）",
+      "note": "公式表記：2026-12-30 24:50〜25:50（深夜、実際の暦日は翌日）。放送日時変更の可能性あり。https://www.kfb.co.jp/special/kfb_drama/index.html",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504826192",
+      "checkedAt": "2026-12-24T07:11:56Z"
+    },
+    {
+      "id": "akb48-oishii-futari-aba-20261230",
+      "artistId": "akb48",
+      "title": "大賀彩姫 ドラマ「おいしいふたり」青森朝日放送（ABA）",
+      "start": "2026-12-31T01:20:00+09:00",
+      "end": "2026-12-31T02:20:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "青森朝日放送（ABA）",
+      "note": "公式表記：2026-12-30 25:20〜26:20（深夜、実際の暦日は翌日）。放送日時変更の可能性あり。https://www.kfb.co.jp/special/kfb_drama/index.html",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504826192",
+      "checkedAt": "2026-12-24T07:11:56Z"
+    },
+    {
+      "id": "akb48-oishii-futari-ux-20261230",
+      "artistId": "akb48",
+      "title": "大賀彩姫 ドラマ「おいしいふたり」新潟テレビ21（UX）",
+      "start": "2026-12-31T01:50:00+09:00",
+      "end": "2026-12-31T02:50:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "新潟テレビ21（UX）",
+      "note": "公式表記：2026-12-30 25:50〜26:50（深夜、実際の暦日は翌日）。放送日時変更の可能性あり。https://www.kfb.co.jp/special/kfb_drama/index.html",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504826192",
+      "checkedAt": "2026-12-24T07:11:56Z"
+    },
+    {
+      "id": "akb48-oishii-futari-htb-20261230",
+      "artistId": "akb48",
+      "title": "大賀彩姫 ドラマ「おいしいふたり」北海道テレビ（HTB）",
+      "start": "2026-12-31T02:25:00+09:00",
+      "end": "2026-12-31T03:25:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "北海道テレビ（HTB）",
+      "note": "公式表記：2026-12-30 26:25〜27:25（深夜、実際の暦日は翌日）。放送日時変更の可能性あり。https://www.kfb.co.jp/special/kfb_drama/index.html",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504826192",
+      "checkedAt": "2026-12-24T07:11:56Z"
+    },
+    {
+      "id": "akb48-oishii-futari-iat-20261231",
+      "artistId": "akb48",
+      "title": "大賀彩姫 ドラマ「おいしいふたり」岩手朝日テレビ（IAT）",
+      "start": "2027-01-01T03:55:00+09:00",
+      "end": "2027-01-01T04:50:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "岩手朝日テレビ（IAT）",
+      "note": "公式表記：2026-12-31 27:55〜28:50（深夜、実際の暦日は翌日）。放送日時変更の可能性あり。https://www.kfb.co.jp/special/kfb_drama/index.html",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504826192",
+      "checkedAt": "2026-12-24T07:11:56Z"
+    },
+    {
+      "id": "akb48-oishii-futari-home-20270110",
+      "artistId": "akb48",
+      "title": "大賀彩姫 ドラマ「おいしいふたり」広島ホームテレビ（HOME）",
+      "start": "2027-01-11T01:10:00+09:00",
+      "end": "2027-01-11T02:10:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "広島ホームテレビ（HOME）",
+      "note": "公式表記：2027-01-10 25:10〜26:10（深夜、実際の暦日は翌日）。放送日時変更の可能性あり。https://www.kfb.co.jp/special/kfb_drama/index.html",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504826192",
+      "checkedAt": "2026-12-24T07:11:56Z"
+    },
+    {
+      "id": "akb48-oishii-futari-eat-20270125",
+      "artistId": "akb48",
+      "title": "大賀彩姫 ドラマ「おいしいふたり」愛媛朝日テレビ（eat）",
+      "start": "2027-01-26T00:15:00+09:00",
+      "end": "2027-01-26T01:15:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "愛媛朝日テレビ（eat）",
+      "note": "公式表記：2027-01-25 24:15〜25:15（深夜、実際の暦日は翌日）。放送日時変更の可能性あり。https://www.kfb.co.jp/special/kfb_drama/index.html",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504826192",
+      "checkedAt": "2026-12-24T07:11:56Z"
     }
   ]
 }
