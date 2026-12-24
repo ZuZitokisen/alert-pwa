@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-24-tonchiki-resale",
-  "dataGeneratedAt": "2026-12-24T11:20:29Z",
+  "dataVersion": "official-details-2026-12-25-idolfile43",
+  "dataGeneratedAt": "2026-12-24T15:19:22Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "33fce9617e5c934ffce8c950ff766a15c37da6b0adeb3c6712702638419378fa",
+  "inputSha256": "014baf87fd3124297efb2a31f9bc9b4279cd3200a25d44f8aee2a8898b77b35e",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all.ics",
-      "count": 127,
+      "count": 128,
       "omittedUnknownDate": 0,
-      "sha256": "f55c9d908f92a543438fd6565fc2884cf1d8f03e319fda651717f18de63ed2b3"
+      "sha256": "dd40e16f2d325168bb0a3014d174d8d9c8a6487c3d237f29fa410f833282f636"
     },
     {
       "id": "batten-live",
@@ -336,9 +336,9 @@
       "category": "benefit",
       "label": "ばってん少女隊 / 特典会・応募",
       "path": "calendar-feeds/batten-benefit.ics",
-      "count": 56,
+      "count": 57,
       "omittedUnknownDate": 0,
-      "sha256": "5f7bee92475eb6d731f4f12edac6ab7baceb8cb533ef57f39e21053dec850946"
+      "sha256": "a5db845130fa915086dd84b9199cc5b9283ac1e31ae67dbf37c0a8b31cf5e73b"
     },
     {
       "id": "batten-media",
