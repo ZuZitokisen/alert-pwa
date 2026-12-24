@@ -80,4 +80,25 @@ URL:https://toki-sen.com/contents/1137398?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-abb2164ebf8fe4ab4b6b21480cd18a4a9deb3f554af0b729a470d83e9d866
+ 3da@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261224T011247Z
+CREATED:20261224T011247Z
+LAST-MODIFIED:20261224T011247Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+SUMMARY:新曲「すきってむずかしい」「どきでび」音楽配
+ 信（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式配信日。各社の配信開始時刻は未確認。公式配
+ 信リンクは12/26 0:00以降アクセス可能。すきってむずか
+ しい：https://avex.lnk.to/sukitte_1226　どきでび：https://avex.ln
+ k.to/dokidevi_1226\nアーティスト公式発表で確認。\nhttps://to
+ ki-sen.com/contents/1137168
+LOCATION:音楽配信サービス
+URL:https://toki-sen.com/contents/1137168
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
