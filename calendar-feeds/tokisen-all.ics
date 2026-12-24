@@ -586,17 +586,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-3af961eb8f182ca6f4874fa73ef974b89d12dae4f7d390660add01feb9c87
  087@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261204T052355Z
+DTSTAMP:20261224T011247Z
 CREATED:20261204T052355Z
-LAST-MODIFIED:20261204T052355Z
-SEQUENCE:0
+LAST-MODIFIED:20261224T011247Z
+SEQUENCE:1
 DTSTART:20261213T060000Z
 SUMMARY:どきどきクリスマスパーティー2026 テラサ独占生
  配信
 DESCRIPTION:京王アリーナTOKYOの12/13公演を独占生配信。終
- 了時刻未発表。配信案内：https://navi.telasa.jp/tokikuri2026/\n
- アーティスト公式発表で確認。\nhttps://toki-sen.com/contents/
- 1134732?tag=all
+ 了時刻未発表。配信案内：https://navi.telasa.jp/tokikuri2026/ 1
+ 2/24確認：DAY2のアーカイブ配信中。TELASA見放題プラン対
+ 象（Pontaパス対象外）、配信開始・終了の正確な日時は
+ 未発表。視聴：https://www.telasa.jp/videos/279490\nアーティス
+ ト公式発表で確認。\nhttps://navi.telasa.jp/tokikuri2026/\nhttps:/
+ /toki-sen.com/contents/1134732?tag=all
 LOCATION:TELASA
 URL:https://toki-sen.com/contents/1134732?tag=all
 STATUS:CONFIRMED
@@ -6179,6 +6182,27 @@ DESCRIPTION:受注期間：12/9 19:00〜12/21 23:59。2色展開。とき
  https://toki-sen.com/contents/1134747
 LOCATION:MAILIVIS
 URL:https://toki-sen.com/contents/1134747
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-abb2164ebf8fe4ab4b6b21480cd18a4a9deb3f554af0b729a470d83e9d866
+ 3da@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261224T011247Z
+CREATED:20261224T011247Z
+LAST-MODIFIED:20261224T011247Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+SUMMARY:新曲「すきってむずかしい」「どきでび」音楽配
+ 信（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式配信日。各社の配信開始時刻は未確認。公式配
+ 信リンクは12/26 0:00以降アクセス可能。すきってむずか
+ しい：https://avex.lnk.to/sukitte_1226　どきでび：https://avex.ln
+ k.to/dokidevi_1226\nアーティスト公式発表で確認。\nhttps://to
+ ki-sen.com/contents/1137168
+LOCATION:音楽配信サービス
+URL:https://toki-sen.com/contents/1137168
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
