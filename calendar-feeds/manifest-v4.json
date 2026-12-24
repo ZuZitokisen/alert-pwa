@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-24-goods-gr8",
-  "dataGeneratedAt": "2026-12-24T05:13:37Z",
+  "dataVersion": "official-details-2026-12-24-tonchiki-resale",
+  "dataGeneratedAt": "2026-12-24T11:20:29Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "75f6181a1cccb19348ec2638f8bb3bf6faedba6ec560b8b437e58136117b7163",
+  "inputSha256": "ded73a06baf6ebb6249b34636d2576faecf546adeb5ec3d772f1ad4ab09302db",
   "feeds": [
     {
       "id": "tokisen-all",

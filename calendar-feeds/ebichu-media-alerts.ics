@@ -1552,22 +1552,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-e436e675f1197820263699bb2ef508cdd4e24500f65cdf2b6967008150d3f
  fa0@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261223T151352Z
+DTSTAMP:20261224T112029Z
 CREATED:20261221T131939Z
-LAST-MODIFIED:20261223T151352Z
-SEQUENCE:2
+LAST-MODIFIED:20261224T112029Z
+SEQUENCE:3
 DTSTART:20261226T093000Z
 SUMMARY:えびちゅうのトンチキ☆クリスマス！ 第2部 ニコ
- ニコ生中継（小久保柚乃・桜井えま 出演見合わせ）
+ ニコ生中継（中山莉子・小久保柚乃・桜井えま 出演見
+ 合わせ）
 DESCRIPTION:第2部のみ。後半はニコニコプレミアム会員限
  定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/wat
  ch/lv352012904 12/22公式発表：小久保柚乃は当該公演への出
  演を見合わせ。公演全体の中止発表ではありません。 1
  2/23公式発表：桜井えまも出演を見合わせ。公演全体の
- 中止ではありません。\n出演見合わせは本人側公式発表
- 。既存の公演情報と区別。\nhttps://www.shiritsuebichu.jp/news/1
- 6089/\nhttps://www.shiritsuebichu.jp/news/16347/\nhttps://www.shiritsuebic
- hu.jp/news/16350/
+ 中止ではありません。 12/24公式更新：5名で開催。\n出
+ 演見合わせは本人側公式発表。既存の公演情報と区別
+ 。\nhttps://www.shiritsuebichu.jp/news/16089/\nhttps://www.shiritsuebichu
+ .jp/news/16347/\nhttps://www.shiritsuebichu.jp/news/16350/
 LOCATION:ニコニコ生放送
 URL:https://www.shiritsuebichu.jp/news/16089/
 STATUS:CONFIRMED
@@ -1576,13 +1577,15 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT10H30M
 DESCRIPTION:えびちゅうのトンチキ☆クリスマス！ 第2部 ニ
- コニコ生中継（小久保柚乃・桜井えま 出演見合わせ）
+ コニコ生中継（中山莉子・小久保柚乃・桜井えま 出演
+ 見合わせ）
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:えびちゅうのトンチキ☆クリスマス！ 第2部 ニ
- コニコ生中継（小久保柚乃・桜井えま 出演見合わせ）
+ コニコ生中継（中山莉子・小久保柚乃・桜井えま 出演
+ 見合わせ）
 END:VALARM
 END:VEVENT
 END:VCALENDAR

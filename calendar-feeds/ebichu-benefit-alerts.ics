@@ -1948,6 +1948,38 @@ DESCRIPTION:えびちゅうのトンチキ☆クリスマス！ 一般発
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-bdcbae4d0f296ce783bbebfa0e17d72ef4d7ad9e3d000fd004ac35b4dbbc5
+ b9b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261224T112029Z
+CREATED:20261224T112029Z
+LAST-MODIFIED:20261224T112029Z
+SEQUENCE:0
+DTSTART:20261225T145900Z
+SUMMARY:えびちゅうのトンチキ☆クリスマス！ チケットリ
+ セール締切
+DESCRIPTION:12/26公演は5名で開催。メンバー欠席に伴うリセ
+ ールと払い戻し対応。払い戻し詳細は年始発表予定、
+ 電子チケットを入場済みにすると払い戻し不可。https://
+ t.pia.jp/guide/resale-entry.jsp\n本人公式告知でリセール期限
+ を確認。\nhttps://www.shiritsuebichu.jp/news/16089/
+LOCATION:チケットぴあ
+URL:https://www.shiritsuebichu.jp/news/16089/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:えびちゅうのトンチキ☆クリスマス！ チケッ
+ トリセール締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:えびちゅうのトンチキ☆クリスマス！ チケッ
+ トリセール締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-2bcd0ee053690c9c6ef092f6856179d9a9154ec533a585a616d283d0e0203
  3d8@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261223T051500Z
