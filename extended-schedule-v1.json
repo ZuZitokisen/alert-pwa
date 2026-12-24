@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T15:13:52.544Z",
+  "generatedAt": "2026-12-24T01:12:47Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4223,9 +4223,9 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "AKB48劇場",
-      "note": "18:30開演、終了時刻未発表。出演者は公式案内参照。DMM・VR SQUAREライブ配信、DMMアーカイブ当日24:00開始予定・30日間。",
+      "note": "18:30開演、終了時刻未発表。出演者は公式案内参照。DMM・VR SQUAREライブ配信、DMMアーカイブ当日24:00開始予定・30日間。 12/24公式配信情報：https://www.akb48.co.jp/news/detailpage/504681557",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/501885961",
-      "checkedAt": "2026-12-11T09:23:05Z"
+      "checkedAt": "2026-12-24T01:12:47Z"
     },
     {
       "id": "akb48-theater-20261223-member-close",
@@ -4923,11 +4923,11 @@
       "end": "2027-01-03T16:00:00+09:00",
       "category": "TV",
       "location": "テレビ東京",
-      "note": "テレビ東京での初冠番組。放送枠。",
+      "note": "テレビ東京での初冠番組。放送枠。 テレ東・テレビ大阪・テレビせとうち・テレビ北海道・TVQ九州で放送予定。TVer・ネットもテレ東・Leminoで無料見逃し、U-NEXTで見放題配信予定。配信期間未発表。放送局公式：https://www.tv-tokyo.co.jp/information/202612/6049.html",
       "artistId": "monaki",
       "status": "confirmed",
       "sourceUrl": "https://monaki.jp/news/detail/100226",
-      "checkedAt": "2026-12-22T05:15:00Z"
+      "checkedAt": "2026-12-24T01:12:47Z"
     },
     {
       "id": "monaki-gloryday-online-sign-20270112",
