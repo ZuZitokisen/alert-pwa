@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-24-goods-gr8",
-  "generatedAt": "2026-12-24T05:13:37Z",
+  "version": "official-details-2026-12-24-tonchiki-resale",
+  "generatedAt": "2026-12-24T11:20:29Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -15291,14 +15291,14 @@
       "id": "ebichu-tonchiki-christmas-20261226-part1",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "えびちゅうのトンチキ☆クリスマス！ 第1部（小久保柚乃・桜井えま 出演見合わせ）",
+      "title": "えびちゅうのトンチキ☆クリスマス！ 第1部（中山莉子・小久保柚乃・桜井えま 出演見合わせ）",
       "start": "2026-12-26T15:00:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "EX THEATER ROPPONGI",
-      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。",
+      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。 12/24公式更新：5名で開催。 払い戻し詳細は年始案内予定。希望者は電子チケットを入場済みにしないこと。ぴあリセール12/25 23:59まで。",
       "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16089/",
       "sources": [
@@ -15318,7 +15318,7 @@
           "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-23T15:13:52.544Z",
+      "checkedAt": "2026-12-24T11:20:29Z",
       "timings": [
         {
           "kind": "doors_open",
@@ -15335,14 +15335,14 @@
       "id": "ebichu-tonchiki-christmas-20261226-part2",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部（小久保柚乃・桜井えま 出演見合わせ）",
+      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部（中山莉子・小久保柚乃・桜井えま 出演見合わせ）",
       "start": "2026-12-26T18:30:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
       "location": "EX THEATER ROPPONGI",
-      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。 2部はニコニコ生放送で18:30から独占生中継。後半はプレミアム会員限定。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。",
+      "note": "11/26公式発表：両公演チケット完売。公演中止ではありません。 2部はニコニコ生放送で18:30から独占生中継。後半はプレミアム会員限定。 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。 12/24公式更新：5名で開催。 払い戻し詳細は年始案内予定。希望者は電子チケットを入場済みにしないこと。ぴあリセール12/25 23:59まで。",
       "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16089/",
       "sources": [
@@ -15362,7 +15362,7 @@
           "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-23T15:13:52.544Z",
+      "checkedAt": "2026-12-24T11:20:29Z",
       "timings": [
         {
           "kind": "doors_open",
@@ -30703,14 +30703,14 @@
       "id": "ebichu-tonchiki-christmas-20261226-part2-nico",
       "source": "curated-calendar",
       "artistId": "ebichu",
-      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部 ニコニコ生中継（小久保柚乃・桜井えま 出演見合わせ）",
+      "title": "えびちゅうのトンチキ☆クリスマス！ 第2部 ニコニコ生中継（中山莉子・小久保柚乃・桜井えま 出演見合わせ）",
       "start": "2026-12-26T18:30:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "STREAM",
       "location": "ニコニコ生放送",
-      "note": "第2部のみ。後半はニコニコプレミアム会員限定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/watch/lv352012904 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。",
+      "note": "第2部のみ。後半はニコニコプレミアム会員限定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/watch/lv352012904 12/22公式発表：小久保柚乃は当該公演への出演を見合わせ。公演全体の中止発表ではありません。 12/23公式発表：桜井えまも出演を見合わせ。公演全体の中止ではありません。 12/24公式更新：5名で開催。",
       "evidence": "出演見合わせは本人側公式発表。既存の公演情報と区別。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16089/",
       "sources": [
@@ -30730,7 +30730,7 @@
           "checkedAt": "2026-12-23T15:13:52.544Z"
         }
       ],
-      "checkedAt": "2026-12-23T15:13:52.544Z",
+      "checkedAt": "2026-12-24T11:20:29Z",
       "timings": [],
       "revision": 1,
       "present": true
@@ -32282,6 +32282,34 @@
       "revision": 1,
       "present": true,
       "groupId": "tohokusan-arena-goods-postsale-20261225"
+    },
+    {
+      "id": "ebichu-tonchiki-christmas-resale-close-20261225",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "えびちゅうのトンチキ☆クリスマス！ チケットリセール締切",
+      "start": "2026-12-25T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "チケットぴあ",
+      "note": "12/26公演は5名で開催。メンバー欠席に伴うリセールと払い戻し対応。払い戻し詳細は年始発表予定、電子チケットを入場済みにすると払い戻し不可。https://t.pia.jp/guide/resale-entry.jsp",
+      "evidence": "本人公式告知でリセール期限を確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16089/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16089/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-24T11:20:29Z"
+        }
+      ],
+      "checkedAt": "2026-12-24T11:20:29Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-tonchiki-christmas-20261226"
     }
   ],
   "notes": [

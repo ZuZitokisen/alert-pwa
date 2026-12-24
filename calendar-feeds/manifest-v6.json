@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-24-goods-gr8",
-  "dataGeneratedAt": "2026-12-24T05:13:37Z",
+  "dataVersion": "official-details-2026-12-24-tonchiki-resale",
+  "dataGeneratedAt": "2026-12-24T11:20:29Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "767f28667fdaf87c55b302b1c893099cc5f1285eaab82404101a293e806195f6",
+  "inputSha256": "33fce9617e5c934ffce8c950ff766a15c37da6b0adeb3c6712702638419378fa",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all.ics",
-      "count": 191,
+      "count": 192,
       "omittedUnknownDate": 0,
-      "sha256": "5581b07991f4bb430b6f91278dbaab9e54533101605e06e3f9e312935a666dae"
+      "sha256": "5ecac99d67ed1e34c59bdf06e546270f5367166e263816996d95629c3852d5b1"
     },
     {
       "id": "ebichu-live",
@@ -278,7 +278,7 @@
       "path": "calendar-feeds/ebichu-live.ics",
       "count": 57,
       "omittedUnknownDate": 0,
-      "sha256": "52ac15619e06f4640c9bcff7f21708c60b61cf3d3263bb07785cdfb8405d0304"
+      "sha256": "c2632ce5e0fab0ea26c6f1cac2d79d0a848752a3f21acc40cb54fb4f366fe7a3"
     },
     {
       "id": "ebichu-benefit",
@@ -286,9 +286,9 @@
       "category": "benefit",
       "label": "私立恵比寿中学 / 特典会・応募",
       "path": "calendar-feeds/ebichu-benefit.ics",
-      "count": 70,
+      "count": 71,
       "omittedUnknownDate": 0,
-      "sha256": "303e4e8d59d4299d9989015271d1ebf2a50c1c1dd867a567cbeafba31c2040eb"
+      "sha256": "bb2f79d501366e67cbe886f35f0be2b9cb0fc759a3384427ccee7398d9a3428b"
     },
     {
       "id": "ebichu-media",
@@ -298,7 +298,7 @@
       "path": "calendar-feeds/ebichu-media.ics",
       "count": 61,
       "omittedUnknownDate": 0,
-      "sha256": "4d66f5ae637591f230de7efa29bd33f885428d6277de6866c14ce0107eb4e0e4"
+      "sha256": "28d775996eb51f551475f473590f339a0485a42ed4ba3f7f892fa1c882c98ce9"
     },
     {
       "id": "ebichu-other",

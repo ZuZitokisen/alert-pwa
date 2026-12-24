@@ -3431,21 +3431,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-15bd5b19a408b2791cd0d1d42633f17bf847ae36b24ddd12856d59b9ca6be
  cc3@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261223T151352Z
+DTSTAMP:20261224T112029Z
 CREATED:20261121T031233Z
-LAST-MODIFIED:20261223T151352Z
-SEQUENCE:3
+LAST-MODIFIED:20261224T112029Z
+SEQUENCE:4
 DTSTART:20261226T060000Z
-SUMMARY:えびちゅうのトンチキ☆クリスマス！ 第1部（小
- 久保柚乃・桜井えま 出演見合わせ）
+SUMMARY:えびちゅうのトンチキ☆クリスマス！ 第1部（中
+ 山莉子・小久保柚乃・桜井えま 出演見合わせ）
 DESCRIPTION:11/26公式発表：両公演チケット完売。公演中止
  ではありません。 12/22公式発表：小久保柚乃は当該公
  演への出演を見合わせ。公演全体の中止発表ではあり
  ません。 12/23公式発表：桜井えまも出演を見合わせ。
- 公演全体の中止ではありません。\n出演見合わせは本人
- 側公式発表。既存の公演情報と区別。\nhttps://www.shiritsue
- bichu.jp/news/16089/\nhttps://www.shiritsuebichu.jp/news/16347/\nhttps://w
- ww.shiritsuebichu.jp/news/16350/
+ 公演全体の中止ではありません。 12/24公式更新：5名で
+ 開催。 払い戻し詳細は年始案内予定。希望者は電子チ
+ ケットを入場済みにしないこと。ぴあリセール12/25 23:59
+ まで。\n出演見合わせは本人側公式発表。既存の公演情
+ 報と区別。\nhttps://www.shiritsuebichu.jp/news/16089/\nhttps://www.sh
+ iritsuebichu.jp/news/16347/\nhttps://www.shiritsuebichu.jp/news/16350/
 LOCATION:EX THEATER ROPPONGI
 URL:https://www.shiritsuebichu.jp/news/16089/
 STATUS:CONFIRMED
@@ -3454,22 +3456,25 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-54ca5b9705990b5e03b22a1402e5893377944626b0df8034377d99284fd31
  d4b@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261223T151352Z
+DTSTAMP:20261224T112029Z
 CREATED:20261121T031233Z
-LAST-MODIFIED:20261223T151352Z
-SEQUENCE:4
+LAST-MODIFIED:20261224T112029Z
+SEQUENCE:5
 DTSTART:20261226T093000Z
-SUMMARY:えびちゅうのトンチキ☆クリスマス！ 第2部（小
- 久保柚乃・桜井えま 出演見合わせ）
+SUMMARY:えびちゅうのトンチキ☆クリスマス！ 第2部（中
+ 山莉子・小久保柚乃・桜井えま 出演見合わせ）
 DESCRIPTION:11/26公式発表：両公演チケット完売。公演中止
  ではありません。 2部はニコニコ生放送で18:30から独占
  生中継。後半はプレミアム会員限定。 12/22公式発表：
  小久保柚乃は当該公演への出演を見合わせ。公演全体
  の中止発表ではありません。 12/23公式発表：桜井えま
- も出演を見合わせ。公演全体の中止ではありません。\n
- 出演見合わせは本人側公式発表。既存の公演情報と区
- 別。\nhttps://www.shiritsuebichu.jp/news/16089/\nhttps://www.shiritsuebi
- chu.jp/news/16347/\nhttps://www.shiritsuebichu.jp/news/16350/
+ も出演を見合わせ。公演全体の中止ではありません。 1
+ 2/24公式更新：5名で開催。 払い戻し詳細は年始案内予
+ 定。希望者は電子チケットを入場済みにしないこと。
+ ぴあリセール12/25 23:59まで。\n出演見合わせは本人側公
+ 式発表。既存の公演情報と区別。\nhttps://www.shiritsuebichu.
+ jp/news/16089/\nhttps://www.shiritsuebichu.jp/news/16347/\nhttps://www.shi
+ ritsuebichu.jp/news/16350/
 LOCATION:EX THEATER ROPPONGI
 URL:https://www.shiritsuebichu.jp/news/16089/
 STATUS:CONFIRMED
@@ -3478,23 +3483,44 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-e436e675f1197820263699bb2ef508cdd4e24500f65cdf2b6967008150d3f
  fa0@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261223T151352Z
+DTSTAMP:20261224T112029Z
 CREATED:20261221T131939Z
-LAST-MODIFIED:20261223T151352Z
-SEQUENCE:2
+LAST-MODIFIED:20261224T112029Z
+SEQUENCE:3
 DTSTART:20261226T093000Z
 SUMMARY:えびちゅうのトンチキ☆クリスマス！ 第2部 ニコ
- ニコ生中継（小久保柚乃・桜井えま 出演見合わせ）
+ ニコ生中継（中山莉子・小久保柚乃・桜井えま 出演見
+ 合わせ）
 DESCRIPTION:第2部のみ。後半はニコニコプレミアム会員限
  定。配信終了時刻未発表。視聴：https://live.nicovideo.jp/wat
  ch/lv352012904 12/22公式発表：小久保柚乃は当該公演への出
  演を見合わせ。公演全体の中止発表ではありません。 1
  2/23公式発表：桜井えまも出演を見合わせ。公演全体の
- 中止ではありません。\n出演見合わせは本人側公式発表
- 。既存の公演情報と区別。\nhttps://www.shiritsuebichu.jp/news/1
- 6089/\nhttps://www.shiritsuebichu.jp/news/16347/\nhttps://www.shiritsuebic
- hu.jp/news/16350/
+ 中止ではありません。 12/24公式更新：5名で開催。\n出
+ 演見合わせは本人側公式発表。既存の公演情報と区別
+ 。\nhttps://www.shiritsuebichu.jp/news/16089/\nhttps://www.shiritsuebichu
+ .jp/news/16347/\nhttps://www.shiritsuebichu.jp/news/16350/
 LOCATION:ニコニコ生放送
+URL:https://www.shiritsuebichu.jp/news/16089/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-bdcbae4d0f296ce783bbebfa0e17d72ef4d7ad9e3d000fd004ac35b4dbbc5
+ b9b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261224T112029Z
+CREATED:20261224T112029Z
+LAST-MODIFIED:20261224T112029Z
+SEQUENCE:0
+DTSTART:20261225T145900Z
+SUMMARY:えびちゅうのトンチキ☆クリスマス！ チケットリ
+ セール締切
+DESCRIPTION:12/26公演は5名で開催。メンバー欠席に伴うリセ
+ ールと払い戻し対応。払い戻し詳細は年始発表予定、
+ 電子チケットを入場済みにすると払い戻し不可。https://
+ t.pia.jp/guide/resale-entry.jsp\n本人公式告知でリセール期限
+ を確認。\nhttps://www.shiritsuebichu.jp/news/16089/
+LOCATION:チケットぴあ
 URL:https://www.shiritsuebichu.jp/news/16089/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

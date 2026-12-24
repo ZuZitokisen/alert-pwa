@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T09:18:27Z",
+  "generatedAt": "2026-12-24T11:20:29Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6319,6 +6319,32 @@
       "note": "期間内の年額会員登録者限定・直筆サイン入りリアル会員証カードのプレゼント。年額6,600円、月額550円は対象外。https://zunchan.officialfc.jp/",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504844288",
       "checkedAt": "2026-12-24T09:18:27Z"
+    },
+    {
+      "id": "juicejuice-inoue-matsunaga-osaka-photo-20261226",
+      "artistId": "juicejuice",
+      "title": "井上玲音＆松永里愛 大阪店来店写真 販売開始",
+      "start": "2026-12-26T10:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "ハロー！プロジェクト オフィシャルショップ大阪店",
+      "note": "大阪店限定、L判全6種 各180円。名古屋大須店・WebStore取り扱いなし。",
+      "sourceUrl": "https://helloproject.com/juicejuice/news/21430/",
+      "checkedAt": "2026-12-24T11:20:29Z"
+    },
+    {
+      "id": "akb48-yagi-bomb-20270209",
+      "artistId": "akb48",
+      "title": "八木愛月「BOMB 4月号」表紙掲載・発売",
+      "start": "2027-02-09",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "",
+      "note": "発売時刻未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504862852",
+      "checkedAt": "2026-12-24T11:20:29Z"
     }
   ]
 }
