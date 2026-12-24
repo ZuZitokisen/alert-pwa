@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-24-tonchiki-resale",
-  "generatedAt": "2026-12-24T11:20:29Z",
+  "version": "official-details-2026-12-25-idolfile43",
+  "generatedAt": "2026-12-24T15:19:22Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -36267,6 +36267,34 @@
       "revision": 1,
       "present": true,
       "groupId": "ebichu-tonchiki-christmas-20261226"
+    },
+    {
+      "id": "batten-miu-idolfile43-goods-close-20270131",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "逢里みう「IDOL FILE Vol.43」グッズ販売締切",
+      "start": "2027-01-31T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "オンライン通販",
+      "note": "12/24更新。L版特典付き書籍2,200円、ポストカードアルバム1,100円、ランダムポストカード440円。販売開始時刻未発表。販売元 https://photoexhibition.jp/?mode=cate&cbid=3006214&csid=1",
+      "evidence": "ばってん少女隊公式の12/24更新で販売締切を確認。",
+      "sourceUrl": "https://battengirls.com/contents/1118933",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1118933",
+          "type": "artist_official",
+          "checkedAt": "2026-12-24T15:19:22Z"
+        }
+      ],
+      "checkedAt": "2026-12-24T15:19:22Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-miu-idolfile43-goods-close-20270131"
     }
   ],
   "notes": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T13:11:18Z",
+  "generatedAt": "2026-12-24T15:19:22Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6358,6 +6358,19 @@
       "note": "山口結愛＆渡邉葵心ペアは2/14 9部21:00～22:15から8部19:30～20:45へ変更。一次抽選申込済みで時間変更によりキャンセルを希望する方のみ、リミスタ問い合わせ https://limista.com/inquiry へ連絡。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504881572",
       "checkedAt": "2026-12-24T13:11:18Z"
+    },
+    {
+      "id": "akb48-reset-20261224-archive",
+      "artistId": "akb48",
+      "title": "12/24「RESET」公演 アーカイブ配信開始",
+      "start": "2026-12-25T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/24 24時から30日間限定配信。正確な終了時刻は未発表。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26122401/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504907108",
+      "checkedAt": "2026-12-24T15:19:22Z"
     }
   ]
 }

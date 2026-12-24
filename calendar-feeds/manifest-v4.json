@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-24-tonchiki-resale",
-  "dataGeneratedAt": "2026-12-24T11:20:29Z",
+  "dataVersion": "official-details-2026-12-25-idolfile43",
+  "dataGeneratedAt": "2026-12-24T15:19:22Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "ded73a06baf6ebb6249b34636d2576faecf546adeb5ec3d772f1ad4ab09302db",
+  "inputSha256": "3a61412f6fdca053d77021f083be926de538cd2caf933b220ce8bfafa6ca883c",
   "feeds": [
     {
       "id": "tokisen-all",

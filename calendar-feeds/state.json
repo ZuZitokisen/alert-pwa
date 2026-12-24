@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-24-tonchiki-resale",
-  "dataGeneratedAt": "2026-12-24T11:20:29Z",
-  "inputSha256": "33fce9617e5c934ffce8c950ff766a15c37da6b0adeb3c6712702638419378fa",
+  "dataVersion": "official-details-2026-12-25-idolfile43",
+  "dataGeneratedAt": "2026-12-24T15:19:22Z",
+  "inputSha256": "014baf87fd3124297efb2a31f9bc9b4279cd3200a25d44f8aee2a8898b77b35e",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -2365,6 +2365,38 @@
       "memberships": [
         "batten-all",
         "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-miu-idolfile43-goods-close-20270131\"]",
+      "uid": "public-v1-24bde7b1de32cd724583044fe071226c8859d6d9403f687d6701f93a3ffe191f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-miu-idolfile43-goods-close-20270131",
+        "category": "benefit",
+        "title": "逢里みう「IDOL FILE Vol.43」グッズ販売締切",
+        "start": "2027-01-31T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オンライン通販",
+        "publicNote": "12/24更新。L版特典付き書籍2,200円、ポストカードアルバム1,100円、ランダムポストカード440円。販売開始時刻未発表。販売元 https://photoexhibition.jp/?mode=cate&cbid=3006214&csid=1\nばってん少女隊公式の12/24更新で販売締切を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1118933"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-24T15:19:22Z",
+      "modified": "2026-12-24T15:19:22Z",
+      "lastTiming": {
+        "start": "2027-01-31T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
       ]
     },
     {
@@ -33637,5 +33669,5 @@
       ]
     }
   ],
-  "integritySha256": "f93bad3dc5390c3b6285c920b340f5ea53db2306eeb7ca8ad19682f717acbae3"
+  "integritySha256": "3e58fb053bccd40610f7e66cc46929a68eecb1f47c46d8ba3dd8b85ab47c2e61"
 }

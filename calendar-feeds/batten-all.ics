@@ -1311,6 +1311,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-24bde7b1de32cd724583044fe071226c8859d6d9403f687d6701f93a3ffe1
+ 91f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261224T151922Z
+CREATED:20261224T151922Z
+LAST-MODIFIED:20261224T151922Z
+SEQUENCE:0
+DTSTART:20270131T145900Z
+SUMMARY:逢里みう「IDOL FILE Vol.43」グッズ販売締切
+DESCRIPTION:12/24更新。L版特典付き書籍2\,200円、ポストカー
+ ドアルバム1\,100円、ランダムポストカード440円。販売
+ 開始時刻未発表。販売元 https://photoexhibition.jp/?mode=cate&cb
+ id=3006214&csid=1\nばってん少女隊公式の12/24更新で販売締
+ 切を確認。\nhttps://battengirls.com/contents/1118933
+LOCATION:オンライン通販
+URL:https://battengirls.com/contents/1118933
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-27108d14fe83464bfc950269668b654cc016a0d610593f73977f555b43923
  920@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261221T131939Z
