@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T11:20:29Z",
+  "generatedAt": "2026-12-24T13:11:18Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -5250,9 +5250,9 @@
       "category": "EVENT",
       "status": "confirmed",
       "location": "SHOWROOM",
-      "note": "メンバー別の出演枠は公式告知参照。各メンバーSHOWROOMで生配信。",
-      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504430379",
-      "checkedAt": "2026-12-22T17:11:30.330Z"
+      "note": "メンバー別の出演枠は公式告知参照。各メンバーSHOWROOMで生配信。 12/24公式訂正：山口結愛＆渡邉葵心は9部から8部19:30～20:45へ変更。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504881572",
+      "checkedAt": "2026-12-24T13:11:18Z"
     },
     {
       "id": "akb48-69th-limista-part9",
@@ -5263,9 +5263,9 @@
       "category": "EVENT",
       "status": "confirmed",
       "location": "SHOWROOM",
-      "note": "メンバー別の出演枠は公式告知参照。各メンバーSHOWROOMで生配信。",
-      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504430379",
-      "checkedAt": "2026-12-22T17:11:30.330Z"
+      "note": "メンバー別の出演枠は公式告知参照。各メンバーSHOWROOMで生配信。 12/24公式訂正：山口結愛＆渡邉葵心は8部へ移動。9部そのものは中止ではない。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504881572",
+      "checkedAt": "2026-12-24T13:11:18Z"
     },
     {
       "id": "akb48-theater-2026-12-28-1830",
@@ -6345,6 +6345,19 @@
       "note": "発売時刻未発表。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504862852",
       "checkedAt": "2026-12-24T11:20:29Z"
+    },
+    {
+      "id": "akb48-69th-limista-change-cancel-close-20270104",
+      "artistId": "akb48",
+      "title": "69thシングル リミスタサイン会 時間変更によるキャンセル連絡期限",
+      "start": "2027-01-04T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "",
+      "note": "山口結愛＆渡邉葵心ペアは2/14 9部21:00～22:15から8部19:30～20:45へ変更。一次抽選申込済みで時間変更によりキャンセルを希望する方のみ、リミスタ問い合わせ https://limista.com/inquiry へ連絡。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/504881572",
+      "checkedAt": "2026-12-24T13:11:18Z"
     }
   ]
 }
