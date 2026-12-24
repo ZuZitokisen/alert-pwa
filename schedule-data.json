@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-24-digital-release",
-  "generatedAt": "2026-12-24T01:12:47Z",
+  "version": "official-details-2026-12-24-goods-gr8",
+  "generatedAt": "2026-12-24T05:13:37Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -17468,6 +17468,72 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-sukitte-dokidevi-digital-release-20261226"
+    },
+    {
+      "id": "tokisen-cdj-goods-20261227",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "COUNTDOWN JAPAN 26/27 とき宣グッズ販売",
+      "start": "2026-12-27T09:30:00+09:00",
+      "end": "2026-12-27T20:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "幕張メッセ とき宣物販ブース",
+      "note": "出演日のみ。開場9:30予定から20:00まで。ライトスティックver.2 ¥5,800、ショッピングバッグ ¥1,100、生写真第1弾・第3弾 各¥1,000。在庫限り、カスタムパーツ販売なし。",
+      "evidence": "本人公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1141414?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1141414?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-24T05:13:37Z"
+        },
+        {
+          "url": "https://countdownjapan.jp/2627/goods/",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-24T05:13:37Z"
+        },
+        {
+          "url": "https://countdownjapan.jp/2627/home/",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-24T05:13:37Z"
+        }
+      ],
+      "checkedAt": "2026-12-24T05:13:37Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-cdj-20261227"
+    },
+    {
+      "id": "tokisen-ray-february-20261223",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "坂井仁香・菅田愛貴「Ray2月号」発売",
+      "start": "2026-12-23",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "MEMO",
+      "location": "",
+      "note": "12月23日発売。時刻未発表。",
+      "evidence": "本人公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1141547",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1141547",
+          "type": "artist_official",
+          "checkedAt": "2026-12-24T05:13:37Z"
+        }
+      ],
+      "checkedAt": "2026-12-24T05:13:37Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-ray-february-20261223"
     }
   ],
   "notes": [

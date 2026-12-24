@@ -428,6 +428,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-ab51e57548742b37d27ef2ab85a05e0e776d87b920111e572abd490381ca2
+ dd7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261224T051337Z
+CREATED:20261224T051337Z
+LAST-MODIFIED:20261224T051337Z
+SEQUENCE:0
+DTSTART:20261225T100000Z
+SUMMARY:初！いぎなりアリーナライブ グッズ事後通販開始
+DESCRIPTION:在庫限り。ペンライト・タオル・トート・アク
+ スタ等。メンカラパーカー全種完売のため事後通販な
+ し。2027年1月上旬から順次出荷予定。https://mailivis.jp/shop
+ /r/r0-tohokusan/\n本人公式告知で確認。\nhttps://madeintohoku.com
+ /contents/1141555
+LOCATION:MAILIVIS
+URL:https://madeintohoku.com/contents/1141555
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-31cc1b65447ad53875aa4558f814233aa53d0c3da71e5b632e142b5ba645e
  e28@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261210T092507Z

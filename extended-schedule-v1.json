@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T01:12:47Z",
+  "generatedAt": "2026-12-24T05:13:37Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6150,6 +6150,19 @@
       "title": "全国ツアー2027 FC先行抽選受付締切",
       "start": "2027-01-11T23:59:00+09:00",
       "location": ""
+    },
+    {
+      "id": "juicejuice-goal-digital-release-20261225",
+      "artistId": "juicejuice",
+      "title": "「Goal～明日はあっちだよ～ (26/27)」デジタルリリース",
+      "start": "2026-12-25",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "",
+      "note": "ダウンロード・ストリーミング配信。サービスごとに配信時刻が異なる場合あり。https://nex-tone.link/A00254368",
+      "sourceUrl": "https://helloproject.com/juicejuice/news/21451/",
+      "checkedAt": "2026-12-24T05:13:37Z"
     }
   ]
 }
