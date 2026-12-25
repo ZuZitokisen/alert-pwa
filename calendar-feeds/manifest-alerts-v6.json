@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-campaign-and-ad",
-  "dataGeneratedAt": "2026-12-25T05:12:45Z",
+  "dataVersion": "official-details-2026-12-25-kawasaki-and-loveone",
+  "dataGeneratedAt": "2026-12-25T07:17:52Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "b87ba608d310c1d1916bd2a8ea9862b40976035ee0b6bec1dd2cf5916ecf1e4c",
+  "inputSha256": "7f56e5ca702cfffd3a1ceb0fefac99a8ba0e08e3bf2f0e89ccab9f34102338c9",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -168,7 +168,7 @@
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
       "count": 66,
       "omittedUnknownDate": 0,
-      "sha256": "cd50507ca79360180a4734c57dcffb14fe53d4879cb0452a414d4c260add6d81"
+      "sha256": "5eb4153b2ef15a7fe1f8d5da22fd2f4e1974d7b7e3120ea56798270113ef05a9"
     },
     {
       "id": "oneloveoneheart-live",
@@ -198,7 +198,7 @@
       "path": "calendar-feeds/oneloveoneheart-media-alerts.ics",
       "count": 25,
       "omittedUnknownDate": 0,
-      "sha256": "afd977447b725c07534260702847e854eea60db85197f967b09978cddcdb535a"
+      "sha256": "369e7a69d3861102e7cdb45284cc488f5fb40201da2c338c2a2c460a837b16d6"
     },
     {
       "id": "oneloveoneheart-other",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all-alerts.ics",
-      "count": 117,
+      "count": 121,
       "omittedUnknownDate": 0,
-      "sha256": "056b7cec2c07066a1022e95a81bba5bf27859dbeb68b993536954097f3cf597a"
+      "sha256": "de7c3f22704947aab8aec8adfd399ad3116f2e389389add2391defaa10fb3da8"
     },
     {
       "id": "tohokusan-live",
@@ -228,7 +228,7 @@
       "path": "calendar-feeds/tohokusan-live-alerts.ics",
       "count": 46,
       "omittedUnknownDate": 0,
-      "sha256": "5fd03f121d73c6d735467ebafbe5cd7f36e7cee68db46cd2e95ab021e923d45b"
+      "sha256": "f56ff1193b50892c487504fdf963b72dcfc09d401a4d0e9d3b75bea9559341f2"
     },
     {
       "id": "tohokusan-benefit",
@@ -236,9 +236,9 @@
       "category": "benefit",
       "label": "いぎなり東北産 / 特典会・応募",
       "path": "calendar-feeds/tohokusan-benefit-alerts.ics",
-      "count": 40,
+      "count": 44,
       "omittedUnknownDate": 0,
-      "sha256": "884bd5c4610655e0f548eaa49c9b2c90ddbc1cbc63ba908aa22ee6166f33e44b"
+      "sha256": "44590c4e4fda5fca07afac1653c67b31cb5499afd4c5183fd6815199de41b60a"
     },
     {
       "id": "tohokusan-media",

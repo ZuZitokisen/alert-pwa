@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-campaign-and-ad",
-  "dataGeneratedAt": "2026-12-25T05:12:45Z",
+  "dataVersion": "official-details-2026-12-25-kawasaki-and-loveone",
+  "dataGeneratedAt": "2026-12-25T07:17:52Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "4f41621d98d73d5c29ae8f11d0b25a5908d107ba0f70f67790ad060dd5d42342",
+  "inputSha256": "21b2c1bbfc94382c6d5d086b87a24acdcea01c61871256cb7ada31a9e8205c8e",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -168,7 +168,7 @@
       "path": "calendar-feeds/oneloveoneheart-all.ics",
       "count": 66,
       "omittedUnknownDate": 0,
-      "sha256": "61d226e5ae23a3d8f55bc42f4a3aa34ea5e1beaa938715dffebcc760754038d8"
+      "sha256": "3d6c4487e3ea8072b7252d0f3abd01c64badf6bb1e3f696bc21e709fd60e4837"
     },
     {
       "id": "oneloveoneheart-live",
@@ -198,7 +198,7 @@
       "path": "calendar-feeds/oneloveoneheart-media.ics",
       "count": 25,
       "omittedUnknownDate": 0,
-      "sha256": "1cb1b29efddd67e7a868b4bbd3f8a2cac1a821e632207a227e2be17b88e4e43b"
+      "sha256": "980014351d7f0badfc0e774e655d82a86a35eb56a13c3719b21b13c43e81df55"
     },
     {
       "id": "oneloveoneheart-other",
