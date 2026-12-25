@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-25-tohokusan-peche",
-  "generatedAt": "2026-12-25T01:15:13Z",
+  "version": "official-details-2026-12-25-campaign-and-ad",
+  "generatedAt": "2026-12-25T05:12:45Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -29465,7 +29465,7 @@
       "status": "confirmed",
       "category": "TV",
       "location": "テレビ朝日（関東地区）",
-      "note": "12/25深夜24:40〜26:00。出演場面の時刻・編集内容は未発表。",
+      "note": "12/25深夜24:40〜26:00。出演場面の時刻・編集内容は未発表。 放送後にTVer・ABEMA・テレ朝動画で無料見逃し配信予定（配信開始時刻と終了日時は未発表）。",
       "evidence": "本人側の公式発表で確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/media/97509/",
       "sources": [
@@ -29480,7 +29480,7 @@
           "checkedAt": "2026-12-19T15:17:50Z"
         }
       ],
-      "checkedAt": "2026-12-19T15:17:50Z",
+      "checkedAt": "2026-12-25T05:12:45Z",
       "timings": [
         {
           "label": "放送開始",
@@ -30248,7 +30248,7 @@
       "status": "possible",
       "category": "TV",
       "location": "TBSテレビ",
-      "note": "藤咲碧羽の出演はTBS番組表とTBS番組記事に記載。アーティスト側の個別告知は未確認。時刻は番組枠。",
+      "note": "藤咲碧羽の出演はTBS番組表とTBS番組記事に記載。アーティスト側の個別告知は未確認。時刻は番組枠。 TVerリアルタイム配信予定：https://tver.jp/live/simul/leouroco41",
       "evidence": "放送局の番組表で確認、本人側告知未確認。",
       "sourceUrl": "https://www.tbs.co.jp/tv/20261225_CAF5.html",
       "sources": [
@@ -30256,9 +30256,14 @@
           "url": "https://www.tbs.co.jp/tv/20261225_CAF5.html",
           "type": "broadcaster_official",
           "checkedAt": "2026-12-21T05:16:07Z"
+        },
+        {
+          "url": "https://tver.jp/live/simul/leouroco41",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-25T05:12:45Z"
         }
       ],
-      "checkedAt": "2026-12-21T05:16:07Z",
+      "checkedAt": "2026-12-25T05:12:45Z",
       "timings": [],
       "revision": 1,
       "present": true
@@ -32470,6 +32475,143 @@
       "revision": 1,
       "present": true,
       "groupId": "tohokusan-peche-012-20261225"
+    },
+    {
+      "id": "ebichu-nakanaka-streaming-campaign-20261225-start",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「なかよしになろ なにしよかな」ストリーミング応援キャンペーン 応募開始",
+      "start": "2026-12-25T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "オンライン",
+      "note": "LINE MUSIC有料会員の再生回数（500/3000/5000回）、LINE BGM、楽曲シェア、ライブラリ追加、TikTok投稿の5企画。各応募フォーム・条件は公式記事参照。LINE MUSICの再生対象は1/30まで、応募は1/31 23:59まで。TikTokは12/25日付のみ開始時刻未発表。再生企画の当選は賞品発送をもって発表、日付未発表。",
+      "evidence": "本人公式発表で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16352/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16352/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T05:12:45Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T05:12:45Z",
+      "timings": [
+        {
+          "label": "応募開始",
+          "kind": "application_start",
+          "at": "2026-12-25T12:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "応募締切",
+          "kind": "application_deadline",
+          "at": "2027-01-31T23:59:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-nakanaka-streaming-campaign-20261225"
+    },
+    {
+      "id": "ebichu-nakanaka-streaming-campaign-20261225-plays-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「なかよしになろ なにしよかな」LINE MUSIC再生回数 対象期間最終日",
+      "start": "2027-01-30",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "LINE MUSIC",
+      "note": "1/30までの再生が有効。翌日不定期に反映されるため、応募は1/31 23:59までに別途行う。LINE MUSIC有料会員対象。",
+      "evidence": "本人公式発表で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16352/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16352/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T05:12:45Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T05:12:45Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-nakanaka-streaming-campaign-20261225"
+    },
+    {
+      "id": "ebichu-nakanaka-streaming-campaign-20261225-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「なかよしになろ なにしよかな」ストリーミング応援キャンペーン 応募締切",
+      "start": "2027-01-31T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "オンライン",
+      "note": "LINE MUSIC有料会員の再生回数（500/3000/5000回）、LINE BGM、楽曲シェア、ライブラリ追加、TikTok投稿の5企画。各応募フォーム・条件は公式記事参照。LINE MUSICの再生対象は1/30まで、応募は1/31 23:59まで。TikTokは12/25日付のみ開始時刻未発表。再生企画の当選は賞品発送をもって発表、日付未発表。",
+      "evidence": "本人公式発表で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16352/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16352/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T05:12:45Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T05:12:45Z",
+      "timings": [
+        {
+          "label": "応募開始",
+          "kind": "application_start",
+          "at": "2026-12-25T12:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "応募締切",
+          "kind": "application_deadline",
+          "at": "2027-01-31T23:59:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-nakanaka-streaming-campaign-20261225"
+    },
+    {
+      "id": "tokisen-cheering-ad-material-20261225",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "「ときめけみらい」応援広告用素材追加",
+      "start": "2026-12-25",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "MEMO",
+      "location": "",
+      "note": "公式の応援広告用アーティスト写真が追加。素材の加工・転用等の禁止事項、費用が発生する広告の事前連絡要件は公式案内を確認。",
+      "evidence": "本人公式発表で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/537485",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/537485",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T05:12:45Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T05:12:45Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [
