@@ -7112,6 +7112,37 @@ DESCRIPTION:オーケストラ超最強説!! 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-c44122254ea46db3505bc5fad9fbba6036a19f53b30d261403750c149984b
+ a82@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T225804Z
+CREATED:20261225T225804Z
+LAST-MODIFIED:20261225T225804Z
+SEQUENCE:0
+DTSTART:20261226T010000Z
+SUMMARY:オーケストラ超最強説!! 2027 東京公演 機材席開放
+ チケット発売開始
+DESCRIPTION:先着。2027/1/14 NHKホール公演のみ。予定枚数に
+ 達し次第受付終了。機材席の券種・価格・販売終了日
+ 時は未確認。https://w.pia.jp/t/bbctoki-sen2027/\n本人公式の公
+ 演案内で確認。\nhttps://toki-sen.com/contents/1116928?tag=all
+LOCATION:チケットぴあ
+URL:https://toki-sen.com/contents/1116928?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:オーケストラ超最強説!! 2027 東京公演 機材席開
+ 放チケット発売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:オーケストラ超最強説!! 2027 東京公演 機材席開
+ 放チケット発売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-fcc1370b74e36b2ffa2685d01e45a1e528f486a8b293c7a41e2dbdaf687fd
  15a@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261203T091854Z

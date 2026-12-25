@@ -987,19 +987,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-4b177e0c6f84d9da310e75d8d32d175405f5559e9743ca6f118c465bd3d80
  543@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261225T051245Z
+DTSTAMP:20261225T225804Z
 CREATED:20261219T151750Z
-LAST-MODIFIED:20261225T051245Z
-SEQUENCE:1
+LAST-MODIFIED:20261225T225804Z
+SEQUENCE:2
 DTSTART:20261225T154000Z
 DTEND:20261225T170000Z
 SUMMARY:とっておきのクリスマスプレゼント！GIFT ～Girls Id
  ol Festival Tokyo～ ダイジェスト
 DESCRIPTION:12/25深夜24:40〜26:00。出演場面の時刻・編集内容
  は未発表。 放送後にTVer・ABEMA・テレ朝動画で無料見逃
- し配信予定（配信開始時刻と終了日時は未発表）。\n本
- 人側の公式発表で確認。\nhttps://gift-idol.jp/special.html\nhttp
- s://www.shiritsuebichu.jp/media/97509/
+ し配信予定（配信開始時刻と終了日時は未発表）。 TVer
+ 公式の見逃し配信ページを確認（65分、終了まで1週間
+ 以上と表示）。正確な配信期限・再生可否未確認。https
+ ://tver.jp/episodes/ep52s4806h\n本人側の公式発表で確認。\nhttp
+ s://gift-idol.jp/special.html\nhttps://tver.jp/episodes/ep52s4806h\nhttps:
+ //www.shiritsuebichu.jp/media/97509/
 LOCATION:テレビ朝日（関東地区）
 URL:https://www.shiritsuebichu.jp/media/97509/
 STATUS:CONFIRMED

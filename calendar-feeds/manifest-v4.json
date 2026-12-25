@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-26-ariake-ebeans-encore",
-  "dataGeneratedAt": "2026-12-25T15:15:00Z",
+  "dataVersion": "official-details-2026-12-26-orchestra-equipment-sale-gift",
+  "dataGeneratedAt": "2026-12-25T22:58:04Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "5546a8b133a0632e9dd47e1cf585461976fefb3ba7ff692df1cbf1675a1aae0e",
+  "inputSha256": "c69609d6a47967125fe7642ccca6e85081ce0e0ab12f5d69bd535180a372fca6",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 366,
+      "count": 367,
       "omittedUnknownDate": 10,
-      "sha256": "059e3630f14c08fe3783e4511d563be3fea8e03c8d34561ea282db9d7dd5f91a"
+      "sha256": "0159f04e2ff8666969834afd4a46d581174883713954c11bb582daffb5af03ff"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit.ics",
-      "count": 179,
+      "count": 180,
       "omittedUnknownDate": 5,
-      "sha256": "eb153e3118428b8f463a1d87ec355b5e34d201a9e80a3a26e6eddb523747e48e"
+      "sha256": "c69c9d2ca4370d7adf7735d80ba1064a22e4915d7d94538a2c3d562d08503a41"
     },
     {
       "id": "tokisen-media",

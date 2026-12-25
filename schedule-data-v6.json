@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-26-ariake-ebeans-encore",
-  "generatedAt": "2026-12-25T15:15:00Z",
+  "version": "official-details-2026-12-26-orchestra-equipment-sale-gift",
+  "generatedAt": "2026-12-25T22:58:04Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -33152,7 +33152,7 @@
       "status": "confirmed",
       "category": "TV",
       "location": "テレビ朝日（関東地区）",
-      "note": "12/25深夜24:40〜26:00。出演場面の時刻・編集内容は未発表。 放送後にTVer・ABEMA・テレ朝動画で無料見逃し配信予定（配信開始時刻と終了日時は未発表）。",
+      "note": "12/25深夜24:40〜26:00。出演場面の時刻・編集内容は未発表。 放送後にTVer・ABEMA・テレ朝動画で無料見逃し配信予定（配信開始時刻と終了日時は未発表）。 TVer公式の見逃し配信ページを確認（65分、終了まで1週間以上と表示）。正確な配信期限・再生可否未確認。https://tver.jp/episodes/ep52s4806h",
       "evidence": "本人側の公式発表で確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/media/97509/",
       "sources": [
@@ -33165,9 +33165,14 @@
           "url": "https://gift-idol.jp/special.html",
           "type": "organizer",
           "checkedAt": "2026-12-19T15:17:50Z"
+        },
+        {
+          "url": "https://tver.jp/episodes/ep52s4806h",
+          "type": "配信ページ",
+          "checkedAt": "2026-12-25T22:58:04Z"
         }
       ],
-      "checkedAt": "2026-12-25T05:12:45Z",
+      "checkedAt": "2026-12-25T22:58:04Z",
       "timings": [
         {
           "label": "放送開始",
@@ -37299,6 +37304,34 @@
       "revision": 1,
       "present": true,
       "groupId": "ebichu-mjtv-dec-special-repeat-20270120"
+    },
+    {
+      "id": "tokisen-orchestra-2027-tokyo-equipment-seat-20261226",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "オーケストラ超最強説!! 2027 東京公演 機材席開放チケット発売開始",
+      "start": "2026-12-26T10:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "チケットぴあ",
+      "note": "先着。2027/1/14 NHKホール公演のみ。予定枚数に達し次第受付終了。機材席の券種・価格・販売終了日時は未確認。https://w.pia.jp/t/bbctoki-sen2027/",
+      "evidence": "本人公式の公演案内で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1116928?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1116928?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T22:58:04Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T22:58:04Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-orchestra-2027"
     }
   ],
   "notes": [

@@ -1871,6 +1871,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-c44122254ea46db3505bc5fad9fbba6036a19f53b30d261403750c149984b
+ a82@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T225804Z
+CREATED:20261225T225804Z
+LAST-MODIFIED:20261225T225804Z
+SEQUENCE:0
+DTSTART:20261226T010000Z
+SUMMARY:オーケストラ超最強説!! 2027 東京公演 機材席開放
+ チケット発売開始
+DESCRIPTION:先着。2027/1/14 NHKホール公演のみ。予定枚数に
+ 達し次第受付終了。機材席の券種・価格・販売終了日
+ 時は未確認。https://w.pia.jp/t/bbctoki-sen2027/\n本人公式の公
+ 演案内で確認。\nhttps://toki-sen.com/contents/1116928?tag=all
+LOCATION:チケットぴあ
+URL:https://toki-sen.com/contents/1116928?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-e8bf867c597ecf0eccf528d94293156bf35fdf407db48d6d7e19bd0b448ab
  b8c@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261111T093246Z
