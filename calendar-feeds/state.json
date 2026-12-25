@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-kawasaki-and-loveone",
-  "dataGeneratedAt": "2026-12-25T07:17:52Z",
-  "inputSha256": "7f56e5ca702cfffd3a1ceb0fefac99a8ba0e08e3bf2f0e89ccab9f34102338c9",
+  "dataVersion": "official-details-2026-12-25-batten-general-sale",
+  "dataGeneratedAt": "2026-12-25T09:14:21Z",
+  "inputSha256": "51e0bf8067439386823fb79d37383dace8af7a91f90693616cdf978900d34cd5",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -1384,6 +1384,38 @@
       "modified": "2026-11-21T19:16:34.909Z",
       "lastTiming": {
         "start": "2026-11-23T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-greatest-ever-show-general-sale-open-20261226\"]",
+      "uid": "public-v1-b9999d7891870d96267cb304c3ade946c17aea2ac0de581012906ff2f8455bd9@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-greatest-ever-show-general-sale-open-20261226",
+        "category": "benefit",
+        "title": "GREATEST EVER SHOW チケット一般発売開始（先着）",
+        "start": "2026-12-26T10:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "SGC HALL ARIAKE",
+        "publicNote": "2/13公演。一般発売分はアップグレード対象外。ぴあ、イープラス、ローチケにて受付。終了時刻未発表。\nばってん少女隊公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1088910"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T09:14:21Z",
+      "modified": "2026-12-25T09:14:21Z",
+      "lastTiming": {
+        "start": "2026-12-26T10:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -34096,5 +34128,5 @@
       ]
     }
   ],
-  "integritySha256": "5545fc96e705c6978e6aa5a51696261e01a698b9ec97c350afcbd158e6727e7d"
+  "integritySha256": "21fc35ff87dd78bb09d9167eaad4358dee18a482af5b888ecdf08cd6c6c3d372"
 }

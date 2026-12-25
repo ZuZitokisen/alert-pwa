@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-25-kawasaki-and-loveone",
-  "generatedAt": "2026-12-25T07:17:52Z",
+  "version": "official-details-2026-12-25-batten-general-sale",
+  "generatedAt": "2026-12-25T09:14:21Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -36737,6 +36737,41 @@
       "revision": 1,
       "present": true,
       "groupId": "tohokusan-gachikenage-kawasaki-20270109"
+    },
+    {
+      "id": "batten-greatest-ever-show-general-sale-open-20261226",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "GREATEST EVER SHOW チケット一般発売開始（先着）",
+      "start": "2026-12-26T10:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "SGC HALL ARIAKE",
+      "note": "2/13公演。一般発売分はアップグレード対象外。ぴあ、イープラス、ローチケにて受付。終了時刻未発表。",
+      "evidence": "ばってん少女隊公式の個別告知で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1088910",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1088910",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T09:14:21Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T09:14:21Z",
+      "timings": [
+        {
+          "label": "一般発売開始",
+          "kind": "ticket_sales_start",
+          "at": "2026-12-26T10:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-greatest-ever-show-20270213"
     }
   ],
   "notes": [
