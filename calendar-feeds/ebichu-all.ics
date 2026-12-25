@@ -987,17 +987,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-4b177e0c6f84d9da310e75d8d32d175405f5559e9743ca6f118c465bd3d80
  543@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T151750Z
+DTSTAMP:20261225T051245Z
 CREATED:20261219T151750Z
-LAST-MODIFIED:20261219T151750Z
-SEQUENCE:0
+LAST-MODIFIED:20261225T051245Z
+SEQUENCE:1
 DTSTART:20261225T154000Z
 DTEND:20261225T170000Z
 SUMMARY:とっておきのクリスマスプレゼント！GIFT ～Girls Id
  ol Festival Tokyo～ ダイジェスト
 DESCRIPTION:12/25深夜24:40〜26:00。出演場面の時刻・編集内容
- は未発表。\n本人側の公式発表で確認。\nhttps://gift-idol.j
- p/special.html\nhttps://www.shiritsuebichu.jp/media/97509/
+ は未発表。 放送後にTVer・ABEMA・テレ朝動画で無料見逃
+ し配信予定（配信開始時刻と終了日時は未発表）。\n本
+ 人側の公式発表で確認。\nhttps://gift-idol.jp/special.html\nhttp
+ s://www.shiritsuebichu.jp/media/97509/
 LOCATION:テレビ朝日（関東地区）
 URL:https://www.shiritsuebichu.jp/media/97509/
 STATUS:CONFIRMED
@@ -2742,6 +2744,70 @@ DESCRIPTION:時刻未定。終日開催という意味ではありません
  machi.jp/
 LOCATION:kino cinéma新宿／池袋HUMAXシネマズ
 URL:https://www.shiritsuebichu.jp/media/?ym=2026-11
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-39947b0d4ea24f23f41cd19630663d8039eb7b75da1de43d8b78954b3528d
+ 90c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T051245Z
+CREATED:20261225T051245Z
+LAST-MODIFIED:20261225T051245Z
+SEQUENCE:0
+DTSTART:20270131T145900Z
+SUMMARY:「なかよしになろ なにしよかな」ストリーミング
+ 応援キャンペーン 応募締切
+DESCRIPTION:LINE MUSIC有料会員の再生回数（500/3000/5000回）、L
+ INE BGM、楽曲シェア、ライブラリ追加、TikTok投稿の5企画
+ 。各応募フォーム・条件は公式記事参照。LINE MUSICの再
+ 生対象は1/30まで、応募は1/31 23:59まで。TikTokは12/25日付
+ のみ開始時刻未発表。再生企画の当選は賞品発送をも
+ って発表、日付未発表。\n本人公式発表で確認。\nhttps:/
+ /www.shiritsuebichu.jp/news/16352/
+LOCATION:オンライン
+URL:https://www.shiritsuebichu.jp/news/16352/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f006333bf814e83a6bee437a5ba2f06ad0616b80fc514d25206ec3525b1dc
+ 7d0@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T051245Z
+CREATED:20261225T051245Z
+LAST-MODIFIED:20261225T051245Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+SUMMARY:「なかよしになろ なにしよかな」LINE MUSIC再生回
+ 数 対象期間最終日（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n1/30までの再生が有効。翌日不定期に反映されるた
+ め、応募は1/31 23:59までに別途行う。LINE MUSIC有料会員対
+ 象。\n本人公式発表で確認。\nhttps://www.shiritsuebichu.jp/news
+ /16352/
+LOCATION:LINE MUSIC
+URL:https://www.shiritsuebichu.jp/news/16352/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-2c33e4f507913bf76bfabce7cf4b91715aea0dfdb4f3a20d2d81d78cc5b1c
+ 0b3@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T051245Z
+CREATED:20261225T051245Z
+LAST-MODIFIED:20261225T051245Z
+SEQUENCE:0
+DTSTART:20261225T030000Z
+SUMMARY:「なかよしになろ なにしよかな」ストリーミング
+ 応援キャンペーン 応募開始
+DESCRIPTION:LINE MUSIC有料会員の再生回数（500/3000/5000回）、L
+ INE BGM、楽曲シェア、ライブラリ追加、TikTok投稿の5企画
+ 。各応募フォーム・条件は公式記事参照。LINE MUSICの再
+ 生対象は1/30まで、応募は1/31 23:59まで。TikTokは12/25日付
+ のみ開始時刻未発表。再生企画の当選は賞品発送をも
+ って発表、日付未発表。\n本人公式発表で確認。\nhttps:/
+ /www.shiritsuebichu.jp/news/16352/
+LOCATION:オンライン
+URL:https://www.shiritsuebichu.jp/news/16352/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

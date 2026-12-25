@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-tohokusan-peche",
-  "dataGeneratedAt": "2026-12-25T01:15:13Z",
+  "dataVersion": "official-details-2026-12-25-campaign-and-ad",
+  "dataGeneratedAt": "2026-12-25T05:12:45Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "a158177f7c3fd79046fd5a5c3eb75b0515ca9682ecf2ea54aef05de3091489dd",
+  "inputSha256": "7852b10d35383bb462da98d408583583886eb531eb7cc522873a0ec1a28b0b03",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 358,
+      "count": 359,
       "omittedUnknownDate": 10,
-      "sha256": "6d17fa01b3163470340405b8bb3448c84a2255fce9e4f425d8b7e5731a9a0c71"
+      "sha256": "af3b544a933bcba880e74a238d7805fb873f6db6f308d5a5e2f8ac259630051d"
     },
     {
       "id": "tokisen-live",
@@ -56,9 +56,9 @@
       "category": "other",
       "label": "超ときめき♡宣伝部 / その他",
       "path": "calendar-feeds/tokisen-other.ics",
-      "count": 6,
+      "count": 7,
       "omittedUnknownDate": 0,
-      "sha256": "f02bc2e83156a7d3c91149916aa66e78ab16f1e6fa4d321e3cb5205e57886c27"
+      "sha256": "28ab573a30c8d39a9c8bf16c1dd80ee2e431a9e77e3f0740f2f8390204d5c68e"
     },
     {
       "id": "re-ge-all",

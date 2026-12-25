@@ -4,6 +4,26 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:超ときめき♡宣伝部 / その他（通知あり）
 BEGIN:VEVENT
+UID:public-v1-6a1e36f89bd7db421f49cc4fd2437f5b7539a5e19bc7047724d1028e2b190
+ 132@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T051245Z
+CREATED:20261225T051245Z
+LAST-MODIFIED:20261225T051245Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+SUMMARY:「ときめけみらい」応援広告用素材追加（時刻未
+ 定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式の応援広告用アーティスト写真が追加。素材の
+ 加工・転用等の禁止事項、費用が発生する広告の事前
+ 連絡要件は公式案内を確認。\n本人公式発表で確認。\nh
+ ttps://toki-sen.com/contents/537485
+LOCATION:
+URL:https://toki-sen.com/contents/537485
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b4f45c837d5ae2ff591ed99b55cb2aee0d81f08813bb98643ce24ee23156c
  3b6@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261202T121920Z
