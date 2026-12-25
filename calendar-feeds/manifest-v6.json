@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-26-ariake-ebeans-encore",
-  "dataGeneratedAt": "2026-12-25T15:15:00Z",
+  "dataVersion": "official-details-2026-12-26-orchestra-equipment-sale-gift",
+  "dataGeneratedAt": "2026-12-25T22:58:04Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "1cc2fedcdd4aa78e8374e640f48294ea54d329a3692d2ca4de3a007274cd3700",
+  "inputSha256": "cf88e9905253749b183929645c8fe55fa880688ef7fb74d6f9881b7d5f6bebc7",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 366,
+      "count": 367,
       "omittedUnknownDate": 10,
-      "sha256": "059e3630f14c08fe3783e4511d563be3fea8e03c8d34561ea282db9d7dd5f91a"
+      "sha256": "0159f04e2ff8666969834afd4a46d581174883713954c11bb582daffb5af03ff"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit.ics",
-      "count": 179,
+      "count": 180,
       "omittedUnknownDate": 5,
-      "sha256": "eb153e3118428b8f463a1d87ec355b5e34d201a9e80a3a26e6eddb523747e48e"
+      "sha256": "c69c9d2ca4370d7adf7735d80ba1064a22e4915d7d94538a2c3d562d08503a41"
     },
     {
       "id": "tokisen-media",
@@ -268,7 +268,7 @@
       "path": "calendar-feeds/ebichu-all.ics",
       "count": 202,
       "omittedUnknownDate": 0,
-      "sha256": "6d2a95890d706119abb44ac20312097d55ffe5a826babebb31292e598b070d1b"
+      "sha256": "4138745f45a53000cc8f81fc550355b26c43e2668504841d986116192198d879"
     },
     {
       "id": "ebichu-live",
@@ -298,7 +298,7 @@
       "path": "calendar-feeds/ebichu-media.ics",
       "count": 67,
       "omittedUnknownDate": 0,
-      "sha256": "91b40efdb73338bbaa74e33a075e9b621f43acc078134bcd6318d63e2935f9b7"
+      "sha256": "4b5a3c381fbd6943fa5e1d81b74aeb0dfbc75f2a9fe73627f34fa66ad238a1cc"
     },
     {
       "id": "ebichu-other",

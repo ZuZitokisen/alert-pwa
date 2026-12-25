@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-26-ariake-ebeans-encore",
-  "dataGeneratedAt": "2026-12-25T15:15:00Z",
-  "inputSha256": "1cc2fedcdd4aa78e8374e640f48294ea54d329a3692d2ca4de3a007274cd3700",
+  "dataVersion": "official-details-2026-12-26-orchestra-equipment-sale-gift",
+  "dataGeneratedAt": "2026-12-25T22:58:04Z",
+  "inputSha256": "cf88e9905253749b183929645c8fe55fa880688ef7fb74d6f9881b7d5f6bebc7",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -5961,17 +5961,18 @@
         "end": "2026-12-26T02:00:00+09:00",
         "allDay": false,
         "location": "テレビ朝日（関東地区）",
-        "publicNote": "12/25深夜24:40〜26:00。出演場面の時刻・編集内容は未発表。 放送後にTVer・ABEMA・テレ朝動画で無料見逃し配信予定（配信開始時刻と終了日時は未発表）。\n本人側の公式発表で確認。",
+        "publicNote": "12/25深夜24:40〜26:00。出演場面の時刻・編集内容は未発表。 放送後にTVer・ABEMA・テレ朝動画で無料見逃し配信予定（配信開始時刻と終了日時は未発表）。 TVer公式の見逃し配信ページを確認（65分、終了まで1週間以上と表示）。正確な配信期限・再生可否未確認。https://tver.jp/episodes/ep52s4806h\n本人側の公式発表で確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://gift-idol.jp/special.html",
+          "https://tver.jp/episodes/ep52s4806h",
           "https://www.shiritsuebichu.jp/media/97509/"
         ],
         "sourceUrl": "https://www.shiritsuebichu.jp/media/97509/"
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-19T15:17:50Z",
-      "modified": "2026-12-25T05:12:45Z",
+      "modified": "2026-12-25T22:58:04Z",
       "lastTiming": {
         "start": "2026-12-26T00:40:00+09:00",
         "end": "2026-12-26T02:00:00+09:00",
@@ -31209,6 +31210,38 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-orchestra-2027-tokyo-equipment-seat-20261226\"]",
+      "uid": "public-v1-c44122254ea46db3505bc5fad9fbba6036a19f53b30d261403750c149984ba82@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-orchestra-2027-tokyo-equipment-seat-20261226",
+        "category": "benefit",
+        "title": "オーケストラ超最強説!! 2027 東京公演 機材席開放チケット発売開始",
+        "start": "2026-12-26T10:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "チケットぴあ",
+        "publicNote": "先着。2027/1/14 NHKホール公演のみ。予定枚数に達し次第受付終了。機材席の券種・価格・販売終了日時は未確認。https://w.pia.jp/t/bbctoki-sen2027/\n本人公式の公演案内で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1116928?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T22:58:04Z",
+      "modified": "2026-12-25T22:58:04Z",
+      "lastTiming": {
+        "start": "2026-12-26T10:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-precious-live-tokicri-sp-20261204\"]",
       "uid": "public-v1-fcc1370b74e36b2ffa2685d01e45a1e528f486a8b293c7a41e2dbdaf687fd15a@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -34680,5 +34713,5 @@
       ]
     }
   ],
-  "integritySha256": "8e25a32bc746747f13e96091f6b9078efeaf7542c9257dddae5506e8df2b0e43"
+  "integritySha256": "777cbb8eff5c5d8e02cc847bad1782c83b18db90887d25171d93c3401cf70bf1"
 }
