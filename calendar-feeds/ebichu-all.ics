@@ -3476,6 +3476,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-0a07f20a56540b1f912d82ae8f99ffc3e6a2e8352f4ef3e334f5002fa7cf8
+ 26c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T111854Z
+CREATED:20261225T111854Z
+LAST-MODIFIED:20261225T111854Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+SUMMARY:えびちゅうのトンチキ☆クリスマス！ えびちゅう
+ ☆バザール抽選会（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\nCD/Blu-ray即売所の対象商品購入で抽選券、当日のみ
+ 有効。メンバー来店なし。開演前は当日公演チケット
+ 所持者、開演後は非所持者も購入可。販売・抽選開始
+ 時刻は明記なし、景品・商品なくなり次第終了。現金
+ 推奨。\nアーティスト公式告知で確認。\nhttps://www.shirits
+ uebichu.jp/news/16353/
+LOCATION:EX THEATER ROPPONGI
+URL:https://www.shiritsuebichu.jp/news/16353/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-097714a01f3b4de3b035e6cd5acf3c2bf1619e9063721758f0155b6a3ceb3
  8be@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261126T131454Z
