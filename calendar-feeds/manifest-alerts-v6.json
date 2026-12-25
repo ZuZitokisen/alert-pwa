@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-kawasaki-and-loveone",
-  "dataGeneratedAt": "2026-12-25T07:17:52Z",
+  "dataVersion": "official-details-2026-12-25-batten-general-sale",
+  "dataGeneratedAt": "2026-12-25T09:14:21Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "7f56e5ca702cfffd3a1ceb0fefac99a8ba0e08e3bf2f0e89ccab9f34102338c9",
+  "inputSha256": "51e0bf8067439386823fb79d37383dace8af7a91f90693616cdf978900d34cd5",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all-alerts.ics",
-      "count": 128,
+      "count": 129,
       "omittedUnknownDate": 0,
-      "sha256": "fa5099a0daf2431496954d7e26107f998fe64ef100a5a8ec9282d65adf1a0f5f"
+      "sha256": "05072fc60cbe9f565d0a2f76472ca4f8a9357968c3cf2401a85be629ef7558fb"
     },
     {
       "id": "batten-live",
@@ -336,9 +336,9 @@
       "category": "benefit",
       "label": "ばってん少女隊 / 特典会・応募",
       "path": "calendar-feeds/batten-benefit-alerts.ics",
-      "count": 57,
+      "count": 58,
       "omittedUnknownDate": 0,
-      "sha256": "f941d70b76aa3fff1d2437173ed9e77b176723a881271ca7ec5ab3659c0e7c8e"
+      "sha256": "cfc8b224eefbe272df4478d61d7cb9d026efa2618db2146e6ce7b62284e14f55"
     },
     {
       "id": "batten-media",

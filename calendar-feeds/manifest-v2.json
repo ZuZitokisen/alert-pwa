@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-kawasaki-and-loveone",
-  "dataGeneratedAt": "2026-12-25T07:17:52Z",
+  "dataVersion": "official-details-2026-12-25-batten-general-sale",
+  "dataGeneratedAt": "2026-12-25T09:14:21Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "52593548b6364aa644af6c41c32ac701ba765040b3ef7ca62574a0beb6cddecf",
+  "inputSha256": "6ffd1701be4c49f59259ca48af1be190cda9af9c2422956eccf495208f66e126",
   "feeds": [
     {
       "id": "tokisen-all",
