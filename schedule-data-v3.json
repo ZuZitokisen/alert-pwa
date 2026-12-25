@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-25-campaign-and-ad",
-  "generatedAt": "2026-12-25T05:12:45Z",
+  "version": "official-details-2026-12-25-kawasaki-and-loveone",
+  "generatedAt": "2026-12-25T07:17:52Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -20899,12 +20899,12 @@
       "start": "2026-12-25T21:30:00+09:00",
       "end": "2026-12-25T23:04:00+09:00",
       "allDay": false,
-      "status": "possible",
+      "status": "confirmed",
       "category": "TV",
       "location": "TBSテレビ",
-      "note": "藤咲碧羽の出演はTBS番組表とTBS番組記事に記載。アーティスト側の個別告知は未確認。時刻は番組枠。 TVerリアルタイム配信予定：https://tver.jp/live/simul/leouroco41",
-      "evidence": "放送局の番組表で確認、本人側告知未確認。",
-      "sourceUrl": "https://www.tbs.co.jp/tv/20261225_CAF5.html",
+      "note": "本人公式12/25で藤咲碧羽出演決定、21:30開始。終了23:04は放送局の番組枠。TVerリアルタイム配信予定：https://tver.jp/live/simul/leouroco41",
+      "evidence": "本人公式・放送局の番組表で確認。",
+      "sourceUrl": "https://oneloveoneheart.jp/news/news-7610/",
       "sources": [
         {
           "url": "https://www.tbs.co.jp/tv/20261225_CAF5.html",
@@ -20915,9 +20915,14 @@
           "url": "https://tver.jp/live/simul/leouroco41",
           "type": "broadcaster_official",
           "checkedAt": "2026-12-25T05:12:45Z"
+        },
+        {
+          "url": "https://oneloveoneheart.jp/news/news-7610/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T07:17:52Z"
         }
       ],
-      "checkedAt": "2026-12-25T05:12:45Z",
+      "checkedAt": "2026-12-25T07:17:52Z",
       "timings": [],
       "revision": 1,
       "present": true
