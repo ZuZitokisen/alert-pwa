@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-25-fc-deadlines-bazaar",
-  "generatedAt": "2026-12-25T11:18:54Z",
+  "version": "official-details-2026-12-26-ariake-ebeans-encore",
+  "generatedAt": "2026-12-25T15:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -10223,13 +10223,18 @@
       "start": "2026-12-26T12:00:00+09:00",
       "end": "2026-12-26T15:00:00+09:00",
       "allDay": false,
-      "status": "possible",
+      "status": "confirmed",
       "category": "TV",
       "location": "テレ朝チャンネル1",
-      "note": "有明アリーナ公演最終日の映像に舞台裏を加えた完全版。10/25の生中継とは別の録画番組。スカパー！番組配信で同時配信および1週間の見逃し配信あり（正確な終了日時は未確認）。放送日時・内容は変更の場合があります。",
-      "evidence": "放送局公式番組ページとJ:COM番組表で12:00〜15:00の放送枠を確認。放送局公式で同時・見逃し配信を確認。本人公式の同枠告知は未確認のため「かも？」を維持。",
-      "sourceUrl": "https://www.tv-asahi.co.jp/ch/contents/variety/0898/",
+      "note": "有明アリーナ公演最終日の映像に舞台裏を加えた完全版。10/25の生中継とは別の録画番組。スカパー！番組配信で同時配信・2027/1/2 23:59まで見逃し配信（PC・スマホ）。放送日時・内容は変更の場合があります。",
+      "evidence": "本人公式の12/25告知で12/26正午放送と見逃し期限を確認。スカパー！の日時指定番組表でも放送枠12:00〜15:00を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1142376",
       "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1142376",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T13:18:00Z"
+        },
         {
           "url": "https://www.tv-asahi.co.jp/ch/contents/variety/0898/",
           "type": "broadcaster",
@@ -10244,9 +10249,14 @@
           "url": "https://tvguide.myjcom.jp/program/1017798/",
           "type": "program_guide",
           "checkedAt": "2026-12-05T08:46:14Z"
+        },
+        {
+          "url": "https://www.skyperfectv.co.jp/program/detail/?uid=i36519481",
+          "type": "program_guide",
+          "checkedAt": "2026-12-25T15:15:00Z"
         }
       ],
-      "checkedAt": "2026-12-05T08:46:14Z",
+      "checkedAt": "2026-12-25T15:15:00Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -17756,6 +17766,156 @@
       "deadline": "2026-12-31T23:59:00+09:00",
       "revision": 1,
       "present": true
+    },
+    {
+      "id": "tokisen-tv-asahi-ariake-complete-20261226-catchup-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "有明アリーナ公演 完全版 見逃し配信終了",
+      "start": "2027-01-02T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "スカパー！番組配信",
+      "note": "PC・スマホで視聴可能。配信開始時刻は公式未発表。",
+      "evidence": "本人公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1142376",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1142376",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T13:18:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T13:18:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-tv-asahi-ariake-complete-20261226"
+    },
+    {
+      "id": "tokisen-mjtv-encore-apr-20261229-1700",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡宣伝部 スペシャル（4月放送分） アンコール放送",
+      "start": "2026-12-29T17:00:00+09:00",
+      "end": "2026-12-29T17:30:00+09:00",
+      "allDay": false,
+      "status": "possible",
+      "category": "TV",
+      "location": "ミュージック・ジャパンTV",
+      "note": "坂井仁香・菅田愛貴の録画インタビュー。",
+      "evidence": "放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+      "sourceUrl": "https://www.mjtv.jp/encore2026_shosai/",
+      "sources": [
+        {
+          "url": "https://www.mjtv.jp/encore2026_shosai/",
+          "type": "broadcaster",
+          "checkedAt": "2026-12-25T15:15:00Z"
+        },
+        {
+          "url": "https://www.mjtv.jp/program_timetable/",
+          "type": "broadcaster",
+          "checkedAt": "2026-12-25T15:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T15:15:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-mjtv-encore-apr-20261229-1700"
+    },
+    {
+      "id": "tokisen-mjtv-encore-sep-20261229-1730",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡宣伝部 スペシャル（9月放送分） アンコール放送",
+      "start": "2026-12-29T17:30:00+09:00",
+      "end": "2026-12-29T18:00:00+09:00",
+      "allDay": false,
+      "status": "possible",
+      "category": "TV",
+      "location": "ミュージック・ジャパンTV",
+      "note": "2026年9月の録画番組。",
+      "evidence": "放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+      "sourceUrl": "https://www.mjtv.jp/encore2026_shosai/",
+      "sources": [
+        {
+          "url": "https://www.mjtv.jp/encore2026_shosai/",
+          "type": "broadcaster",
+          "checkedAt": "2026-12-25T15:15:00Z"
+        },
+        {
+          "url": "https://www.mjtv.jp/program_timetable/",
+          "type": "broadcaster",
+          "checkedAt": "2026-12-25T15:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T15:15:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-mjtv-encore-sep-20261229-1730"
+    },
+    {
+      "id": "tokisen-mjtv-encore-apr-20270110-0300",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡宣伝部 スペシャル（4月放送分） アンコール放送",
+      "start": "2027-01-10T03:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "TV",
+      "location": "ミュージック・ジャパンTV",
+      "note": "坂井仁香・菅田愛貴の録画インタビュー。1/9深夜27:00。終了時刻未確認。",
+      "evidence": "放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+      "sourceUrl": "https://www.mjtv.jp/encore2026_shosai/",
+      "sources": [
+        {
+          "url": "https://www.mjtv.jp/encore2026_shosai/",
+          "type": "broadcaster",
+          "checkedAt": "2026-12-25T15:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T15:15:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-mjtv-encore-apr-20270110-0300"
+    },
+    {
+      "id": "tokisen-mjtv-encore-sep-20270110-0330",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡宣伝部 スペシャル（9月放送分） アンコール放送",
+      "start": "2027-01-10T03:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "TV",
+      "location": "ミュージック・ジャパンTV",
+      "note": "2026年9月の録画番組。1/9深夜27:30。終了時刻未確認。",
+      "evidence": "放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+      "sourceUrl": "https://www.mjtv.jp/encore2026_shosai/",
+      "sources": [
+        {
+          "url": "https://www.mjtv.jp/encore2026_shosai/",
+          "type": "broadcaster",
+          "checkedAt": "2026-12-25T15:15:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T15:15:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-mjtv-encore-sep-20270110-0330"
     }
   ],
   "notes": [
