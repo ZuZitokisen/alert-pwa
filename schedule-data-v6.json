@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-25-batten-general-sale",
-  "generatedAt": "2026-12-25T09:14:21Z",
+  "version": "official-details-2026-12-25-fc-deadlines-bazaar",
+  "generatedAt": "2026-12-25T11:18:54Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -36039,20 +36039,20 @@
       "deadline": null,
       "revision": 1,
       "present": true,
-      "checkedAt": "2026-12-23T13:18:38.710Z",
+      "checkedAt": "2026-12-25T11:18:54Z",
       "evidence": "本人公式発表で確認。",
       "sources": [
         {
           "url": "https://madeintohoku.com/contents/1140387",
           "type": "artist_official",
-          "checkedAt": "2026-12-23T13:18:38.710Z"
+          "checkedAt": "2026-12-25T11:18:54Z"
         }
       ],
       "id": "tohokusan-afterparty-goods-2026-12-26",
       "artistId": "tohokusan",
       "title": "いぎなりアリーナ 仙台後夜特典会 当日物販開始",
       "start": "2026-12-26T10:30:00+09:00",
-      "note": "10:00開場。生写真3セット3,000円で特典券1枚。なくなり次第終了。優先チケットなしでも現地購入で特典会参加可、優先列の後に案内。",
+      "note": "10:00開場。生写真3セット3,000円で特典券1枚。なくなり次第終了。優先チケットなしでも現地購入で特典会参加可、優先列の後に案内。 12/25追記：現金、クレジット、交通系、iD、au PAY、楽天Pay、PayPay、d払い、WeChat Pay、Alipay。",
       "sourceUrl": "https://madeintohoku.com/contents/1140387"
     },
     {
@@ -36066,20 +36066,20 @@
       "deadline": null,
       "revision": 1,
       "present": true,
-      "checkedAt": "2026-12-23T13:18:38.710Z",
+      "checkedAt": "2026-12-25T11:18:54Z",
       "evidence": "本人公式発表で確認。",
       "sources": [
         {
           "url": "https://madeintohoku.com/contents/1140387",
           "type": "artist_official",
-          "checkedAt": "2026-12-23T13:18:38.710Z"
+          "checkedAt": "2026-12-25T11:18:54Z"
         }
       ],
       "id": "tohokusan-afterparty-goods-2026-12-27",
       "artistId": "tohokusan",
       "title": "いぎなりアリーナ 東京後夜特典会 当日物販開始",
       "start": "2026-12-27T10:30:00+09:00",
-      "note": "10:00開場。生写真3セット3,000円で特典券1枚。なくなり次第終了。優先チケットなしでも現地購入で特典会参加可、優先列の後に案内。",
+      "note": "10:00開場。生写真3セット3,000円で特典券1枚。なくなり次第終了。優先チケットなしでも現地購入で特典会参加可、優先列の後に案内。 12/25追記：現金、クレジット、交通系、対応QRコード払い。",
       "sourceUrl": "https://madeintohoku.com/contents/1140387"
     },
     {
@@ -36772,6 +36772,101 @@
       "revision": 1,
       "present": true,
       "groupId": "batten-greatest-ever-show-20270213"
+    },
+    {
+      "id": "tokisen-lockon-region-eligibility-20261231",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "全国ロックオン計画♡ 12月対象会員の入会期限",
+      "start": "2026-12-31T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "関東南部（山梨・千葉・東京・神奈川）の居住者が対象。今月末の登録住所に基づく抽選。別途応募不要、当選発表は発送をもって代え、発送日未発表。",
+      "evidence": "アーティスト公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1142155?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1142155?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T11:18:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T11:18:54Z",
+      "timings": [
+        {
+          "kind": "eligibility_deadline",
+          "label": "対象会員の入会期限",
+          "at": "2026-12-31T23:59:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-birthday-month-eligibility-20261231",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "はっぴーときめき♡バースデイ 12月対象会員の入会期限",
+      "start": "2026-12-31T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "12月生まれの会員が対象。登録誕生日に基づく抽選。別途応募不要、当選発表は発送をもって代え、発送日未発表。",
+      "evidence": "アーティスト公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1142155?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1142155?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T11:18:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T11:18:54Z",
+      "timings": [
+        {
+          "kind": "eligibility_deadline",
+          "label": "対象会員の入会期限",
+          "at": "2026-12-31T23:59:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "ebichu-tonchiki-bazaar-20261226",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "えびちゅうのトンチキ☆クリスマス！ えびちゅう☆バザール抽選会",
+      "start": "2026-12-26",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "EX THEATER ROPPONGI",
+      "note": "CD/Blu-ray即売所の対象商品購入で抽選券、当日のみ有効。メンバー来店なし。開演前は当日公演チケット所持者、開演後は非所持者も購入可。販売・抽選開始時刻は明記なし、景品・商品なくなり次第終了。現金推奨。",
+      "evidence": "アーティスト公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16353/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16353/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T11:18:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T11:18:54Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [

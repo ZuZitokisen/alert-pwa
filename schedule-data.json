@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-25-batten-general-sale",
-  "generatedAt": "2026-12-25T09:14:21Z",
+  "version": "official-details-2026-12-25-fc-deadlines-bazaar",
+  "generatedAt": "2026-12-25T11:18:54Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -17686,6 +17686,74 @@
       "checkedAt": "2026-12-25T05:12:45Z",
       "timings": [],
       "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-lockon-region-eligibility-20261231",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "全国ロックオン計画♡ 12月対象会員の入会期限",
+      "start": "2026-12-31T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "関東南部（山梨・千葉・東京・神奈川）の居住者が対象。今月末の登録住所に基づく抽選。別途応募不要、当選発表は発送をもって代え、発送日未発表。",
+      "evidence": "アーティスト公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1142155?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1142155?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T11:18:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T11:18:54Z",
+      "timings": [
+        {
+          "kind": "eligibility_deadline",
+          "label": "対象会員の入会期限",
+          "at": "2026-12-31T23:59:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tokisen-birthday-month-eligibility-20261231",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "はっぴーときめき♡バースデイ 12月対象会員の入会期限",
+      "start": "2026-12-31T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "",
+      "note": "12月生まれの会員が対象。登録誕生日に基づく抽選。別途応募不要、当選発表は発送をもって代え、発送日未発表。",
+      "evidence": "アーティスト公式告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1142155?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1142155?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T11:18:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T11:18:54Z",
+      "timings": [
+        {
+          "kind": "eligibility_deadline",
+          "label": "対象会員の入会期限",
+          "at": "2026-12-31T23:59:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-31T23:59:00+09:00",
       "revision": 1,
       "present": true
     }
