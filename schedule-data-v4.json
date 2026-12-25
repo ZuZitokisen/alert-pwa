@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-25-campaign-and-ad",
-  "generatedAt": "2026-12-25T05:12:45Z",
+  "version": "official-details-2026-12-25-kawasaki-and-loveone",
+  "generatedAt": "2026-12-25T07:17:52Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -23040,22 +23040,45 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "ラゾーナ川崎プラザ 2Fルーファ広場",
-      "note": "イベント詳細は後日発表。",
+      "note": "ミニライブ15:00、特典会15:40、CD予約販売12:00、優先入場14:30。初心者ごあいさつ、お見送り、グループショット。整理券1/8 20:00〜1/9 09:59。終演時刻未発表。商品購入整理券は公式本文の受付形式「先着」、見出し・一部本文に「抽選」との記載もあり。販売元LivePocketの詳細未確認。無料、1人1回。受付1/8 20:00〜1/9 09:59。https://livepocket.jp/e/vtiue",
       "evidence": "本人側の公式発表で確認。",
-      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "sourceUrl": "https://madeintohoku.com/contents/1141642",
       "sources": [
         {
           "url": "https://madeintohoku.com/contents/1139286",
           "type": "artist_official",
           "checkedAt": "2026-12-19T13:17:06Z"
+        },
+        {
+          "url": "https://madeintohoku.com/contents/1141642",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T07:17:52Z"
         }
       ],
-      "checkedAt": "2026-12-19T13:17:06Z",
+      "checkedAt": "2026-12-25T07:17:52Z",
       "timings": [
         {
-          "label": "開始",
-          "kind": "event_start",
+          "kind": "sale_start",
+          "label": "対象商品販売",
+          "at": "2027-01-09T12:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "admission",
+          "label": "優先入場",
+          "at": "2027-01-09T14:30:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "start",
+          "label": "ミニライブ",
           "at": "2027-01-09T15:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "benefit_start",
+          "label": "特典会",
+          "at": "2027-01-09T15:40:00+09:00",
           "status": "confirmed"
         }
       ],
@@ -24294,12 +24317,12 @@
       "start": "2026-12-25T21:30:00+09:00",
       "end": "2026-12-25T23:04:00+09:00",
       "allDay": false,
-      "status": "possible",
+      "status": "confirmed",
       "category": "TV",
       "location": "TBSテレビ",
-      "note": "藤咲碧羽の出演はTBS番組表とTBS番組記事に記載。アーティスト側の個別告知は未確認。時刻は番組枠。 TVerリアルタイム配信予定：https://tver.jp/live/simul/leouroco41",
-      "evidence": "放送局の番組表で確認、本人側告知未確認。",
-      "sourceUrl": "https://www.tbs.co.jp/tv/20261225_CAF5.html",
+      "note": "本人公式12/25で藤咲碧羽出演決定、21:30開始。終了23:04は放送局の番組枠。TVerリアルタイム配信予定：https://tver.jp/live/simul/leouroco41",
+      "evidence": "本人公式・放送局の番組表で確認。",
+      "sourceUrl": "https://oneloveoneheart.jp/news/news-7610/",
       "sources": [
         {
           "url": "https://www.tbs.co.jp/tv/20261225_CAF5.html",
@@ -24310,9 +24333,14 @@
           "url": "https://tver.jp/live/simul/leouroco41",
           "type": "broadcaster_official",
           "checkedAt": "2026-12-25T05:12:45Z"
+        },
+        {
+          "url": "https://oneloveoneheart.jp/news/news-7610/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T07:17:52Z"
         }
       ],
-      "checkedAt": "2026-12-25T05:12:45Z",
+      "checkedAt": "2026-12-25T07:17:52Z",
       "timings": [],
       "revision": 1,
       "present": true
@@ -26043,6 +26071,118 @@
       "deadline": null,
       "revision": 1,
       "present": true
+    },
+    {
+      "id": "tohokusan-gachikenage-kawasaki-20270109-ticket-start",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "1/9「ガチ健気」川崎 購入整理券受付開始",
+      "start": "2027-01-08T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "LivePocket",
+      "note": "商品購入整理券は公式本文の受付形式「先着」、見出し・一部本文に「抽選」との記載もあり。販売元LivePocketの詳細未確認。無料、1人1回。受付1/8 20:00〜1/9 09:59。https://livepocket.jp/e/vtiue",
+      "evidence": "本人公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1141642",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1141642",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T07:17:52Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T07:17:52Z",
+      "timings": [],
+      "deadline": "2027-01-09T09:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-kawasaki-20270109"
+    },
+    {
+      "id": "tohokusan-gachikenage-kawasaki-20270109-ticket-close",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "1/9「ガチ健気」川崎 購入整理券受付締切",
+      "start": "2027-01-09T09:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "LivePocket",
+      "note": "商品購入整理券は公式本文の受付形式「先着」、見出し・一部本文に「抽選」との記載もあり。販売元LivePocketの詳細未確認。無料、1人1回。受付1/8 20:00〜1/9 09:59。https://livepocket.jp/e/vtiue",
+      "evidence": "本人公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1141642",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1141642",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T07:17:52Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T07:17:52Z",
+      "timings": [],
+      "deadline": "2027-01-09T09:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-kawasaki-20270109"
+    },
+    {
+      "id": "tohokusan-gachikenage-kawasaki-20270109-goods-start",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」川崎 対象CD予約販売開始",
+      "start": "2027-01-09T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "ラゾーナ川崎プラザ 2Fルーファ広場",
+      "note": "予約全額前金。整理券所持者は番号順、11:50集合から順次。整理券なし・ループ購入は13:00目安。購入・入場・特典券は保証されず、数量限定。通常盤1,200円。",
+      "evidence": "本人公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1141642",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1141642",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T07:17:52Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T07:17:52Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-kawasaki-20270109"
+    },
+    {
+      "id": "tohokusan-gachikenage-kawasaki-20270109-benefit",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」川崎 特典会開始",
+      "start": "2027-01-09T15:40:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "ラゾーナ川崎プラザ 2Fルーファ広場",
+      "note": "初心者ごあいさつ会→お見送り会→グループショット。A:律月ひかる・藤谷美海・伊達花彩、B:北美梨寧・吉瀬真珠・橘花怜、C:葉月結菜・安杜羽加・桜ひなの。通常盤3枚でお見送り3枚またはグループショット1枚。終了時刻未発表。",
+      "evidence": "本人公式発表で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1141642",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1141642",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T07:17:52Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T07:17:52Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-kawasaki-20270109"
     }
   ],
   "notes": [

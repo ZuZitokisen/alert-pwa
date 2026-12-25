@@ -409,6 +409,83 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-0c77a919c78cb0835d8875bf66ae2b53128d7f46511c38bf8a15dd014a4a0
+ 8f2@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T071752Z
+CREATED:20261225T071752Z
+LAST-MODIFIED:20261225T071752Z
+SEQUENCE:0
+DTSTART:20270109T064000Z
+SUMMARY:「ガチ健気」川崎 特典会開始
+DESCRIPTION:初心者ごあいさつ会→お見送り会→グループシ
+ ョット。A:律月ひかる・藤谷美海・伊達花彩、B:北美梨
+ 寧・吉瀬真珠・橘花怜、C:葉月結菜・安杜羽加・桜ひな
+ の。通常盤3枚でお見送り3枚またはグループショット1
+ 枚。終了時刻未発表。\n本人公式発表で確認。\nhttps://ma
+ deintohoku.com/contents/1141642
+LOCATION:ラゾーナ川崎プラザ 2Fルーファ広場
+URL:https://madeintohoku.com/contents/1141642
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f44f87c9a8376475b4cb4ad912548c63adf1c6ded87c61731f71304f6e00b
+ cbe@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T071752Z
+CREATED:20261225T071752Z
+LAST-MODIFIED:20261225T071752Z
+SEQUENCE:0
+DTSTART:20270109T030000Z
+SUMMARY:「ガチ健気」川崎 対象CD予約販売開始
+DESCRIPTION:予約全額前金。整理券所持者は番号順、11:50集
+ 合から順次。整理券なし・ループ購入は13:00目安。購入
+ ・入場・特典券は保証されず、数量限定。通常盤1\,200
+ 円。\n本人公式発表で確認。\nhttps://madeintohoku.com/contents/
+ 1141642
+LOCATION:ラゾーナ川崎プラザ 2Fルーファ広場
+URL:https://madeintohoku.com/contents/1141642
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-eb9303c8f4ea7b0a80ca60d7bc1b14ec16e49c2cfbbaf808eda8a98c2c600
+ fde@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T071752Z
+CREATED:20261225T071752Z
+LAST-MODIFIED:20261225T071752Z
+SEQUENCE:0
+DTSTART:20270109T005900Z
+SUMMARY:1/9「ガチ健気」川崎 購入整理券受付締切
+DESCRIPTION:商品購入整理券は公式本文の受付形式「先着」
+ 、見出し・一部本文に「抽選」との記載もあり。販売
+ 元LivePocketの詳細未確認。無料、1人1回。受付1/8 20:00〜1/
+ 9 09:59。https://livepocket.jp/e/vtiue\n本人公式発表で確認。\nh
+ ttps://madeintohoku.com/contents/1141642
+LOCATION:LivePocket
+URL:https://madeintohoku.com/contents/1141642
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-31be75f09ef9e5f98337d26f726038545fbf1c1fbddb7e2f8b43e4eb08c21
+ 9a5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T071752Z
+CREATED:20261225T071752Z
+LAST-MODIFIED:20261225T071752Z
+SEQUENCE:0
+DTSTART:20270108T110000Z
+SUMMARY:1/9「ガチ健気」川崎 購入整理券受付開始
+DESCRIPTION:商品購入整理券は公式本文の受付形式「先着」
+ 、見出し・一部本文に「抽選」との記載もあり。販売
+ 元LivePocketの詳細未確認。無料、1人1回。受付1/8 20:00〜1/
+ 9 09:59。https://livepocket.jp/e/vtiue\n本人公式発表で確認。\nh
+ ttps://madeintohoku.com/contents/1141642
+LOCATION:LivePocket
+URL:https://madeintohoku.com/contents/1141642
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-39826fdc77c94c5c6b069dda224758ce246d751e52edfb5e17ed9d45ef0d7
  e2f@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261219T131706Z

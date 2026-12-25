@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-campaign-and-ad",
-  "dataGeneratedAt": "2026-12-25T05:12:45Z",
+  "dataVersion": "official-details-2026-12-25-kawasaki-and-loveone",
+  "dataGeneratedAt": "2026-12-25T07:17:52Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "7852b10d35383bb462da98d408583583886eb531eb7cc522873a0ec1a28b0b03",
+  "inputSha256": "52593548b6364aa644af6c41c32ac701ba765040b3ef7ca62574a0beb6cddecf",
   "feeds": [
     {
       "id": "tokisen-all",
