@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-25-tohokusan-peche",
-  "generatedAt": "2026-12-25T01:15:13Z",
+  "version": "official-details-2026-12-25-campaign-and-ad",
+  "generatedAt": "2026-12-25T05:12:45Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -17661,6 +17661,33 @@
       "revision": 1,
       "present": true,
       "groupId": "rege-lucky5-20261226-result"
+    },
+    {
+      "id": "tokisen-cheering-ad-material-20261225",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "「ときめけみらい」応援広告用素材追加",
+      "start": "2026-12-25",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "MEMO",
+      "location": "",
+      "note": "公式の応援広告用アーティスト写真が追加。素材の加工・転用等の禁止事項、費用が発生する広告の事前連絡要件は公式案内を確認。",
+      "evidence": "本人公式発表で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/537485",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/537485",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T05:12:45Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T05:12:45Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [

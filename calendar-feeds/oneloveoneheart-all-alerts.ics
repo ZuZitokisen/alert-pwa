@@ -1661,17 +1661,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-78ec46cbfafe0b5dfef580cbdaca673f1454e8253631ba4780de2af80354f
  d16@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261221T051607Z
+DTSTAMP:20261225T051245Z
 CREATED:20261221T051607Z
-LAST-MODIFIED:20261221T051607Z
-SEQUENCE:0
+LAST-MODIFIED:20261225T051245Z
+SEQUENCE:1
 DTSTART:20261225T123000Z
 DTEND:20261225T140400Z
 SUMMARY:TBS「トーキング千鳥！」藤咲碧羽出演（かも？）
 DESCRIPTION:藤咲碧羽の出演はTBS番組表とTBS番組記事に記載
  。アーティスト側の個別告知は未確認。時刻は番組枠
- 。\n放送局の番組表で確認、本人側告知未確認。\nhttps:/
- /www.tbs.co.jp/tv/20261225_CAF5.html
+ 。 TVerリアルタイム配信予定：https://tver.jp/live/simul/leouro
+ co41\n放送局の番組表で確認、本人側告知未確認。\nhttps:
+ //tver.jp/live/simul/leouroco41\nhttps://www.tbs.co.jp/tv/20261225_CAF5.ht
+ ml
 LOCATION:TBSテレビ
 URL:https://www.tbs.co.jp/tv/20261225_CAF5.html
 STATUS:TENTATIVE

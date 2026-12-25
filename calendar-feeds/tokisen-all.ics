@@ -547,6 +547,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-6a1e36f89bd7db421f49cc4fd2437f5b7539a5e19bc7047724d1028e2b190
+ 132@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T051245Z
+CREATED:20261225T051245Z
+LAST-MODIFIED:20261225T051245Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+SUMMARY:「ときめけみらい」応援広告用素材追加（時刻未
+ 定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式の応援広告用アーティスト写真が追加。素材の
+ 加工・転用等の禁止事項、費用が発生する広告の事前
+ 連絡要件は公式案内を確認。\n本人公式発表で確認。\nh
+ ttps://toki-sen.com/contents/537485
+LOCATION:
+URL:https://toki-sen.com/contents/537485
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-21ffc304e19d16afa2ff0f8f89ea4d4f139f28ab80eae2980c724b3dd4efb
  2b0@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261211T032119Z
