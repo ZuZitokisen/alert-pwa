@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-rege-winter",
-  "dataGeneratedAt": "2026-12-24T21:18:37Z",
+  "dataVersion": "official-details-2026-12-25-tohokusan-peche",
+  "dataGeneratedAt": "2026-12-25T01:15:13Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "6d8b2e12a22d73e4ac54d6d0753a2e46ad510839ee28f65a49b37529c791c507",
+  "inputSha256": "a158177f7c3fd79046fd5a5c3eb75b0515ca9682ecf2ea54aef05de3091489dd",
   "feeds": [
     {
       "id": "tokisen-all",

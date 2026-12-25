@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-rege-winter",
-  "dataGeneratedAt": "2026-12-24T21:18:37Z",
+  "dataVersion": "official-details-2026-12-25-tohokusan-peche",
+  "dataGeneratedAt": "2026-12-25T01:15:13Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "d18c08503f4e5b04bf391c37f79185f21d10b08372fba8a8c3f5761c0be20132",
+  "inputSha256": "ae5eeae1c9f5daf9df370a6e91c6abac0070e29379c277ed22810e0b67f8242a",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all-alerts.ics",
-      "count": 116,
+      "count": 117,
       "omittedUnknownDate": 0,
-      "sha256": "6f6bb5c5d009666730feef956bac66db3170001093a9f31ca79a48c90a2979ee"
+      "sha256": "056b7cec2c07066a1022e95a81bba5bf27859dbeb68b993536954097f3cf597a"
     },
     {
       "id": "tohokusan-live",
@@ -256,9 +256,9 @@
       "category": "other",
       "label": "いぎなり東北産 / その他",
       "path": "calendar-feeds/tohokusan-other-alerts.ics",
-      "count": 2,
+      "count": 3,
       "omittedUnknownDate": 0,
-      "sha256": "fbd6d0a45ce07e2f699b2d476775bfa363d4efef98853394d4b5f493ee2991a5"
+      "sha256": "8f51e19d6420d9084ff9600227ed5fe671ba6ec1a25f16c398a03d0e16f10ac9"
     },
     {
       "id": "ebichu-all",

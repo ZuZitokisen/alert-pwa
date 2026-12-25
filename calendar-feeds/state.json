@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-rege-winter",
-  "dataGeneratedAt": "2026-12-24T21:18:37Z",
-  "inputSha256": "5d6218b6393322d581d669ecdf6f61d9438ae92e23fc4d46f44146d1b175eda6",
+  "dataVersion": "official-details-2026-12-25-tohokusan-peche",
+  "dataGeneratedAt": "2026-12-25T01:15:13Z",
+  "inputSha256": "a0887f7ca5978a23b69e29156ea967e9780cb8dda18488870469d6a01efb1732",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -21095,6 +21095,40 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-peche-012-20261225\"]",
+      "uid": "public-v1-acae112e881f0bd5535aba54f6fa5642bd91c64fbbc665905ec1abd4cd43971c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-peche-012-20261225",
+        "category": "other",
+        "title": "桜ひなの・伊達花彩「PECHE 012」発売",
+        "start": "2026-12-25",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "通常版1,200円、特装版（ポストカードA／B）各1,500円。Amazonで購入可。発売時刻未発表。\n本人公式告知で掲載・商品情報、共演アーティスト公式告知で12月25日発売を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://equal-love.jp/news/detail/12542",
+          "https://madeintohoku.com/contents/1141949"
+        ],
+        "sourceUrl": "https://madeintohoku.com/contents/1141949"
+      },
+      "sequence": 0,
+      "created": "2026-12-25T01:15:13Z",
+      "modified": "2026-12-25T01:15:13Z",
+      "lastTiming": {
+        "start": "2026-12-25",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-other"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-ritsuki-idol-uta-20270114\"]",
       "uid": "public-v1-081b23e490cf1e5014e8dcaf0883a76e64dbc339caa2dc26413b3894acd53033@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -33802,5 +33836,5 @@
       ]
     }
   ],
-  "integritySha256": "2d69821ac97d237557cecdef003be3a46ab34e397fe02314b0484a8b96ceefbb"
+  "integritySha256": "443eb5e0ca35f360937931f9a4392a6ff02e42444c63e2f7c1c019d0fe0a31d3"
 }
