@@ -663,6 +663,37 @@ DESCRIPTION:アジアツアー VIP付き宿泊パック 当落連絡期限
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-1dba8254c4a8739f031b74b7afcd35247155be417185a8c1746a28d322dc1
+ 1b7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T111854Z
+CREATED:20261225T111854Z
+LAST-MODIFIED:20261225T111854Z
+SEQUENCE:0
+DTSTART:20261231T145900Z
+SUMMARY:はっぴーときめき♡バースデイ 12月対象会員の入
+ 会期限
+DESCRIPTION:12月生まれの会員が対象。登録誕生日に基づく
+ 抽選。別途応募不要、当選発表は発送をもって代え、
+ 発送日未発表。\nアーティスト公式告知で確認。\nhttps:/
+ /toki-sen.com/contents/1142155?tag=all
+LOCATION:
+URL:https://toki-sen.com/contents/1142155?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:はっぴーときめき♡バースデイ 12月対象会員の
+ 入会期限
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:はっぴーときめき♡バースデイ 12月対象会員の
+ 入会期限
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-4547acf4c60c50d6a85597a75d0837b34b5776e27a34aeb5db413d605a4f8
  ec4@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261123T012214Z
@@ -2150,6 +2181,35 @@ LOCATION:
 URL:https://toki-sen.com/contents/1123558
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-fa65bd52e341c0c31dd587ca976c7b38f4c25f3959cb9abdc6985ad1a76fa
+ e10@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T111854Z
+CREATED:20261225T111854Z
+LAST-MODIFIED:20261225T111854Z
+SEQUENCE:0
+DTSTART:20261231T145900Z
+SUMMARY:全国ロックオン計画♡ 12月対象会員の入会期限
+DESCRIPTION:関東南部（山梨・千葉・東京・神奈川）の居住
+ 者が対象。今月末の登録住所に基づく抽選。別途応募
+ 不要、当選発表は発送をもって代え、発送日未発表。\n
+ アーティスト公式告知で確認。\nhttps://toki-sen.com/contents/
+ 1142155?tag=all
+LOCATION:
+URL:https://toki-sen.com/contents/1142155?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:全国ロックオン計画♡ 12月対象会員の入会期限
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:全国ロックオン計画♡ 12月対象会員の入会期限
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-2bf92718168288edc0ed2e0c9082ff8e35aabbe9bfb90106584f8706bfd13

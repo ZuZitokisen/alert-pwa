@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T09:14:21Z",
+  "generatedAt": "2026-12-25T11:18:54Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6540,6 +6540,45 @@
       "note": "締切日の16時頃予定。申込状況により遅れる場合あり。入金期限未案内。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/505069810",
       "checkedAt": "2026-12-25T09:14:21Z"
+    },
+    {
+      "id": "akb48-cheering-ad-refrain-start-20261225",
+      "artistId": "akb48",
+      "title": "応援広告使用可能素材（希望的リフレイン衣装）追加",
+      "start": "2026-12-25T18:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "柱の会",
+      "note": "柱の会会員限定。ポイント利用のダウンロード期限3/31 23:59、広告使用期限4/30 23:59。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/505019206",
+      "checkedAt": "2026-12-25T11:18:54Z"
+    },
+    {
+      "id": "akb48-cheering-ad-refrain-download-deadline-20261225",
+      "artistId": "akb48",
+      "title": "応援広告素材（希望的リフレイン衣装）ダウンロード期限",
+      "start": "2027-03-31T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "柱の会",
+      "note": "ポイントでのダウンロード期限。使用期限とは別。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/505019206",
+      "checkedAt": "2026-12-25T11:18:54Z"
+    },
+    {
+      "id": "akb48-cheering-ad-refrain-use-deadline-20261225",
+      "artistId": "akb48",
+      "title": "応援広告素材（希望的リフレイン衣装）使用期限",
+      "start": "2027-04-30T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "柱の会",
+      "note": "ダウンロード済みでも期限後は使用不可。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/505019206",
+      "checkedAt": "2026-12-25T11:18:54Z"
     }
   ]
 }

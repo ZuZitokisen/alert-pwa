@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-batten-general-sale",
-  "dataGeneratedAt": "2026-12-25T09:14:21Z",
-  "inputSha256": "51e0bf8067439386823fb79d37383dace8af7a91f90693616cdf978900d34cd5",
+  "dataVersion": "official-details-2026-12-25-fc-deadlines-bazaar",
+  "dataGeneratedAt": "2026-12-25T11:18:54Z",
+  "inputSha256": "82f052035442b5bb0b7577614eeb65b389a6c876b061c97ad0a5d3cb268b11bd",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -10295,6 +10295,38 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-tonchiki-bazaar-20261226\"]",
+      "uid": "public-v1-0a07f20a56540b1f912d82ae8f99ffc3e6a2e8352f4ef3e334f5002fa7cf826c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-tonchiki-bazaar-20261226",
+        "category": "live",
+        "title": "えびちゅうのトンチキ☆クリスマス！ えびちゅう☆バザール抽選会",
+        "start": "2026-12-26",
+        "end": null,
+        "allDay": false,
+        "location": "EX THEATER ROPPONGI",
+        "publicNote": "CD/Blu-ray即売所の対象商品購入で抽選券、当日のみ有効。メンバー来店なし。開演前は当日公演チケット所持者、開演後は非所持者も購入可。販売・抽選開始時刻は明記なし、景品・商品なくなり次第終了。現金推奨。\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16353/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T11:18:54Z",
+      "modified": "2026-12-25T11:18:54Z",
+      "lastTiming": {
+        "start": "2026-12-26",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-tonchiki-christmas-20261226-general-open\"]",
       "uid": "public-v1-097714a01f3b4de3b035e6cd5acf3c2bf1619e9063721758f0155b6a3ceb38be@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -18138,15 +18170,15 @@
         "end": null,
         "allDay": false,
         "location": "イベントホール松栄",
-        "publicNote": "10:00開場。生写真3セット3,000円で特典券1枚。なくなり次第終了。優先チケットなしでも現地購入で特典会参加可、優先列の後に案内。\n本人公式発表で確認。",
+        "publicNote": "10:00開場。生写真3セット3,000円で特典券1枚。なくなり次第終了。優先チケットなしでも現地購入で特典会参加可、優先列の後に案内。 12/25追記：現金、クレジット、交通系、iD、au PAY、楽天Pay、PayPay、d払い、WeChat Pay、Alipay。\n本人公式発表で確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://madeintohoku.com/contents/1140387"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-23T13:18:38.710Z",
-      "modified": "2026-12-23T13:18:38.710Z",
+      "modified": "2026-12-25T11:18:54Z",
       "lastTiming": {
         "start": "2026-12-26T10:30:00+09:00",
         "end": null,
@@ -18170,15 +18202,15 @@
         "end": null,
         "allDay": false,
         "location": "TFTホール500",
-        "publicNote": "10:00開場。生写真3セット3,000円で特典券1枚。なくなり次第終了。優先チケットなしでも現地購入で特典会参加可、優先列の後に案内。\n本人公式発表で確認。",
+        "publicNote": "10:00開場。生写真3セット3,000円で特典券1枚。なくなり次第終了。優先チケットなしでも現地購入で特典会参加可、優先列の後に案内。 12/25追記：現金、クレジット、交通系、対応QRコード払い。\n本人公式発表で確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://madeintohoku.com/contents/1140387"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-23T13:18:38.710Z",
-      "modified": "2026-12-23T13:18:38.710Z",
+      "modified": "2026-12-25T11:18:54Z",
       "lastTiming": {
         "start": "2026-12-27T10:30:00+09:00",
         "end": null,
@@ -22874,6 +22906,38 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-birthday-month-eligibility-20261231\"]",
+      "uid": "public-v1-1dba8254c4a8739f031b74b7afcd35247155be417185a8c1746a28d322dc11b7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-birthday-month-eligibility-20261231",
+        "category": "benefit",
+        "title": "はっぴーときめき♡バースデイ 12月対象会員の入会期限",
+        "start": "2026-12-31T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "12月生まれの会員が対象。登録誕生日に基づく抽選。別途応募不要、当選発表は発送をもって代え、発送日未発表。\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1142155?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T11:18:54Z",
+      "modified": "2026-12-25T11:18:54Z",
+      "lastTiming": {
+        "start": "2026-12-31T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-cdj-20261227-2026-12-27\"]",
       "uid": "public-v1-4547acf4c60c50d6a85597a75d0837b34b5776e27a34aeb5db413d605a4f8ec4@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -24864,6 +24928,38 @@
       "created": "2026-11-11T09:32:46.032709Z",
       "modified": "2026-11-11T09:32:46.032709Z",
       "lastTiming": null,
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-lockon-region-eligibility-20261231\"]",
+      "uid": "public-v1-fa65bd52e341c0c31dd587ca976c7b38f4c25f3959cb9abdc6985ad1a76fae10@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-lockon-region-eligibility-20261231",
+        "category": "benefit",
+        "title": "全国ロックオン計画♡ 12月対象会員の入会期限",
+        "start": "2026-12-31T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "関東南部（山梨・千葉・東京・神奈川）の居住者が対象。今月末の登録住所に基づく抽選。別途応募不要、当選発表は発送をもって代え、発送日未発表。\nアーティスト公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1142155?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T11:18:54Z",
+      "modified": "2026-12-25T11:18:54Z",
+      "lastTiming": {
+        "start": "2026-12-31T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
       "memberships": [
         "tokisen-all",
         "tokisen-benefit"
@@ -34128,5 +34224,5 @@
       ]
     }
   ],
-  "integritySha256": "21fc35ff87dd78bb09d9167eaad4358dee18a482af5b888ecdf08cd6c6c3d372"
+  "integritySha256": "b367062ce936aba1504271f4149852769f70204a45546730107a59e64dc3e8a9"
 }

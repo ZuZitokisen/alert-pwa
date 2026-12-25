@@ -6,16 +6,18 @@ X-WR-CALNAME:いぎなり東北産 / 全予定（通知あり）
 BEGIN:VEVENT
 UID:public-v1-4628737e4380b58e7434fff2a6ac291603d831ca9eb44a7d9d5c05cbcc44d
  1f6@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261223T131838Z
+DTSTAMP:20261225T111854Z
 CREATED:20261223T131838Z
-LAST-MODIFIED:20261223T131838Z
-SEQUENCE:0
+LAST-MODIFIED:20261225T111854Z
+SEQUENCE:1
 DTSTART:20261226T013000Z
 SUMMARY:いぎなりアリーナ 仙台後夜特典会 当日物販開始
 DESCRIPTION:10:00開場。生写真3セット3\,000円で特典券1枚。
  なくなり次第終了。優先チケットなしでも現地購入で
- 特典会参加可、優先列の後に案内。\n本人公式発表で確
- 認。\nhttps://madeintohoku.com/contents/1140387
+ 特典会参加可、優先列の後に案内。 12/25追記：現金、
+ クレジット、交通系、iD、au PAY、楽天Pay、PayPay、d払い
+ 、WeChat Pay、Alipay。\n本人公式発表で確認。\nhttps://madeint
+ ohoku.com/contents/1140387
 LOCATION:イベントホール松栄
 URL:https://madeintohoku.com/contents/1140387
 STATUS:CONFIRMED
@@ -36,16 +38,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-cb5556beee0d6b0aadcc73449b54aff83dea1118da643461f289395c45231
  4b1@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261223T131838Z
+DTSTAMP:20261225T111854Z
 CREATED:20261223T131838Z
-LAST-MODIFIED:20261223T131838Z
-SEQUENCE:0
+LAST-MODIFIED:20261225T111854Z
+SEQUENCE:1
 DTSTART:20261227T013000Z
 SUMMARY:いぎなりアリーナ 東京後夜特典会 当日物販開始
 DESCRIPTION:10:00開場。生写真3セット3\,000円で特典券1枚。
  なくなり次第終了。優先チケットなしでも現地購入で
- 特典会参加可、優先列の後に案内。\n本人公式発表で確
- 認。\nhttps://madeintohoku.com/contents/1140387
+ 特典会参加可、優先列の後に案内。 12/25追記：現金、
+ クレジット、交通系、対応QRコード払い。\n本人公式発
+ 表で確認。\nhttps://madeintohoku.com/contents/1140387
 LOCATION:TFTホール500
 URL:https://madeintohoku.com/contents/1140387
 STATUS:CONFIRMED
