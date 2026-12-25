@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-26-ariake-ebeans-encore",
-  "generatedAt": "2026-12-25T15:15:00Z",
+  "version": "official-details-2026-12-26-orchestra-equipment-sale-gift",
+  "generatedAt": "2026-12-25T22:58:04Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -22426,6 +22426,34 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-mjtv-encore-sep-20270110-0330"
+    },
+    {
+      "id": "tokisen-orchestra-2027-tokyo-equipment-seat-20261226",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "オーケストラ超最強説!! 2027 東京公演 機材席開放チケット発売開始",
+      "start": "2026-12-26T10:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "チケットぴあ",
+      "note": "先着。2027/1/14 NHKホール公演のみ。予定枚数に達し次第受付終了。機材席の券種・価格・販売終了日時は未確認。https://w.pia.jp/t/bbctoki-sen2027/",
+      "evidence": "本人公式の公演案内で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1116928?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1116928?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-25T22:58:04Z"
+        }
+      ],
+      "checkedAt": "2026-12-25T22:58:04Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-orchestra-2027"
     }
   ],
   "notes": [
