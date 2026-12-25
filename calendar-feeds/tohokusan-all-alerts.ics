@@ -2608,6 +2608,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-acae112e881f0bd5535aba54f6fa5642bd91c64fbbc665905ec1abd4cd439
+ 71c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T011513Z
+CREATED:20261225T011513Z
+LAST-MODIFIED:20261225T011513Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+SUMMARY:桜ひなの・伊達花彩「PECHE 012」発売（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n通常版1\,200円、特装版（ポストカードA／B）各1\,500
+ 円。Amazonで購入可。発売時刻未発表。\n本人公式告知で
+ 掲載・商品情報、共演アーティスト公式告知で12月25日
+ 発売を確認。\nhttps://equal-love.jp/news/detail/12542\nhttps://madei
+ ntohoku.com/contents/1141949
+LOCATION:
+URL:https://madeintohoku.com/contents/1141949
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-081b23e490cf1e5014e8dcaf0883a76e64dbc339caa2dc26413b3894acd53
  033@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261217T011756Z
