@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-fc-deadlines-bazaar",
-  "dataGeneratedAt": "2026-12-25T11:18:54Z",
+  "dataVersion": "official-details-2026-12-26-ariake-ebeans-encore",
+  "dataGeneratedAt": "2026-12-25T15:15:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "82f052035442b5bb0b7577614eeb65b389a6c876b061c97ad0a5d3cb268b11bd",
+  "inputSha256": "1cc2fedcdd4aa78e8374e640f48294ea54d329a3692d2ca4de3a007274cd3700",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 361,
+      "count": 366,
       "omittedUnknownDate": 10,
-      "sha256": "2e46b9406736f972c131f6f2099f63787bda5a195441f2daab32cad242c4e9ca"
+      "sha256": "059e3630f14c08fe3783e4511d563be3fea8e03c8d34561ea282db9d7dd5f91a"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit.ics",
-      "count": 178,
+      "count": 179,
       "omittedUnknownDate": 5,
-      "sha256": "b5947de74c87975171505e78ff286f667636ba47967fb65a670eb5a1d0a5b078"
+      "sha256": "eb153e3118428b8f463a1d87ec355b5e34d201a9e80a3a26e6eddb523747e48e"
     },
     {
       "id": "tokisen-media",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media.ics",
-      "count": 141,
+      "count": 145,
       "omittedUnknownDate": 2,
-      "sha256": "fc83d5930dd848c7ef16b736167294007a4aa0529948e0e41bda9042d51886a0"
+      "sha256": "c0d0af2d7c99b9a62717079188e14c9137d995a769c2a54debf81512d71d2358"
     },
     {
       "id": "tokisen-other",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all.ics",
-      "count": 121,
+      "count": 123,
       "omittedUnknownDate": 0,
-      "sha256": "941e0c9c5875a7d85199ea3b17b6db8acf2211b1606d960a8acf280daaeffb37"
+      "sha256": "19aec31b89b4e19a02101e1aa94206681066073cd1150e85007075cc952745d8"
     },
     {
       "id": "tohokusan-live",
@@ -226,9 +226,9 @@
       "category": "live",
       "label": "いぎなり東北産 / ライブ・イベント",
       "path": "calendar-feeds/tohokusan-live.ics",
-      "count": 46,
+      "count": 48,
       "omittedUnknownDate": 0,
-      "sha256": "1d0617dc06997c32c783e229d76428bd6e25c847319ccfa0e0e5ad9d35e458ae"
+      "sha256": "4ae062521bc14402bb8adc6ec9e03da7978309779e8d0439ac347cd32df22668"
     },
     {
       "id": "tohokusan-benefit",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all.ics",
-      "count": 196,
+      "count": 202,
       "omittedUnknownDate": 0,
-      "sha256": "fb848b3a5ceaab6af7a979d9345a8b70db51a044c9340cedb5efb1619f8c7075"
+      "sha256": "6d2a95890d706119abb44ac20312097d55ffe5a826babebb31292e598b070d1b"
     },
     {
       "id": "ebichu-live",
@@ -296,9 +296,9 @@
       "category": "media",
       "label": "私立恵比寿中学 / メディア",
       "path": "calendar-feeds/ebichu-media.ics",
-      "count": 61,
+      "count": 67,
       "omittedUnknownDate": 0,
-      "sha256": "3ea929da95c09892e44ee480297de9130aaa70a5750193c3b36e4c1ed3670c9b"
+      "sha256": "91b40efdb73338bbaa74e33a075e9b621f43acc078134bcd6318d63e2935f9b7"
     },
     {
       "id": "ebichu-other",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all.ics",
-      "count": 129,
+      "count": 130,
       "omittedUnknownDate": 0,
-      "sha256": "2673f992a9a9668adbb28c15a84bce965a1b15519197f21ece3e9c9b49cbb09f"
+      "sha256": "7c0f325a986094dbac1a9fcceb1028496db313ec7315944b1d244801723a8e25"
     },
     {
       "id": "batten-live",
@@ -336,9 +336,9 @@
       "category": "benefit",
       "label": "ばってん少女隊 / 特典会・応募",
       "path": "calendar-feeds/batten-benefit.ics",
-      "count": 58,
+      "count": 59,
       "omittedUnknownDate": 0,
-      "sha256": "8c57a0b06aaa6e40751bc3dbc26e78ad4db7e129a72c8e9f2d411cf44206f289"
+      "sha256": "4e0dfa7b329414f4073140e55b9f230ff9ca63ba0eb43dbf7ec1cd115016f6f1"
     },
     {
       "id": "batten-media",

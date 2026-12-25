@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-25-fc-deadlines-bazaar",
-  "dataGeneratedAt": "2026-12-25T11:18:54Z",
-  "inputSha256": "82f052035442b5bb0b7577614eeb65b389a6c876b061c97ad0a5d3cb268b11bd",
+  "dataVersion": "official-details-2026-12-26-ariake-ebeans-encore",
+  "dataGeneratedAt": "2026-12-25T15:15:00Z",
+  "inputSha256": "1cc2fedcdd4aa78e8374e640f48294ea54d329a3692d2ca4de3a007274cd3700",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -72,6 +72,38 @@
       "memberships": [
         "batten-all",
         "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-ai-idolfile44-trading-card-close-20270122\"]",
+      "uid": "public-v1-cad3691037f9917038c76c453889f2f699e4934946cf84bf74c992d8134e74e9@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-ai-idolfile44-trading-card-close-20270122",
+        "category": "benefit",
+        "title": "希山愛「IDOL FILE Vol.44」トレーディングカード販売締切",
+        "start": "2027-01-22T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "オンライン通販",
+        "publicNote": "IDOL FILE FASHION CARD。ガチャ1回2,000円（税込）。販売開始時刻未発表。販売元 https://oshicolle.app/c/9PHR\n本人公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1125672"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-22T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
       ]
     },
     {
@@ -8642,6 +8674,201 @@
       "modified": "2026-11-21T09:15:55Z",
       "lastTiming": {
         "start": "2026-12-02T22:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mjtv-dec-special-repeat-20261231\"]",
+      "uid": "public-v1-9fcea25a195fe9b276164d89cf52163ddcdd503f2852baf64df5ce9d7fd62c3e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mjtv-dec-special-repeat-20261231",
+        "category": "media",
+        "title": "私立恵比寿中学 スペシャル（12月放送分）再放送",
+        "start": "2026-12-31T18:00:00+09:00",
+        "end": "2026-12-31T18:30:00+09:00",
+        "allDay": false,
+        "location": "ミュージック・ジャパンTV",
+        "publicNote": "真山りか・桜木心菜・小久保柚乃・桜井えまの録画番組。12/2初回分の再放送。現在の生出演ではありません。\n放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.mjtv.jp/program_timetable/",
+          "https://www.mjtv.jp/shiritsuebisuchugaku/"
+        ],
+        "sourceUrl": "https://www.mjtv.jp/shiritsuebisuchugaku/"
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-31T18:00:00+09:00",
+        "end": "2026-12-31T18:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mjtv-dec-special-repeat-20270107\"]",
+      "uid": "public-v1-432bf8519ed8392477add227709ad745f22640112b3817600756d247efc93d99@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mjtv-dec-special-repeat-20270107",
+        "category": "media",
+        "title": "私立恵比寿中学 スペシャル（12月放送分）再放送",
+        "start": "2027-01-07T16:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ミュージック・ジャパンTV",
+        "publicNote": "真山りか・桜木心菜・小久保柚乃・桜井えまの録画番組。12/2初回分の再放送。現在の生出演ではありません。終了時刻未確認。\n放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.mjtv.jp/shiritsuebisuchugaku/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-07T16:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mjtv-dec-special-repeat-20270111\"]",
+      "uid": "public-v1-7075d51a9c278150e56cd0995f36bd45aa12ab10af438c3d8bc1923af33dbffc@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mjtv-dec-special-repeat-20270111",
+        "category": "media",
+        "title": "私立恵比寿中学 スペシャル（12月放送分）再放送",
+        "start": "2027-01-11T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ミュージック・ジャパンTV",
+        "publicNote": "真山りか・桜木心菜・小久保柚乃・桜井えまの録画番組。12/2初回分の再放送。現在の生出演ではありません。終了時刻未確認。\n放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.mjtv.jp/shiritsuebisuchugaku/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-11T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mjtv-dec-special-repeat-20270120\"]",
+      "uid": "public-v1-54ec15e4d41ae80a8114d225362426493a98a143b13ac6371f5cab19415a0cd1@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mjtv-dec-special-repeat-20270120",
+        "category": "media",
+        "title": "私立恵比寿中学 スペシャル（12月放送分）再放送",
+        "start": "2027-01-20T00:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ミュージック・ジャパンTV",
+        "publicNote": "真山りか・桜木心菜・小久保柚乃・桜井えまの録画番組。12/2初回分の再放送。現在の生出演ではありません。終了時刻未確認。\n放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.mjtv.jp/shiritsuebisuchugaku/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-20T00:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mjtv-encore-sep-20261229-1800\"]",
+      "uid": "public-v1-364777ca7a57e01c09a1fe8dc1e365f136b3593ac12dd951dc0ffb9421f86d17@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mjtv-encore-sep-20261229-1800",
+        "category": "media",
+        "title": "私立恵比寿中学 スペシャル（9月放送分） アンコール放送",
+        "start": "2026-12-29T18:00:00+09:00",
+        "end": "2026-12-29T18:30:00+09:00",
+        "allDay": false,
+        "location": "ミュージック・ジャパンTV",
+        "publicNote": "2026年9月の録画番組。\n放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.mjtv.jp/encore2026_shosai/",
+          "https://www.mjtv.jp/program_timetable/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-29T18:00:00+09:00",
+        "end": "2026-12-29T18:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mjtv-encore-sep-20270110-0130\"]",
+      "uid": "public-v1-97c9620cf871f3b18e77d16fc0627e936dd6f413c435ced5235ce84341ee8425@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mjtv-encore-sep-20270110-0130",
+        "category": "media",
+        "title": "私立恵比寿中学 スペシャル（9月放送分） アンコール放送",
+        "start": "2027-01-10T01:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ミュージック・ジャパンTV",
+        "publicNote": "2026年9月の録画番組。1/9深夜25:30。終了時刻未確認。\n放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.mjtv.jp/encore2026_shosai/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-10T01:30:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -19086,6 +19313,72 @@
       "modified": "2026-11-24T09:17:42Z",
       "lastTiming": {
         "start": "2026-12-24T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-ebeans-hatsuuri-20270102\"]",
+      "uid": "public-v1-7d49c456b5b91d79118e6998794d5bd3c07c32d853466eb9ed0d25ed1179cf51@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-ebeans-hatsuuri-20270102",
+        "category": "live",
+        "title": "イービーンズ 2027年初売り コラボ",
+        "start": "2027-01-02",
+        "end": null,
+        "allDay": false,
+        "location": "仙台駅前イービーンズ",
+        "publicNote": "メインキャラクターに就任。フォトスポット、初売りガチャ、お買い上げ特典。本人の出演・来店なし。時刻は未確認。\n本人公式で開催日と出演なしを確認。会場公式でコラボ詳細を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1142678",
+          "https://www.e-beans.jp/event/event-23632/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-02",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-ebeans-hatsuuri-20270103\"]",
+      "uid": "public-v1-155a307076920d7d8337f9e9fbd9bce942151a80d7600ab2bed0ba34b0af5e6a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-ebeans-hatsuuri-20270103",
+        "category": "live",
+        "title": "イービーンズ 2027年初売り コラボ",
+        "start": "2027-01-03",
+        "end": null,
+        "allDay": false,
+        "location": "仙台駅前イービーンズ",
+        "publicNote": "メインキャラクターに就任。フォトスポット、初売りガチャ、お買い上げ特典。本人の出演・来店なし。時刻は未確認。\n本人公式で開催日と出演なしを確認。会場公式でコラボ詳細を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1142678",
+          "https://www.e-beans.jp/event/event-23632/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-03",
         "end": null,
         "allDay": false
       },
@@ -30171,6 +30464,136 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mjtv-encore-apr-20261229-1700\"]",
+      "uid": "public-v1-9db3bca60253a0fd8da0e3776f1415cbdc67887279107072d2a61a8373350e4a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mjtv-encore-apr-20261229-1700",
+        "category": "media",
+        "title": "超ときめき♡宣伝部 スペシャル（4月放送分） アンコール放送",
+        "start": "2026-12-29T17:00:00+09:00",
+        "end": "2026-12-29T17:30:00+09:00",
+        "allDay": false,
+        "location": "ミュージック・ジャパンTV",
+        "publicNote": "坂井仁香・菅田愛貴の録画インタビュー。\n放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.mjtv.jp/encore2026_shosai/",
+          "https://www.mjtv.jp/program_timetable/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-29T17:00:00+09:00",
+        "end": "2026-12-29T17:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mjtv-encore-apr-20270110-0300\"]",
+      "uid": "public-v1-cc81d0d3360ec48d99b1ae1fe8a1f880764c9947ff7217472e42306d2e25720e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mjtv-encore-apr-20270110-0300",
+        "category": "media",
+        "title": "超ときめき♡宣伝部 スペシャル（4月放送分） アンコール放送",
+        "start": "2027-01-10T03:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ミュージック・ジャパンTV",
+        "publicNote": "坂井仁香・菅田愛貴の録画インタビュー。1/9深夜27:00。終了時刻未確認。\n放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.mjtv.jp/encore2026_shosai/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-10T03:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mjtv-encore-sep-20261229-1730\"]",
+      "uid": "public-v1-b23cfb13da466b5e8373fc5b38bfa135510459f56e84b8ebd2cca4788d2805ca@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mjtv-encore-sep-20261229-1730",
+        "category": "media",
+        "title": "超ときめき♡宣伝部 スペシャル（9月放送分） アンコール放送",
+        "start": "2026-12-29T17:30:00+09:00",
+        "end": "2026-12-29T18:00:00+09:00",
+        "allDay": false,
+        "location": "ミュージック・ジャパンTV",
+        "publicNote": "2026年9月の録画番組。\n放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.mjtv.jp/encore2026_shosai/",
+          "https://www.mjtv.jp/program_timetable/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2026-12-29T17:30:00+09:00",
+        "end": "2026-12-29T18:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-mjtv-encore-sep-20270110-0330\"]",
+      "uid": "public-v1-949170cef2725f1e2bd3ac445ef4dc34b5bb176d4a63054c43fa9d08bbd7de8c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-mjtv-encore-sep-20270110-0330",
+        "category": "media",
+        "title": "超ときめき♡宣伝部 スペシャル（9月放送分） アンコール放送",
+        "start": "2027-01-10T03:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ミュージック・ジャパンTV",
+        "publicNote": "2026年9月の録画番組。1/9深夜27:30。終了時刻未確認。\n放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.mjtv.jp/encore2026_shosai/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-10T03:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-momoiro-utagassen-20261231-live\"]",
       "uid": "public-v1-bd648ce7cfba99a74172547bbcfdb33837e7ce83229b208efa695d0b01861f37@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -33719,18 +34142,19 @@
         "end": "2026-12-26T15:00:00+09:00",
         "allDay": false,
         "location": "テレ朝チャンネル1",
-        "publicNote": "有明アリーナ公演最終日の映像に舞台裏を加えた完全版。10/25の生中継とは別の録画番組。スカパー！番組配信で同時配信および1週間の見逃し配信あり（正確な終了日時は未確認）。放送日時・内容は変更の場合があります。\n放送局公式番組ページとJ:COM番組表で12:00〜15:00の放送枠を確認。放送局公式で同時・見逃し配信を確認。本人公式の同枠告知は未確認のため「かも？」を維持。",
-        "status": "possible",
+        "publicNote": "有明アリーナ公演最終日の映像に舞台裏を加えた完全版。10/25の生中継とは別の録画番組。スカパー！番組配信で同時配信・2027/1/2 23:59まで見逃し配信（PC・スマホ）。放送日時・内容は変更の場合があります。\n本人公式の12/25告知で12/26正午放送と見逃し期限を確認。スカパー！の日時指定番組表でも放送枠12:00〜15:00を確認。",
+        "status": "confirmed",
         "sourceUrls": [
+          "https://toki-sen.com/contents/1142376",
           "https://tvguide.myjcom.jp/program/1017798/",
+          "https://www.skyperfectv.co.jp/program/detail/?uid=i36519481",
           "https://www.tv-asahi.co.jp/ch/contents/variety/0898/",
           "https://www.tv-asahi.co.jp/ch/recommend/music/"
-        ],
-        "sourceUrl": "https://www.tv-asahi.co.jp/ch/contents/variety/0898/"
+        ]
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-11-19T07:46:12.911Z",
-      "modified": "2026-12-05T08:46:14Z",
+      "modified": "2026-12-25T15:15:00Z",
       "lastTiming": {
         "start": "2026-12-26T12:00:00+09:00",
         "end": "2026-12-26T15:00:00+09:00",
@@ -33739,6 +34163,38 @@
       "memberships": [
         "tokisen-all",
         "tokisen-media"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-tv-asahi-ariake-complete-20261226-catchup-close\"]",
+      "uid": "public-v1-66457941a0e418f1ade668b673c08ac5d46372014376af4485c383b9a0dce289@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-tv-asahi-ariake-complete-20261226-catchup-close",
+        "category": "benefit",
+        "title": "有明アリーナ公演 完全版 見逃し配信終了",
+        "start": "2027-01-02T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "スカパー！番組配信",
+        "publicNote": "PC・スマホで視聴可能。配信開始時刻は公式未発表。\n本人公式告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1142376"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-25T15:15:00Z",
+      "modified": "2026-12-25T15:15:00Z",
+      "lastTiming": {
+        "start": "2027-01-02T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
       ]
     },
     {
@@ -34224,5 +34680,5 @@
       ]
     }
   ],
-  "integritySha256": "b367062ce936aba1504271f4149852769f70204a45546730107a59e64dc3e8a9"
+  "integritySha256": "8e25a32bc746747f13e96091f6b9078efeaf7542c9257dddae5506e8df2b0e43"
 }
