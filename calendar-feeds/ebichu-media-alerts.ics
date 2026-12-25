@@ -1189,6 +1189,124 @@ DESCRIPTION:「私立恵比寿中学 スペシャル」インタビュー
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-9fcea25a195fe9b276164d89cf52163ddcdd503f2852baf64df5ce9d7fd62
+ c3e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T151500Z
+CREATED:20261225T151500Z
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:0
+DTSTART:20261231T090000Z
+DTEND:20261231T093000Z
+SUMMARY:私立恵比寿中学 スペシャル（12月放送分）再放送
+ （かも？）
+DESCRIPTION:真山りか・桜木心菜・小久保柚乃・桜井えまの
+ 録画番組。12/2初回分の再放送。現在の生出演ではあり
+ ません。\n放送局公式の再放送案内で確認。本人公式の
+ 当該再放送日程は未確認。\nhttps://www.mjtv.jp/program_timetabl
+ e/\nhttps://www.mjtv.jp/shiritsuebisuchugaku/
+LOCATION:ミュージック・ジャパンTV
+URL:https://www.mjtv.jp/shiritsuebisuchugaku/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-432bf8519ed8392477add227709ad745f22640112b3817600756d247efc93
+ d99@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T151500Z
+CREATED:20261225T151500Z
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:0
+DTSTART:20270107T070000Z
+SUMMARY:私立恵比寿中学 スペシャル（12月放送分）再放送
+ （かも？）
+DESCRIPTION:真山りか・桜木心菜・小久保柚乃・桜井えまの
+ 録画番組。12/2初回分の再放送。現在の生出演ではあり
+ ません。終了時刻未確認。\n放送局公式の再放送案内で
+ 確認。本人公式の当該再放送日程は未確認。\nhttps://www.
+ mjtv.jp/shiritsuebisuchugaku/
+LOCATION:ミュージック・ジャパンTV
+URL:https://www.mjtv.jp/shiritsuebisuchugaku/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-7075d51a9c278150e56cd0995f36bd45aa12ab10af438c3d8bc1923af33db
+ ffc@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T151500Z
+CREATED:20261225T151500Z
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:0
+DTSTART:20270111T110000Z
+SUMMARY:私立恵比寿中学 スペシャル（12月放送分）再放送
+ （かも？）
+DESCRIPTION:真山りか・桜木心菜・小久保柚乃・桜井えまの
+ 録画番組。12/2初回分の再放送。現在の生出演ではあり
+ ません。終了時刻未確認。\n放送局公式の再放送案内で
+ 確認。本人公式の当該再放送日程は未確認。\nhttps://www.
+ mjtv.jp/shiritsuebisuchugaku/
+LOCATION:ミュージック・ジャパンTV
+URL:https://www.mjtv.jp/shiritsuebisuchugaku/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-54ec15e4d41ae80a8114d225362426493a98a143b13ac6371f5cab19415a0
+ cd1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T151500Z
+CREATED:20261225T151500Z
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:0
+DTSTART:20270119T150000Z
+SUMMARY:私立恵比寿中学 スペシャル（12月放送分）再放送
+ （かも？）
+DESCRIPTION:真山りか・桜木心菜・小久保柚乃・桜井えまの
+ 録画番組。12/2初回分の再放送。現在の生出演ではあり
+ ません。終了時刻未確認。\n放送局公式の再放送案内で
+ 確認。本人公式の当該再放送日程は未確認。\nhttps://www.
+ mjtv.jp/shiritsuebisuchugaku/
+LOCATION:ミュージック・ジャパンTV
+URL:https://www.mjtv.jp/shiritsuebisuchugaku/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-364777ca7a57e01c09a1fe8dc1e365f136b3593ac12dd951dc0ffb9421f86
+ d17@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T151500Z
+CREATED:20261225T151500Z
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:0
+DTSTART:20261229T090000Z
+DTEND:20261229T093000Z
+SUMMARY:私立恵比寿中学 スペシャル（9月放送分） アンコ
+ ール放送（かも？）
+DESCRIPTION:2026年9月の録画番組。\n放送局公式の再放送案
+ 内で確認。本人公式の当該再放送日程は未確認。\nhttps:
+ //www.mjtv.jp/encore2026_shosai/\nhttps://www.mjtv.jp/program_timetable/
+LOCATION:ミュージック・ジャパンTV
+URL:https://www.mjtv.jp/encore2026_shosai/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-97c9620cf871f3b18e77d16fc0627e936dd6f413c435ced5235ce84341ee8
+ 425@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T151500Z
+CREATED:20261225T151500Z
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:0
+DTSTART:20270109T163000Z
+SUMMARY:私立恵比寿中学 スペシャル（9月放送分） アンコ
+ ール放送（かも？）
+DESCRIPTION:2026年9月の録画番組。1/9深夜25:30。終了時刻未
+ 確認。\n放送局公式の再放送案内で確認。本人公式の当
+ 該再放送日程は未確認。\nhttps://www.mjtv.jp/encore2026_shosai/
+LOCATION:ミュージック・ジャパンTV
+URL:https://www.mjtv.jp/encore2026_shosai/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-c4b3eb62aa183285a1e1405dbf2365b0145ded658a059eb6a52ea6f84e410
  5f9@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T051445Z

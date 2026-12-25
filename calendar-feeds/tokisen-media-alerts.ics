@@ -3446,6 +3446,82 @@ DESCRIPTION:テレビ東京系「プレミアMelodiX!スペシャル2027」
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-9db3bca60253a0fd8da0e3776f1415cbdc67887279107072d2a61a8373350
+ e4a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T151500Z
+CREATED:20261225T151500Z
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:0
+DTSTART:20261229T080000Z
+DTEND:20261229T083000Z
+SUMMARY:超ときめき♡宣伝部 スペシャル（4月放送分） ア
+ ンコール放送（かも？）
+DESCRIPTION:坂井仁香・菅田愛貴の録画インタビュー。\n放
+ 送局公式の再放送案内で確認。本人公式の当該再放送
+ 日程は未確認。\nhttps://www.mjtv.jp/encore2026_shosai/\nhttps://www
+ .mjtv.jp/program_timetable/
+LOCATION:ミュージック・ジャパンTV
+URL:https://www.mjtv.jp/encore2026_shosai/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-cc81d0d3360ec48d99b1ae1fe8a1f880764c9947ff7217472e42306d2e257
+ 20e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T151500Z
+CREATED:20261225T151500Z
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:0
+DTSTART:20270109T180000Z
+SUMMARY:超ときめき♡宣伝部 スペシャル（4月放送分） ア
+ ンコール放送（かも？）
+DESCRIPTION:坂井仁香・菅田愛貴の録画インタビュー。1/9深
+ 夜27:00。終了時刻未確認。\n放送局公式の再放送案内で
+ 確認。本人公式の当該再放送日程は未確認。\nhttps://www.
+ mjtv.jp/encore2026_shosai/
+LOCATION:ミュージック・ジャパンTV
+URL:https://www.mjtv.jp/encore2026_shosai/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b23cfb13da466b5e8373fc5b38bfa135510459f56e84b8ebd2cca4788d280
+ 5ca@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T151500Z
+CREATED:20261225T151500Z
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:0
+DTSTART:20261229T083000Z
+DTEND:20261229T090000Z
+SUMMARY:超ときめき♡宣伝部 スペシャル（9月放送分） ア
+ ンコール放送（かも？）
+DESCRIPTION:2026年9月の録画番組。\n放送局公式の再放送案
+ 内で確認。本人公式の当該再放送日程は未確認。\nhttps:
+ //www.mjtv.jp/encore2026_shosai/\nhttps://www.mjtv.jp/program_timetable/
+LOCATION:ミュージック・ジャパンTV
+URL:https://www.mjtv.jp/encore2026_shosai/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-949170cef2725f1e2bd3ac445ef4dc34b5bb176d4a63054c43fa9d08bbd7d
+ e8c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T151500Z
+CREATED:20261225T151500Z
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:0
+DTSTART:20270109T183000Z
+SUMMARY:超ときめき♡宣伝部 スペシャル（9月放送分） ア
+ ンコール放送（かも？）
+DESCRIPTION:2026年9月の録画番組。1/9深夜27:30。終了時刻未
+ 確認。\n放送局公式の再放送案内で確認。本人公式の当
+ 該再放送日程は未確認。\nhttps://www.mjtv.jp/encore2026_shosai/
+LOCATION:ミュージック・ジャパンTV
+URL:https://www.mjtv.jp/encore2026_shosai/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-d1791c31515dc08cab03bb9d989812d2332425480ca08b8de588b212b3ef2
  a75@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261223T051500Z
@@ -3738,27 +3814,39 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-bf735c37bddc742851df2be1d3a9a43a932d81f50893dcc77177552bb36b8
  287@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261205T084614Z
+DTSTAMP:20261225T151500Z
 CREATED:20261119T074612Z
-LAST-MODIFIED:20261205T084614Z
-SEQUENCE:1
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:2
 DTSTART:20261226T030000Z
 DTEND:20261226T060000Z
 SUMMARY:＜完全版＞きみのハートにロックオンTOUR 2026 有明
- アリーナ公演（かも？）
+ アリーナ公演
 DESCRIPTION:有明アリーナ公演最終日の映像に舞台裏を加え
  た完全版。10/25の生中継とは別の録画番組。スカパー！
- 番組配信で同時配信および1週間の見逃し配信あり（正
- 確な終了日時は未確認）。放送日時・内容は変更の場
- 合があります。\n放送局公式番組ページとJ:COM番組表で1
- 2:00〜15:00の放送枠を確認。放送局公式で同時・見逃し
- 配信を確認。本人公式の同枠告知は未確認のため「か
- も？」を維持。\nhttps://tvguide.myjcom.jp/program/1017798/\nhttps:/
- /www.tv-asahi.co.jp/ch/contents/variety/0898/\nhttps://www.tv-asahi.co.jp/
- ch/recommend/music/
+ 番組配信で同時配信・2027/1/2 23:59まで見逃し配信（PC・
+ スマホ）。放送日時・内容は変更の場合があります。\n
+ 本人公式の12/25告知で12/26正午放送と見逃し期限を確認
+ 。スカパー！の日時指定番組表でも放送枠12:00〜15:00を
+ 確認。\nhttps://toki-sen.com/contents/1142376\nhttps://tvguide.myjcom.j
+ p/program/1017798/\nhttps://www.skyperfectv.co.jp/program/detail/?uid=i365
+ 19481\nhttps://www.tv-asahi.co.jp/ch/contents/variety/0898/\nhttps://www.t
+ v-asahi.co.jp/ch/recommend/music/
 LOCATION:テレ朝チャンネル1
-URL:https://www.tv-asahi.co.jp/ch/contents/variety/0898/
-STATUS:TENTATIVE
+URL:https://toki-sen.com/contents/1142376
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT4H
+DESCRIPTION:＜完全版＞きみのハートにロックオンTOUR 2026 
+ 有明アリーナ公演
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:＜完全版＞きみのハートにロックオンTOUR 2026 
+ 有明アリーナ公演
+END:VALARM
 END:VEVENT
 END:VCALENDAR

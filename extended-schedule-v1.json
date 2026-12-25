@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T11:18:54Z",
+  "generatedAt": "2026-12-25T15:15:00Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6579,6 +6579,19 @@
       "note": "ダウンロード済みでも期限後は使用不可。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/505019206",
       "checkedAt": "2026-12-25T11:18:54Z"
+    },
+    {
+      "id": "akb48-tewotsunaginagara-20261225-archive",
+      "artistId": "akb48",
+      "title": "12/25「手をつなぎながら」公演 アーカイブ配信開始",
+      "start": "2026-12-26T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "12/25 24時から30日間限定配信。正確な終了時刻は未発表。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c26122501/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/505132812",
+      "checkedAt": "2026-12-25T15:15:00Z"
     }
   ]
 }

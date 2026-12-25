@@ -845,6 +845,46 @@ DESCRIPTION:いぎなり東北産 Happy APPLE Holidaysクリスマス フ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-7d49c456b5b91d79118e6998794d5bd3c07c32d853466eb9ed0d25ed1179c
+ f51@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T151500Z
+CREATED:20261225T151500Z
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270102
+SUMMARY:イービーンズ 2027年初売り コラボ（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\nメインキャラクターに就任。フォトスポット、初売
+ りガチャ、お買い上げ特典。本人の出演・来店なし。
+ 時刻は未確認。\n本人公式で開催日と出演なしを確認。
+ 会場公式でコラボ詳細を確認。\nhttps://madeintohoku.com/conte
+ nts/1142678\nhttps://www.e-beans.jp/event/event-23632/
+LOCATION:仙台駅前イービーンズ
+URL:https://madeintohoku.com/contents/1142678
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-155a307076920d7d8337f9e9fbd9bce942151a80d7600ab2bed0ba34b0af5
+ e6a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261225T151500Z
+CREATED:20261225T151500Z
+LAST-MODIFIED:20261225T151500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270103
+SUMMARY:イービーンズ 2027年初売り コラボ（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\nメインキャラクターに就任。フォトスポット、初売
+ りガチャ、お買い上げ特典。本人の出演・来店なし。
+ 時刻は未確認。\n本人公式で開催日と出演なしを確認。
+ 会場公式でコラボ詳細を確認。\nhttps://madeintohoku.com/conte
+ nts/1142678\nhttps://www.e-beans.jp/event/event-23632/
+LOCATION:仙台駅前イービーンズ
+URL:https://madeintohoku.com/contents/1142678
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-7ae5da076d8408096ec5370729469d867460190d50a83f97f92bb6fa43f7d
  90d@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261122T004915Z
