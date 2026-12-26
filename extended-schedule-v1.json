@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T09:19:09Z",
+  "generatedAt": "2026-12-26T15:20:26Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6696,6 +6696,32 @@
       "note": "4人でケンケン思い出の油山を訪問。放送開始18:05、個別出演時刻・終了時刻・見逃し配信未確認。番組公式：https://www.web.nhk/tv/pl/series-tep-JZV5QVQ726/ep/7I9MTYE8LP",
       "sourceUrl": "https://monaki.jp/news/detail/100822",
       "checkedAt": "2026-12-26T09:19:09Z"
+    },
+    {
+      "id": "monaki-pokedoko-20261227",
+      "artistId": "monaki",
+      "title": "テレビ東京「ポケモンとどこいく!?」モナキ出演",
+      "start": "2026-12-27T07:30:00+09:00",
+      "end": "2026-12-27T08:30:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "テレビ東京系",
+      "note": "番組初出演。放送局の当日番組表で8:30終了を確認。地域によって放送日時が異なる場合あり。見逃し配信は未確認。番組公式：https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/26884_202612270730.html",
+      "sourceUrl": "https://monaki.jp/news/detail/100846",
+      "checkedAt": "2026-12-26T15:20:26Z"
+    },
+    {
+      "id": "monaki-toshiwasure-nippon-20261231",
+      "artistId": "monaki",
+      "title": "テレビ東京「第59回 年忘れにっぽんの歌」モナキ出演",
+      "start": "2026-12-31T16:00:00+09:00",
+      "end": "2026-12-31T22:00:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "テレビ東京",
+      "note": "出演時刻の詳細未発表。番組公式：https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/15338_202612311600.html",
+      "sourceUrl": "https://monaki.jp/news/detail/100852",
+      "checkedAt": "2026-12-26T15:20:26Z"
     }
   ]
 }
