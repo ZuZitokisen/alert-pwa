@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-26-orchestra-equipment-sale-gift",
-  "dataGeneratedAt": "2026-12-25T22:58:04Z",
+  "dataVersion": "official-details-2026-12-26-curry-tv",
+  "dataGeneratedAt": "2026-12-26T01:21:03Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "10cc5ccbb57a6fa2548c160de56e4498883d352b2e40c845b5acb1b5f4c2fc14",
+  "inputSha256": "7eb07e7e6c04799371e07ef79036e7296f65388af4e5dd851fc6859e80a3a572",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 367,
+      "count": 369,
       "omittedUnknownDate": 10,
-      "sha256": "dc90a457e39ab581dd8a88ccb75652f7c39ac3f6bb59397e4a3fd5e8a8d4f0ca"
+      "sha256": "590804b008ef279d57c6e50e0e0508b86402c7088f1429aff45d8daef634578a"
     },
     {
       "id": "tokisen-live",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media-alerts.ics",
-      "count": 145,
+      "count": 147,
       "omittedUnknownDate": 2,
-      "sha256": "2d67127cbfbe625bde6d775ba0b2448a32ed2da259c583c71fb0e528460047a8"
+      "sha256": "de90520fc98dd43bfa68b7eaa0b969d71df121ab44eda02dd6293ca77c447aa2"
     },
     {
       "id": "tokisen-other",
