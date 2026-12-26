@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-26-curry-tv",
-  "dataGeneratedAt": "2026-12-26T01:21:03Z",
-  "inputSha256": "b60a06d172d8dd45040342f4ab08d939379379c0759d1b547cc9b05333a0062a",
+  "dataVersion": "official-details-2026-12-26-newyear-tickets",
+  "dataGeneratedAt": "2026-12-26T03:13:54Z",
+  "inputSha256": "454daec1a65a5693e0f0c1f1f2d492ee7a7b3c8f4b2a6e835860c48f5dcc2015",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -30760,6 +30760,105 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-newyear-20270124-final-close\"]",
+      "uid": "public-v1-f794ff6ec0f85da106d06947f713d5c895b7d84c71c2a1c138505e1226fcd530@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-newyear-20270124-final-close",
+        "category": "benefit",
+        "title": "超ときめき♡STAGE 2027 あけおめ新年会フォーエバー 最終先行（抽選）受付締切",
+        "start": "2027-01-04T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "最終先行抽選締切。結果・発券日時未確認。\n主催ニッポン放送公式チケット案内とチケットぴあ掲載を確認。本人公式の同受付枠告知は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://event.1242.com/events/tokimeki_stage/",
+          "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672203"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-26T03:13:54Z",
+      "modified": "2026-12-26T03:13:54Z",
+      "lastTiming": {
+        "start": "2027-01-04T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-newyear-20270124-final-open\"]",
+      "uid": "public-v1-49da81108068b9405a6a6145e9da06e891d5b1691de1edc4ae7d0e9b59a396d7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-newyear-20270124-final-open",
+        "category": "benefit",
+        "title": "超ときめき♡STAGE 2027 あけおめ新年会フォーエバー 最終先行（抽選）受付開始",
+        "start": "2026-12-25T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "最終先行抽選は12/25 18:00〜1/4 23:59。指定席・着席指定席・注釈付き指定席、各11,000円。4枚まで、クレジットカード決済。結果・発券日時未確認。\n主催ニッポン放送公式チケット案内とチケットぴあ掲載を確認。本人公式の同受付枠告知は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://event.1242.com/events/tokimeki_stage/",
+          "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672203"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-26T03:13:54Z",
+      "modified": "2026-12-26T03:13:54Z",
+      "lastTiming": {
+        "start": "2026-12-25T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-newyear-20270124-general-open\"]",
+      "uid": "public-v1-6ed772ca80be9c875057dfdd3b322c9b60ce743ced5bcbc706a830e0f060fc00@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-newyear-20270124-general-open",
+        "category": "benefit",
+        "title": "超ときめき♡STAGE 2027 あけおめ新年会フォーエバー 一般発売（先着）開始",
+        "start": "2027-01-09T10:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "一般発売は先着。指定席・着席指定席・注釈付き指定席、各11,000円。4枚まで。終了日時未発表。\n主催ニッポン放送公式チケット案内とチケットぴあ掲載を確認。本人公式の同受付枠告知は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://event.1242.com/events/tokimeki_stage/",
+          "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672203"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-26T03:13:54Z",
+      "modified": "2026-12-26T03:13:54Z",
+      "lastTiming": {
+        "start": "2027-01-09T10:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-newyear-20270124-pia-prereserve-close\"]",
       "uid": "public-v1-b59a6186abf5a8817cb7ebb6a01f0de5436d73a0d9e2a9a65f9efe1473e56cbb@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -34778,5 +34877,5 @@
       ]
     }
   ],
-  "integritySha256": "c4329a156185055485afe8954366316263b65099bedc01108bb899dc103c8605"
+  "integritySha256": "a67aea4509c6e7b9dbc4e036676c23e0adf1d4627c8fb595f7db04c3238f0096"
 }
