@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-26-newyear-tickets",
-  "dataGeneratedAt": "2026-12-26T03:13:54Z",
+  "dataVersion": "official-details-2026-12-26-hitparade-cm",
+  "dataGeneratedAt": "2026-12-26T05:19:42Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "454daec1a65a5693e0f0c1f1f2d492ee7a7b3c8f4b2a6e835860c48f5dcc2015",
+  "inputSha256": "afb08d710614ad85fb2ea9c3544ae2656204e3dddd0bccd90a5153fb4ca0fc73",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
-      "count": 66,
+      "count": 67,
       "omittedUnknownDate": 0,
-      "sha256": "5eb4153b2ef15a7fe1f8d5da22fd2f4e1974d7b7e3120ea56798270113ef05a9"
+      "sha256": "1edba4323f0c4dda1a1ab97adcd63e145349ac03a36f0aadc1e7ebdb2ae019d4"
     },
     {
       "id": "oneloveoneheart-live",
@@ -196,9 +196,9 @@
       "category": "media",
       "label": "ONE LOVE ONE HEART / メディア",
       "path": "calendar-feeds/oneloveoneheart-media-alerts.ics",
-      "count": 25,
+      "count": 26,
       "omittedUnknownDate": 0,
-      "sha256": "369e7a69d3861102e7cdb45284cc488f5fb40201da2c338c2a2c460a837b16d6"
+      "sha256": "0169cf7a4b0185f1e50027a38f36de5b56b5baafd30d38d42a43c89669864eb8"
     },
     {
       "id": "oneloveoneheart-other",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all-alerts.ics",
-      "count": 130,
+      "count": 131,
       "omittedUnknownDate": 0,
-      "sha256": "3b74f2a64339cf3b85faf7fc05bdd4ce9dd57dace01bb62882889f7496dde50a"
+      "sha256": "8ba639d0557780ba5f36ddef7b9e1cc4dff2a1a9cfd78a3268e27726f36f5355"
     },
     {
       "id": "batten-live",
@@ -356,9 +356,9 @@
       "category": "other",
       "label": "ばってん少女隊 / その他",
       "path": "calendar-feeds/batten-other-alerts.ics",
-      "count": 0,
+      "count": 1,
       "omittedUnknownDate": 0,
-      "sha256": "27218cad5bf2e1a145f16ce16d352115438e26d5bc7b3ef018e89ff2a49064db"
+      "sha256": "0512c9dd7c0683f89c4051ee9dc33074ea2cad7d0a568b1e4dad0e6306d4c93f"
     }
   ],
   "alertOffsetMinutes": 60

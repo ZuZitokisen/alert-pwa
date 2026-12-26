@@ -59,6 +59,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-17b3ea2abe4c8e44a34fb8c06aebb2f72363327ca4c886516ba69405ccba2
+ 19b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T051942Z
+CREATED:20261226T051942Z
+LAST-MODIFIED:20261226T051942Z
+SEQUENCE:0
+DTSTART:20261231T220000Z
+DTEND:20270101T055000Z
+SUMMARY:藤咲碧羽出演 フジテレビ「新春！爆笑ヒットパレ
+ ード2027」
+DESCRIPTION:番組全体の放送時間。本人の出演時刻・出演パ
+ ートは未発表。放送地域により異なる場合あり。\n本人
+ 公式の個別告知を確認。\nhttps://oneloveoneheart.jp/news/news-76
+ 15/\nhttps://www.fujitv.co.jp/bhp/
+LOCATION:フジテレビ
+URL:https://oneloveoneheart.jp/news/news-7615/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-28ac8e1abb2264579c676eb909c40d316ae6070e999e87cc99033ff50555a
  5b5@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261125T152147Z

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-26-newyear-tickets",
-  "dataGeneratedAt": "2026-12-26T03:13:54Z",
-  "inputSha256": "454daec1a65a5693e0f0c1f1f2d492ee7a7b3c8f4b2a6e835860c48f5dcc2015",
+  "dataVersion": "official-details-2026-12-26-hitparade-cm",
+  "dataGeneratedAt": "2026-12-26T05:19:42Z",
+  "inputSha256": "afb08d710614ad85fb2ea9c3544ae2656204e3dddd0bccd90a5153fb4ca0fc73",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -940,6 +940,38 @@
       "memberships": [
         "batten-all",
         "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-emutt-cm-start-20261226\"]",
+      "uid": "public-v1-c1909b63c35b3ceefbf8c398cf52d2023cbe6242ed70339863c1acc6d45a1719@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-emutt-cm-start-20261226",
+        "category": "other",
+        "title": "エムット年末年始CM「お金と仲良く。」放映開始",
+        "start": "2026-12-26",
+        "end": null,
+        "allDay": false,
+        "location": "全国（一部除く）テレビ・動画配信等",
+        "publicNote": "「森羅ばっしょー」のライブ映像を起用。放映開始日を記録。終了日・個別放映時刻は未発表。\n本人公式の個別告知を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1141102"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-26T05:19:42Z",
+      "modified": "2026-12-26T05:19:42Z",
+      "lastTiming": {
+        "start": "2026-12-26",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-other"
       ]
     },
     {
@@ -10980,6 +11012,39 @@
       "memberships": [
         "oneloveoneheart-all",
         "oneloveoneheart-other"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-fujisaki-hitparade-20270101\"]",
+      "uid": "public-v1-17b3ea2abe4c8e44a34fb8c06aebb2f72363327ca4c886516ba69405ccba219b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-fujisaki-hitparade-20270101",
+        "category": "media",
+        "title": "藤咲碧羽出演 フジテレビ「新春！爆笑ヒットパレード2027」",
+        "start": "2027-01-01T07:00:00+09:00",
+        "end": "2027-01-01T14:50:00+09:00",
+        "allDay": false,
+        "location": "フジテレビ",
+        "publicNote": "番組全体の放送時間。本人の出演時刻・出演パートは未発表。放送地域により異なる場合あり。\n本人公式の個別告知を確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7615/",
+          "https://www.fujitv.co.jp/bhp/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-26T05:19:42Z",
+      "modified": "2026-12-26T05:19:42Z",
+      "lastTiming": {
+        "start": "2027-01-01T07:00:00+09:00",
+        "end": "2027-01-01T14:50:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-media"
       ]
     },
     {
@@ -34877,5 +34942,5 @@
       ]
     }
   ],
-  "integritySha256": "a67aea4509c6e7b9dbc4e036676c23e0adf1d4627c8fb595f7db04c3238f0096"
+  "integritySha256": "3864acacefeeaaf1431086a7e8b2b9098d1bc48a649f405f41b05ca0cac48108"
 }
