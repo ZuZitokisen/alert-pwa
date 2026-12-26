@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "manual-2026-12-26-dedup-exchange",
-  "dataGeneratedAt": "2026-12-26T07:12:48.904Z",
+  "dataVersion": "manual-2026-12-26-nakamura-monaki",
+  "dataGeneratedAt": "2026-12-26T09:19:09Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "7b2732a595bc809389f28082c46422b079a3b80e7954131661641337e15f32a9",
+  "inputSha256": "8f192d2ea6f4e3f07d884868a05a7b8e54f3e95eab11d1f6be731fde89c3ba36",
   "feeds": [
     {
       "id": "tokisen-all",

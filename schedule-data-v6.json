@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "manual-2026-12-26-dedup-exchange",
-  "generatedAt": "2026-12-26T07:12:48.904Z",
+  "version": "manual-2026-12-26-nakamura-monaki",
+  "generatedAt": "2026-12-26T09:19:09Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -37649,6 +37649,34 @@
       "deadline": null,
       "revision": 1,
       "present": true
+    },
+    {
+      "id": "ebichu-nakamura-blt-graph-20270122",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "仲村悠菜 表紙「blt graph.vol.118」セブンネット限定版 発売",
+      "start": "2027-01-22",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "MEMO",
+      "location": "",
+      "note": "セブンネット限定の仲村悠菜表紙版。税込1,500円、仲村悠菜のポストカード1枚付き。別冊付録なし。発売時刻・販売終了日は未発表。販売先：https://7net.omni7.jp/detail/1107800374.html",
+      "evidence": "本人公式の12/26発表で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16356/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16356/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T09:19:09Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T09:19:09Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-nakamura-blt-graph-20270122"
     }
   ],
   "notes": [

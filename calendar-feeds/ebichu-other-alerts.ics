@@ -39,6 +39,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-d0eaa31e177f94e2ad3e14d1185f966e8919857a6077f0aa4b86d38f06255
+ c5f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T091909Z
+CREATED:20261226T091909Z
+LAST-MODIFIED:20261226T091909Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+SUMMARY:仲村悠菜 表紙「blt graph.vol.118」セブンネット限定
+ 版 発売（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\nセブンネット限定の仲村悠菜表紙版。税込1\,500円、
+ 仲村悠菜のポストカード1枚付き。別冊付録なし。発売
+ 時刻・販売終了日は未発表。販売先：https://7net.omni7.jp/d
+ etail/1107800374.html\n本人公式の12/26発表で確認。\nhttps://www
+ .shiritsuebichu.jp/news/16356/
+LOCATION:
+URL:https://www.shiritsuebichu.jp/news/16356/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-d075a3ac611258468df0a28526b436688eb44b2804bf1ab52f9e60f1f4506
  cc2@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261226T071248Z

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "manual-2026-12-26-dedup-exchange",
-  "dataGeneratedAt": "2026-12-26T07:12:48.904Z",
-  "inputSha256": "d41299b99e21e1789b01042655ea678119868d866469d8764c943ff7e64cf115",
+  "dataVersion": "manual-2026-12-26-nakamura-monaki",
+  "dataGeneratedAt": "2026-12-26T09:19:09Z",
+  "inputSha256": "181ee705a7299b8f28c982e4a59073aa5585ecee9f9e9a5e7ebc5ffb99d0ce0f",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -9269,6 +9269,38 @@
       "modified": "2026-11-27T03:13:53Z",
       "lastTiming": {
         "start": "2026-11-28",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-other"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-nakamura-blt-graph-20270122\"]",
+      "uid": "public-v1-d0eaa31e177f94e2ad3e14d1185f966e8919857a6077f0aa4b86d38f06255c5f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-nakamura-blt-graph-20270122",
+        "category": "other",
+        "title": "仲村悠菜 表紙「blt graph.vol.118」セブンネット限定版 発売",
+        "start": "2027-01-22",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "セブンネット限定の仲村悠菜表紙版。税込1,500円、仲村悠菜のポストカード1枚付き。別冊付録なし。発売時刻・販売終了日は未発表。販売先：https://7net.omni7.jp/detail/1107800374.html\n本人公式の12/26発表で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16356/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-26T09:19:09Z",
+      "modified": "2026-12-26T09:19:09Z",
+      "lastTiming": {
+        "start": "2027-01-22",
         "end": null,
         "allDay": false
       },
@@ -35044,5 +35076,5 @@
       ]
     }
   ],
-  "integritySha256": "25783224511cbc451c9562eba328eccbd07c7a6d5d7bb5caeec054a0214d5cd9"
+  "integritySha256": "8e8ce9652a84f0953608161676ccc314fc7b2ade61c3804b91cbad700f063d1d"
 }

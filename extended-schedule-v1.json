@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T03:13:54Z",
+  "generatedAt": "2026-12-26T09:19:09Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6683,6 +6683,19 @@
       "note": "スペシャルトークショー、記念撮影会、限定グッズ。1日2回、各1時間、合計60名限定。開演時刻・会場詳細未発表。",
       "sourceUrl": "https://monaki.jp/news/detail/100769",
       "checkedAt": "2026-12-26T03:13:54Z"
+    },
+    {
+      "id": "monaki-roku-sate-20261226",
+      "artistId": "monaki",
+      "title": "NHK福岡「六サテ！」12月号 紅白直前SP モナキ出演",
+      "start": "2026-12-26T18:05:00+09:00",
+      "end": null,
+      "category": "TV",
+      "status": "confirmed",
+      "location": "NHK福岡",
+      "note": "4人でケンケン思い出の油山を訪問。放送開始18:05、個別出演時刻・終了時刻・見逃し配信未確認。番組公式：https://www.web.nhk/tv/pl/series-tep-JZV5QVQ726/ep/7I9MTYE8LP",
+      "sourceUrl": "https://monaki.jp/news/detail/100822",
+      "checkedAt": "2026-12-26T09:19:09Z"
     }
   ]
 }
