@@ -1652,18 +1652,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-f794ff6ec0f85da106d06947f713d5c895b7d84c71c2a1c138505e1226fcd
  530@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261226T031354Z
+DTSTAMP:20261226T064819Z
 CREATED:20261226T031354Z
-LAST-MODIFIED:20261226T031354Z
-SEQUENCE:0
+LAST-MODIFIED:20261226T064819Z
+SEQUENCE:1
 DTSTART:20270104T145900Z
 SUMMARY:超ときめき♡STAGE 2027 あけおめ新年会フォーエバ
  ー 最終先行（抽選）受付締切（かも？）
-DESCRIPTION:最終先行抽選締切。結果・発券日時未確認。\n
- 主催ニッポン放送公式チケット案内とチケットぴあ掲
- 載を確認。本人公式の同受付枠告知は未確認。\nhttps://e
- vent.1242.com/events/tokimeki_stage/\nhttps://t.pia.jp/pia/event/event.do?
- eventBundleCd=b2672203
+DESCRIPTION:最終先行抽選締切。結果発表は1/7 18:00頃から順
+ 次。発券日時未確認。\n主催ニッポン放送公式チケット
+ 案内とチケットぴあ掲載を確認。本人公式の同受付枠
+ 告知は未確認。\nhttps://event.1242.com/events/tokimeki_stage/\nhttp
+ s://t.pia.jp/pia/ticketInformation.do?lotRlsCd=17962
 LOCATION:
 URL:https://event.1242.com/events/tokimeki_stage/
 STATUS:TENTATIVE
@@ -1672,22 +1672,43 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-49da81108068b9405a6a6145e9da06e891d5b1691de1edc4ae7d0e9b59a39
  6d7@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261226T031354Z
+DTSTAMP:20261226T064819Z
 CREATED:20261226T031354Z
-LAST-MODIFIED:20261226T031354Z
-SEQUENCE:0
+LAST-MODIFIED:20261226T064819Z
+SEQUENCE:1
 DTSTART:20261225T090000Z
 SUMMARY:超ときめき♡STAGE 2027 あけおめ新年会フォーエバ
  ー 最終先行（抽選）受付開始（かも？）
 DESCRIPTION:最終先行抽選は12/25 18:00〜1/4 23:59。指定席・着
  席指定席・注釈付き指定席、各11\,000円。4枚まで、クレ
- ジットカード決済。結果・発券日時未確認。\n主催ニッ
- ポン放送公式チケット案内とチケットぴあ掲載を確認
- 。本人公式の同受付枠告知は未確認。\nhttps://event.1242.co
- m/events/tokimeki_stage/\nhttps://t.pia.jp/pia/event/event.do?eventBundleC
- d=b2672203
+ ジットカード決済。結果発表は1/7 18:00頃から順次。発
+ 券日時未確認。\n主催ニッポン放送公式チケット案内と
+ チケットぴあ掲載を確認。本人公式の同受付枠告知は
+ 未確認。\nhttps://event.1242.com/events/tokimeki_stage/\nhttps://t.pia
+ .jp/pia/ticketInformation.do?lotRlsCd=17962
 LOCATION:
 URL:https://event.1242.com/events/tokimeki_stage/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-3932c2c873f4fdb43ec4c1a836727c089e87e68cf28f029b7f2bb12b004f2
+ 005@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T064819Z
+CREATED:20261226T064819Z
+LAST-MODIFIED:20261226T064819Z
+SEQUENCE:0
+DTSTART:20270107T090000Z
+SUMMARY:超ときめき♡STAGE 2027 あけおめ新年会フォーエバ
+ ー 最終先行（抽選）結果発表（かも？）
+DESCRIPTION:チケットぴあ公式の結果発表開始日時：1/7（木
+ ）18:00頃から順次。予定時刻。申込者対象、発券日時未
+ 確認。\nチケットぴあ公式の最終先行詳細と主催ニッポ
+ ン放送公式チケット案内を確認。本人公式の同受付枠
+ 告知は未確認。\nhttps://event.1242.com/events/tokimeki_stage/\nhttp
+ s://t.pia.jp/pia/ticketInformation.do?lotRlsCd=17962
+LOCATION:
+URL:https://t.pia.jp/pia/ticketInformation.do?lotRlsCd=17962
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
