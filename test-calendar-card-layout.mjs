@@ -149,10 +149,12 @@ test('each agenda priority keeps the category baseline and chronological order w
  events.push(event('legacy benefit','2026-11-12T10:00:00+09:00',{category:'BENEFIT'}),event('not visible','2026-11-12',{category:'TV',status:'cancelled'}));
  const f=fixture({events}),select=f.get('agenda-sort');
  const set=value=>{select.value=value;select.onchange();};
- assert.deepEqual(select.querySelectorAll('option').map(o=>o.value),['date','title','category','favorites',...categories.map(c=>'priority:'+c)]);
- assert.deepEqual(select.querySelectorAll('optgroup option').map(o=>o.textContent),categories);
+ assert.deepEqual(select.querySelectorAll('option').map(o=>o.value),['date','title','favorites',...categories.map(c=>'priority:'+c)]);
+ assert.deepEqual(select.querySelectorAll('optgroup').map(g=>g.getAttribute('label')),['並び順','種別優先']);
+ assert.deepEqual(select.querySelectorAll('optgroup[label="種別優先"] option').map(o=>o.textContent),categories);
+ assert.deepEqual(select.querySelectorAll('optgroup[label="並び順"] option').map(o=>o.value),['date','title','favorites']);
  assert.deepEqual(f.get('sort').querySelectorAll('option').map(o=>o.value),['upcoming','title','category','favorites']);
- weekButton(f,'2026-11-08').click();set('category');
+ weekButton(f,'2026-11-08').click();set('priority:EVENT');
  const baseline=f.titles(),expected=categories.flatMap(c=>c==='EVENT'?['EVENT early','legacy benefit','EVENT later same day','EVENT late']:[c+' early',c+' later same day',c+' late']);
  assert.deepEqual(baseline,expected);
  for(const c of categories){
@@ -163,7 +165,7 @@ test('each agenda priority keeps the category baseline and chronological order w
  assert.deepEqual(f.titles().slice(0,2),['TV early','TV later same day']);
  f.get('month-label').click();assert.deepEqual(f.titles().slice(0,3),['TV early','TV later same day','TV late']);
  f.document.querySelector('[data-agenda-filter="possible"]').click();assert.deepEqual(f.titles(),[]);
- f.document.querySelector('[data-agenda-filter="all"]').click();set('category');assert.deepEqual(f.titles(),baseline);
+ f.document.querySelector('[data-agenda-filter="all"]').click();set('priority:EVENT');assert.deepEqual(f.titles(),baseline);
  assert.equal(events.find(e=>e.id==='legacy benefit').category,'BENEFIT');
 });
 test('unavailable priority leaves the other categories in the baseline order and retains undated section',()=>{
@@ -568,7 +570,7 @@ test('Search defaults to today onwards in Japan time and other sort options reta
  assert.deepEqual(f.titles('cards'),['開催中','今日','明日']);
  f.get('search').value='昨日';f.get('search').oninput();assert.deepEqual(f.titles('cards'),[]);
  select.value='title';select.onchange();assert.equal(f.titles('cards').length,2);
- assert.equal(f.get('agenda-sort').children[0].value,'date');
+ assert.equal(f.get('agenda-sort').querySelector('option').value,'date');
 });
 
 test('expanded event puts the favorite to the right of the title and no calendar-add button in the card',()=>{
