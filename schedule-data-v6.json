@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-26-newyear-tickets",
-  "generatedAt": "2026-12-26T03:13:54Z",
+  "version": "official-details-2026-12-26-hitparade-cm",
+  "generatedAt": "2026-12-26T05:19:42Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -37518,6 +37518,67 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-newyear-20270124"
+    },
+    {
+      "id": "oneloveoneheart-fujisaki-hitparade-20270101",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "藤咲碧羽出演 フジテレビ「新春！爆笑ヒットパレード2027」",
+      "start": "2027-01-01T07:00:00+09:00",
+      "end": "2027-01-01T14:50:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "フジテレビ",
+      "note": "番組全体の放送時間。本人の出演時刻・出演パートは未発表。放送地域により異なる場合あり。",
+      "evidence": "本人公式の個別告知を確認。",
+      "sourceUrl": "https://oneloveoneheart.jp/news/news-7615/",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.jp/news/news-7615/",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T05:19:42Z"
+        },
+        {
+          "url": "https://www.fujitv.co.jp/bhp/",
+          "type": "broadcaster",
+          "checkedAt": "2026-12-26T05:19:42Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T05:19:42Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-fujisaki-hitparade-20270101"
+    },
+    {
+      "id": "batten-emutt-cm-start-20261226",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "エムット年末年始CM「お金と仲良く。」放映開始",
+      "start": "2026-12-26",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "MEMO",
+      "location": "全国（一部除く）テレビ・動画配信等",
+      "note": "「森羅ばっしょー」のライブ映像を起用。放映開始日を記録。終了日・個別放映時刻は未発表。",
+      "evidence": "本人公式の個別告知を確認。",
+      "sourceUrl": "https://battengirls.com/contents/1141102",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1141102",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T05:19:42Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T05:19:42Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-emutt-cm-start-20261226"
     }
   ],
   "notes": [
