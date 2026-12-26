@@ -520,6 +520,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-c1909b63c35b3ceefbf8c398cf52d2023cbe6242ed70339863c1acc6d45a1
+ 719@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T051942Z
+CREATED:20261226T051942Z
+LAST-MODIFIED:20261226T051942Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+SUMMARY:エムット年末年始CM「お金と仲良く。」放映開始
+ （時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n「森羅ばっしょー」のライブ映像を起用。放映開始
+ 日を記録。終了日・個別放映時刻は未発表。\n本人公式
+ の個別告知を確認。\nhttps://battengirls.com/contents/1141102
+LOCATION:全国（一部除く）テレビ・動画配信等
+URL:https://battengirls.com/contents/1141102
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-5019bf9702d1b4ab7ea1e9d1e8beaf98ff76b4bc66759c6a534b74c10005b
  761@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261202T132311Z

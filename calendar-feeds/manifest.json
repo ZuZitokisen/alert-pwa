@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-26-newyear-tickets",
-  "dataGeneratedAt": "2026-12-26T03:13:54Z",
+  "dataVersion": "official-details-2026-12-26-hitparade-cm",
+  "dataGeneratedAt": "2026-12-26T05:19:42Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "fc51d7677cdc077a473229a2da1980cb34100085819d586a47d708c5d3c236c5",
+  "inputSha256": "108445cca67cb84f2f1eb27e94cf13c74956500ccc39584ee6ce61fa177be8ce",
   "feeds": [
     {
       "id": "tokisen-all",
