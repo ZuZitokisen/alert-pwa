@@ -6335,6 +6335,49 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-294ea16f9ed862bffa89316a031522e9085d46f2935d56b79f810ef31655e
+ 7cd@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T012103Z
+CREATED:20261226T012103Z
+LAST-MODIFIED:20261226T012103Z
+SEQUENCE:0
+DTSTART:20261226T181500Z
+DTEND:20261226T191500Z
+SUMMARY:菅田愛貴出演「今日もカレーですか？」第1弾 再
+ 放送（かも？）
+DESCRIPTION:12/26深夜27:15〜28:15。第2弾に先駆けた前作の再
+ 放送。本人公式の個別再放送日時は未確認。\n放送局公
+ 式の前作再放送案内で確認。\nhttps://www.tv-tokyo.co.jp/kyoumo
+ _currydesuka2/intro/
+LOCATION:テレビ愛知
+URL:https://www.tv-tokyo.co.jp/kyoumo_currydesuka2/intro/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-d46a866e556b1d92e61c96cfe45d706a72705c5e65c019534658dbcf59918
+ ae7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T012103Z
+CREATED:20261226T012103Z
+LAST-MODIFIED:20261226T012103Z
+SEQUENCE:0
+DTSTART:20261228T042000Z
+DTEND:20261228T052000Z
+SUMMARY:菅田愛貴出演 テレ東「今日もカレーですか？２」
+DESCRIPTION:軽田もも役で出演。テレビ東京・大阪・愛知・
+ せとうち・北海道・TVQ九州放送。TVerでリアルタイム配
+ 信、TVer・ネットもテレ東・Leminoで見逃し配信予定。放
+ 送後にU-NEXT・Prime Videoで順次見放題配信。正確な配信開
+ 始・期限は未発表。https://tver.jp/series/srw2ccj769\n本人公式
+ の放送日・出演、放送局公式の放送局と配信案内を確
+ 認。\nhttps://toki-sen.com/contents/1138799\nhttps://www.tv-tokyo.co.jp/
+ kyoumo_currydesuka2/intro/
+LOCATION:テレビ東京系列6局
+URL:https://toki-sen.com/contents/1138799
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-83375dfb00f4d1c0ab37ed85d89034b2e80d898f5fec6a17c3b22c6888fca
  f75@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261204T094412Z
