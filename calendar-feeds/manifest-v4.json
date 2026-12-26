@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "manual-2026-12-26-ebichu-tour-batten-talk",
-  "dataGeneratedAt": "2026-12-26T13:19:58Z",
+  "dataVersion": "manual-2026-12-27-jan-monthly",
+  "dataGeneratedAt": "2026-12-26T23:20:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "cb82f664bfdb395c65ddbd16fb67346cdd977680bb54922bcd9c6b49dfa94da2",
+  "inputSha256": "5293cf67550ea7c5d2892d93dda43cfba7316cd5401c4410694694e9a9f241ed",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all.ics",
-      "count": 123,
+      "count": 133,
       "omittedUnknownDate": 0,
-      "sha256": "19aec31b89b4e19a02101e1aa94206681066073cd1150e85007075cc952745d8"
+      "sha256": "2a78a2781f9438241401fff04f2b7647cecfe79e6010f6705643b667211c96f1"
     },
     {
       "id": "tohokusan-live",
@@ -246,9 +246,9 @@
       "category": "media",
       "label": "いぎなり東北産 / メディア",
       "path": "calendar-feeds/tohokusan-media.ics",
-      "count": 28,
+      "count": 38,
       "omittedUnknownDate": 0,
-      "sha256": "d2b8cc300cfc1cc911fd3595afdfef8da8bcfef6f615734389de04f0424f2146"
+      "sha256": "f3c0fd38a2130cea9f9350f16df12641e1d6484e07ce5b6bcf9cf6904d836777"
     },
     {
       "id": "tohokusan-other",

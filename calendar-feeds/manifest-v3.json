@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "manual-2026-12-26-ebichu-tour-batten-talk",
-  "dataGeneratedAt": "2026-12-26T13:19:58Z",
+  "dataVersion": "manual-2026-12-27-jan-monthly",
+  "dataGeneratedAt": "2026-12-26T23:20:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "61a335a5120f478d9041cb32861858a6925d01e58c4895bcdf687cdfa763689c",
+  "inputSha256": "e41f4357d9fef08f2104628c5d317a25ad5425896077017459d2908f7fd7f1a3",
   "feeds": [
     {
       "id": "tokisen-all",
