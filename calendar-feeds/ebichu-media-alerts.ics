@@ -160,6 +160,141 @@ DESCRIPTION:artistspoken「幼馴染なふたり」
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-8d66151ac40694312fd3e8f3ed8c86bf376a0520b3b08364d8e47cf5960a0
+ e9c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270103T110000Z
+SUMMARY:artistspoken「幼馴染なふたり」
+DESCRIPTION:真山りか出演。本人公式の個別日程。\n本人公
+ 式の個別日程・番組案内に掲載。\nhttps://www.shiritsuebichu.
+ jp/media/94628/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:artistspoken
+URL:https://www.shiritsuebichu.jp/media/94628/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5caec6f9bc0449d16791e4521503c6506a2ab3c6eda73b55e6733c3b8c9ad
+ 45f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270110T110000Z
+SUMMARY:artistspoken「幼馴染なふたり」
+DESCRIPTION:真山りか出演。本人公式の個別日程。\n本人公
+ 式の個別日程・番組案内に掲載。\nhttps://www.shiritsuebichu.
+ jp/media/94629/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:artistspoken
+URL:https://www.shiritsuebichu.jp/media/94629/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-e4097e36c11b93bc417a171ac715b06bbf58e53432043e25d180ece41c2f5
+ ca5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270117T110000Z
+SUMMARY:artistspoken「幼馴染なふたり」
+DESCRIPTION:真山りか出演。本人公式の個別日程。\n本人公
+ 式の個別日程・番組案内に掲載。\nhttps://www.shiritsuebichu.
+ jp/media/94630/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:artistspoken
+URL:https://www.shiritsuebichu.jp/media/94630/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-6966338e78e17bc2e86f775c6bfd2362a6d1c617ba7948f469ec30cc8c3fc
+ de9@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270124T110000Z
+SUMMARY:artistspoken「幼馴染なふたり」
+DESCRIPTION:真山りか出演。本人公式の個別日程。\n本人公
+ 式の個別日程・番組案内に掲載。\nhttps://www.shiritsuebichu.
+ jp/media/94631/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:artistspoken
+URL:https://www.shiritsuebichu.jp/media/94631/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9823cb2b1047cec20b2aa877e595dd83a001192b683d04d7bbd5b76a6cbec
+ e76@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270131T110000Z
+SUMMARY:artistspoken「幼馴染なふたり」
+DESCRIPTION:真山りか出演。本人公式の個別日程。\n本人公
+ 式の個別日程・番組案内に掲載。\nhttps://www.shiritsuebichu.
+ jp/media/94632/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:artistspoken
+URL:https://www.shiritsuebichu.jp/media/94632/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-7dd97459939d55edc2e6cce001402a38ef1500761714d117703d5002667f7
  6a3@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T031233Z
@@ -347,6 +482,151 @@ DESCRIPTION:小久保柚乃出演。『推シマシ』内、23:10ごろ。\
  nhttps://radichubu.jp/cbc/\nhttps://www.shiritsuebichu.jp/media/96211/
 LOCATION:CBCラジオ
 URL:https://www.shiritsuebichu.jp/media/96211/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H10M
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-cdfd0ec3fbd0ec7ce5453f3c15b4e5974b0cbeb390618030fee7e46e6b619
+ abb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270107T141000Z
+DTEND:20270107T142000Z
+SUMMARY:CBCラジオ「小ラ保柚乃」
+DESCRIPTION:小久保柚乃出演。「推シマシ」内、23:10ごろか
+ ら10分。\n本人公式の個別日程・番組案内に掲載。\nhttps
+ ://www.shiritsuebichu.jp/media/96212/\nhttps://www.shiritsuebichu.jp/media
+ /?ym=2027-01
+LOCATION:CBCラジオ
+URL:https://www.shiritsuebichu.jp/media/96212/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H10M
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9a0e9db3ab9dacda086184fbd0ccda6861f1ec2a59244afd812fdd3b8b5cd
+ 94d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270114T141000Z
+DTEND:20270114T142000Z
+SUMMARY:CBCラジオ「小ラ保柚乃」
+DESCRIPTION:小久保柚乃出演。「推シマシ」内、23:10ごろか
+ ら10分。\n本人公式の個別日程・番組案内に掲載。\nhttps
+ ://www.shiritsuebichu.jp/media/96213/\nhttps://www.shiritsuebichu.jp/media
+ /?ym=2027-01
+LOCATION:CBCラジオ
+URL:https://www.shiritsuebichu.jp/media/96213/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H10M
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-4542168d27962ab2443d34dfcfcb4cfaaf33cb7ca22627b029d69a3280a12
+ 6c6@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270121T141000Z
+DTEND:20270121T142000Z
+SUMMARY:CBCラジオ「小ラ保柚乃」
+DESCRIPTION:小久保柚乃出演。「推シマシ」内、23:10ごろか
+ ら10分。\n本人公式の個別日程・番組案内に掲載。\nhttps
+ ://www.shiritsuebichu.jp/media/96214/\nhttps://www.shiritsuebichu.jp/media
+ /?ym=2027-01
+LOCATION:CBCラジオ
+URL:https://www.shiritsuebichu.jp/media/96214/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H10M
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-78b0d6557dbf66b25d053ae9fef8bbd628e3b47fab184ddec3da20a3f4006
+ c4b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270128T141000Z
+DTEND:20270128T142000Z
+SUMMARY:CBCラジオ「小ラ保柚乃」
+DESCRIPTION:小久保柚乃出演。「推シマシ」内、23:10ごろか
+ ら10分。\n本人公式の個別日程・番組案内に掲載。\nhttps
+ ://www.shiritsuebichu.jp/media/96215/\nhttps://www.shiritsuebichu.jp/media
+ /?ym=2027-01
+LOCATION:CBCラジオ
+URL:https://www.shiritsuebichu.jp/media/96215/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H10M
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-4d3e9ffd1d11c002f91f772a7777ebfccc2a526385e9ddbea717db5fd6ecc
+ aa0@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270204T141000Z
+DTEND:20270204T142000Z
+SUMMARY:CBCラジオ「小ラ保柚乃」
+DESCRIPTION:小久保柚乃出演。「推シマシ」内、23:10ごろか
+ ら10分。\n本人公式の個別日程・番組案内に掲載。\nhttps
+ ://www.shiritsuebichu.jp/media/96216/\nhttps://www.shiritsuebichu.jp/media
+ /?ym=2027-01
+LOCATION:CBCラジオ
+URL:https://www.shiritsuebichu.jp/media/96216/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -778,6 +1058,151 @@ DESCRIPTION:文化放送「私立恵比寿中学 放送部」
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-fdd71ee489528dc1a9f90da3663ab360193803b8236d92619c090d117fec3
+ 34a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270106T120000Z
+DTEND:20270106T123000Z
+SUMMARY:文化放送「私立恵比寿中学 放送部」
+DESCRIPTION:本人公式個別日程・文化放送の番組枠。\n本人
+ 公式の個別日程・番組案内に掲載。\nhttps://www.joqr.co.jp/q
+ r/program/ebichu\nhttps://www.shiritsuebichu.jp/media/94576/\nhttps://www.
+ shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:文化放送
+URL:https://www.shiritsuebichu.jp/media/94576/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-a62a3798816c31b90771f117f2018a7de85248c43b2c8179f686026cbf04f
+ 7fc@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270113T120000Z
+DTEND:20270113T123000Z
+SUMMARY:文化放送「私立恵比寿中学 放送部」
+DESCRIPTION:本人公式個別日程・文化放送の番組枠。\n本人
+ 公式の個別日程・番組案内に掲載。\nhttps://www.joqr.co.jp/q
+ r/program/ebichu\nhttps://www.shiritsuebichu.jp/media/94577/\nhttps://www.
+ shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:文化放送
+URL:https://www.shiritsuebichu.jp/media/94577/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-6dfe66b5a5d83a5dce20b3800831f370fb3b09442ab7c11eae57647af0202
+ f49@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270120T120000Z
+DTEND:20270120T123000Z
+SUMMARY:文化放送「私立恵比寿中学 放送部」
+DESCRIPTION:本人公式個別日程・文化放送の番組枠。\n本人
+ 公式の個別日程・番組案内に掲載。\nhttps://www.joqr.co.jp/q
+ r/program/ebichu\nhttps://www.shiritsuebichu.jp/media/94578/\nhttps://www.
+ shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:文化放送
+URL:https://www.shiritsuebichu.jp/media/94578/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b98c379a16b4cd93bb082b45ef0f4d3f2b0d9a91b7bc698071fe3d6736100
+ 29e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270127T120000Z
+DTEND:20270127T123000Z
+SUMMARY:文化放送「私立恵比寿中学 放送部」
+DESCRIPTION:本人公式個別日程・文化放送の番組枠。\n本人
+ 公式の個別日程・番組案内に掲載。\nhttps://www.joqr.co.jp/q
+ r/program/ebichu\nhttps://www.shiritsuebichu.jp/media/94579/\nhttps://www.
+ shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:文化放送
+URL:https://www.shiritsuebichu.jp/media/94579/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-4caf6a1d299600eb946447786e51228ddd9534a1e7a5b467a34d105f1bce5
+ c95@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270203T120000Z
+DTEND:20270203T123000Z
+SUMMARY:文化放送「私立恵比寿中学 放送部」
+DESCRIPTION:本人公式個別日程・文化放送の番組枠。\n本人
+ 公式の個別日程・番組案内に掲載。\nhttps://www.joqr.co.jp/q
+ r/program/ebichu\nhttps://www.shiritsuebichu.jp/media/94580/\nhttps://www.
+ shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:文化放送
+URL:https://www.shiritsuebichu.jp/media/94580/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-257e9cf86c40f3525876e11760ab209403859cde5cb6aa00ced1d0f8f1fb9
  127@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261223T111500Z
@@ -1080,6 +1505,121 @@ DESCRIPTION:公式表記は12月29日26:00。実際の放送日は翌日。
  dia/96670/
 LOCATION:MBSラジオ
 URL:https://www.shiritsuebichu.jp/media/96670/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:MBSラジオ「えびちゅう☆なんやねん！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-7f342751b0abd2e4fafe13432eb57f5e9488c41d3fcbdce956014b65473bb
+ d79@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270105T170000Z
+DTEND:20270105T173000Z
+SUMMARY:MBSラジオ「えびちゅう☆なんやねん！」
+DESCRIPTION:公式表記は1月5日26:00。実際の放送日は翌日。\n
+ 本人公式の個別日程・番組案内に掲載。\nhttps://www.shirit
+ suebichu.jp/media/96671/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:MBSラジオ
+URL:https://www.shiritsuebichu.jp/media/96671/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:MBSラジオ「えびちゅう☆なんやねん！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b8acdcb4e4c82be2da140007cdc55c247a16c5240677cbd56008b5da5b114
+ 15f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270112T170000Z
+DTEND:20270112T173000Z
+SUMMARY:MBSラジオ「えびちゅう☆なんやねん！」
+DESCRIPTION:公式表記は1月12日26:00。実際の放送日は翌日。\
+ n本人公式の個別日程・番組案内に掲載。\nhttps://www.shiri
+ tsuebichu.jp/media/96672/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:MBSラジオ
+URL:https://www.shiritsuebichu.jp/media/96672/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:MBSラジオ「えびちゅう☆なんやねん！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-df28fe20f640481c4386f39387849213b7fca347685db752ff56bbd60ca69
+ 8f6@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270119T170000Z
+DTEND:20270119T173000Z
+SUMMARY:MBSラジオ「えびちゅう☆なんやねん！」
+DESCRIPTION:公式表記は1月19日26:00。実際の放送日は翌日。\
+ n本人公式の個別日程・番組案内に掲載。\nhttps://www.shiri
+ tsuebichu.jp/media/96673/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:MBSラジオ
+URL:https://www.shiritsuebichu.jp/media/96673/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:MBSラジオ「えびちゅう☆なんやねん！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ba119aa168d4934a410948fdc7a08a711692bdcc94dd8d4797fac89c90572
+ e14@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270126T170000Z
+DTEND:20270126T173000Z
+SUMMARY:MBSラジオ「えびちゅう☆なんやねん！」
+DESCRIPTION:公式表記は1月26日26:00。実際の放送日は翌日。\
+ n本人公式の個別日程・番組案内に掲載。\nhttps://www.shiri
+ tsuebichu.jp/media/96674/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:MBSラジオ
+URL:https://www.shiritsuebichu.jp/media/96674/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:MBSラジオ「えびちゅう☆なんやねん！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f4888b55f6519bd85893429236e4caaa196ea10cc71ea11b6bd33e901fadf
+ 4e1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270202T170000Z
+DTEND:20270202T173000Z
+SUMMARY:MBSラジオ「えびちゅう☆なんやねん！」
+DESCRIPTION:公式表記は2月2日26:00。実際の放送日は翌日。\n
+ 本人公式の個別日程・番組案内に掲載。\nhttps://www.shirit
+ suebichu.jp/media/96675/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-01
+LOCATION:MBSラジオ
+URL:https://www.shiritsuebichu.jp/media/96675/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

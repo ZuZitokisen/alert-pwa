@@ -799,6 +799,46 @@ DESCRIPTION:私立恵比寿中学放送部 公開収録 第1次申込開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-f37cd5734b50795f5e37452f5ab7f4c8884a5fb120b1d5069584231f7e2a6
+ 4d1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270215T145900Z
+SUMMARY:小久保柚乃「20±SWEET」直筆サイン入りポストカー
+ ド抽選 対象購入期間 締切（かも？）
+DESCRIPTION:対象特典版購入者から抽選5名。出版社公式の
+ 対象購入期間。特典在庫次第で早期終了、当落発表未
+ 確認。\n出版社公式の購入特典案内で期間と対象者を確
+ 認。本人公式は雑誌掲載のみ。\nhttps://www.shiritsuebichu.jp/
+ media/97508/\nhttps://zasshi.tv/products/63829/
+LOCATION:セブンネットショッピング
+URL:https://zasshi.tv/products/63829/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-3dcb1b65c1fd8c3c52d528d19097e2d6d5070caddea36c23f51ec8f7006de
+ 7e5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20261218T080000Z
+SUMMARY:小久保柚乃「20±SWEET」直筆サイン入りポストカー
+ ド抽選 対象購入期間 開始（かも？）
+DESCRIPTION:対象特典版購入者から抽選5名。出版社公式の
+ 対象購入期間。特典在庫次第で早期終了、当落発表未
+ 確認。\n出版社公式の購入特典案内で期間と対象者を確
+ 認。本人公式は雑誌掲載のみ。\nhttps://www.shiritsuebichu.jp/
+ media/97508/\nhttps://zasshi.tv/products/63829/
+LOCATION:セブンネットショッピング
+URL:https://zasshi.tv/products/63829/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-6daa0db9aea271b607a8e6f75b57c4a7f8b2f2da89018b74e16229a1e591b
  710@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261218T191500Z

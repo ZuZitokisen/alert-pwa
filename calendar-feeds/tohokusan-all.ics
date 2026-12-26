@@ -711,6 +711,106 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-d8536e412606f641cce183a48a7850924e5fc4d2d3009ace550ee1ec51b0b
+ d5a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270103T140000Z
+DTEND:20270103T150000Z
+SUMMARY:安杜羽加MC FM FUJI「音楽解放区」
+DESCRIPTION:公式1月カレンダー掲載日。通常放送枠23:00から
+ 1時間。年始特別編成等により変更の可能性あり。\n本
+ 人公式の個別日程・番組案内に掲載。\nhttps://madeintohoku.
+ com/contents/1106398\nhttps://madeintohoku.com/vertical_calendar/2027/1\nh
+ ttps://www1.fmfuji.jp/ttable.php
+LOCATION:FM FUJI
+URL:https://madeintohoku.com/contents/1106398
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ece8a6d8aea71c33139aa7f179fe6e7adc04995431904a5bcc6b88e9f8b33
+ 918@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270110T140000Z
+DTEND:20270110T150000Z
+SUMMARY:安杜羽加MC FM FUJI「音楽解放区」
+DESCRIPTION:公式1月カレンダー掲載日。通常放送枠23:00から
+ 1時間。年始特別編成等により変更の可能性あり。\n本
+ 人公式の個別日程・番組案内に掲載。\nhttps://madeintohoku.
+ com/contents/1106398\nhttps://madeintohoku.com/vertical_calendar/2027/1\nh
+ ttps://www1.fmfuji.jp/ttable.php
+LOCATION:FM FUJI
+URL:https://madeintohoku.com/contents/1106398
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ace0ed714bede3f2f307f74b37746e16e01899846d514a993c8456f5f75c1
+ bfd@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270117T140000Z
+DTEND:20270117T150000Z
+SUMMARY:安杜羽加MC FM FUJI「音楽解放区」
+DESCRIPTION:公式1月カレンダー掲載日。通常放送枠23:00から
+ 1時間。年始特別編成等により変更の可能性あり。\n本
+ 人公式の個別日程・番組案内に掲載。\nhttps://madeintohoku.
+ com/contents/1106398\nhttps://madeintohoku.com/vertical_calendar/2027/1\nh
+ ttps://www1.fmfuji.jp/ttable.php
+LOCATION:FM FUJI
+URL:https://madeintohoku.com/contents/1106398
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b260694df4723a977b95ccb64ed7718641de8ae811ab57b419abd4469102b
+ 86f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270124T140000Z
+DTEND:20270124T150000Z
+SUMMARY:安杜羽加MC FM FUJI「音楽解放区」
+DESCRIPTION:公式1月カレンダー掲載日。通常放送枠23:00から
+ 1時間。年始特別編成等により変更の可能性あり。\n本
+ 人公式の個別日程・番組案内に掲載。\nhttps://madeintohoku.
+ com/contents/1106398\nhttps://madeintohoku.com/vertical_calendar/2027/1\nh
+ ttps://www1.fmfuji.jp/ttable.php
+LOCATION:FM FUJI
+URL:https://madeintohoku.com/contents/1106398
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-38dc3b114d388f9bbc48b354c2a72de3a5ef42578d02ad63240e2c9676566
+ 2d5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270131T140000Z
+DTEND:20270131T150000Z
+SUMMARY:安杜羽加MC FM FUJI「音楽解放区」
+DESCRIPTION:公式1月カレンダー掲載日。通常放送枠23:00から
+ 1時間。年始特別編成等により変更の可能性あり。\n本
+ 人公式の個別日程・番組案内に掲載。\nhttps://madeintohoku.
+ com/contents/1106398\nhttps://madeintohoku.com/vertical_calendar/2027/1\nh
+ ttps://www1.fmfuji.jp/ttable.php
+LOCATION:FM FUJI
+URL:https://madeintohoku.com/contents/1106398
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-95613eb4501d94d4e5847c368a3f3b5b224dd781da06dca0f7645b31d353c
  0d3@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261206T011513Z
@@ -1509,6 +1609,106 @@ DESCRIPTION:公式12月カレンダー掲載日。宮城ローカル。終
  催日・本文記載を確認。\nhttps://madeintohoku.com/contents/10656
  46\nhttps://madeintohoku.com/vertical_calendar/2026/12\nhttps://www.khb-tv
  .co.jp/khb/iginari/index.html
+LOCATION:khb東日本放送（宮城県ローカル）
+URL:https://madeintohoku.com/contents/1065646
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-04280eebcf0e1b014885d87c0ce30dc4e972d426ecf872100480f74e3e49b
+ 8c7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270103T013000Z
+SUMMARY:khb東日本放送「いぎなり放送中！」
+DESCRIPTION:公式1月カレンダー掲載日。宮城ローカルの通
+ 常放送枠。年始特別編成等により変更の可能性あり。
+ 放送後topo配信。\n本人公式の個別日程・番組案内に掲
+ 載。\nhttps://madeintohoku.com/contents/1065646\nhttps://madeintohoku.co
+ m/vertical_calendar/2027/1\nhttps://www.khb-tv.co.jp/khb/iginari/index.htm
+ l
+LOCATION:khb東日本放送（宮城県ローカル）
+URL:https://madeintohoku.com/contents/1065646
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-8d95433f59323d4be0b7ac6b6b4df58f3c50427955eb062c0da1b68e96da3
+ 233@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270110T013000Z
+SUMMARY:khb東日本放送「いぎなり放送中！」
+DESCRIPTION:公式1月カレンダー掲載日。宮城ローカルの通
+ 常放送枠。年始特別編成等により変更の可能性あり。
+ 放送後topo配信。\n本人公式の個別日程・番組案内に掲
+ 載。\nhttps://madeintohoku.com/contents/1065646\nhttps://madeintohoku.co
+ m/vertical_calendar/2027/1\nhttps://www.khb-tv.co.jp/khb/iginari/index.htm
+ l
+LOCATION:khb東日本放送（宮城県ローカル）
+URL:https://madeintohoku.com/contents/1065646
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-de90ed5aa4ff63e00ff7331fa8b87e777d9c47bca8f65d0c9a0fb6dd6db81
+ 23b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270117T013000Z
+SUMMARY:khb東日本放送「いぎなり放送中！」
+DESCRIPTION:公式1月カレンダー掲載日。宮城ローカルの通
+ 常放送枠。年始特別編成等により変更の可能性あり。
+ 放送後topo配信。\n本人公式の個別日程・番組案内に掲
+ 載。\nhttps://madeintohoku.com/contents/1065646\nhttps://madeintohoku.co
+ m/vertical_calendar/2027/1\nhttps://www.khb-tv.co.jp/khb/iginari/index.htm
+ l
+LOCATION:khb東日本放送（宮城県ローカル）
+URL:https://madeintohoku.com/contents/1065646
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-e1aafcfee6436c92c10e9a1fadd962ad990846698c93b5a5533a3f64cfa15
+ c03@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270124T013000Z
+SUMMARY:khb東日本放送「いぎなり放送中！」
+DESCRIPTION:公式1月カレンダー掲載日。宮城ローカルの通
+ 常放送枠。年始特別編成等により変更の可能性あり。
+ 放送後topo配信。\n本人公式の個別日程・番組案内に掲
+ 載。\nhttps://madeintohoku.com/contents/1065646\nhttps://madeintohoku.co
+ m/vertical_calendar/2027/1\nhttps://www.khb-tv.co.jp/khb/iginari/index.htm
+ l
+LOCATION:khb東日本放送（宮城県ローカル）
+URL:https://madeintohoku.com/contents/1065646
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-58288f217a6072bb61141c01cd9939dddfd9f36df8b8a60c0def274256973
+ f30@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T232000Z
+CREATED:20261226T232000Z
+LAST-MODIFIED:20261226T232000Z
+SEQUENCE:0
+DTSTART:20270131T013000Z
+SUMMARY:khb東日本放送「いぎなり放送中！」
+DESCRIPTION:公式1月カレンダー掲載日。宮城ローカルの通
+ 常放送枠。年始特別編成等により変更の可能性あり。
+ 放送後topo配信。\n本人公式の個別日程・番組案内に掲
+ 載。\nhttps://madeintohoku.com/contents/1065646\nhttps://madeintohoku.co
+ m/vertical_calendar/2027/1\nhttps://www.khb-tv.co.jp/khb/iginari/index.htm
+ l
 LOCATION:khb東日本放送（宮城県ローカル）
 URL:https://madeintohoku.com/contents/1065646
 STATUS:CONFIRMED
