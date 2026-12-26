@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "manual-2026-12-26-final-lottery-result",
-  "generatedAt": "2026-12-26T06:48:19Z",
+  "version": "manual-2026-12-26-dedup-exchange",
+  "generatedAt": "2026-12-26T07:12:48.904Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -22653,7 +22653,7 @@
       "category": "TV",
       "location": "フジテレビ",
       "note": "番組全体の放送時間。本人の出演時刻・出演パートは未発表。放送地域により異なる場合あり。",
-      "evidence": "本人公式の個別告知を確認。",
+      "evidence": "本人公式ニュースと公式FC詳細で番組・出演者・開始時刻を確認。放送局の番組全体の終了時刻も確認。",
       "sourceUrl": "https://oneloveoneheart.jp/news/news-7615/",
       "sources": [
         {
@@ -22665,47 +22665,24 @@
           "url": "https://www.fujitv.co.jp/bhp/",
           "type": "broadcaster",
           "checkedAt": "2026-12-26T05:19:42Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T07:12:41.421Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc56-488c-a732-1e2df57fa0fd",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T07:12:41.421Z"
         }
       ],
-      "checkedAt": "2026-12-26T05:19:42Z",
+      "checkedAt": "2026-12-26T07:12:41.421Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
       "present": true,
       "groupId": "oneloveoneheart-fujisaki-hitparade-20270101"
-    },
-    {
-      "id": "oneloveoneheart-hourly-fc-013f49cb-dc56-488c-a732-1e2df57fa0fd",
-      "source": "curated-calendar",
-      "artistId": "oneloveoneheart",
-      "title": "フジテレビ「新春！爆笑ヒットパレード2027」（藤咲）",
-      "start": "2027-01-01",
-      "end": null,
-      "allDay": false,
-      "status": "confirmed",
-      "category": "TV",
-      "location": "",
-      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
-      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
-      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc56-488c-a732-1e2df57fa0fd",
-      "sources": [
-        {
-          "url": "https://oneloveoneheart.officialfc.jp/calendars/2027/1",
-          "type": "artist_official",
-          "checkedAt": "2026-12-26T06:03:01.442Z"
-        },
-        {
-          "url": "https://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc56-488c-a732-1e2df57fa0fd",
-          "type": "artist_official",
-          "checkedAt": "2026-12-26T06:03:01.442Z"
-        }
-      ],
-      "checkedAt": "2026-12-26T06:03:01.442Z",
-      "timings": [],
-      "deadline": null,
-      "revision": 1,
-      "present": true,
-      "groupId": "oneloveoneheart-hourly-fc-013f49cb-dc56-488c-a732-1e2df57fa0fd"
     },
     {
       "id": "tokisen-newyear-20270124-final-result",
