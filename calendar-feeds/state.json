@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-26T06:03:01.442Z",
-  "dataGeneratedAt": "2026-12-26T06:03:01.442Z",
-  "inputSha256": "5d704db482609dabf6016ab4b794c347189c30b6ba018b8bea9b6d129d35ea57",
+  "dataVersion": "manual-2026-12-26-final-lottery-result",
+  "dataGeneratedAt": "2026-12-26T06:48:19Z",
+  "inputSha256": "50edab7c5967393b0b257f73070bb007b79c2ef18cfbc124a8d2d3cff0fe2c48",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -30871,16 +30871,16 @@
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "最終先行抽選締切。結果・発券日時未確認。\n主催ニッポン放送公式チケット案内とチケットぴあ掲載を確認。本人公式の同受付枠告知は未確認。",
+        "publicNote": "最終先行抽選締切。結果発表は1/7 18:00頃から順次。発券日時未確認。\n主催ニッポン放送公式チケット案内とチケットぴあ掲載を確認。本人公式の同受付枠告知は未確認。",
         "status": "possible",
         "sourceUrls": [
           "https://event.1242.com/events/tokimeki_stage/",
-          "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672203"
+          "https://t.pia.jp/pia/ticketInformation.do?lotRlsCd=17962"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-26T03:13:54Z",
-      "modified": "2026-12-26T03:13:54Z",
+      "modified": "2026-12-26T06:48:19Z",
       "lastTiming": {
         "start": "2027-01-04T23:59:00+09:00",
         "end": null,
@@ -30904,18 +30904,52 @@
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "最終先行抽選は12/25 18:00〜1/4 23:59。指定席・着席指定席・注釈付き指定席、各11,000円。4枚まで、クレジットカード決済。結果・発券日時未確認。\n主催ニッポン放送公式チケット案内とチケットぴあ掲載を確認。本人公式の同受付枠告知は未確認。",
+        "publicNote": "最終先行抽選は12/25 18:00〜1/4 23:59。指定席・着席指定席・注釈付き指定席、各11,000円。4枚まで、クレジットカード決済。結果発表は1/7 18:00頃から順次。発券日時未確認。\n主催ニッポン放送公式チケット案内とチケットぴあ掲載を確認。本人公式の同受付枠告知は未確認。",
         "status": "possible",
         "sourceUrls": [
           "https://event.1242.com/events/tokimeki_stage/",
-          "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672203"
+          "https://t.pia.jp/pia/ticketInformation.do?lotRlsCd=17962"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-26T03:13:54Z",
-      "modified": "2026-12-26T03:13:54Z",
+      "modified": "2026-12-26T06:48:19Z",
       "lastTiming": {
         "start": "2026-12-25T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-newyear-20270124-final-result\"]",
+      "uid": "public-v1-3932c2c873f4fdb43ec4c1a836727c089e87e68cf28f029b7f2bb12b004f2005@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-newyear-20270124-final-result",
+        "category": "benefit",
+        "title": "超ときめき♡STAGE 2027 あけおめ新年会フォーエバー 最終先行（抽選）結果発表",
+        "start": "2027-01-07T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "チケットぴあ公式の結果発表開始日時：1/7（木）18:00頃から順次。予定時刻。申込者対象、発券日時未確認。\nチケットぴあ公式の最終先行詳細と主催ニッポン放送公式チケット案内を確認。本人公式の同受付枠告知は未確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://event.1242.com/events/tokimeki_stage/",
+          "https://t.pia.jp/pia/ticketInformation.do?lotRlsCd=17962"
+        ],
+        "sourceUrl": "https://t.pia.jp/pia/ticketInformation.do?lotRlsCd=17962"
+      },
+      "sequence": 0,
+      "created": "2026-12-26T06:48:19Z",
+      "modified": "2026-12-26T06:48:19Z",
+      "lastTiming": {
+        "start": "2027-01-07T18:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -34976,5 +35010,5 @@
       ]
     }
   ],
-  "integritySha256": "96aa486fa6bc54cdcaf2d9710ecf91092ababa1aebbf39b49d308b60b1660d58"
+  "integritySha256": "7b1600284d7f6d1afd79d16455edff9e2a75fef4fb92b2e5e94243157a7fe2aa"
 }
