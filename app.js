@@ -11,7 +11,7 @@ const optionalArtists=globalThis.FurinOptionalArtists;
 let extendedArtists=false,extendedEvents=[],extendedGeneration=0;
 const displayArtists=()=>extendedArtists?[...artists,...optionalArtists.ARTISTS]:artists;
 const displayEvents=()=>extendedArtists?[...state.events,...extendedEvents]:state.events;
-const APP_RELEASE='0.7.53';
+const APP_RELEASE='0.7.54';
 const MONTH_NAMES=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const WEEKDAY_NAMES=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const artistOrder=['ebichu','batten','tokisen','tohokusan','oneloveoneheart','straightangeli','re-ge'];
@@ -374,7 +374,13 @@ function agendaBounds(){
  if(agendaRange==='month'){const d=dayDate(period);d.setUTCMonth(d.getUTCMonth()+1);return {start:period,end:F.dateKey(d.toISOString())};}
  return {start:selectedDate,end:addDays(selectedDate,1)};
 }
-function agendaCandidates(){return matching({status:agendaFilter,sort:$('#agenda-sort').value}).filter(e=>e.present!==false&&e.status!=='cancelled');}
+function agendaCandidates(){
+ const mode=$('#agenda-sort').value,priority=mode.startsWith('priority:')?mode.slice(9):null;
+ const entries=matching({status:agendaFilter,sort:priority?'category':mode}).filter(e=>e.present!==false&&e.status!=='cancelled');
+ // Keep the existing category ordering and chronological order within every category.
+ // Move only the requested category to the front; never hide the other cards.
+ return priority?[...entries.filter(e=>e.category===priority),...entries.filter(e=>e.category!==priority)]:entries;
+}
 function agendaEntries(){const bounds=agendaBounds(),days=[];for(let key=bounds.start;key<bounds.end;key=addDays(key,1))days.push(key);return agendaCandidates().filter(e=>e.start&&days.some(key=>F.overlapsDay(e,key)));}
 function renderAgenda(){
  const bounds=agendaBounds(),label=key=>new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',month:'long',day:'numeric',weekday:'short'}).format(dayDate(key));

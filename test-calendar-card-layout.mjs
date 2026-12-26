@@ -139,6 +139,40 @@ test('favorites can be toggled from range cards, persist, and remain available o
 test('agenda favorite-first sorting rerenders immediately without changing selected week',()=>{
  const f=fixture({events:[event('earlier','2026-11-09'),event('later','2026-11-12')]});weekButton(f,'2026-11-08').click();f.get('agenda-sort').value='favorites';f.get('agenda-sort').onchange();f.get('agenda').querySelectorAll('.favorite-button')[1].click();assert.deepEqual(f.titles(),['later','earlier']);assert.equal(f.run('agendaRange'),'week');assert.equal(f.run('selectedWeekStart'),'2026-11-08');
 });
+test('each agenda priority keeps the category baseline and chronological order without removing cards',()=>{
+ const categories=['EVENT','LIVE','MEMO','RADIO','REMIND','STREAM','TV'];
+ const events=categories.flatMap(category=>[
+  event(category+' late','2026-11-13T18:00:00+09:00',{category}),
+  event(category+' early','2026-11-12T09:00:00+09:00',{category}),
+  event(category+' later same day','2026-11-12T19:00:00+09:00',{category})
+ ]);
+ events.push(event('legacy benefit','2026-11-12T10:00:00+09:00',{category:'BENEFIT'}),event('not visible','2026-11-12',{category:'TV',status:'cancelled'}));
+ const f=fixture({events}),select=f.get('agenda-sort');
+ const set=value=>{select.value=value;select.onchange();};
+ assert.deepEqual(select.querySelectorAll('option').map(o=>o.value),['date','title','favorites',...categories.map(c=>'priority:'+c)]);
+ assert.deepEqual(select.querySelectorAll('optgroup').map(g=>g.getAttribute('label')),['並び順','種別優先']);
+ assert.deepEqual(select.querySelectorAll('optgroup[label="種別優先"] option').map(o=>o.textContent),categories);
+ assert.deepEqual(select.querySelectorAll('optgroup[label="並び順"] option').map(o=>o.value),['date','title','favorites']);
+ assert.deepEqual(f.get('sort').querySelectorAll('option').map(o=>o.value),['upcoming','title','category','favorites']);
+ weekButton(f,'2026-11-08').click();set('priority:EVENT');
+ const baseline=f.titles(),expected=categories.flatMap(c=>c==='EVENT'?['EVENT early','legacy benefit','EVENT later same day','EVENT late']:[c+' early',c+' later same day',c+' late']);
+ assert.deepEqual(baseline,expected);
+ for(const c of categories){
+  const group=baseline.filter(t=>t.startsWith(c+' ')||(c==='EVENT'&&t==='legacy benefit'));
+  set('priority:'+c);assert.deepEqual(f.titles(),[...group,...baseline.filter(t=>!group.includes(t))]);assert.equal(f.run('agendaRange'),'week');
+ }
+ set('priority:TV');dateButton(f,'2026-11-12').click();
+ assert.deepEqual(f.titles().slice(0,2),['TV early','TV later same day']);
+ f.get('month-label').click();assert.deepEqual(f.titles().slice(0,3),['TV early','TV later same day','TV late']);
+ f.document.querySelector('[data-agenda-filter="possible"]').click();assert.deepEqual(f.titles(),[]);
+ f.document.querySelector('[data-agenda-filter="all"]').click();set('priority:EVENT');assert.deepEqual(f.titles(),baseline);
+ assert.equal(events.find(e=>e.id==='legacy benefit').category,'BENEFIT');
+});
+test('unavailable priority leaves the other categories in the baseline order and retains undated section',()=>{
+ const f=fixture({events:[event('radio','2026-11-12',{category:'RADIO'}),event('event','2026-11-12',{category:'EVENT'}),event('undated','null',{category:'LIVE',start:null})]});
+ const select=f.get('agenda-sort');select.value='priority:TV';select.onchange();
+ assert.deepEqual(f.titles(),['event','radio']);assert.deepEqual(f.titles('undated'),['undated']);
+});
 test('agenda cards still open details and the subscription action retains artist selection',()=>{
  const f=fixture({events:[event('today','2026-11-12')]});f.get('agenda').querySelector('.card-open').click();assert.equal(f.get('detail').open,true);assert.match(f.get('detail-content').textContent,/today/);assert.equal(f.run('agendaRange'),'day');
  f.run('closeDialog();globalThis.subscriptionCalls=[];openSubscriptions=id=>subscriptionCalls.push(id)');f.get('calendar-share').click();assert.equal(f.context.subscriptionCalls.length,1);assert.equal(f.context.subscriptionCalls[0],undefined);f.run("artist='re-ge'");f.get('calendar-share').click();assert.equal(f.context.subscriptionCalls[1],'re-ge');
@@ -285,8 +319,8 @@ test('News favorite toggles shared identity without opening change details',()=>
 test('News missing record retains previous facts and does not claim cancellation',()=>{
  const e=event('missing-news','2026-11-12'),f=fixture({events:[e]});f.context.news={kind:'unavailable',before:e,after:null,fields:[],revision:2,detected:'2026-11-12T04:00:00Z'};f.run('state.changes=[news];renderChanges()');const n=f.get('changes').querySelector('.event-card');assert.ok(n.classList.contains('missing'));assert.equal(n.classList.contains('cancelled'),false);assert.equal(n.querySelector('h3').textContent,e.title);assert.match(n.querySelector('.card-bottom-note').textContent,/中止とは判断していません/);assert.equal(f.context.news.before.present,true);n.querySelector('.card-open').click();assert.match(f.get('detail-content').textContent,/中止とは判断しません/);
 });
-test('v0.7.53 markup and worker asset versions match without touching push config',()=>{
- const sw=fs.readFileSync(new URL('./sw.js',import.meta.url),'utf8');assert.match(sw,/static-shell-v7-53/);for(const file of ['app.js','style.css','artist-config.js','schedule-store.js','calendar-subscriptions.js','pwa-update.js']){assert.ok(html.includes(file+'?v=0.7.53'));assert.ok(sw.includes(file+'?v=0.7.53'));}assert.ok(html.includes('v0.7.12'));assert.ok(html.includes('v0.7.9'));
+test('v0.7.54 markup and worker asset versions match without touching push config',()=>{
+ const sw=fs.readFileSync(new URL('./sw.js',import.meta.url),'utf8');assert.match(sw,/static-shell-v7-54/);for(const file of ['app.js','style.css','artist-config.js','schedule-store.js','calendar-subscriptions.js','pwa-update.js']){assert.ok(html.includes(file+'?v=0.7.54'));assert.ok(sw.includes(file+'?v=0.7.54'));}assert.ok(html.includes('v0.7.12'));assert.ok(html.includes('v0.7.9'));
 });
 
 test('News creation/missing captions avoid duplicates and time changes collapse',()=>{const e=event('compact-news','2026-11-12'),f=fixture({events:[e]});f.context.news={kind:'new',after:e,fields:['start','end','title'],revision:1,detected:'2026-11-12T04:00:00Z'};f.run('state.changes=[news];renderChanges()');assert.equal(f.get('changes').querySelector('.card-bottom-note').textContent,'New!');f.context.news.kind='updated';f.run('renderChanges()');assert.equal(f.get('changes').querySelector('.card-bottom-note').textContent,'更新 · 日時変更・タイトル変更');f.context.news.kind='unavailable';f.run('renderChanges()');assert.equal(f.get('changes').querySelector('.card-bottom-note').textContent,'中止とは判断していません');assert.equal((f.get('changes').textContent.match(/掲載消失/g)||[]).length,1);});
@@ -536,7 +570,7 @@ test('Search defaults to today onwards in Japan time and other sort options reta
  assert.deepEqual(f.titles('cards'),['開催中','今日','明日']);
  f.get('search').value='昨日';f.get('search').oninput();assert.deepEqual(f.titles('cards'),[]);
  select.value='title';select.onchange();assert.equal(f.titles('cards').length,2);
- assert.equal(f.get('agenda-sort').children[0].value,'date');
+ assert.equal(f.get('agenda-sort').querySelector('option').value,'date');
 });
 
 test('expanded event puts the favorite to the right of the title and no calendar-add button in the card',()=>{
