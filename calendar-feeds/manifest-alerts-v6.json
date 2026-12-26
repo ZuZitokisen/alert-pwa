@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "manual-2026-12-26-final-lottery-result",
-  "dataGeneratedAt": "2026-12-26T06:48:19Z",
+  "dataVersion": "manual-2026-12-26-dedup-exchange",
+  "dataGeneratedAt": "2026-12-26T07:12:48.904Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "50edab7c5967393b0b257f73070bb007b79c2ef18cfbc124a8d2d3cff0fe2c48",
+  "inputSha256": "d41299b99e21e1789b01042655ea678119868d866469d8764c943ff7e64cf115",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -168,7 +168,7 @@
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
       "count": 68,
       "omittedUnknownDate": 0,
-      "sha256": "a5ecd848c5fe63782660a3740b2dfdbe9ce086a0a7c6382d0c9c39c97ae18c34"
+      "sha256": "94a4b1302d6808d30c394cd7905ce00e9041411e21a6a0a73623369ce1bb6a1d"
     },
     {
       "id": "oneloveoneheart-live",
@@ -198,7 +198,7 @@
       "path": "calendar-feeds/oneloveoneheart-media-alerts.ics",
       "count": 27,
       "omittedUnknownDate": 0,
-      "sha256": "4a99d03016a45e7afce1378a60ba4c956b7804374eb2731979343658e2d2a27e"
+      "sha256": "117586ccb1f10b8364093b4a5d715f5fa367149f46717d42bfd5ce4736e1826f"
     },
     {
       "id": "oneloveoneheart-other",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all-alerts.ics",
-      "count": 202,
+      "count": 203,
       "omittedUnknownDate": 0,
-      "sha256": "abedd0c3fe64bd9b297098726f1490f4f670e9585e67189ef4356c3c7bf10b6f"
+      "sha256": "ecbc42458b2375fe6ac76c18fca93afeb57dd1f8ec454613fe0542f4542bd0be"
     },
     {
       "id": "ebichu-live",
@@ -306,9 +306,9 @@
       "category": "other",
       "label": "私立恵比寿中学 / その他",
       "path": "calendar-feeds/ebichu-other-alerts.ics",
-      "count": 3,
+      "count": 4,
       "omittedUnknownDate": 0,
-      "sha256": "6cb21dbf2988dad4d000982bc5102c7df03d3fe34d830af07d209865a187d066"
+      "sha256": "ccad809e6ee80aa32656d34f1f1e0b816efcc746571e4e46e2ff0c76a057627c"
     },
     {
       "id": "batten-all",
