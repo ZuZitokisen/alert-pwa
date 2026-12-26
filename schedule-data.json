@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "manual-2026-12-26-final-lottery-result",
-  "generatedAt": "2026-12-26T06:48:19Z",
+  "version": "manual-2026-12-26-dedup-exchange",
+  "generatedAt": "2026-12-26T07:12:48.904Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"

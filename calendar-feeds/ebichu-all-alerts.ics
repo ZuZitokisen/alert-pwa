@@ -5357,6 +5357,29 @@ DESCRIPTION:えびちゅうのトンチキ☆クリスマス！ チケッ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-d075a3ac611258468df0a28526b436688eb44b2804bf1ab52f9e60f1f4506
+ cc2@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T071248Z
+CREATED:20261226T071248Z
+LAST-MODIFIED:20261226T071248Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+SUMMARY:えびちゅうのトンチキ☆クリスマス！ 中山莉子ト
+ レカ誤植・会場引換券受付（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n対象：中山莉子 プレゼントBOXの誤植商品を当日購
+ 入した方。会場物販スタッフから引換券記入レーンへ
+ 案内、後日訂正版を送料無料で配送。交換受付の終了
+ 時刻・発送日は未発表。会場で手続きできなかった場
+ 合は後日MAILIVISカスタマーサポートへ問い合わせ。返品
+ 不要。\n本人公式の12/26誤植案内にて確認。\nhttps://www.sh
+ iritsuebichu.jp/news/16355/
+LOCATION:EX THEATER ROPPONGI
+URL:https://www.shiritsuebichu.jp/news/16355/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-2824db8bf2044666f2809b2b9064b1f74d80e4a9f761c69a613d1a14da6b3
  b55@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T131516Z

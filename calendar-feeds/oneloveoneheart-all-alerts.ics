@@ -71,18 +71,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-17b3ea2abe4c8e44a34fb8c06aebb2f72363327ca4c886516ba69405ccba2
  19b@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261226T051942Z
+DTSTAMP:20261226T071241Z
 CREATED:20261226T051942Z
-LAST-MODIFIED:20261226T051942Z
-SEQUENCE:0
+LAST-MODIFIED:20261226T071241Z
+SEQUENCE:1
 DTSTART:20261231T220000Z
 DTEND:20270101T055000Z
 SUMMARY:藤咲碧羽出演 フジテレビ「新春！爆笑ヒットパレ
  ード2027」
 DESCRIPTION:番組全体の放送時間。本人の出演時刻・出演パ
  ートは未発表。放送地域により異なる場合あり。\n本人
- 公式の個別告知を確認。\nhttps://oneloveoneheart.jp/news/news-76
- 15/\nhttps://www.fujitv.co.jp/bhp/
+ 公式ニュースと公式FC詳細で番組・出演者・開始時刻を
+ 確認。放送局の番組全体の終了時刻も確認。\nhttps://onel
+ oveoneheart.jp/news/news-7615/\nhttps://oneloveoneheart.officialfc.jp/cale
+ ndars/2027/1\nhttps://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc5
+ 6-488c-a732-1e2df57fa0fd\nhttps://www.fujitv.co.jp/bhp/
 LOCATION:フジテレビ
 URL:https://oneloveoneheart.jp/news/news-7615/
 STATUS:CONFIRMED
@@ -160,24 +163,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-5090441714b3a5b420bf9361500641983bba5d6280aafcb16653b846b273a
  25d@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261226T060301Z
+DTSTAMP:20261226T071241Z
 CREATED:20261226T060301Z
-LAST-MODIFIED:20261226T060301Z
-SEQUENCE:0
+LAST-MODIFIED:20261226T071241Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270101
-SUMMARY:フジテレビ「新春！爆笑ヒットパレード2027」（藤
- 咲）（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
- 場詳細は未確認。一覧内部時刻は管理用の場合がある
- ため採用していません。\n本人公式FCの一般公開カレン
- ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
- alfc.jp/calendars/2027/1\nhttps://oneloveoneheart.officialfc.jp/schedules/
- 013f49cb-dc56-488c-a732-1e2df57fa0fd
+SUMMARY:フジテレビ「新春！爆笑ヒットパレード2027」（重
+ 複登録の取り下げ）（旧掲載取り下げ）（時刻未定）
+DESCRIPTION:日時未定に変更したため旧日時の配信を取り下
+ げ。予定自体の中止ではありません。\n時刻未定。終日
+ 開催という意味ではありません。\n同一番組の重複登録
+ のみを取り下げ。放送中止・日時変更ではありません
+ 。正規カード「藤咲碧羽出演 フジテレビ 新春！爆笑ヒ
+ ットパレード2027」へ統合。\n公式ニュースと公式FC詳細
+ で同一番組・出演者・放送日を確認。\nhttps://oneloveonehea
+ rt.officialfc.jp/calendars/2027/1\nhttps://oneloveoneheart.officialfc.jp/s
+ chedules/013f49cb-dc56-488c-a732-1e2df57fa0fd
 LOCATION:
 URL:https://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc56-488c-a732
  -1e2df57fa0fd
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

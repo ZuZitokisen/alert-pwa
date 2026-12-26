@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "manual-2026-12-26-final-lottery-result",
-  "dataGeneratedAt": "2026-12-26T06:48:19Z",
-  "inputSha256": "50edab7c5967393b0b257f73070bb007b79c2ef18cfbc124a8d2d3cff0fe2c48",
+  "dataVersion": "manual-2026-12-26-dedup-exchange",
+  "dataGeneratedAt": "2026-12-26T07:12:48.904Z",
+  "inputSha256": "d41299b99e21e1789b01042655ea678119868d866469d8764c943ff7e64cf115",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -10755,6 +10755,38 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-tonchiki-riko-tradingcard-exchange-20261226\"]",
+      "uid": "public-v1-d075a3ac611258468df0a28526b436688eb44b2804bf1ab52f9e60f1f4506cc2@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-tonchiki-riko-tradingcard-exchange-20261226",
+        "category": "other",
+        "title": "えびちゅうのトンチキ☆クリスマス！ 中山莉子トレカ誤植・会場引換券受付",
+        "start": "2026-12-26",
+        "end": null,
+        "allDay": false,
+        "location": "EX THEATER ROPPONGI",
+        "publicNote": "対象：中山莉子 プレゼントBOXの誤植商品を当日購入した方。会場物販スタッフから引換券記入レーンへ案内、後日訂正版を送料無料で配送。交換受付の終了時刻・発送日は未発表。会場で手続きできなかった場合は後日MAILIVISカスタマーサポートへ問い合わせ。返品不要。\n本人公式の12/26誤植案内にて確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16355/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-26T07:12:48.904Z",
+      "modified": "2026-12-26T07:12:48.904Z",
+      "lastTiming": {
+        "start": "2026-12-26",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-other"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-tosca-mayama-20261209-day\"]",
       "uid": "public-v1-2824db8bf2044666f2809b2b9064b1f74d80e4a9f761c69a613d1a14da6b3b55@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -11027,16 +11059,18 @@
         "end": "2027-01-01T14:50:00+09:00",
         "allDay": false,
         "location": "フジテレビ",
-        "publicNote": "番組全体の放送時間。本人の出演時刻・出演パートは未発表。放送地域により異なる場合あり。\n本人公式の個別告知を確認。",
+        "publicNote": "番組全体の放送時間。本人の出演時刻・出演パートは未発表。放送地域により異なる場合あり。\n本人公式ニュースと公式FC詳細で番組・出演者・開始時刻を確認。放送局の番組全体の終了時刻も確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://oneloveoneheart.jp/news/news-7615/",
+          "https://oneloveoneheart.officialfc.jp/calendars/2027/1",
+          "https://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc56-488c-a732-1e2df57fa0fd",
           "https://www.fujitv.co.jp/bhp/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-26T05:19:42Z",
-      "modified": "2026-12-26T05:19:42Z",
+      "modified": "2026-12-26T07:12:41.421Z",
       "lastTiming": {
         "start": "2027-01-01T07:00:00+09:00",
         "end": "2027-01-01T14:50:00+09:00",
@@ -11125,22 +11159,22 @@
         "source": "curated-calendar",
         "id": "oneloveoneheart-hourly-fc-013f49cb-dc56-488c-a732-1e2df57fa0fd",
         "category": "media",
-        "title": "フジテレビ「新春！爆笑ヒットパレード2027」（藤咲）",
-        "start": "2027-01-01",
+        "title": "フジテレビ「新春！爆笑ヒットパレード2027」（重複登録の取り下げ）",
+        "start": null,
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。\n本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
-        "status": "confirmed",
+        "publicNote": "同一番組の重複登録のみを取り下げ。放送中止・日時変更ではありません。正規カード「藤咲碧羽出演 フジテレビ 新春！爆笑ヒットパレード2027」へ統合。\n公式ニュースと公式FC詳細で同一番組・出演者・放送日を確認。",
+        "status": "unknown",
         "sourceUrls": [
           "https://oneloveoneheart.officialfc.jp/calendars/2027/1",
           "https://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc56-488c-a732-1e2df57fa0fd"
         ],
         "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc56-488c-a732-1e2df57fa0fd"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-26T06:03:01.442Z",
-      "modified": "2026-12-26T06:03:01.442Z",
+      "modified": "2026-12-26T07:12:41.421Z",
       "lastTiming": {
         "start": "2027-01-01",
         "end": null,
@@ -35010,5 +35044,5 @@
       ]
     }
   ],
-  "integritySha256": "7b1600284d7f6d1afd79d16455edff9e2a75fef4fb92b2e5e94243157a7fe2aa"
+  "integritySha256": "25783224511cbc451c9562eba328eccbd07c7a6d5d7bb5caeec054a0214d5cd9"
 }
