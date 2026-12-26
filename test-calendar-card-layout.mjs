@@ -150,6 +150,7 @@ test('each agenda priority keeps the category baseline and chronological order w
  const f=fixture({events}),select=f.get('agenda-sort');
  const set=value=>{select.value=value;select.onchange();};
  assert.deepEqual(select.querySelectorAll('option').map(o=>o.value),['date','title','category','favorites',...categories.map(c=>'priority:'+c)]);
+ assert.deepEqual(select.querySelectorAll('optgroup option').map(o=>o.textContent),categories);
  assert.deepEqual(f.get('sort').querySelectorAll('option').map(o=>o.value),['upcoming','title','category','favorites']);
  weekButton(f,'2026-11-08').click();set('category');
  const baseline=f.titles(),expected=categories.flatMap(c=>c==='EVENT'?['EVENT early','legacy benefit','EVENT later same day','EVENT late']:[c+' early',c+' later same day',c+' late']);
