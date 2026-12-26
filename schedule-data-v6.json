@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "manual-2026-12-26-nakamura-monaki",
-  "generatedAt": "2026-12-26T09:19:09Z",
+  "version": "manual-2026-12-26-ebichu-tour-batten-talk",
+  "generatedAt": "2026-12-26T13:19:58Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -37677,6 +37677,526 @@
       "revision": 1,
       "present": true,
       "groupId": "ebichu-nakamura-blt-graph-20270122"
+    },
+    {
+      "id": "ebichu-one-man-tour-2027-20270504",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "私立恵比寿中学 ONE MAN TOUR 2027 東京 DAY1",
+      "start": "2027-05-04T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "SGC HALL ARIAKE",
+      "note": "メジャーデビュー15周年ツアー。開場17:00、開演18:00。指定席8,800円、U-22指定席6,600円。東京・大阪・岐阜は着席観覧席区分もあり。FC先行抽選12/26 22:00〜1/11 23:59、1人各公演4枚まで。終演時刻未発表。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16334/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16334/",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "doors",
+          "label": "開場",
+          "at": "2027-05-04T17:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "start",
+          "label": "開演",
+          "at": "2027-05-04T18:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-one-man-tour-2027"
+    },
+    {
+      "id": "ebichu-one-man-tour-2027-20270505",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "私立恵比寿中学 ONE MAN TOUR 2027 東京 DAY2",
+      "start": "2027-05-05T16:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "SGC HALL ARIAKE",
+      "note": "メジャーデビュー15周年ツアー。開場15:00、開演16:00。指定席8,800円、U-22指定席6,600円。東京・大阪・岐阜は着席観覧席区分もあり。FC先行抽選12/26 22:00〜1/11 23:59、1人各公演4枚まで。終演時刻未発表。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16334/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16334/",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "doors",
+          "label": "開場",
+          "at": "2027-05-05T15:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "start",
+          "label": "開演",
+          "at": "2027-05-05T16:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-one-man-tour-2027"
+    },
+    {
+      "id": "ebichu-one-man-tour-2027-20270514",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "私立恵比寿中学 ONE MAN TOUR 2027 福岡",
+      "start": "2027-05-14T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "福岡国際会議場 メインホール",
+      "note": "メジャーデビュー15周年ツアー。開場18:00、開演19:00。指定席8,800円、U-22指定席6,600円。東京・大阪・岐阜は着席観覧席区分もあり。FC先行抽選12/26 22:00〜1/11 23:59、1人各公演4枚まで。終演時刻未発表。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16334/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16334/",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "doors",
+          "label": "開場",
+          "at": "2027-05-14T18:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "start",
+          "label": "開演",
+          "at": "2027-05-14T19:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-one-man-tour-2027"
+    },
+    {
+      "id": "ebichu-one-man-tour-2027-20270516",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "私立恵比寿中学 ONE MAN TOUR 2027 大阪",
+      "start": "2027-05-16T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "オリックス劇場",
+      "note": "メジャーデビュー15周年ツアー。開場17:00、開演18:00。指定席8,800円、U-22指定席6,600円。東京・大阪・岐阜は着席観覧席区分もあり。FC先行抽選12/26 22:00〜1/11 23:59、1人各公演4枚まで。終演時刻未発表。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16334/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16334/",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "doors",
+          "label": "開場",
+          "at": "2027-05-16T17:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "start",
+          "label": "開演",
+          "at": "2027-05-16T18:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-one-man-tour-2027"
+    },
+    {
+      "id": "ebichu-one-man-tour-2027-20270522",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "私立恵比寿中学 ONE MAN TOUR 2027 岐阜",
+      "start": "2027-05-22T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "長良川国際会議場",
+      "note": "メジャーデビュー15周年ツアー。開場17:00、開演18:00。指定席8,800円、U-22指定席6,600円。東京・大阪・岐阜は着席観覧席区分もあり。FC先行抽選12/26 22:00〜1/11 23:59、1人各公演4枚まで。終演時刻未発表。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16334/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16334/",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "doors",
+          "label": "開場",
+          "at": "2027-05-22T17:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "start",
+          "label": "開演",
+          "at": "2027-05-22T18:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-one-man-tour-2027"
+    },
+    {
+      "id": "ebichu-one-man-tour-2027-fc-open",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "私立恵比寿中学 ONE MAN TOUR 2027 FC先行抽選 受付開始",
+      "start": "2026-12-26T22:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "秘密結社★ブラックタイガー",
+      "note": "東京2公演、福岡、大阪、岐阜の5公演。受付締切1/11 23:59。当落・支払日程は公式公開案内未発表。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16334/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16334/",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "application_start",
+          "label": "FC先行受付開始",
+          "at": "2026-12-26T22:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2027-01-11T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-one-man-tour-2027"
+    },
+    {
+      "id": "ebichu-one-man-tour-2027-fc-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "私立恵比寿中学 ONE MAN TOUR 2027 FC先行抽選 受付締切",
+      "start": "2027-01-11T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "秘密結社★ブラックタイガー",
+      "note": "受付12/26 22:00開始。1人各公演4枚まで。当落・支払日程は公式公開案内未発表。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16334/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16334/",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "application_deadline",
+          "label": "FC先行受付締切",
+          "at": "2027-01-11T23:59:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2027-01-11T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-one-man-tour-2027"
+    },
+    {
+      "id": "batten-online-talk-20261228-sale-open",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "12/28 オンライントーク会 チケット先着販売開始",
+      "start": "2026-12-27T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "Bitfan",
+      "note": "1枠30秒3,000円、1回につき4枠まで。秘密基地X無料会員登録が必要。各枠開始15分前締切。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1132567",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1132567",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "ticket_sales_start",
+          "label": "先着販売開始",
+          "at": "2026-12-27T21:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-online-talk-20261228"
+    },
+    {
+      "id": "batten-online-talk-20261228-slot1",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "オンライントーク会 希山・日南",
+      "start": "2026-12-28T19:15:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "Bitfan",
+      "note": "Bitfanのオンライントーク。開始10分前から入室可能。個別時刻は購入順、終了時刻未発表。各枠開始15分前まで先着販売。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1132567",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1132567",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "start",
+          "label": "開始",
+          "at": "2026-12-28T19:15:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-online-talk-20261228"
+    },
+    {
+      "id": "batten-online-talk-20261228-sale-close1",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "オンライントーク会 希山・日南 先着販売締切",
+      "start": "2026-12-28T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "Bitfan",
+      "note": "公式規定の各枠開始15分前。販売は12/27 21:00開始。1枠3,000円。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1132567",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1132567",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "ticket_sales_end",
+          "label": "先着販売締切",
+          "at": "2026-12-28T19:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-28T19:00:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-online-talk-20261228"
+    },
+    {
+      "id": "batten-online-talk-20261228-slot2",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "オンライントーク会 春乃・蒼井・逢里",
+      "start": "2026-12-28T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "Bitfan",
+      "note": "Bitfanのオンライントーク。開始10分前から入室可能。個別時刻は購入順、終了時刻未発表。各枠開始15分前まで先着販売。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1132567",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1132567",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "start",
+          "label": "開始",
+          "at": "2026-12-28T20:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-online-talk-20261228"
+    },
+    {
+      "id": "batten-online-talk-20261228-sale-close2",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "オンライントーク会 春乃・蒼井・逢里 先着販売締切",
+      "start": "2026-12-28T19:45:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "Bitfan",
+      "note": "公式規定の各枠開始15分前。販売は12/27 21:00開始。1枠3,000円。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1132567",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1132567",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "ticket_sales_end",
+          "label": "先着販売締切",
+          "at": "2026-12-28T19:45:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-28T19:45:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-online-talk-20261228"
+    },
+    {
+      "id": "batten-online-talk-20261228-slot3",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "オンライントーク会 上田・柳",
+      "start": "2026-12-28T20:45:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "Bitfan",
+      "note": "Bitfanのオンライントーク。開始10分前から入室可能。個別時刻は購入順、終了時刻未発表。各枠開始15分前まで先着販売。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1132567",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1132567",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "start",
+          "label": "開始",
+          "at": "2026-12-28T20:45:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-online-talk-20261228"
+    },
+    {
+      "id": "batten-online-talk-20261228-sale-close3",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "オンライントーク会 上田・柳 先着販売締切",
+      "start": "2026-12-28T20:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "Bitfan",
+      "note": "公式規定の各枠開始15分前。販売は12/27 21:00開始。1枠3,000円。",
+      "evidence": "12/26のアーティスト公式告知で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1132567",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1132567",
+          "type": "official_artist",
+          "checkedAt": "2026-12-26T13:19:58Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T13:19:58Z",
+      "timings": [
+        {
+          "kind": "ticket_sales_end",
+          "label": "先着販売締切",
+          "at": "2026-12-28T20:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2026-12-28T20:30:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-online-talk-20261228"
     }
   ],
   "notes": [
