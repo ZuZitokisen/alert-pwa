@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T23:21:30Z",
+  "generatedAt": "2026-12-26T03:13:54Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6644,6 +6644,45 @@
       "location": "ボートレース浜名湖 サンホール（静岡県湖西市）",
       "note": "主催者公式告知画像で開演時刻を確認。観覧無料・入場券制。終了時刻未発表。https://boatrace-hamanako.jp/uploads/cdn/news/004632/0116_monaki.jpg",
       "sourceUrl": "https://monaki.jp/live_information/detail/46847"
+    },
+    {
+      "id": "monaki-keio-anniversary-20270328-open",
+      "artistId": "monaki",
+      "title": "モナキ×京王百貨店 1周年記念イベント 抽選受付開始",
+      "start": "2026-12-26T10:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "京王百貨店 新宿店公式サイト",
+      "note": "抽選受付12/26 10:00〜1/5 20:30。18歳以上、1人1回、27,000円。申込詳細：https://www.keionet.com/info/shinjuku/event/monaki.html",
+      "sourceUrl": "https://monaki.jp/news/detail/100769",
+      "checkedAt": "2026-12-26T03:13:54Z"
+    },
+    {
+      "id": "monaki-keio-anniversary-20270328-close",
+      "artistId": "monaki",
+      "title": "モナキ×京王百貨店 1周年記念イベント 抽選受付締切",
+      "start": "2027-01-05T20:30:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "京王百貨店 新宿店公式サイト",
+      "note": "抽選締切。18歳以上、1人1回、27,000円。当落・入金日程は未確認。",
+      "sourceUrl": "https://monaki.jp/news/detail/100769",
+      "checkedAt": "2026-12-26T03:13:54Z"
+    },
+    {
+      "id": "monaki-keio-anniversary-20270328-event",
+      "artistId": "monaki",
+      "title": "モナキ×京王百貨店 1周年記念トーク・撮影会",
+      "start": "2027-03-28",
+      "end": null,
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "都内某所",
+      "note": "スペシャルトークショー、記念撮影会、限定グッズ。1日2回、各1時間、合計60名限定。開演時刻・会場詳細未発表。",
+      "sourceUrl": "https://monaki.jp/news/detail/100769",
+      "checkedAt": "2026-12-26T03:13:54Z"
     }
   ]
 }

@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-26-curry-tv",
-  "dataGeneratedAt": "2026-12-26T01:21:03Z",
+  "dataVersion": "official-details-2026-12-26-newyear-tickets",
+  "dataGeneratedAt": "2026-12-26T03:13:54Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "03091529262702f7b413cb5a5c33d4584e4baf8763fa018dbeacb8b0e652627d",
+  "inputSha256": "fc51d7677cdc077a473229a2da1980cb34100085819d586a47d708c5d3c236c5",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 369,
+      "count": 372,
       "omittedUnknownDate": 10,
-      "sha256": "d14f07e9579b5fbe4aa15200120783e67434e01d45385672ebd2fef6a76c5045"
+      "sha256": "43a343dbfd47183664c95a1639b7969f81c26b9cc18c6ed460ad807031f21b44"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit.ics",
-      "count": 180,
+      "count": 183,
       "omittedUnknownDate": 5,
-      "sha256": "c69c9d2ca4370d7adf7735d80ba1064a22e4915d7d94538a2c3d562d08503a41"
+      "sha256": "4e094d9e08f6273d838ea95e4659d6c215bfd618575bd01bc0c73a383c87e6c0"
     },
     {
       "id": "tokisen-media",

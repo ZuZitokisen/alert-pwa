@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-26-curry-tv",
-  "generatedAt": "2026-12-26T01:21:03Z",
+  "version": "official-details-2026-12-26-newyear-tickets",
+  "generatedAt": "2026-12-26T03:13:54Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -37419,6 +37419,105 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-suda-kyoumo-curry1-aichi-repeat-20261227"
+    },
+    {
+      "id": "tokisen-newyear-20270124-final-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡STAGE 2027 あけおめ新年会フォーエバー 最終先行（抽選）受付開始",
+      "start": "2026-12-25T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "REMIND",
+      "location": "",
+      "note": "最終先行抽選は12/25 18:00〜1/4 23:59。指定席・着席指定席・注釈付き指定席、各11,000円。4枚まで、クレジットカード決済。結果・発券日時未確認。",
+      "evidence": "主催ニッポン放送公式チケット案内とチケットぴあ掲載を確認。本人公式の同受付枠告知は未確認。",
+      "sourceUrl": "https://event.1242.com/events/tokimeki_stage/",
+      "sources": [
+        {
+          "url": "https://event.1242.com/events/tokimeki_stage/",
+          "type": "organizer",
+          "checkedAt": "2026-12-26T03:13:54Z"
+        },
+        {
+          "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672203",
+          "type": "seller_official",
+          "checkedAt": "2026-12-26T03:13:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T03:13:54Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-newyear-20270124"
+    },
+    {
+      "id": "tokisen-newyear-20270124-final-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡STAGE 2027 あけおめ新年会フォーエバー 最終先行（抽選）受付締切",
+      "start": "2027-01-04T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "REMIND",
+      "location": "",
+      "note": "最終先行抽選締切。結果・発券日時未確認。",
+      "evidence": "主催ニッポン放送公式チケット案内とチケットぴあ掲載を確認。本人公式の同受付枠告知は未確認。",
+      "sourceUrl": "https://event.1242.com/events/tokimeki_stage/",
+      "sources": [
+        {
+          "url": "https://event.1242.com/events/tokimeki_stage/",
+          "type": "organizer",
+          "checkedAt": "2026-12-26T03:13:54Z"
+        },
+        {
+          "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672203",
+          "type": "seller_official",
+          "checkedAt": "2026-12-26T03:13:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T03:13:54Z",
+      "timings": [],
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-newyear-20270124"
+    },
+    {
+      "id": "tokisen-newyear-20270124-general-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超ときめき♡STAGE 2027 あけおめ新年会フォーエバー 一般発売（先着）開始",
+      "start": "2027-01-09T10:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "REMIND",
+      "location": "",
+      "note": "一般発売は先着。指定席・着席指定席・注釈付き指定席、各11,000円。4枚まで。終了日時未発表。",
+      "evidence": "主催ニッポン放送公式チケット案内とチケットぴあ掲載を確認。本人公式の同受付枠告知は未確認。",
+      "sourceUrl": "https://event.1242.com/events/tokimeki_stage/",
+      "sources": [
+        {
+          "url": "https://event.1242.com/events/tokimeki_stage/",
+          "type": "organizer",
+          "checkedAt": "2026-12-26T03:13:54Z"
+        },
+        {
+          "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672203",
+          "type": "seller_official",
+          "checkedAt": "2026-12-26T03:13:54Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T03:13:54Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-newyear-20270124"
     }
   ],
   "notes": [
