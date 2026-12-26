@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-26-hitparade-cm",
-  "generatedAt": "2026-12-26T05:19:42Z",
+  "version": "hourly-2026-12-26T06:03:01.442Z",
+  "generatedAt": "2026-12-26T06:03:01.442Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -26724,6 +26724,39 @@
       "revision": 1,
       "present": true,
       "groupId": "oneloveoneheart-fujisaki-hitparade-20270101"
+    },
+    {
+      "id": "oneloveoneheart-hourly-fc-013f49cb-dc56-488c-a732-1e2df57fa0fd",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "フジテレビ「新春！爆笑ヒットパレード2027」（藤咲）",
+      "start": "2027-01-01",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "",
+      "note": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。",
+      "evidence": "本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+      "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc56-488c-a732-1e2df57fa0fd",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/calendars/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T06:03:01.442Z"
+        },
+        {
+          "url": "https://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc56-488c-a732-1e2df57fa0fd",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T06:03:01.442Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T06:03:01.442Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-hourly-fc-013f49cb-dc56-488c-a732-1e2df57fa0fd"
     }
   ],
   "notes": [

@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-26-hitparade-cm",
-  "dataGeneratedAt": "2026-12-26T05:19:42Z",
+  "dataVersion": "hourly-2026-12-26T06:03:01.442Z",
+  "dataGeneratedAt": "2026-12-26T06:03:01.442Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "faeec0205e858dcc4293bbeeded1eaa9d104e0c8c955a389c7793ca1e5bb9a04",
+  "inputSha256": "3ad172b40a5dae778fd2b6453f14c9d41093dfa0f65a44aa23ca68ec74331934",
   "feeds": [
     {
       "id": "tokisen-all",

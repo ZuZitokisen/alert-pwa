@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-details-2026-12-26-hitparade-cm",
-  "dataGeneratedAt": "2026-12-26T05:19:42Z",
-  "inputSha256": "afb08d710614ad85fb2ea9c3544ae2656204e3dddd0bccd90a5153fb4ca0fc73",
+  "dataVersion": "hourly-2026-12-26T06:03:01.442Z",
+  "dataGeneratedAt": "2026-12-26T06:03:01.442Z",
+  "inputSha256": "5d704db482609dabf6016ab4b794c347189c30b6ba018b8bea9b6d129d35ea57",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -11109,6 +11109,40 @@
       "modified": "2026-11-18T06:20:10Z",
       "lastTiming": {
         "start": "2026-11-20T19:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-media"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-hourly-fc-013f49cb-dc56-488c-a732-1e2df57fa0fd\"]",
+      "uid": "public-v1-5090441714b3a5b420bf9361500641983bba5d6280aafcb16653b846b273a25d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-hourly-fc-013f49cb-dc56-488c-a732-1e2df57fa0fd",
+        "category": "media",
+        "title": "フジテレビ「新春！爆笑ヒットパレード2027」（藤咲）",
+        "start": "2027-01-01",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。\n本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.officialfc.jp/calendars/2027/1",
+          "https://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc56-488c-a732-1e2df57fa0fd"
+        ],
+        "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc56-488c-a732-1e2df57fa0fd"
+      },
+      "sequence": 0,
+      "created": "2026-12-26T06:03:01.442Z",
+      "modified": "2026-12-26T06:03:01.442Z",
+      "lastTiming": {
+        "start": "2027-01-01",
         "end": null,
         "allDay": false
       },
@@ -34942,5 +34976,5 @@
       ]
     }
   ],
-  "integritySha256": "3864acacefeeaaf1431086a7e8b2b9098d1bc48a649f405f41b05ca0cac48108"
+  "integritySha256": "96aa486fa6bc54cdcaf2d9710ecf91092ababa1aebbf39b49d308b60b1660d58"
 }

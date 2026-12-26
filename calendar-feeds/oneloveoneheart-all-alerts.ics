@@ -158,6 +158,29 @@ DESCRIPTION:藤咲碧羽：ハマダ歌謡祭★オオカミ少年
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-5090441714b3a5b420bf9361500641983bba5d6280aafcb16653b846b273a
+ 25d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261226T060301Z
+CREATED:20261226T060301Z
+LAST-MODIFIED:20261226T060301Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+SUMMARY:フジテレビ「新春！爆笑ヒットパレード2027」（藤
+ 咲）（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
+ 場詳細は未確認。一覧内部時刻は管理用の場合がある
+ ため採用していません。\n本人公式FCの一般公開カレン
+ ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
+ alfc.jp/calendars/2027/1\nhttps://oneloveoneheart.officialfc.jp/schedules/
+ 013f49cb-dc56-488c-a732-1e2df57fa0fd
+LOCATION:
+URL:https://oneloveoneheart.officialfc.jp/schedules/013f49cb-dc56-488c-a732
+ -1e2df57fa0fd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-bdd8fdb9f2ae1948c777ccd7621d9cefb9e7250296300f8acce9da5652879
  e65@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261221T161759Z
