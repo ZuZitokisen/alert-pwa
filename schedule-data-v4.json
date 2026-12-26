@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "manual-2026-12-26-ebichu-tour-batten-talk",
-  "generatedAt": "2026-12-26T13:19:58Z",
+  "version": "manual-2026-12-27-jan-monthly",
+  "generatedAt": "2026-12-26T23:20:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -26767,6 +26767,386 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-newyear-20270124"
+    },
+    {
+      "id": "tohokusan-khb-20270103",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-01-03T10:30:00+09:00",
+      "end": null,
+      "location": "khb東日本放送（宮城県ローカル）",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "note": "公式1月カレンダー掲載日。宮城ローカルの通常放送枠。年始特別編成等により変更の可能性あり。放送後topo配信。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "TV",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270103",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.khb-tv.co.jp/khb/iginari/index.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-fmfuji-20270103",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-01-03T23:00:00+09:00",
+      "end": "2027-01-04T00:00:00+09:00",
+      "location": "FM FUJI",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "note": "公式1月カレンダー掲載日。通常放送枠23:00から1時間。年始特別編成等により変更の可能性あり。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "RADIO",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270103",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/ttable.php",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-khb-20270110",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-01-10T10:30:00+09:00",
+      "end": null,
+      "location": "khb東日本放送（宮城県ローカル）",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "note": "公式1月カレンダー掲載日。宮城ローカルの通常放送枠。年始特別編成等により変更の可能性あり。放送後topo配信。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "TV",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270110",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.khb-tv.co.jp/khb/iginari/index.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-fmfuji-20270110",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-01-10T23:00:00+09:00",
+      "end": "2027-01-11T00:00:00+09:00",
+      "location": "FM FUJI",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "note": "公式1月カレンダー掲載日。通常放送枠23:00から1時間。年始特別編成等により変更の可能性あり。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "RADIO",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270110",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/ttable.php",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-khb-20270117",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-01-17T10:30:00+09:00",
+      "end": null,
+      "location": "khb東日本放送（宮城県ローカル）",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "note": "公式1月カレンダー掲載日。宮城ローカルの通常放送枠。年始特別編成等により変更の可能性あり。放送後topo配信。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "TV",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270117",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.khb-tv.co.jp/khb/iginari/index.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-fmfuji-20270117",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-01-17T23:00:00+09:00",
+      "end": "2027-01-18T00:00:00+09:00",
+      "location": "FM FUJI",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "note": "公式1月カレンダー掲載日。通常放送枠23:00から1時間。年始特別編成等により変更の可能性あり。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "RADIO",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270117",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/ttable.php",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-khb-20270124",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-01-24T10:30:00+09:00",
+      "end": null,
+      "location": "khb東日本放送（宮城県ローカル）",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "note": "公式1月カレンダー掲載日。宮城ローカルの通常放送枠。年始特別編成等により変更の可能性あり。放送後topo配信。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "TV",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270124",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.khb-tv.co.jp/khb/iginari/index.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-fmfuji-20270124",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-01-24T23:00:00+09:00",
+      "end": "2027-01-25T00:00:00+09:00",
+      "location": "FM FUJI",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "note": "公式1月カレンダー掲載日。通常放送枠23:00から1時間。年始特別編成等により変更の可能性あり。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "RADIO",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270124",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/ttable.php",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-khb-20270131",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-01-31T10:30:00+09:00",
+      "end": null,
+      "location": "khb東日本放送（宮城県ローカル）",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "note": "公式1月カレンダー掲載日。宮城ローカルの通常放送枠。年始特別編成等により変更の可能性あり。放送後topo配信。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "TV",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270131",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.khb-tv.co.jp/khb/iginari/index.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-fmfuji-20270131",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-01-31T23:00:00+09:00",
+      "end": "2027-02-01T00:00:00+09:00",
+      "location": "FM FUJI",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "note": "公式1月カレンダー掲載日。通常放送枠23:00から1時間。年始特別編成等により変更の可能性あり。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "RADIO",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270131",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/ttable.php",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
     }
   ],
   "notes": [

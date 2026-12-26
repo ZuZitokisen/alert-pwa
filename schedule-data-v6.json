@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "manual-2026-12-26-ebichu-tour-batten-talk",
-  "generatedAt": "2026-12-26T13:19:58Z",
+  "version": "manual-2026-12-27-jan-monthly",
+  "generatedAt": "2026-12-26T23:20:00Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -38197,6 +38197,1272 @@
       "revision": 1,
       "present": true,
       "groupId": "batten-online-talk-20261228"
+    },
+    {
+      "id": "tohokusan-khb-20270103",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-01-03T10:30:00+09:00",
+      "end": null,
+      "location": "khb東日本放送（宮城県ローカル）",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "note": "公式1月カレンダー掲載日。宮城ローカルの通常放送枠。年始特別編成等により変更の可能性あり。放送後topo配信。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "TV",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270103",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.khb-tv.co.jp/khb/iginari/index.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-fmfuji-20270103",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-01-03T23:00:00+09:00",
+      "end": "2027-01-04T00:00:00+09:00",
+      "location": "FM FUJI",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "note": "公式1月カレンダー掲載日。通常放送枠23:00から1時間。年始特別編成等により変更の可能性あり。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "RADIO",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270103",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/ttable.php",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-khb-20270110",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-01-10T10:30:00+09:00",
+      "end": null,
+      "location": "khb東日本放送（宮城県ローカル）",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "note": "公式1月カレンダー掲載日。宮城ローカルの通常放送枠。年始特別編成等により変更の可能性あり。放送後topo配信。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "TV",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270110",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.khb-tv.co.jp/khb/iginari/index.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-fmfuji-20270110",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-01-10T23:00:00+09:00",
+      "end": "2027-01-11T00:00:00+09:00",
+      "location": "FM FUJI",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "note": "公式1月カレンダー掲載日。通常放送枠23:00から1時間。年始特別編成等により変更の可能性あり。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "RADIO",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270110",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/ttable.php",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-khb-20270117",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-01-17T10:30:00+09:00",
+      "end": null,
+      "location": "khb東日本放送（宮城県ローカル）",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "note": "公式1月カレンダー掲載日。宮城ローカルの通常放送枠。年始特別編成等により変更の可能性あり。放送後topo配信。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "TV",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270117",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.khb-tv.co.jp/khb/iginari/index.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-fmfuji-20270117",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-01-17T23:00:00+09:00",
+      "end": "2027-01-18T00:00:00+09:00",
+      "location": "FM FUJI",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "note": "公式1月カレンダー掲載日。通常放送枠23:00から1時間。年始特別編成等により変更の可能性あり。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "RADIO",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270117",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/ttable.php",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-khb-20270124",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-01-24T10:30:00+09:00",
+      "end": null,
+      "location": "khb東日本放送（宮城県ローカル）",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "note": "公式1月カレンダー掲載日。宮城ローカルの通常放送枠。年始特別編成等により変更の可能性あり。放送後topo配信。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "TV",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270124",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.khb-tv.co.jp/khb/iginari/index.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-fmfuji-20270124",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-01-24T23:00:00+09:00",
+      "end": "2027-01-25T00:00:00+09:00",
+      "location": "FM FUJI",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "note": "公式1月カレンダー掲載日。通常放送枠23:00から1時間。年始特別編成等により変更の可能性あり。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "RADIO",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270124",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/ttable.php",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-khb-20270131",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-01-31T10:30:00+09:00",
+      "end": null,
+      "location": "khb東日本放送（宮城県ローカル）",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "note": "公式1月カレンダー掲載日。宮城ローカルの通常放送枠。年始特別編成等により変更の可能性あり。放送後topo配信。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "TV",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270131",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.khb-tv.co.jp/khb/iginari/index.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tohokusan-fmfuji-20270131",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-01-31T23:00:00+09:00",
+      "end": "2027-02-01T00:00:00+09:00",
+      "location": "FM FUJI",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "note": "公式1月カレンダー掲載日。通常放送枠23:00から1時間。年始特別編成等により変更の可能性あり。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "status": "confirmed",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "allDay": false,
+      "category": "RADIO",
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270131",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/1",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/ttable.php",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "ebichu-artistspoken-mayama-20270103",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "artistspoken「幼馴染なふたり」",
+      "start": "2027-01-03T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "artistspoken",
+      "note": "真山りか出演。本人公式の個別日程。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/94628/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/94628/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-artistspoken-mayama-20270103"
+    },
+    {
+      "id": "ebichu-artistspoken-mayama-20270110",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "artistspoken「幼馴染なふたり」",
+      "start": "2027-01-10T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "artistspoken",
+      "note": "真山りか出演。本人公式の個別日程。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/94629/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/94629/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-artistspoken-mayama-20270110"
+    },
+    {
+      "id": "ebichu-artistspoken-mayama-20270117",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "artistspoken「幼馴染なふたり」",
+      "start": "2027-01-17T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "artistspoken",
+      "note": "真山りか出演。本人公式の個別日程。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/94630/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/94630/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-artistspoken-mayama-20270117"
+    },
+    {
+      "id": "ebichu-artistspoken-mayama-20270124",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "artistspoken「幼馴染なふたり」",
+      "start": "2027-01-24T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "artistspoken",
+      "note": "真山りか出演。本人公式の個別日程。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/94631/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/94631/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-artistspoken-mayama-20270124"
+    },
+    {
+      "id": "ebichu-artistspoken-mayama-20270131",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "artistspoken「幼馴染なふたり」",
+      "start": "2027-01-31T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "artistspoken",
+      "note": "真山りか出演。本人公式の個別日程。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/94632/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/94632/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-artistspoken-mayama-20270131"
+    },
+    {
+      "id": "ebichu-mbs-nanyanen-20270106",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "MBSラジオ「えびちゅう☆なんやねん！」",
+      "start": "2027-01-06T02:00:00+09:00",
+      "end": "2027-01-06T02:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "MBSラジオ",
+      "note": "公式表記は1月5日26:00。実際の放送日は翌日。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/96671/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/96671/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-mbs-nanyanen-20270106"
+    },
+    {
+      "id": "ebichu-mbs-nanyanen-20270113",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "MBSラジオ「えびちゅう☆なんやねん！」",
+      "start": "2027-01-13T02:00:00+09:00",
+      "end": "2027-01-13T02:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "MBSラジオ",
+      "note": "公式表記は1月12日26:00。実際の放送日は翌日。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/96672/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/96672/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-mbs-nanyanen-20270113"
+    },
+    {
+      "id": "ebichu-mbs-nanyanen-20270120",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "MBSラジオ「えびちゅう☆なんやねん！」",
+      "start": "2027-01-20T02:00:00+09:00",
+      "end": "2027-01-20T02:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "MBSラジオ",
+      "note": "公式表記は1月19日26:00。実際の放送日は翌日。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/96673/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/96673/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-mbs-nanyanen-20270120"
+    },
+    {
+      "id": "ebichu-mbs-nanyanen-20270127",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "MBSラジオ「えびちゅう☆なんやねん！」",
+      "start": "2027-01-27T02:00:00+09:00",
+      "end": "2027-01-27T02:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "MBSラジオ",
+      "note": "公式表記は1月26日26:00。実際の放送日は翌日。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/96674/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/96674/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-mbs-nanyanen-20270127"
+    },
+    {
+      "id": "ebichu-mbs-nanyanen-20270203",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "MBSラジオ「えびちゅう☆なんやねん！」",
+      "start": "2027-02-03T02:00:00+09:00",
+      "end": "2027-02-03T02:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "MBSラジオ",
+      "note": "公式表記は2月2日26:00。実際の放送日は翌日。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/96675/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/96675/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-mbs-nanyanen-20270203"
+    },
+    {
+      "id": "ebichu-joqr-housoubu-20270106",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "文化放送「私立恵比寿中学 放送部」",
+      "start": "2027-01-06T21:00:00+09:00",
+      "end": "2027-01-06T21:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "文化放送",
+      "note": "本人公式個別日程・文化放送の番組枠。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/94576/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/94576/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.joqr.co.jp/qr/program/ebichu",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-joqr-housoubu-20270106"
+    },
+    {
+      "id": "ebichu-joqr-housoubu-20270113",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "文化放送「私立恵比寿中学 放送部」",
+      "start": "2027-01-13T21:00:00+09:00",
+      "end": "2027-01-13T21:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "文化放送",
+      "note": "本人公式個別日程・文化放送の番組枠。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/94577/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/94577/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.joqr.co.jp/qr/program/ebichu",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-joqr-housoubu-20270113"
+    },
+    {
+      "id": "ebichu-joqr-housoubu-20270120",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "文化放送「私立恵比寿中学 放送部」",
+      "start": "2027-01-20T21:00:00+09:00",
+      "end": "2027-01-20T21:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "文化放送",
+      "note": "本人公式個別日程・文化放送の番組枠。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/94578/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/94578/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.joqr.co.jp/qr/program/ebichu",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-joqr-housoubu-20270120"
+    },
+    {
+      "id": "ebichu-joqr-housoubu-20270127",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "文化放送「私立恵比寿中学 放送部」",
+      "start": "2027-01-27T21:00:00+09:00",
+      "end": "2027-01-27T21:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "文化放送",
+      "note": "本人公式個別日程・文化放送の番組枠。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/94579/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/94579/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.joqr.co.jp/qr/program/ebichu",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-joqr-housoubu-20270127"
+    },
+    {
+      "id": "ebichu-joqr-housoubu-20270203",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "文化放送「私立恵比寿中学 放送部」",
+      "start": "2027-02-03T21:00:00+09:00",
+      "end": "2027-02-03T21:30:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "文化放送",
+      "note": "本人公式個別日程・文化放送の番組枠。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/94580/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/94580/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.joqr.co.jp/qr/program/ebichu",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-joqr-housoubu-20270203"
+    },
+    {
+      "id": "ebichu-cbc-korahoyuno-20270107",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "CBCラジオ「小ラ保柚乃」",
+      "start": "2027-01-07T23:10:00+09:00",
+      "end": "2027-01-07T23:20:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "CBCラジオ",
+      "note": "小久保柚乃出演。「推シマシ」内、23:10ごろから10分。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/96212/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/96212/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-cbc-korahoyuno-20270107"
+    },
+    {
+      "id": "ebichu-cbc-korahoyuno-20270114",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "CBCラジオ「小ラ保柚乃」",
+      "start": "2027-01-14T23:10:00+09:00",
+      "end": "2027-01-14T23:20:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "CBCラジオ",
+      "note": "小久保柚乃出演。「推シマシ」内、23:10ごろから10分。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/96213/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/96213/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-cbc-korahoyuno-20270114"
+    },
+    {
+      "id": "ebichu-cbc-korahoyuno-20270121",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "CBCラジオ「小ラ保柚乃」",
+      "start": "2027-01-21T23:10:00+09:00",
+      "end": "2027-01-21T23:20:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "CBCラジオ",
+      "note": "小久保柚乃出演。「推シマシ」内、23:10ごろから10分。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/96214/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/96214/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-cbc-korahoyuno-20270121"
+    },
+    {
+      "id": "ebichu-cbc-korahoyuno-20270128",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "CBCラジオ「小ラ保柚乃」",
+      "start": "2027-01-28T23:10:00+09:00",
+      "end": "2027-01-28T23:20:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "CBCラジオ",
+      "note": "小久保柚乃出演。「推シマシ」内、23:10ごろから10分。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/96215/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/96215/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-cbc-korahoyuno-20270128"
+    },
+    {
+      "id": "ebichu-cbc-korahoyuno-20270204",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "CBCラジオ「小ラ保柚乃」",
+      "start": "2027-02-04T23:10:00+09:00",
+      "end": "2027-02-04T23:20:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "CBCラジオ",
+      "note": "小久保柚乃出演。「推シマシ」内、23:10ごろから10分。",
+      "evidence": "本人公式の個別日程・番組案内に掲載。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/96216/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/96216/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2027-01",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-cbc-korahoyuno-20270204"
+    },
+    {
+      "id": "ebichu-dream-live-20270114-1830",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "安本彩花・仲村悠菜出演「ラブライブ！スクールアイドルミュージカル DREAM LIVE！」夜公演",
+      "start": "2027-01-14T18:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "IMM THEATER",
+      "note": "全席指定7,800円。終演時刻未発表。",
+      "evidence": "本人公式の個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/97212/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97212/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [
+        {
+          "kind": "doors_open",
+          "label": "開場",
+          "at": "2027-01-14T18:00:00+09:00"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-dream-live-20270114-15"
+    },
+    {
+      "id": "ebichu-dream-live-20270115-1430",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "安本彩花・仲村悠菜出演「ラブライブ！スクールアイドルミュージカル DREAM LIVE！」昼公演",
+      "start": "2027-01-15T14:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "IMM THEATER",
+      "note": "全席指定7,800円。終演時刻未発表。",
+      "evidence": "本人公式の個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/97213/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97213/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [
+        {
+          "kind": "doors_open",
+          "label": "開場",
+          "at": "2027-01-15T14:00:00+09:00"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-dream-live-20270114-15"
+    },
+    {
+      "id": "ebichu-dream-live-20270115-1800",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "安本彩花・仲村悠菜出演「ラブライブ！スクールアイドルミュージカル DREAM LIVE！」夜公演",
+      "start": "2027-01-15T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "IMM THEATER",
+      "note": "全席指定7,800円。終演時刻未発表。",
+      "evidence": "本人公式の個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/97213/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97213/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [
+        {
+          "kind": "doors_open",
+          "label": "開場",
+          "at": "2027-01-15T17:30:00+09:00"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-dream-live-20270114-15"
+    },
+    {
+      "id": "ebichu-kokubo-20sweet-20270115",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "小久保柚乃 掲載「20±SWEET 2027 JANUARY」発売",
+      "start": "2027-01-15",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "MEMO",
+      "location": "",
+      "note": "定価2,750円。発売時刻は未発表、地域によって発売日が異なる場合あり。",
+      "evidence": "本人公式の個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/97508/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97508/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://zasshi.tv/products/63829/",
+          "type": "publisher_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-kokubo-20sweet-20270115"
+    },
+    {
+      "id": "ebichu-kokubo-20sweet-signed-postcard-open",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "小久保柚乃「20±SWEET」直筆サイン入りポストカード抽選 対象購入期間 開始",
+      "start": "2026-12-18T17:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "REMIND",
+      "location": "セブンネットショッピング",
+      "note": "対象特典版購入者から抽選5名。出版社公式の対象購入期間。特典在庫次第で早期終了、当落発表未確認。",
+      "evidence": "出版社公式の購入特典案内で期間と対象者を確認。本人公式は雑誌掲載のみ。",
+      "sourceUrl": "https://zasshi.tv/products/63829/",
+      "sources": [
+        {
+          "url": "https://zasshi.tv/products/63829/",
+          "type": "publisher_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97508/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-kokubo-20sweet-signed-postcard"
+    },
+    {
+      "id": "ebichu-kokubo-20sweet-signed-postcard-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "小久保柚乃「20±SWEET」直筆サイン入りポストカード抽選 対象購入期間 締切",
+      "start": "2027-02-15T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "REMIND",
+      "location": "セブンネットショッピング",
+      "note": "対象特典版購入者から抽選5名。出版社公式の対象購入期間。特典在庫次第で早期終了、当落発表未確認。",
+      "evidence": "出版社公式の購入特典案内で期間と対象者を確認。本人公式は雑誌掲載のみ。",
+      "sourceUrl": "https://zasshi.tv/products/63829/",
+      "sources": [
+        {
+          "url": "https://zasshi.tv/products/63829/",
+          "type": "publisher_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97508/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T23:20:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T23:20:00Z",
+      "timings": [],
+      "deadline": "2027-02-15T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-kokubo-20sweet-signed-postcard"
     }
   ],
   "notes": [
