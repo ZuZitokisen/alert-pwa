@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "manual-2026-12-26-nakamura-monaki",
-  "dataGeneratedAt": "2026-12-26T09:19:09Z",
+  "dataVersion": "manual-2026-12-26-ebichu-tour-batten-talk",
+  "dataGeneratedAt": "2026-12-26T13:19:58Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "a14b530f9e400d4073a8655b6d9f6c6a5ad3b19aa65dc5c31c439e93a05cd84d",
+  "inputSha256": "cb82f664bfdb395c65ddbd16fb67346cdd977680bb54922bcd9c6b49dfa94da2",
   "feeds": [
     {
       "id": "tokisen-all",

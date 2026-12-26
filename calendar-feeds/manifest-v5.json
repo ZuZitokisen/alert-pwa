@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "manual-2026-12-26-nakamura-monaki",
-  "dataGeneratedAt": "2026-12-26T09:19:09Z",
+  "dataVersion": "manual-2026-12-26-ebichu-tour-batten-talk",
+  "dataGeneratedAt": "2026-12-26T13:19:58Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "bdf86d0c28d58fd0c839fba962e4b0d8cd69811a25fc1cf3cc33f74b92708f68",
+  "inputSha256": "3672f7f8fed4f7d8bbbb7c37b01c044c072ba6d629311e220b95a5965d5a1ecc",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all.ics",
-      "count": 204,
+      "count": 211,
       "omittedUnknownDate": 0,
-      "sha256": "1f3f039601b761d0f40ba215e222840a210a6af98d1e3239cc0eb05a0c18543a"
+      "sha256": "50e0a8e3876f8ce70bd6f800863a7eeca8fc9865e6856599350ddb9a7e071d27"
     },
     {
       "id": "ebichu-live",
@@ -276,9 +276,9 @@
       "category": "live",
       "label": "私立恵比寿中学 / ライブ・イベント",
       "path": "calendar-feeds/ebichu-live.ics",
-      "count": 58,
+      "count": 63,
       "omittedUnknownDate": 0,
-      "sha256": "6f825b8929a3e6923e6056a19a6ea34ea9545a1614ed2357f846b08eed4ae3db"
+      "sha256": "df9e252067bf087ab69c4c641288b555aebda6ef95107636e520a641b290f96b"
     },
     {
       "id": "ebichu-benefit",
@@ -286,9 +286,9 @@
       "category": "benefit",
       "label": "私立恵比寿中学 / 特典会・応募",
       "path": "calendar-feeds/ebichu-benefit.ics",
-      "count": 74,
+      "count": 76,
       "omittedUnknownDate": 0,
-      "sha256": "3ed5affe265a47c368993116c391a18589258ba48287dbf7a28259f2c86f6388"
+      "sha256": "b6da2d62e18be20090f7f0c9c55d441f258d4dd2a8cd576d1332317da2061f1c"
     },
     {
       "id": "ebichu-media",
