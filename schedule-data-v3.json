@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-details-2026-12-26-orchestra-equipment-sale-gift",
-  "generatedAt": "2026-12-25T22:58:04Z",
+  "version": "official-details-2026-12-26-curry-tv",
+  "generatedAt": "2026-12-26T01:21:03Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -22454,6 +22454,93 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-orchestra-2027"
+    },
+    {
+      "id": "tokisen-suda-kyoumo-curry2-20261228",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "菅田愛貴出演 テレ東「今日もカレーですか？２」",
+      "start": "2026-12-28T13:20:00+09:00",
+      "end": "2026-12-28T14:20:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "テレビ東京系列6局",
+      "note": "軽田もも役で出演。テレビ東京・大阪・愛知・せとうち・北海道・TVQ九州放送。TVerでリアルタイム配信、TVer・ネットもテレ東・Leminoで見逃し配信予定。放送後にU-NEXT・Prime Videoで順次見放題配信。正確な配信開始・期限は未発表。https://tver.jp/series/srw2ccj769",
+      "evidence": "本人公式の放送日・出演、放送局公式の放送局と配信案内を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1138799",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1138799",
+          "type": "artist_official",
+          "checkedAt": "2026-12-26T01:21:03Z"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/kyoumo_currydesuka2/intro/",
+          "type": "broadcaster",
+          "checkedAt": "2026-12-26T01:21:03Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T01:21:03Z",
+      "timings": [
+        {
+          "label": "放送開始",
+          "kind": "broadcast_start",
+          "at": "2026-12-28T13:20:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "放送終了",
+          "kind": "broadcast_end",
+          "at": "2026-12-28T14:20:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-suda-kyoumo-curry2-20261228"
+    },
+    {
+      "id": "tokisen-suda-kyoumo-curry1-aichi-repeat-20261227",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "菅田愛貴出演「今日もカレーですか？」第1弾 再放送",
+      "start": "2026-12-27T03:15:00+09:00",
+      "end": "2026-12-27T04:15:00+09:00",
+      "allDay": false,
+      "status": "possible",
+      "category": "TV",
+      "location": "テレビ愛知",
+      "note": "12/26深夜27:15〜28:15。第2弾に先駆けた前作の再放送。本人公式の個別再放送日時は未確認。",
+      "evidence": "放送局公式の前作再放送案内で確認。",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/kyoumo_currydesuka2/intro/",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/kyoumo_currydesuka2/intro/",
+          "type": "broadcaster",
+          "checkedAt": "2026-12-26T01:21:03Z"
+        }
+      ],
+      "checkedAt": "2026-12-26T01:21:03Z",
+      "timings": [
+        {
+          "label": "放送開始",
+          "kind": "broadcast_start",
+          "at": "2026-12-27T03:15:00+09:00",
+          "status": "possible"
+        },
+        {
+          "label": "放送終了",
+          "kind": "broadcast_end",
+          "at": "2026-12-27T04:15:00+09:00",
+          "status": "possible"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-suda-kyoumo-curry1-aichi-repeat-20261227"
     }
   ],
   "notes": [
