@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-27T06:38:26.178Z",
-  "dataGeneratedAt": "2026-12-27T06:38:26.178Z",
-  "inputSha256": "55843ae381362c2bb0d484dc4ad4b747114cbee4057cf49548e4cd2d4bf7b612",
+  "dataVersion": "curated-2026-12-27T09:13:22.335Z",
+  "dataGeneratedAt": "2026-12-27T09:13:22.335Z",
+  "inputSha256": "e564005512edd50cf54cfd6ffbdcbe2b7201676a4a89fc29c1b6cccd2ba380ab",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -19000,21 +19000,21 @@
         "id": "straightangeli-hourly-official-item-1412",
         "category": "media",
         "title": "日本テレビ「花ざかりの君たちへ」第5話放送",
-        "start": "2027-01-16",
+        "start": "2027-01-16T14:30:00+09:00",
         "end": null,
         "allDay": false,
         "location": "",
-        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "publicNote": "大山蒼生・相羽星良出演。放送開始14:30、終了時刻は未発表。\n本人公式個別スケジュールに出演者・放送開始日時の記載あり。",
         "status": "confirmed",
         "sourceUrls": [
           "https://straight-angeli.com/schedule/item-1412/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-27T06:38:26.178Z",
-      "modified": "2026-12-27T06:38:26.178Z",
+      "modified": "2026-12-27T09:13:22.335Z",
       "lastTiming": {
-        "start": "2027-01-16",
+        "start": "2027-01-16T14:30:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -36795,5 +36795,5 @@
       ]
     }
   ],
-  "integritySha256": "7ea0c9fc28b3e7ff156ba47985dbfe77c902e4e5b625fe08b117357b67438325"
+  "integritySha256": "54f6fa778686d458190c8c8b517a6efb153237c0b6c41756ddeec510597bf659"
 }
