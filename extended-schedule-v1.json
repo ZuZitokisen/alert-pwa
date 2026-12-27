@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T07:15:00Z",
+  "generatedAt": "2026-12-27T11:18:50.996Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6722,6 +6722,19 @@
       "note": "出演時刻の詳細未発表。番組公式：https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/15338_202612311600.html",
       "sourceUrl": "https://monaki.jp/news/detail/100852",
       "checkedAt": "2026-12-26T15:20:26Z"
+    },
+    {
+      "id": "monaki-singula-20261229",
+      "artistId": "monaki",
+      "title": "フジテレビ AI実験バラエティ「シンギュラ」おヨネ出演",
+      "start": "2026-12-29T23:00:00+09:00",
+      "end": "2026-12-30T00:00:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "フジテレビ",
+      "note": "おヨネ出演。番組公式 https://www.fujitv.co.jp/singula/index.html 。見逃し配信は未確認。",
+      "sourceUrl": "https://monaki.jp/news/detail/100894",
+      "checkedAt": "2026-12-27T11:18:50.996Z"
     }
   ]
 }
