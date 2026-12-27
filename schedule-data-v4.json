@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "curated-2026-12-27T09:13:22.335Z",
-  "generatedAt": "2026-12-27T09:13:22.335Z",
+  "version": "curated-2026-12-27T11:18:50.996Z",
+  "generatedAt": "2026-12-27T11:18:50.996Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -27152,24 +27152,29 @@
       "id": "oneloveoneheart-5th-album-umeda-sign-20270109",
       "source": "curated-calendar",
       "artistId": "oneloveoneheart",
-      "title": "5th ALBUMリリースイベント（サイン会のみ）",
-      "start": "2027-01-09",
-      "end": null,
+      "title": "「愛の証明」ポストカードお渡し会 第1部",
+      "start": "2027-01-09T14:30:00+09:00",
+      "end": "2027-01-09T16:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
-      "category": "EVENT",
-      "location": "大阪府・ヨドバシ梅田",
-      "note": "公式イベントスケジュール12/27更新。サイン会のみ。開催時刻・参加条件は個別詳細未発表。",
-      "evidence": "本人公式イベントスケジュールに日付・会場・サイン会のみと明記。",
-      "sourceUrl": "https://oneloveoneheart.jp/news/news-7226/",
+      "category": "BENEFIT",
+      "location": "ヨドバシカメラマルチメディア梅田 B2イベントホール",
+      "note": "相原・洸瑛・飯塚・矢嶋。対象商品販売10:00、4,000円購入につきメンバー別参加券1枚。参加券記載の集合時刻に集合。列が途切れ次第終了、進行により前後あり。ゴールドポイントカード必須。",
+      "evidence": "本人公式個別告知にポストカードお渡し会・各部日時・会場・販売開始を明記。",
+      "sourceUrl": "https://oneloveoneheart.jp/news/news-7625/",
       "sources": [
         {
           "url": "https://oneloveoneheart.jp/news/news-7226/",
           "type": "artist_official",
           "checkedAt": "2026-12-27T03:16:00Z"
+        },
+        {
+          "url": "https://oneloveoneheart.jp/news/news-7625/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-27T11:18:50.996Z"
         }
       ],
-      "checkedAt": "2026-12-27T03:16:00Z",
+      "checkedAt": "2026-12-27T11:18:50.996Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -27203,6 +27208,72 @@
       "revision": 1,
       "present": true,
       "groupId": "straightangeli-hourly-official-item-1412"
+    },
+    {
+      "id": "oneloveoneheart-5th-album-umeda-postcard-20270109-part2",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "「愛の証明」ポストカードお渡し会 第2部",
+      "start": "2027-01-09T16:30:00+09:00",
+      "end": "2027-01-09T18:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "ヨドバシカメラマルチメディア梅田 B2イベントホール",
+      "note": "久昌・笹原・イーチ・佐々木・藤咲。対象商品販売10:00、4,000円購入につきメンバー別参加券1枚。参加券記載の集合時刻に集合。列が途切れ次第終了、進行により前後あり。ゴールドポイントカード必須。",
+      "evidence": "本人公式個別告知にポストカードお渡し会・各部日時・会場・販売開始を明記。",
+      "sourceUrl": "https://oneloveoneheart.jp/news/news-7625/",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.jp/news/news-7226/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-27T03:16:00Z"
+        },
+        {
+          "url": "https://oneloveoneheart.jp/news/news-7625/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-27T11:18:50.996Z"
+        }
+      ],
+      "checkedAt": "2026-12-27T11:18:50.996Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-5th-album-umeda-sign-20270109"
+    },
+    {
+      "id": "oneloveoneheart-5th-album-umeda-postcard-20270109-sale-open",
+      "source": "curated-calendar",
+      "artistId": "oneloveoneheart",
+      "title": "「愛の証明」ポストカードお渡し会 当日対象商品販売開始",
+      "start": "2027-01-09T10:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "ヨドバシカメラマルチメディア梅田 B2イベントホール",
+      "note": "対象商品4,000円購入につきメンバー別参加券1枚。参加券はなくなり次第終了。購入上限は販売開始までに案内予定。ヨドバシゴールドポイントカード必須。",
+      "evidence": "本人公式個別告知にポストカードお渡し会・各部日時・会場・販売開始を明記。",
+      "sourceUrl": "https://oneloveoneheart.jp/news/news-7625/",
+      "sources": [
+        {
+          "url": "https://oneloveoneheart.jp/news/news-7226/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-27T03:16:00Z"
+        },
+        {
+          "url": "https://oneloveoneheart.jp/news/news-7625/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-27T11:18:50.996Z"
+        }
+      ],
+      "checkedAt": "2026-12-27T11:18:50.996Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "oneloveoneheart-5th-album-umeda-sign-20270109"
     }
   ],
   "notes": [

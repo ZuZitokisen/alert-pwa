@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "curated-2026-12-27T09:13:22.335Z",
-  "dataGeneratedAt": "2026-12-27T09:13:22.335Z",
-  "inputSha256": "e564005512edd50cf54cfd6ffbdcbe2b7201676a4a89fc29c1b6cccd2ba380ab",
+  "dataVersion": "curated-2026-12-27T11:18:50.996Z",
+  "dataGeneratedAt": "2026-12-27T11:18:50.996Z",
+  "inputSha256": "2ccae4648782df63163f2657a5d2d5d8e3fce71fcbe88814594a4599e626c001",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -12296,34 +12296,105 @@
       ]
     },
     {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-5th-album-umeda-postcard-20270109-part2\"]",
+      "uid": "public-v1-1ce3045d2737c58ebcca722c40e12344994573418aa12c549f89ade40ddc96e9@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-5th-album-umeda-postcard-20270109-part2",
+        "category": "benefit",
+        "title": "「愛の証明」ポストカードお渡し会 第2部",
+        "start": "2027-01-09T16:30:00+09:00",
+        "end": "2027-01-09T18:00:00+09:00",
+        "allDay": false,
+        "location": "ヨドバシカメラマルチメディア梅田 B2イベントホール",
+        "publicNote": "久昌・笹原・イーチ・佐々木・藤咲。対象商品販売10:00、4,000円購入につきメンバー別参加券1枚。参加券記載の集合時刻に集合。列が途切れ次第終了、進行により前後あり。ゴールドポイントカード必須。\n本人公式個別告知にポストカードお渡し会・各部日時・会場・販売開始を明記。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7226/",
+          "https://oneloveoneheart.jp/news/news-7625/"
+        ],
+        "sourceUrl": "https://oneloveoneheart.jp/news/news-7625/"
+      },
+      "sequence": 0,
+      "created": "2026-12-27T11:18:50.996Z",
+      "modified": "2026-12-27T11:18:50.996Z",
+      "lastTiming": {
+        "start": "2027-01-09T16:30:00+09:00",
+        "end": "2027-01-09T18:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-benefit"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-5th-album-umeda-postcard-20270109-sale-open\"]",
+      "uid": "public-v1-d180bab71e235f50aa1e281209ee76af4ef12c73eed13083beb3eb48ca57bb6f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-5th-album-umeda-postcard-20270109-sale-open",
+        "category": "benefit",
+        "title": "「愛の証明」ポストカードお渡し会 当日対象商品販売開始",
+        "start": "2027-01-09T10:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ヨドバシカメラマルチメディア梅田 B2イベントホール",
+        "publicNote": "対象商品4,000円購入につきメンバー別参加券1枚。参加券はなくなり次第終了。購入上限は販売開始までに案内予定。ヨドバシゴールドポイントカード必須。\n本人公式個別告知にポストカードお渡し会・各部日時・会場・販売開始を明記。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7226/",
+          "https://oneloveoneheart.jp/news/news-7625/"
+        ],
+        "sourceUrl": "https://oneloveoneheart.jp/news/news-7625/"
+      },
+      "sequence": 0,
+      "created": "2026-12-27T11:18:50.996Z",
+      "modified": "2026-12-27T11:18:50.996Z",
+      "lastTiming": {
+        "start": "2027-01-09T10:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-benefit"
+      ]
+    },
+    {
       "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-5th-album-umeda-sign-20270109\"]",
       "uid": "public-v1-6658aa5851bfb190c6f13c69197eccd0c64f093e644a856049cbb0269084bad9@alert-pwa.zuzitokisen.github.io",
       "event": {
         "artistId": "oneloveoneheart",
         "source": "curated-calendar",
         "id": "oneloveoneheart-5th-album-umeda-sign-20270109",
-        "category": "live",
-        "title": "5th ALBUMリリースイベント（サイン会のみ）",
-        "start": "2027-01-09",
-        "end": null,
+        "category": "benefit",
+        "title": "「愛の証明」ポストカードお渡し会 第1部",
+        "start": "2027-01-09T14:30:00+09:00",
+        "end": "2027-01-09T16:00:00+09:00",
         "allDay": false,
-        "location": "大阪府・ヨドバシ梅田",
-        "publicNote": "公式イベントスケジュール12/27更新。サイン会のみ。開催時刻・参加条件は個別詳細未発表。\n本人公式イベントスケジュールに日付・会場・サイン会のみと明記。",
+        "location": "ヨドバシカメラマルチメディア梅田 B2イベントホール",
+        "publicNote": "相原・洸瑛・飯塚・矢嶋。対象商品販売10:00、4,000円購入につきメンバー別参加券1枚。参加券記載の集合時刻に集合。列が途切れ次第終了、進行により前後あり。ゴールドポイントカード必須。\n本人公式個別告知にポストカードお渡し会・各部日時・会場・販売開始を明記。",
         "status": "confirmed",
         "sourceUrls": [
-          "https://oneloveoneheart.jp/news/news-7226/"
-        ]
+          "https://oneloveoneheart.jp/news/news-7226/",
+          "https://oneloveoneheart.jp/news/news-7625/"
+        ],
+        "sourceUrl": "https://oneloveoneheart.jp/news/news-7625/"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-27T03:16:00Z",
-      "modified": "2026-12-27T03:16:00Z",
+      "modified": "2026-12-27T11:18:50.996Z",
       "lastTiming": {
-        "start": "2027-01-09",
-        "end": null,
+        "start": "2027-01-09T14:30:00+09:00",
+        "end": "2027-01-09T16:00:00+09:00",
         "allDay": false
       },
       "memberships": [
         "oneloveoneheart-all",
+        "oneloveoneheart-benefit",
         "oneloveoneheart-live"
       ]
     },
@@ -36795,5 +36866,5 @@
       ]
     }
   ],
-  "integritySha256": "54f6fa778686d458190c8c8b517a6efb153237c0b6c41756ddeec510597bf659"
+  "integritySha256": "ee9ee0cc72b790f23fd2a14964d3043bc6ecc2f9229fda86e99c47b6ee61e89f"
 }
