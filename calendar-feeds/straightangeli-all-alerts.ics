@@ -949,23 +949,30 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-bb0c5b54c819e5af0d32197fbb47a3e64364351b4409dc58e94fb38e6883d
  5dd@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261227T063826Z
+DTSTAMP:20261227T091322Z
 CREATED:20261227T063826Z
-LAST-MODIFIED:20261227T063826Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270116
-SUMMARY:日本テレビ「花ざかりの君たちへ」第5話放送（時
- 刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n本人公式スケジュールの日付を確認。開始・終了時
- 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
- 細のイベント日付属性・見出し・カテゴリ。公開日を
- 開催日として使用していません。\nhttps://straight-angeli.com
- /schedule/item-1412/
+LAST-MODIFIED:20261227T091322Z
+SEQUENCE:1
+DTSTART:20270116T053000Z
+SUMMARY:日本テレビ「花ざかりの君たちへ」第5話放送
+DESCRIPTION:大山蒼生・相羽星良出演。放送開始14:30、終了
+ 時刻は未発表。\n本人公式個別スケジュールに出演者・
+ 放送開始日時の記載あり。\nhttps://straight-angeli.com/schedule
+ /item-1412/
 LOCATION:
 URL:https://straight-angeli.com/schedule/item-1412/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H30M
+DESCRIPTION:日本テレビ「花ざかりの君たちへ」第5話放送
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:日本テレビ「花ざかりの君たちへ」第5話放送
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-b2fd06c612f6aff9de289b4d0a47f31c7e250e24d7073e4b35b673e60cfd9
