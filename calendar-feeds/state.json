@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "manual-2026-12-27-jan-monthly",
-  "dataGeneratedAt": "2026-12-26T23:20:00Z",
-  "inputSha256": "fc6d4e181d41e028e110afba1bae40bc0a062331288af641ff406cc8b1717fab",
+  "dataVersion": "manual-2026-12-27-loveone-umeda",
+  "dataGeneratedAt": "2026-12-27T03:16:00Z",
+  "inputSha256": "ce389ceddac231f4ffdf91d8f67ae41c8a42ad6280a9ea7ed2970532c68860b0",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -12293,6 +12293,38 @@
       "memberships": [
         "ebichu-all",
         "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-5th-album-umeda-sign-20270109\"]",
+      "uid": "public-v1-6658aa5851bfb190c6f13c69197eccd0c64f093e644a856049cbb0269084bad9@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-5th-album-umeda-sign-20270109",
+        "category": "live",
+        "title": "5th ALBUMリリースイベント（サイン会のみ）",
+        "start": "2027-01-09",
+        "end": null,
+        "allDay": false,
+        "location": "大阪府・ヨドバシ梅田",
+        "publicNote": "公式イベントスケジュール12/27更新。サイン会のみ。開催時刻・参加条件は個別詳細未発表。\n本人公式イベントスケジュールに日付・会場・サイン会のみと明記。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7226/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-27T03:16:00Z",
+      "modified": "2026-12-27T03:16:00Z",
+      "lastTiming": {
+        "start": "2027-01-09",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
       ]
     },
     {
@@ -36731,5 +36763,5 @@
       ]
     }
   ],
-  "integritySha256": "feb19590349e80bf198aaeef929c42748310d3fc9e8c9c7fe18a0e04184b4794"
+  "integritySha256": "9d4feb8a762d856e5c0e09ef61ac89f1e539f867b3bfd9894abe975ecad99058"
 }

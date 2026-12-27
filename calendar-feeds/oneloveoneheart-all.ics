@@ -4,6 +4,26 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:ONE LOVE ONE HEART / 全予定
 BEGIN:VEVENT
+UID:public-v1-6658aa5851bfb190c6f13c69197eccd0c64f093e644a856049cbb0269084b
+ ad9@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261227T031600Z
+CREATED:20261227T031600Z
+LAST-MODIFIED:20261227T031600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270109
+SUMMARY:5th ALBUMリリースイベント（サイン会のみ）（時刻
+ 未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式イベントスケジュール12/27更新。サイン会のみ
+ 。開催時刻・参加条件は個別詳細未発表。\n本人公式イ
+ ベントスケジュールに日付・会場・サイン会のみと明
+ 記。\nhttps://oneloveoneheart.jp/news/news-7226/
+LOCATION:大阪府・ヨドバシ梅田
+URL:https://oneloveoneheart.jp/news/news-7226/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-81b883471fcbead81549f0cc88e9701a26ac2621b3a328aaf110e98042bb9
  71f@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261118T062010Z
