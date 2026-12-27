@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T11:18:50.996Z",
+  "generatedAt": "2026-12-27T13:20:20Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6735,6 +6735,19 @@
       "note": "おヨネ出演。番組公式 https://www.fujitv.co.jp/singula/index.html 。見逃し配信は未確認。",
       "sourceUrl": "https://monaki.jp/news/detail/100894",
       "checkedAt": "2026-12-27T11:18:50.996Z"
+    },
+    {
+      "id": "monaki-tbs-radio-press-20261225",
+      "artistId": "monaki",
+      "title": "TBSラジオプレス 2027年1・2・3月号 表紙・インタビュー",
+      "start": "2026-12-25",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "",
+      "note": "発行日12/25（TBSラジオ公式案内）。モナキ公式12/27発表、純烈と表紙を担当・インタビュー掲載。全国のTBSラジオfam店舗、赤坂ブランチパーク店ほかで無料配布、郵送対応あり。配布の在庫・終了日・時刻は未確認。詳細 https://www.tbsradio.jp/articles/115284/",
+      "sourceUrl": "https://monaki.jp/news/detail/100898",
+      "checkedAt": "2026-12-27T13:20:20Z"
     }
   ]
 }
