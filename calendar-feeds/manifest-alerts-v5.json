@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "curated-2026-12-27T09:13:22.335Z",
-  "dataGeneratedAt": "2026-12-27T09:13:22.335Z",
+  "dataVersion": "curated-2026-12-27T11:18:50.996Z",
+  "dataGeneratedAt": "2026-12-27T11:18:50.996Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "8b3bcd76efe0296beaf90134474f82351cef75f854488228e7e1857c0a541e7b",
+  "inputSha256": "e0c88c41b5b1719070459b49324d40764c3f3e94cd1fc276440ae4cc2946268a",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
-      "count": 69,
+      "count": 71,
       "omittedUnknownDate": 0,
-      "sha256": "a510ca22a3be7bc59c3569bf3affda0b422c4efcd673b397af342ac7c6274e1d"
+      "sha256": "c7103b58270d7e3b091bf3050a72830da5de7bfc52a1954f96ccb4192e408d4a"
     },
     {
       "id": "oneloveoneheart-live",
@@ -178,7 +178,7 @@
       "path": "calendar-feeds/oneloveoneheart-live-alerts.ics",
       "count": 18,
       "omittedUnknownDate": 0,
-      "sha256": "1be665fec2efb5829faf442e4b6232f32714258bfe01f689b15b1552e0922ada"
+      "sha256": "6fa27880664372e6bec8da1db129d930a29fbeb0837c75b1471d08822d6cd638"
     },
     {
       "id": "oneloveoneheart-benefit",
@@ -186,9 +186,9 @@
       "category": "benefit",
       "label": "ONE LOVE ONE HEART / 特典会・応募",
       "path": "calendar-feeds/oneloveoneheart-benefit-alerts.ics",
-      "count": 22,
+      "count": 25,
       "omittedUnknownDate": 0,
-      "sha256": "bfc3bf69769b92f95d179896e1e61b50e8003bb5ff5f513d6fe8497bd6b1341d"
+      "sha256": "810f26aa7e15c134fafb81f1c7bcd57c5da28d0059b4634f5dd43eb66482eb8d"
     },
     {
       "id": "oneloveoneheart-media",

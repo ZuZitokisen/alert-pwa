@@ -7,21 +7,26 @@ X-WR-CALNAME:ONE LOVE ONE HEART / ライブ・イベント（通知あり
 BEGIN:VEVENT
 UID:public-v1-6658aa5851bfb190c6f13c69197eccd0c64f093e644a856049cbb0269084b
  ad9@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261227T031600Z
+DTSTAMP:20261227T111850Z
 CREATED:20261227T031600Z
-LAST-MODIFIED:20261227T031600Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270109
-SUMMARY:5th ALBUMリリースイベント（サイン会のみ）（時刻
- 未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n公式イベントスケジュール12/27更新。サイン会のみ
- 。開催時刻・参加条件は個別詳細未発表。\n本人公式イ
- ベントスケジュールに日付・会場・サイン会のみと明
- 記。\nhttps://oneloveoneheart.jp/news/news-7226/
-LOCATION:大阪府・ヨドバシ梅田
-URL:https://oneloveoneheart.jp/news/news-7226/
-STATUS:CONFIRMED
+LAST-MODIFIED:20261227T111850Z
+SEQUENCE:1
+DTSTART:20270109T053000Z
+DTEND:20270109T070000Z
+SUMMARY:「愛の証明」ポストカードお渡し会 第1部（旧掲
+ 載取り下げ）
+DESCRIPTION:区分変更のためこの購読から取り下げ。予定自
+ 体の中止ではありません。\n相原・洸瑛・飯塚・矢嶋。
+ 対象商品販売10:00、4\,000円購入につきメンバー別参加券
+ 1枚。参加券記載の集合時刻に集合。列が途切れ次第終
+ 了、進行により前後あり。ゴールドポイントカード必
+ 須。\n本人公式個別告知にポストカードお渡し会・各部
+ 日時・会場・販売開始を明記。\nhttps://oneloveoneheart.jp/new
+ s/news-7226/\nhttps://oneloveoneheart.jp/news/news-7625/
+LOCATION:ヨドバシカメラマルチメディア梅田 B2イベントホ
+ ール
+URL:https://oneloveoneheart.jp/news/news-7625/
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
