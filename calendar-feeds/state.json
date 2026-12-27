@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "manual-2026-12-27-loveone-umeda",
-  "dataGeneratedAt": "2026-12-27T03:16:00Z",
-  "inputSha256": "ce389ceddac231f4ffdf91d8f67ae41c8a42ad6280a9ea7ed2970532c68860b0",
+  "dataVersion": "hourly-2026-12-27T06:38:26.178Z",
+  "dataGeneratedAt": "2026-12-27T06:38:26.178Z",
+  "inputSha256": "55843ae381362c2bb0d484dc4ad4b747114cbee4057cf49548e4cd2d4bf7b612",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -18992,6 +18992,38 @@
       ]
     },
     {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-hourly-official-item-1412\"]",
+      "uid": "public-v1-bb0c5b54c819e5af0d32197fbb47a3e64364351b4409dc58e94fb38e6883d5dd@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-hourly-official-item-1412",
+        "category": "media",
+        "title": "日本テレビ「花ざかりの君たちへ」第5話放送",
+        "start": "2027-01-16",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://straight-angeli.com/schedule/item-1412/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-27T06:38:26.178Z",
+      "modified": "2026-12-27T06:38:26.178Z",
+      "lastTiming": {
+        "start": "2027-01-16",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-media"
+      ]
+    },
+    {
       "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-medaka-s2-premiere-stream\"]",
       "uid": "public-v1-b2fd06c612f6aff9de289b4d0a47f31c7e250e24d7073e4b35b673e60cfd94bb@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -36763,5 +36795,5 @@
       ]
     }
   ],
-  "integritySha256": "9d4feb8a762d856e5c0e09ef61ac89f1e539f867b3bfd9894abe975ecad99058"
+  "integritySha256": "7ea0c9fc28b3e7ff156ba47985dbfe77c902e4e5b625fe08b117357b67438325"
 }

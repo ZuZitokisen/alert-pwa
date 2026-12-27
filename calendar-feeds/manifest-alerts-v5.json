@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "manual-2026-12-27-loveone-umeda",
-  "dataGeneratedAt": "2026-12-27T03:16:00Z",
+  "dataVersion": "hourly-2026-12-27T06:38:26.178Z",
+  "dataGeneratedAt": "2026-12-27T06:38:26.178Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "10ecac896c2995f3b162a05db68c9db939c7733761200d3a2b60a3ab23de6213",
+  "inputSha256": "36758ed9f00bf1e7b3f7a7b8ab52d94ed83c1a1308bf3b6c06e103d5fab5248e",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all-alerts.ics",
-      "count": 59,
+      "count": 60,
       "omittedUnknownDate": 0,
-      "sha256": "cba84644d55fdff59dbac548900e575a77d2445c3f3f730c313ec5531b176987"
+      "sha256": "eacbe84607794368efa70b305e9ef41427e1bee683ecd02d2d0b792e65aa948c"
     },
     {
       "id": "straightangeli-live",
@@ -146,9 +146,9 @@
       "category": "media",
       "label": "Straight Angeli / メディア",
       "path": "calendar-feeds/straightangeli-media-alerts.ics",
-      "count": 29,
+      "count": 30,
       "omittedUnknownDate": 0,
-      "sha256": "fb0ce9744e50b35fc63481516fcf73c9a0d62dc2644a463eb5ab5c3ae5e322d9"
+      "sha256": "0caed51cc4e7e6d9a3a0d36b78ac195005bca60be76a2d0b04298f00264b62c6"
     },
     {
       "id": "straightangeli-other",

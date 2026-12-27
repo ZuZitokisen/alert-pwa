@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "manual-2026-12-27-loveone-umeda",
-  "dataGeneratedAt": "2026-12-27T03:16:00Z",
+  "dataVersion": "hourly-2026-12-27T06:38:26.178Z",
+  "dataGeneratedAt": "2026-12-27T06:38:26.178Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "a6e85996c86eddd036a8856072cbb0008e0eb74522513ec2e3b9f30da5d36f8d",
+  "inputSha256": "673568194735a623ea668c5727a82c61c892c2a772a3e225d62acb0dcbc9e0c7",
   "feeds": [
     {
       "id": "tokisen-all",
