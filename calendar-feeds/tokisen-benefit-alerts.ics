@@ -2478,6 +2478,37 @@ DESCRIPTION:第10回 ももいろ歌合戦 A席追加販売開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-e667fd6e4cb63916a7af93a24d06e8c4d40ecd1b3fa1dbf75b31ab2a7d2d2
+ 657@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T091603Z
+CREATED:20261228T091603Z
+LAST-MODIFIED:20261228T091603Z
+SEQUENCE:0
+DTSTART:20261231T003000Z
+DTEND:20261231T090000Z
+SUMMARY:第10回 ももいろ歌合戦 会場物販
+DESCRIPTION:チケット不要。9:30〜18:00、在庫限り。準備・混
+ 雑により開始時刻が前後する場合あり。現金・対応キ
+ ャッシュレス決済。主催公式の出演者物販一覧に掲載
+ 。商品・価格の詳細は本人公式の案内待ち。\n主催公式
+ の出演者物販一覧・共通販売時間で確認。\nhttps://www.mom
+ oclo.net/momoiroutagassen_10/
+LOCATION:有明アリーナ 外物販テント
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H30M
+DESCRIPTION:第10回 ももいろ歌合戦 会場物販
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 会場物販
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-548f2109f0021600f24d99e3d7ba85ceeae765adb06c5b49a7b1dbddaadd0
  c4b@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261111T093246Z

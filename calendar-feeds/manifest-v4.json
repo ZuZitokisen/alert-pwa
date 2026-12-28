@@ -2,13 +2,13 @@
   "schemaVersion": 4,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "curated-2026-12-28T07:18:27.864Z",
-  "dataGeneratedAt": "2026-12-28T07:18:27.864Z",
+  "dataVersion": "curated-2026-12-28T09:16:03Z",
+  "dataGeneratedAt": "2026-12-28T09:16:03Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "91836fadf3782c0d95791e46786d96e5def106e6bde8f136b6429d46f5981a31",
+  "inputSha256": "0a3c01cddecec36a49174457b6b6bde03363e971565b90545b5581fa3ac69a58",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 376,
+      "count": 377,
       "omittedUnknownDate": 10,
-      "sha256": "5290b9e2355a13f383c2fffdd184ebb2fe71450a088bc54201636cbba3ba1116"
+      "sha256": "778c55833fc5e3219da7681fc1a1b13251d6734b1352747132d95c3014c41e0e"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit.ics",
-      "count": 186,
+      "count": 187,
       "omittedUnknownDate": 5,
-      "sha256": "6a2af1d68ff1d17ddb6c89b0976f38422f0fbb93730a2b403a70f15abfe53c30"
+      "sha256": "930378ad443272e572fe0634c87cb0ab148fbcfd6eb3cfb5b70daca87f7d9470"
     },
     {
       "id": "tokisen-media",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all.ics",
-      "count": 105,
+      "count": 106,
       "omittedUnknownDate": 0,
-      "sha256": "a7dc64781646b6c635a92042bc935cb0f5d07f3a1872f42190112f85268105f3"
+      "sha256": "b36de763c066cb8dbb48b40c40b7459f267c09eeab405d7a92c780b07bacb02c"
     },
     {
       "id": "re-ge-live",
@@ -86,9 +86,9 @@
       "category": "benefit",
       "label": "RE-GE / 特典会・応募",
       "path": "calendar-feeds/re-ge-benefit.ics",
-      "count": 60,
+      "count": 61,
       "omittedUnknownDate": 0,
-      "sha256": "21d01da9ea962d4f0db9e6f2175881690c59b7b63349c0bd615f200422ef5914"
+      "sha256": "28ccca3fc1df5082d1999c629901648f5ecfd6bcb08e644d41492bafeeb70fa8"
     },
     {
       "id": "re-ge-media",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all.ics",
-      "count": 62,
+      "count": 63,
       "omittedUnknownDate": 0,
-      "sha256": "8b9c233ee1b6ea0be4ad027440aac8b211b8212bf0b387c6a2ed24aa98e92073"
+      "sha256": "c402ae81b42f32be4a253daa7407a53b54cbd908456315799ea07a986484f4d3"
     },
     {
       "id": "straightangeli-live",
@@ -136,9 +136,9 @@
       "category": "benefit",
       "label": "Straight Angeli / 特典会・応募",
       "path": "calendar-feeds/straightangeli-benefit.ics",
-      "count": 20,
+      "count": 21,
       "omittedUnknownDate": 0,
-      "sha256": "af78a1162350cbb79c212d62b984758d1e5baff90e7da0010f528d8c74f4c988"
+      "sha256": "3b7bef7a4eeba81059cd1d72584b9120c27988fd06ff2dfd001b37a3e86ab1c6"
     },
     {
       "id": "straightangeli-media",
@@ -166,9 +166,9 @@
       "category": "all",
       "label": "ONE LOVE ONE HEART / 全予定",
       "path": "calendar-feeds/oneloveoneheart-all.ics",
-      "count": 73,
+      "count": 74,
       "omittedUnknownDate": 0,
-      "sha256": "c85187557cf8fb673db85f424f1bfad9e6f712ac503c1b85d69ed7882d9c7df9"
+      "sha256": "862c7616555415c7c321314f9003ff6de28cca7bc3c9a0b1b17009d33a44ecea"
     },
     {
       "id": "oneloveoneheart-live",
@@ -186,9 +186,9 @@
       "category": "benefit",
       "label": "ONE LOVE ONE HEART / 特典会・応募",
       "path": "calendar-feeds/oneloveoneheart-benefit.ics",
-      "count": 27,
+      "count": 28,
       "omittedUnknownDate": 0,
-      "sha256": "4e6933786a33bf1189c443df785a6e66c774dcf71a229ed2f4c83465ea0d53d2"
+      "sha256": "3dad0bbfb37600dbc1aad9d7f8bb5cb364d8ae382c43cff87bd34986ea1ee1f5"
     },
     {
       "id": "oneloveoneheart-media",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all.ics",
-      "count": 135,
+      "count": 136,
       "omittedUnknownDate": 0,
-      "sha256": "5db5dc52ea8834f10cb2ab7c001467f99dcb36b600b83eb46296a4b7ae64109d"
+      "sha256": "04b97294d13c7d156df657d743f10c4a346ed04b94531f67add2f5ceae160262"
     },
     {
       "id": "tohokusan-live",
@@ -236,9 +236,9 @@
       "category": "benefit",
       "label": "いぎなり東北産 / 特典会・応募",
       "path": "calendar-feeds/tohokusan-benefit.ics",
-      "count": 46,
+      "count": 47,
       "omittedUnknownDate": 0,
-      "sha256": "04838cb54bedf65a8dfccaa38ee49609bca0268a5f7fd28f4d34a206a8988ed2"
+      "sha256": "684e21212e1fbd80e00d9c3ed4dc51d94dfad26a03e8e9604b488896a6e99d17"
     },
     {
       "id": "tohokusan-media",

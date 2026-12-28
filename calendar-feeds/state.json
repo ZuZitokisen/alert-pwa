@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "curated-2026-12-28T07:18:27.864Z",
-  "dataGeneratedAt": "2026-12-28T07:18:27.864Z",
-  "inputSha256": "5c88c4827d31eb4ad7f066eb6fa9b394109ace1dd9fe3044cb6ecec1400bc6fc",
+  "dataVersion": "curated-2026-12-28T09:16:03Z",
+  "dataGeneratedAt": "2026-12-28T09:16:03Z",
+  "inputSha256": "8c789b1fe875ac5bdc9aa07249f5132a2694028bcd2532af6046468346680eea",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -2692,6 +2692,38 @@
       "lastTiming": {
         "start": "2026-12-24T18:00:00+09:00",
         "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-momoiro-utagassen-20261231-goods\"]",
+      "uid": "public-v1-5b89c66892c054d6a06a37c7b3649351b224714d2ae88485b5a95631fd7251f0@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-momoiro-utagassen-20261231-goods",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 会場物販",
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
+        "allDay": false,
+        "location": "有明アリーナ 外物販テント",
+        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。主催公式の出演者物販一覧に掲載。商品・価格の詳細は本人公式の案内待ち。\n主催公式の出演者物販一覧・共通販売時間で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T09:16:03Z",
+      "modified": "2026-12-28T09:16:03Z",
+      "lastTiming": {
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -10383,6 +10415,38 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-momoiro-utagassen-20261231-goods\"]",
+      "uid": "public-v1-35c22b97d924f0b5500d178be79ba484afba4367dae4b53131eb934827018de4@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-momoiro-utagassen-20261231-goods",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 会場物販",
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
+        "allDay": false,
+        "location": "有明アリーナ 外物販テント",
+        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。主催公式の出演者物販一覧に掲載。商品・価格の詳細は本人公式の案内待ち。\n主催公式の出演者物販一覧・共通販売時間で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T09:16:03Z",
+      "modified": "2026-12-28T09:16:03Z",
+      "lastTiming": {
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-momoiro-utagassen-20261231-live\"]",
       "uid": "public-v1-5ea5e0a5989233240a4b4c2b66ac3db832dee3eda4f70654c80819f55241410c@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -13569,6 +13633,38 @@
       ]
     },
     {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-momoiro-utagassen-20261231-goods\"]",
+      "uid": "public-v1-a1a4e96631f718de261699cbd3d74753196522c6132f392c8069991eea5e31ba@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-momoiro-utagassen-20261231-goods",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 会場物販",
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
+        "allDay": false,
+        "location": "有明アリーナ 外物販テント",
+        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。主催公式の出演者物販一覧に掲載。商品・価格の詳細は本人公式の案内待ち。\n主催公式の出演者物販一覧・共通販売時間で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T09:16:03Z",
+      "modified": "2026-12-28T09:16:03Z",
+      "lastTiming": {
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-benefit"
+      ]
+    },
+    {
       "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-momoiro-utagassen-20261231-live\"]",
       "uid": "public-v1-bc17cc5e07e0217ffa9b0678fb3ee1e165f5c1c74d57615f2cd794753778d648@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -15457,6 +15553,39 @@
       "lastTiming": {
         "start": "2026-12-28T18:00:00+09:00",
         "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-benefit"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-momoiro-utagassen-20261231-goods\"]",
+      "uid": "public-v1-8977e051ec4f240f3bce6199440dd81944c36cc3b6cb63ba62b49dec96506a11@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-momoiro-utagassen-20261231-goods",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 会場物販",
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
+        "allDay": false,
+        "location": "有明アリーナ 外物販テント",
+        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。生写真第7弾・第8弾 各1,000円（税込）。\n主催公式の出演者物販一覧・共通販売時間で確認。RE-GE本人公式12/28告知で商品・価格も確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-898/",
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T09:16:03Z",
+      "modified": "2026-12-28T09:16:03Z",
+      "lastTiming": {
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -19631,6 +19760,38 @@
       ]
     },
     {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-momoiro-utagassen-20261231-goods\"]",
+      "uid": "public-v1-4ebd24af60d28c37e517484169d92312ea847e3eb8ab961ba03e2bf19141d614@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-momoiro-utagassen-20261231-goods",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 会場物販",
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
+        "allDay": false,
+        "location": "有明アリーナ 外物販テント",
+        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。主催公式の出演者物販一覧に掲載。商品・価格の詳細は本人公式の案内待ち。\n主催公式の出演者物販一覧・共通販売時間で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T09:16:03Z",
+      "modified": "2026-12-28T09:16:03Z",
+      "lastTiming": {
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-benefit"
+      ]
+    },
+    {
       "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-momoiro-utagassen-20261231-live\"]",
       "uid": "public-v1-ca56988303a3842a5d3dd3687e490ff21df9938d94e8669fe1860a13fc0433ad@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -23715,6 +23876,38 @@
       "lastTiming": {
         "start": "2026-12-28T18:00:00+09:00",
         "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-momoiro-utagassen-20261231-goods\"]",
+      "uid": "public-v1-f6becefa4c576ddf463ddc27b03e5ffa6e288487ce3a9722d2540bcccce180ca@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-momoiro-utagassen-20261231-goods",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 会場物販",
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
+        "allDay": false,
+        "location": "有明アリーナ 外物販テント",
+        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。主催公式の出演者物販一覧に掲載。商品・価格の詳細は本人公式の案内待ち。\n主催公式の出演者物販一覧・共通販売時間で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T09:16:03Z",
+      "modified": "2026-12-28T09:16:03Z",
+      "lastTiming": {
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -33130,6 +33323,38 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-momoiro-utagassen-20261231-goods\"]",
+      "uid": "public-v1-e667fd6e4cb63916a7af93a24d06e8c4d40ecd1b3fa1dbf75b31ab2a7d2d2657@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-momoiro-utagassen-20261231-goods",
+        "category": "benefit",
+        "title": "第10回 ももいろ歌合戦 会場物販",
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
+        "allDay": false,
+        "location": "有明アリーナ 外物販テント",
+        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。主催公式の出演者物販一覧に掲載。商品・価格の詳細は本人公式の案内待ち。\n主催公式の出演者物販一覧・共通販売時間で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.momoclo.net/momoiroutagassen_10/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T09:16:03Z",
+      "modified": "2026-12-28T09:16:03Z",
+      "lastTiming": {
+        "start": "2026-12-31T09:30:00+09:00",
+        "end": "2026-12-31T18:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-momoiro-utagassen-20261231-live\"]",
       "uid": "public-v1-bd648ce7cfba99a74172547bbcfdb33837e7ce83229b208efa695d0b01861f37@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -37484,5 +37709,5 @@
       ]
     }
   ],
-  "integritySha256": "91dcaa26ae6b252dde0e52ec2137d4686df51c33996c08078b7b3178d1dd641e"
+  "integritySha256": "3ccf9dac383c7b2a273f13d9e2a8fc97238d8894cc70da10b233117f6067806f"
 }
