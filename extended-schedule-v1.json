@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T05:20:02.485Z",
+  "generatedAt": "2026-12-28T07:18:27.864Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6930,6 +6930,19 @@
       "note": "2/22から順次お届け予定、サインボード別送で日程未発表。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/505700416",
       "checkedAt": "2026-12-28T05:20:02.485Z"
+    },
+    {
+      "id": "akb48-arai-sae-biztopi-next-20270111",
+      "artistId": "akb48",
+      "title": "新井彩永 TOKYO FM「#ビジトピNEXT」ゲスト出演",
+      "start": "2027-01-11T13:00:00+09:00",
+      "end": "2027-01-11T14:55:00+09:00",
+      "category": "RADIO",
+      "status": "confirmed",
+      "location": "TOKYO FM",
+      "note": "ホリデースペシャルにゲスト出演。AI・働き方、推し活など。個別出演時刻未発表。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/505719727",
+      "checkedAt": "2026-12-28T07:18:27.864Z"
     }
   ]
 }

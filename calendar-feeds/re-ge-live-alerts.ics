@@ -142,23 +142,34 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-710637e9adbf3f446c367572f35724101d1533311923e1c8c35cec38339b0
  363@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T052002Z
+DTSTAMP:20261228T071827Z
 CREATED:20261218T155839Z
-LAST-MODIFIED:20261228T052002Z
-SEQUENCE:2
-DTSTART:20270119T070000Z
-SUMMARY:『GiRLS POWER LiVE supported by STARIGHT』（かも？）
-DESCRIPTION:RE-GE公式・主催は開場15:00／開演16:00。Straight Ang
- eli公式の開場16:00／開演17:00とは不一致。早い方を暫定
- 表示、要再確認。出演・終演時刻未発表。\n本人公式と
- 主催は一致するが別出演者公式のみ時刻不一致。\nhttps:
- //re-ge.com/news/girls-power-live-supported-by-starlght/\nhttps://re-ge.co
- m/schedule/item-873/\nhttps://straight-angeli.com/news/item-1398/\nhttps:/
- /www1.fmfuji.jp/topics/1568/
+LAST-MODIFIED:20261228T071827Z
+SEQUENCE:3
+DTSTART:20270119T081000Z
+DTEND:20270119T083500Z
+SUMMARY:『GiRLS POWER LiVE supported by STARIGHT』
+DESCRIPTION:12/28発表のタイムテーブルで個別出番を確認。
+ 開場15:00、開演16:00、全体エンディング21:05〜21:10予定。
+ 出演時刻は変更の可能性あり。\n12/28公開のRE-GE公式タ
+ イムテーブルで出演時間を確認。\nhttps://re-ge.com/news/girl
+ s-power-live-supported-by-starlght/\nhttps://re-ge.com/wp-content/uploads/
+ sites/15/2026/12/GiRLS-POWER-LiVE_TT_1228-724x1024.png\nhttps://www1.fmfuj
+ i.jp/topics/1568/
 LOCATION:Zepp DiverCity (TOKYO)
 URL:https://re-ge.com/news/girls-power-live-supported-by-starlght/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT9H10M
+DESCRIPTION:『GiRLS POWER LiVE supported by STARIGHT』
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:『GiRLS POWER LiVE supported by STARIGHT』
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-d288e4ba1a20d55f71e7e98c3db997e179b0fa0f3a96cab18a139e253c0f1
