@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-28T12:32:16.243Z",
-  "dataGeneratedAt": "2026-12-28T12:32:16.243Z",
+  "dataVersion": "curated-2026-12-28T13:21:17Z",
+  "dataGeneratedAt": "2026-12-28T13:21:17Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "eef714c5138d6a19e5a92198e3554482fe660ef76e0a9cf645944a0818055ebe",
+  "inputSha256": "63e680189c17401eb1645d2f4fd9a8543b1b2ed62a4a8e5f09ce67d6391a609e",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -218,7 +218,7 @@
       "path": "calendar-feeds/tohokusan-all.ics",
       "count": 139,
       "omittedUnknownDate": 0,
-      "sha256": "242d2ca5f5bf915b00fcc6c9588e4982f0e75fab0c81476cc14c9bc5b46fbbe3"
+      "sha256": "611b41c98a570dd0cf1fbbb45e4ba1c6d98c0ace87a552b7e2133132e7e55aa8"
     },
     {
       "id": "tohokusan-live",
@@ -238,7 +238,7 @@
       "path": "calendar-feeds/tohokusan-benefit.ics",
       "count": 48,
       "omittedUnknownDate": 0,
-      "sha256": "73dfa0c6f92452019d5711d6f17bc5843cb3535dc7bd7e39cb14b30a1412a48e"
+      "sha256": "92f213354131ef67857c33ab043e331856d34f0fedfafd0d8f85c5082af71a46"
     },
     {
       "id": "tohokusan-media",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all.ics",
-      "count": 144,
+      "count": 147,
       "omittedUnknownDate": 0,
-      "sha256": "0d28359b6d9ebe231c5f7dde86ee4d61fecc145e2e632960070b7d3cf5ce2a9c"
+      "sha256": "d85a45243e4d901caa49c68c7482b5e6f9daf5d146ca441a57ad4a202b0b3441"
     },
     {
       "id": "batten-live",
@@ -326,9 +326,9 @@
       "category": "live",
       "label": "ばってん少女隊 / ライブ・イベント",
       "path": "calendar-feeds/batten-live.ics",
-      "count": 43,
+      "count": 44,
       "omittedUnknownDate": 0,
-      "sha256": "3d7b4d8cee3b4022093f177f53816e4a62f91a02b1c89e78d72b93c5f500664c"
+      "sha256": "42a5ce689e4cd5d321909cd7910c07a38ccda914c5cfb23968f9cf5b8d238e80"
     },
     {
       "id": "batten-benefit",
@@ -336,9 +336,9 @@
       "category": "benefit",
       "label": "ばってん少女隊 / 特典会・応募",
       "path": "calendar-feeds/batten-benefit.ics",
-      "count": 67,
+      "count": 69,
       "omittedUnknownDate": 0,
-      "sha256": "696c9da60e2c4a6304302dc1141ef357f48afa73c5a281a366d9eb0ced6986ae"
+      "sha256": "deb0581fb3eabd8de5bc08ffd66b1e99f5372517b1171d04928b106684495a31"
     },
     {
       "id": "batten-media",

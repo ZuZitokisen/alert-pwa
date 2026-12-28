@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-28T12:32:16.243Z",
-  "dataGeneratedAt": "2026-12-28T12:32:16.243Z",
+  "dataVersion": "curated-2026-12-28T13:21:17Z",
+  "dataGeneratedAt": "2026-12-28T13:21:17Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "ae7b9cc607fc023891392cf780dbcaf5aca7c34c0a3d354f0bc64b4732a369d4",
+  "inputSha256": "0cd26a80f774be3237f4090f57167b8af1090e3b428902047e6c12ea53273a51",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -218,7 +218,7 @@
       "path": "calendar-feeds/tohokusan-all.ics",
       "count": 139,
       "omittedUnknownDate": 0,
-      "sha256": "242d2ca5f5bf915b00fcc6c9588e4982f0e75fab0c81476cc14c9bc5b46fbbe3"
+      "sha256": "611b41c98a570dd0cf1fbbb45e4ba1c6d98c0ace87a552b7e2133132e7e55aa8"
     },
     {
       "id": "tohokusan-live",
@@ -238,7 +238,7 @@
       "path": "calendar-feeds/tohokusan-benefit.ics",
       "count": 48,
       "omittedUnknownDate": 0,
-      "sha256": "73dfa0c6f92452019d5711d6f17bc5843cb3535dc7bd7e39cb14b30a1412a48e"
+      "sha256": "92f213354131ef67857c33ab043e331856d34f0fedfafd0d8f85c5082af71a46"
     },
     {
       "id": "tohokusan-media",
