@@ -904,17 +904,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-5ea5e0a5989233240a4b4c2b66ac3db832dee3eda4f70654c80819f552414
  10c@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261204T072054Z
+DTSTAMP:20261228T052002Z
 CREATED:20261204T072054Z
-LAST-MODIFIED:20261204T072054Z
-SEQUENCE:0
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261231
 SUMMARY:第10回 ももいろ歌合戦（時刻未定）
 DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n開場11:30、開演13:00、終演20:30予定（当初発表より前
- 倒し）。個別出番時刻未発表。\n本人側の公式発表およ
- び主催公式で確認。\nhttps://www.momoclo.net/momoiroutagassen_10/\
- nhttps://www.shiritsuebichu.jp/news/16319/
+ 。\n開場11:30、開演13:00、現地終演20:30予定。セーラーム
+ ーン企画後、アイドルメドレーより前の白組「愛のレ
+ ンタル」を披露予定。その後アイドルメドレー出演。
+ 個別出演時刻未発表。メドレー曲の個人別割当・順番
+ は未発表。\n12/28主催公式の歌唱曲・組み分け・アイド
+ ルメドレー出演者画像、放送時間を確認。出演時刻は
+ 未発表。\nhttps://www.momoclo.net/momoiroutagassen_10/\nhttps://www.mo
+ moclo.net/momoiroutagassen_10/images/IM_1.jpg\nhttps://www.momoclo.net/mom
+ oiroutagassen_10/images/TT.jpg\nhttps://www.shiritsuebichu.jp/news/16319/
 LOCATION:有明アリーナ
 URL:https://www.shiritsuebichu.jp/news/16319/
 STATUS:CONFIRMED
