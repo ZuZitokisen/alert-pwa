@@ -71,6 +71,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-b135554fd620ca766a6bd65ebcf547245c8a5dff4bdc9116df5bf08b47f26
+ c99@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T095443Z
+CREATED:20261228T095443Z
+LAST-MODIFIED:20261228T095443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270109
+SUMMARY:★ONE LOVE ONE HEART 「愛の証明」リリース記念ポスト
+ カードお渡し会＠ヨドバシ梅田（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
+ 場詳細は未確認。一覧内部時刻は管理用の場合がある
+ ため採用していません。\n本人公式FCの一般公開カレン
+ ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
+ alfc.jp/calendars/2027/1\nhttps://oneloveoneheart.officialfc.jp/schedules/
+ 76f37f76-70e7-4fd3-92c7-3e37a77cf7d1
+LOCATION:
+URL:https://oneloveoneheart.officialfc.jp/schedules/76f37f76-70e7-4fd3-92c7
+ -3e37a77cf7d1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-5bbdec08c5824098b72a8012b48b82c077ef6be57a7b6c9a336862dfa5cfc
  877@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261214T154630Z

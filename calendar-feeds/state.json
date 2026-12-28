@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "curated-2026-12-28T09:16:03Z",
-  "dataGeneratedAt": "2026-12-28T09:16:03Z",
-  "inputSha256": "8c789b1fe875ac5bdc9aa07249f5132a2694028bcd2532af6046468346680eea",
+  "dataVersion": "hourly-2026-12-28T09:54:43.571Z",
+  "dataGeneratedAt": "2026-12-28T09:54:43.571Z",
+  "inputSha256": "866f38f92c93508327ea2a9409df15dab1e5fcfaecc0e875c9c6417b89f6f617",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -13190,6 +13190,40 @@
       "memberships": [
         "oneloveoneheart-all",
         "oneloveoneheart-media"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-hourly-fc-76f37f76-70e7-4fd3-92c7-3e37a77cf7d1\"]",
+      "uid": "public-v1-b135554fd620ca766a6bd65ebcf547245c8a5dff4bdc9116df5bf08b47f26c99@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-hourly-fc-76f37f76-70e7-4fd3-92c7-3e37a77cf7d1",
+        "category": "live",
+        "title": "★ONE LOVE ONE HEART 「愛の証明」リリース記念ポストカードお渡し会＠ヨドバシ梅田",
+        "start": "2027-01-09",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。\n本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.officialfc.jp/calendars/2027/1",
+          "https://oneloveoneheart.officialfc.jp/schedules/76f37f76-70e7-4fd3-92c7-3e37a77cf7d1"
+        ],
+        "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/76f37f76-70e7-4fd3-92c7-3e37a77cf7d1"
+      },
+      "sequence": 0,
+      "created": "2026-12-28T09:54:43.571Z",
+      "modified": "2026-12-28T09:54:43.571Z",
+      "lastTiming": {
+        "start": "2027-01-09",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
       ]
     },
     {
@@ -37709,5 +37743,5 @@
       ]
     }
   ],
-  "integritySha256": "3ccf9dac383c7b2a273f13d9e2a8fc97238d8894cc70da10b233117f6067806f"
+  "integritySha256": "e387e1373b7a23b3eefa6d23e10dcb1e5d9293fb7cf887ae3c70cee8826b3256"
 }
