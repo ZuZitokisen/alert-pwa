@@ -1690,6 +1690,25 @@ DESCRIPTION:「なかよしになろ なにしよかな」ストリーミ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-ae688659435d631623d1c2d536e9eedcda1bf590249ad7b720502bc3ec2fd
+ a1f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 チケ
+ ット発売予定（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n1/19発売予定。時刻・受付方式・料金・締切・購入
+ 先は未発表。\n本人公式の告知で確認。\nhttps://www.shirits
+ uebichu.jp/news/16357/
+LOCATION:
+URL:https://www.shiritsuebichu.jp/news/16357/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-01ad0a2e7a17610d39705ab4eb9503e388031db7b5f41662137e2edf01518
  ed4@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261226T131958Z

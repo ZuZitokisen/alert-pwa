@@ -761,6 +761,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-36982ba25e7a74a46b99115da99f8263da6d90e1d972c30779f84e96038e3
+ b42@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 チケ
+ ット発売予定（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n1/19発売予定。時刻・受付方式・料金・締切・購入
+ 先は未発表。\n本人公式の告知で確認。\nhttps://madeintohok
+ u.com/contents/1143406
+LOCATION:
+URL:https://madeintohoku.com/contents/1143406
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-ddce10bc5d41f98ed58dee978a0bedcc388943d64adf9d4a65df1b8cf1430
  834@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261221T111450Z
