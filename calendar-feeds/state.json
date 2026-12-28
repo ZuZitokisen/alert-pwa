@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "curated-2026-12-28T01:15:21.959Z",
-  "dataGeneratedAt": "2026-12-28T01:15:21.959Z",
-  "inputSha256": "1f97d33fef1449b1ad64cd62c7457abc173a86cd160b606c2c911ecad4668d29",
+  "dataVersion": "curated-2026-12-28T03:18:37.618Z",
+  "dataGeneratedAt": "2026-12-28T03:18:37.618Z",
+  "inputSha256": "285e5a3684b8ec417db283e485bb981b7a00db1a892423a2f7bfe01d66b9cefd",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -32727,6 +32727,40 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-new-year-ekiden-radio-20270101\"]",
+      "uid": "public-v1-0262dbbdb3e1429c831a6a9a9ffdd00ae04bf4c7c5c36a32d27af2806dfd0511@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-new-year-ekiden-radio-20270101",
+        "category": "media",
+        "title": "TBSラジオ「ヤマザキ新春スポーツスペシャル ニューイヤー駅伝2027」コメント出演",
+        "start": "2027-01-01T09:00:00+09:00",
+        "end": "2027-01-01T14:30:00+09:00",
+        "allDay": false,
+        "location": "TBSラジオ",
+        "publicNote": "9:00〜11:00、11:00〜13:00、13:00〜14:30の3枠すべてにコメント出演と掲載。個別のコメント時刻は未発表。8:45の事前番組は出演記載なし。アーティスト公式では未確認。\nTBSラジオのradiko個別番組表3枠で確認。アーティスト公式未確認のため「かも？」扱い。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://radiko.jp/mobile/events/14410857-1",
+          "https://radiko.jp/mobile/events/14410857-2",
+          "https://radiko.jp/mobile/events/14410857-3"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T03:18:37.618Z",
+      "modified": "2026-12-28T03:18:37.618Z",
+      "lastTiming": {
+        "start": "2027-01-01T09:00:00+09:00",
+        "end": "2027-01-01T14:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-newyear-20270124-2027-01-24\"]",
       "uid": "public-v1-a0c1d92a1f467c1dd10a9580541c41b1e0e63b6a72c130e884b242349cb5bd26@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -36942,5 +36976,5 @@
       ]
     }
   ],
-  "integritySha256": "b2e06146ea0efd7f432df785ae7344ef72b497af0c2db0d8f530e31f013e3464"
+  "integritySha256": "c25a5b93b4f2a0fb444585fefc771beb8423f982036c55a3e102813735ecaee9"
 }
