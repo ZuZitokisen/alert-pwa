@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "curated-2026-12-28T01:15:21.959Z",
-  "dataGeneratedAt": "2026-12-28T01:15:21.959Z",
+  "dataVersion": "curated-2026-12-28T03:18:37.618Z",
+  "dataGeneratedAt": "2026-12-28T03:18:37.618Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "fefcd1101955a1ff0cd710e6899d6c0768906a8f1da6d3de37a6969df8c378b5",
+  "inputSha256": "7de5ae92d9ade29d1404410729f4d9c79268068a05d09e6471ba00bb497a4bb2",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 373,
+      "count": 374,
       "omittedUnknownDate": 10,
-      "sha256": "d85d1424c266a1be3c87c6c5c30c1d1527a2c9f02beb89a6ec555d4ea934f9eb"
+      "sha256": "423ead7dc0ef1df322c231fa5948c42f09ce0c477bfab9da533d72b621bdf89b"
     },
     {
       "id": "tokisen-live",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media.ics",
-      "count": 147,
+      "count": 148,
       "omittedUnknownDate": 2,
-      "sha256": "4bd0c0a7009b7e59dea68c255c04e86d3e47f5c9d5e83b0c42f8be76e7d21525"
+      "sha256": "80c9454211a3b740006032f1ffacb4b06f128a84ed096d2ecb3b93fd1d1bbcb4"
     },
     {
       "id": "tokisen-other",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "curated-2026-12-28T01:15:21.959Z",
-  "generatedAt": "2026-12-28T01:15:21.959Z",
+  "version": "curated-2026-12-28T03:18:37.618Z",
+  "generatedAt": "2026-12-28T03:18:37.618Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -35355,6 +35355,43 @@
       "revision": 1,
       "present": true,
       "groupId": "ebichu-ariake-gr8-2027"
+    },
+    {
+      "id": "tokisen-new-year-ekiden-radio-20270101",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "TBSラジオ「ヤマザキ新春スポーツスペシャル ニューイヤー駅伝2027」コメント出演",
+      "start": "2027-01-01T09:00:00+09:00",
+      "end": "2027-01-01T14:30:00+09:00",
+      "allDay": false,
+      "status": "possible",
+      "category": "RADIO",
+      "location": "TBSラジオ",
+      "note": "9:00〜11:00、11:00〜13:00、13:00〜14:30の3枠すべてにコメント出演と掲載。個別のコメント時刻は未発表。8:45の事前番組は出演記載なし。アーティスト公式では未確認。",
+      "evidence": "TBSラジオのradiko個別番組表3枠で確認。アーティスト公式未確認のため「かも？」扱い。",
+      "sourceUrl": "https://radiko.jp/mobile/events/14410857-1",
+      "sources": [
+        {
+          "url": "https://radiko.jp/mobile/events/14410857-1",
+          "type": "broadcaster_listing",
+          "checkedAt": "2026-12-28T03:18:37.618Z"
+        },
+        {
+          "url": "https://radiko.jp/mobile/events/14410857-2",
+          "type": "broadcaster_listing",
+          "checkedAt": "2026-12-28T03:18:37.618Z"
+        },
+        {
+          "url": "https://radiko.jp/mobile/events/14410857-3",
+          "type": "broadcaster_listing",
+          "checkedAt": "2026-12-28T03:18:37.618Z"
+        }
+      ],
+      "checkedAt": "2026-12-28T03:18:37.618Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
     }
   ],
   "notes": [
