@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "curated-2026-12-28T05:20:02.485Z",
-  "generatedAt": "2026-12-28T05:20:02.485Z",
+  "version": "curated-2026-12-28T07:18:27.864Z",
+  "generatedAt": "2026-12-28T07:18:27.864Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -27150,39 +27150,62 @@
       "source": "curated-calendar",
       "artistId": "straightangeli",
       "title": "GiRLS POWER LiVE supported by STARIGHT",
-      "start": "2027-01-19T16:00:00+09:00",
-      "end": null,
+      "start": "2027-01-19T19:20:00+09:00",
+      "end": "2027-01-19T19:40:00+09:00",
       "allDay": false,
-      "status": "possible",
+      "status": "confirmed",
       "category": "LIVE",
       "location": "Zepp DiverCity（TOKYO）",
-      "note": "高嶋杏は学業のため欠席。12/28時点の本人公式は開場16:00・開演17:00、主催FM FUJIとRE-GE公式は開場15:00・開演16:00で不一致。早い方を暫定表示、出発前に要再確認。個別出番・終演未発表。",
-      "evidence": "本人公式で欠席を確認。公演日時は主催・他出演者と不一致、確認待ち。",
+      "note": "12/28発表のタイムテーブルで個別出番を確認。開場15:00、開演16:00、全体エンディング21:05〜21:10予定。高嶋杏は学業のため欠席。本人告知本文の開場16:00／開演17:00とは相違が残るため、早いタイムテーブルの時刻を案内。出演時刻は変更の可能性あり。",
+      "evidence": "12/28公開のRE-GE公式タイムテーブルで出演時間を確認。",
       "sourceUrl": "https://straight-angeli.com/news/item-1398/",
       "sources": [
         {
           "url": "https://straight-angeli.com/news/item-1398/",
           "type": "artist_official",
-          "checkedAt": "2026-12-28T05:20:02.485Z"
-        },
-        {
-          "url": "https://www1.fmfuji.jp/topics/1568/",
-          "type": "organizer_official",
-          "checkedAt": "2026-12-28T05:20:02.485Z"
+          "checkedAt": "2026-12-28T07:18:27.864Z"
         },
         {
           "url": "https://re-ge.com/news/girls-power-live-supported-by-starlght/",
           "type": "artist_official",
-          "checkedAt": "2026-12-28T05:20:02.485Z"
+          "checkedAt": "2026-12-28T07:18:27.864Z"
+        },
+        {
+          "url": "https://re-ge.com/wp-content/uploads/sites/15/2026/12/GiRLS-POWER-LiVE_TT_1228-724x1024.png",
+          "type": "official_timetable",
+          "checkedAt": "2026-12-28T07:18:27.864Z"
+        },
+        {
+          "url": "https://www1.fmfuji.jp/topics/1568/",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-28T07:18:27.864Z"
         }
       ],
-      "checkedAt": "2026-12-28T05:20:02.485Z",
+      "checkedAt": "2026-12-28T07:18:27.864Z",
       "timings": [
         {
           "label": "開場",
-          "kind": "open",
+          "kind": "doors_open",
           "at": "2027-01-19T15:00:00+09:00",
-          "status": "possible"
+          "status": "confirmed"
+        },
+        {
+          "label": "開演",
+          "kind": "event_start",
+          "at": "2027-01-19T16:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "出演開始",
+          "kind": "performance_start",
+          "at": "2027-01-19T19:20:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "出演終了",
+          "kind": "performance_end",
+          "at": "2027-01-19T19:40:00+09:00",
+          "status": "confirmed"
         }
       ],
       "deadline": null,
@@ -28477,50 +28500,57 @@
       "source": "curated-calendar",
       "artistId": "re-ge",
       "title": "『GiRLS POWER LiVE supported by STARIGHT』",
-      "start": "2027-01-19T16:00:00+09:00",
-      "end": null,
+      "start": "2027-01-19T17:10:00+09:00",
+      "end": "2027-01-19T17:35:00+09:00",
       "allDay": false,
-      "status": "possible",
+      "status": "confirmed",
       "category": "EVENT",
       "location": "Zepp DiverCity (TOKYO)",
-      "note": "RE-GE公式・主催は開場15:00／開演16:00。Straight Angeli公式の開場16:00／開演17:00とは不一致。早い方を暫定表示、要再確認。出演・終演時刻未発表。",
-      "evidence": "本人公式と主催は一致するが別出演者公式のみ時刻不一致。",
+      "note": "12/28発表のタイムテーブルで個別出番を確認。開場15:00、開演16:00、全体エンディング21:05〜21:10予定。出演時刻は変更の可能性あり。",
+      "evidence": "12/28公開のRE-GE公式タイムテーブルで出演時間を確認。",
       "sourceUrl": "https://re-ge.com/news/girls-power-live-supported-by-starlght/",
       "sources": [
         {
           "url": "https://re-ge.com/news/girls-power-live-supported-by-starlght/",
           "type": "artist_official",
-          "checkedAt": "2026-12-19T13:17:06Z"
+          "checkedAt": "2026-12-28T07:18:27.864Z"
         },
         {
-          "url": "https://re-ge.com/schedule/item-873/",
-          "type": "artist_official",
-          "checkedAt": "2026-12-18T15:58:39.590Z"
+          "url": "https://re-ge.com/wp-content/uploads/sites/15/2026/12/GiRLS-POWER-LiVE_TT_1228-724x1024.png",
+          "type": "official_timetable",
+          "checkedAt": "2026-12-28T07:18:27.864Z"
         },
         {
           "url": "https://www1.fmfuji.jp/topics/1568/",
           "type": "organizer_official",
-          "checkedAt": "2026-12-28T05:20:02.485Z"
-        },
-        {
-          "url": "https://straight-angeli.com/news/item-1398/",
-          "type": "artist_official",
-          "checkedAt": "2026-12-28T05:20:02.485Z"
+          "checkedAt": "2026-12-28T07:18:27.864Z"
         }
       ],
-      "checkedAt": "2026-12-28T05:20:02.485Z",
+      "checkedAt": "2026-12-28T07:18:27.864Z",
       "timings": [
         {
           "label": "開場",
           "kind": "doors_open",
           "at": "2027-01-19T15:00:00+09:00",
-          "status": "possible"
+          "status": "confirmed"
         },
         {
           "label": "開演",
           "kind": "event_start",
           "at": "2027-01-19T16:00:00+09:00",
-          "status": "possible"
+          "status": "confirmed"
+        },
+        {
+          "label": "出演開始",
+          "kind": "performance_start",
+          "at": "2027-01-19T17:10:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "label": "出演終了",
+          "kind": "performance_end",
+          "at": "2027-01-19T17:35:00+09:00",
+          "status": "confirmed"
         }
       ],
       "deadline": null,
