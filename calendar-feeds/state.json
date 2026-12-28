@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "curated-2026-12-28T11:22:01Z",
-  "dataGeneratedAt": "2026-12-28T11:22:01Z",
-  "inputSha256": "0b9669e7d84e00b6bff36c9e06c5061b999b0ceb7d4ee1c4c1e7bfece2f79230",
+  "dataVersion": "hourly-2026-12-28T12:32:16.243Z",
+  "dataGeneratedAt": "2026-12-28T12:32:16.243Z",
+  "inputSha256": "eef714c5138d6a19e5a92198e3554482fe660ef76e0a9cf645944a0818055ebe",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -20299,6 +20299,38 @@
       ]
     },
     {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-hourly-official-item-1415\"]",
+      "uid": "public-v1-738f1042b074b93d36edaf8c381c063badfc726e68c23f0520b82e3d97287391@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-hourly-official-item-1415",
+        "category": "live",
+        "title": "「スターダスト☆ウキウキパーティー in 女川」出演",
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。\n本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://straight-angeli.com/schedule/item-1415/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T12:32:16.243Z",
+      "modified": "2026-12-28T12:32:16.243Z",
+      "lastTiming": {
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-live"
+      ]
+    },
+    {
       "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-medaka-s2-premiere-stream\"]",
       "uid": "public-v1-b2fd06c612f6aff9de289b4d0a47f31c7e250e24d7073e4b35b673e60cfd94bb@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -38674,5 +38706,5 @@
       ]
     }
   ],
-  "integritySha256": "4bb8d27563b9450eacd6492a3c06131f6da545cf16dd0aad49726a6dd12669ff"
+  "integritySha256": "f27bae72a523fd0768cc717de4a0ea73754ff4b599a3129aed2e91dc99103fd1"
 }

@@ -352,6 +352,27 @@ DESCRIPTION:【M.M.S】Massive Music Showcase Vol.3
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-738f1042b074b93d36edaf8c381c063badfc726e68c23f0520b82e3d97287
+ 391@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T123216Z
+CREATED:20261228T123216Z
+LAST-MODIFIED:20261228T123216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+SUMMARY:「スターダスト☆ウキウキパーティー in 女川」出
+ 演（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://straight-angeli.com
+ /schedule/item-1415/
+LOCATION:
+URL:https://straight-angeli.com/schedule/item-1415/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-ca56988303a3842a5d3dd3687e490ff21df9938d94e8669fe1860a13fc043
  3ad@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261228T052002Z
