@@ -338,6 +338,46 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-769db069df0d88575c45d484d8b25e6a475cab67a096ada5aa14f073b127d
+ 38d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T052002Z
+CREATED:20261228T052002Z
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:0
+DTSTART:20261231T080000Z
+SUMMARY:第10回 ももいろ歌合戦 A席追加販売締切
+DESCRIPTION:A席11\,000円（税込）、1人2枚まで、先着・在庫
+ 限り。12/28 18:00〜12/31 17:00。イープラスで購入後引換券
+ をご自身で発券し、有明アリーナ当日券引換窓口へ。
+ 会場での販売なし。\n12/28主催公式で追加販売開始・締
+ 切を確認。\nhttps://eplus.jp/momoiroutagassen_10/\nhttps://www.momocl
+ o.net/momoiroutagassen_10/
+LOCATION:イープラス
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-8e301b8797cab0519319090fad650c93f70b9816ffa812d5c490d71fe390f
+ 2c0@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T052002Z
+CREATED:20261228T052002Z
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:0
+DTSTART:20261228T090000Z
+SUMMARY:第10回 ももいろ歌合戦 A席追加販売開始
+DESCRIPTION:A席11\,000円（税込）、1人2枚まで、先着・在庫
+ 限り。12/28 18:00〜12/31 17:00。イープラスで購入後引換券
+ をご自身で発券し、有明アリーナ当日券引換窓口へ。
+ 会場での販売なし。\n12/28主催公式で追加販売開始・締
+ 切を確認。\nhttps://eplus.jp/momoiroutagassen_10/\nhttps://www.momocl
+ o.net/momoiroutagassen_10/
+LOCATION:イープラス
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-acaf84d8833fbb7bd04937b0ae5bf209f2f6a0cfddffe88d7973f899584dc
  9d6@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261204T092048Z

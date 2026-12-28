@@ -982,6 +982,66 @@ DESCRIPTION:MIXING BUILD Vol.2 一般先着発売
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-881e640a7fad93f5369a7a58f959140bbeac8f7e45efc5c1b16862b96d352
+ 351@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T052002Z
+CREATED:20261228T052002Z
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:0
+DTSTART:20261231T080000Z
+SUMMARY:第10回 ももいろ歌合戦 A席追加販売締切
+DESCRIPTION:A席11\,000円（税込）、1人2枚まで、先着・在庫
+ 限り。12/28 18:00〜12/31 17:00。イープラスで購入後引換券
+ をご自身で発券し、有明アリーナ当日券引換窓口へ。
+ 会場での販売なし。\n12/28主催公式で追加販売開始・締
+ 切を確認。\nhttps://eplus.jp/momoiroutagassen_10/\nhttps://www.momocl
+ o.net/momoiroutagassen_10/
+LOCATION:イープラス
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT9H
+DESCRIPTION:第10回 ももいろ歌合戦 A席追加販売締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 A席追加販売締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-20f69617c5fadfade7eea06e3386d1ab72c1d0dd07453454233b473d8c012
+ 34a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T052002Z
+CREATED:20261228T052002Z
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:0
+DTSTART:20261228T090000Z
+SUMMARY:第10回 ももいろ歌合戦 A席追加販売開始
+DESCRIPTION:A席11\,000円（税込）、1人2枚まで、先着・在庫
+ 限り。12/28 18:00〜12/31 17:00。イープラスで購入後引換券
+ をご自身で発券し、有明アリーナ当日券引換窓口へ。
+ 会場での販売なし。\n12/28主催公式で追加販売開始・締
+ 切を確認。\nhttps://eplus.jp/momoiroutagassen_10/\nhttps://www.momocl
+ o.net/momoiroutagassen_10/
+LOCATION:イープラス
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10H
+DESCRIPTION:第10回 ももいろ歌合戦 A席追加販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第10回 ももいろ歌合戦 A席追加販売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-3e4e43950c1899f6a427a957c06875c02f96c4a655494622767af114e09ca
  7f8@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261217T011756Z

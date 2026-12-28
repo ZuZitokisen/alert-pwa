@@ -630,21 +630,65 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-a4b5a14f15e342ea42adaaa722aa63fd6c1d11ab8549facd1b2f050b9be0c
+ 2fa@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T052002Z
+CREATED:20261228T052002Z
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:0
+DTSTART:20261231T080000Z
+SUMMARY:第10回 ももいろ歌合戦 A席追加販売締切
+DESCRIPTION:A席11\,000円（税込）、1人2枚まで、先着・在庫
+ 限り。12/28 18:00〜12/31 17:00。イープラスで購入後引換券
+ をご自身で発券し、有明アリーナ当日券引換窓口へ。
+ 会場での販売なし。\n12/28主催公式で追加販売開始・締
+ 切を確認。\nhttps://eplus.jp/momoiroutagassen_10/\nhttps://www.momocl
+ o.net/momoiroutagassen_10/
+LOCATION:イープラス
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-67e39509bde7ab69da65787ade0c8408c72557b7ef4e89f8605a084c49b51
+ 5c2@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T052002Z
+CREATED:20261228T052002Z
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:0
+DTSTART:20261228T090000Z
+SUMMARY:第10回 ももいろ歌合戦 A席追加販売開始
+DESCRIPTION:A席11\,000円（税込）、1人2枚まで、先着・在庫
+ 限り。12/28 18:00〜12/31 17:00。イープラスで購入後引換券
+ をご自身で発券し、有明アリーナ当日券引換窓口へ。
+ 会場での販売なし。\n12/28主催公式で追加販売開始・締
+ 切を確認。\nhttps://eplus.jp/momoiroutagassen_10/\nhttps://www.momocl
+ o.net/momoiroutagassen_10/
+LOCATION:イープラス
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-bc17cc5e07e0217ffa9b0678fb3ee1e165f5c1c74d57615f2cd794753778d
  648@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261204T072054Z
+DTSTAMP:20261228T052002Z
 CREATED:20261204T072054Z
-LAST-MODIFIED:20261204T072054Z
-SEQUENCE:0
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261231
-SUMMARY:第10回 ももいろ歌合戦 オープニングアクト（時刻
- 未定）
+SUMMARY:第10回 ももいろ歌合戦 オープニングアクト＆アイ
+ ドルメドレー（時刻未定）
 DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n開場11:30、開演13:00、終演20:30予定（当初発表より前
- 倒し）。オープニングアクト「THE FIRST IMPACT2026」は開場
- 後間もなく開催。個別出番時刻未発表。\n本人側の公式
- 発表および主催公式で確認。\nhttps://oneloveoneheart.jp/news/n
- ews-7435/\nhttps://www.momoclo.net/momoiroutagassen_10/
+ 。\n開場11:30、開演13:00、現地終演20:30予定。オープニン
+ グアクト「THE FIRST IMPACT2026」（開場後間もなく）と、そ
+ の後の最強アイドルメドレーに出演。個別出演時刻未
+ 発表。メドレー曲の個人別割当・順番は未発表。\n12/28
+ 主催公式の歌唱曲・組み分け・アイドルメドレー出演
+ 者画像、放送時間を確認。出演時刻は未発表。\nhttps://o
+ neloveoneheart.jp/news/news-7435/\nhttps://www.momoclo.net/momoiroutagasse
+ n_10/\nhttps://www.momoclo.net/momoiroutagassen_10/images/IM_1.jpg\nhttps:
+ //www.momoclo.net/momoiroutagassen_10/images/TT.jpg
 LOCATION:有明アリーナ
 URL:https://oneloveoneheart.jp/news/news-7435/
 STATUS:CONFIRMED
@@ -710,18 +754,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-92e795817bc90b43326a364ce13d315fc5b45d83aeda9e323aa73ecd23132
  8ef@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261204T072054Z
+DTSTAMP:20261228T052002Z
 CREATED:20261204T072054Z
-LAST-MODIFIED:20261204T072054Z
-SEQUENCE:0
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:1
 DTSTART:20261231T023000Z
-DTEND:20261231T101000Z
+DTEND:20261231T102000Z
 SUMMARY:第10回 ももいろ歌合戦 ABEMA生放送
-DESCRIPTION:主催公式の番組放送時間。個別出番・各組の放
- 送部分は未発表。https://abema.tv/channels/abema-special/slots/91Mz
- CRtoMFbnXq\n本人側の公式発表および主催公式で確認。\nhtt
- ps://oneloveoneheart.jp/news/news-7435/\nhttps://www.momoclo.net/momoirout
- agassen_10/
+DESCRIPTION:ABEMA本編11:30〜19:20予定（12/28主催公式で終了時
+ 刻更新）。オープニングアクト「THE FIRST IMPACT2026」（開
+ 場後間もなく）と、その後の最強アイドルメドレーに
+ 出演。個別出演時刻未発表。現地の終演予定20:30と異な
+ る。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\n12/28
+ 主催公式の歌唱曲・組み分け・アイドルメドレー出演
+ 者画像、放送時間を確認。出演時刻は未発表。\nhttps://o
+ neloveoneheart.jp/news/news-7435/\nhttps://www.momoclo.net/momoiroutagasse
+ n_10/\nhttps://www.momoclo.net/momoiroutagassen_10/images/IM_1.jpg\nhttps:
+ //www.momoclo.net/momoiroutagassen_10/images/TT.jpg
 LOCATION:ABEMA SPECIAL
 URL:https://oneloveoneheart.jp/news/news-7435/
 STATUS:CONFIRMED

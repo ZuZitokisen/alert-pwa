@@ -1864,19 +1864,64 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-ce02c9367aec71608f3262a1f1ad37357070e97b3c8babbd5fd3010dc7c49
+ ec8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T052002Z
+CREATED:20261228T052002Z
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:0
+DTSTART:20261231T080000Z
+SUMMARY:第10回 ももいろ歌合戦 A席追加販売締切
+DESCRIPTION:A席11\,000円（税込）、1人2枚まで、先着・在庫
+ 限り。12/28 18:00〜12/31 17:00。イープラスで購入後引換券
+ をご自身で発券し、有明アリーナ当日券引換窓口へ。
+ 会場での販売なし。\n12/28主催公式で追加販売開始・締
+ 切を確認。\nhttps://eplus.jp/momoiroutagassen_10/\nhttps://www.momocl
+ o.net/momoiroutagassen_10/
+LOCATION:イープラス
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-2375d2aa355e9c5c1078e6d05eddac39b899277befc3e6d210b391fc72851
+ 79d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T052002Z
+CREATED:20261228T052002Z
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:0
+DTSTART:20261228T090000Z
+SUMMARY:第10回 ももいろ歌合戦 A席追加販売開始
+DESCRIPTION:A席11\,000円（税込）、1人2枚まで、先着・在庫
+ 限り。12/28 18:00〜12/31 17:00。イープラスで購入後引換券
+ をご自身で発券し、有明アリーナ当日券引換窓口へ。
+ 会場での販売なし。\n12/28主催公式で追加販売開始・締
+ 切を確認。\nhttps://eplus.jp/momoiroutagassen_10/\nhttps://www.momocl
+ o.net/momoiroutagassen_10/
+LOCATION:イープラス
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-a95022e00f74b7f26f815bb62117b15c77e9fe055611456c3fa4c643dbea0
  604@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261204T072054Z
+DTSTAMP:20261228T052002Z
 CREATED:20261204T072054Z
-LAST-MODIFIED:20261204T072054Z
-SEQUENCE:0
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261231
 SUMMARY:第10回 ももいろ歌合戦（時刻未定）
 DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n開場11:30、開演13:00、終演20:30予定（当初発表より前
- 倒し）。個別出番時刻未発表。\n本人側の公式発表およ
- び主催公式で確認。\nhttps://madeintohoku.com/contents/1134664\nht
- tps://www.momoclo.net/momoiroutagassen_10/
+ 。\n開場11:30、開演13:00、現地終演20:30予定。前半の白組
+ 「永遠に∞」を披露予定。アイドルメドレーにも出演
+ 。個別出演時刻未発表。メドレー曲の個人別割当・順
+ 番は未発表。\n12/28主催公式の歌唱曲・組み分け・アイ
+ ドルメドレー出演者画像、放送時間を確認。出演時刻
+ は未発表。\nhttps://madeintohoku.com/contents/1134664\nhttps://www.mo
+ moclo.net/momoiroutagassen_10/\nhttps://www.momoclo.net/momoiroutagassen_1
+ 0/images/IM_1.jpg\nhttps://www.momoclo.net/momoiroutagassen_10/images/TT.j
+ pg
 LOCATION:有明アリーナ
 URL:https://madeintohoku.com/contents/1134664
 STATUS:CONFIRMED
@@ -1942,18 +1987,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-75d2e63c7d885e569c003b46d221e3e300aa44818783b714c305d5173ed66
  189@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261204T072054Z
+DTSTAMP:20261228T052002Z
 CREATED:20261204T072054Z
-LAST-MODIFIED:20261204T072054Z
-SEQUENCE:0
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:1
 DTSTART:20261231T023000Z
-DTEND:20261231T101000Z
+DTEND:20261231T102000Z
 SUMMARY:第10回 ももいろ歌合戦 ABEMA生放送
-DESCRIPTION:主催公式の番組放送時間。個別出番・各組の放
- 送部分は未発表。https://abema.tv/channels/abema-special/slots/91Mz
- CRtoMFbnXq\n本人側の公式発表および主催公式で確認。\nhtt
- ps://madeintohoku.com/contents/1134664\nhttps://www.momoclo.net/momoirouta
- gassen_10/
+DESCRIPTION:ABEMA本編11:30〜19:20予定（12/28主催公式で終了時
+ 刻更新）。前半の白組「永遠に∞」を披露予定。アイ
+ ドルメドレーにも出演。個別出演時刻未発表。現地の
+ 終演予定20:30と異なる。https://abema.tv/channels/abema-special/sl
+ ots/91MzCRtoMFbnXq\n12/28主催公式の歌唱曲・組み分け・アイ
+ ドルメドレー出演者画像、放送時間を確認。出演時刻
+ は未発表。\nhttps://madeintohoku.com/contents/1134664\nhttps://www.mo
+ moclo.net/momoiroutagassen_10/\nhttps://www.momoclo.net/momoiroutagassen_1
+ 0/images/IM_1.jpg\nhttps://www.momoclo.net/momoiroutagassen_10/images/TT.j
+ pg
 LOCATION:ABEMA SPECIAL
 URL:https://madeintohoku.com/contents/1134664
 STATUS:CONFIRMED

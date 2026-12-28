@@ -2498,19 +2498,25 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-d1791c31515dc08cab03bb9d989812d2332425480ca08b8de588b212b3ef2
  a75@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261223T051500Z
+DTSTAMP:20261228T052002Z
 CREATED:20261223T051500Z
-LAST-MODIFIED:20261223T051500Z
-SEQUENCE:0
+LAST-MODIFIED:20261228T052002Z
+SEQUENCE:1
 DTSTART:20261231T023000Z
-DTEND:20261231T101000Z
+DTEND:20261231T102000Z
 SUMMARY:第10回 ももいろ歌合戦 ABEMA生放送
-DESCRIPTION:ABEMAの現時点での放送枠は11:30〜19:10。無料生放
- 送・変更の場合あり。とき宣の個別出番未発表。https://
- abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\n本人側の公式
- 発表および主催公式で確認。\nhttps://abema.tv/channels/abema-s
- pecial/slots/91MzCRtoMFbnXq\nhttps://toki-sen.com/contents/1140674?tag=all
- \nhttps://www.momoclo.net/momoiroutagassen_10/
+DESCRIPTION:ABEMA本編11:30〜19:20予定（12/28主催公式で終了時
+ 刻更新）。アイドルメドレー出演後、歌合戦後半「れ
+ にちゃんの後半戦いってみよう！2026」の次のブロック
+ で白組「超最強」を披露予定。個別出演時刻未発表。
+ 現地の終演予定20:30と異なる。https://abema.tv/channels/abema-s
+ pecial/slots/91MzCRtoMFbnXq\n12/28主催公式の歌唱曲・組み分け
+ ・アイドルメドレー出演者画像、放送時間を確認。出
+ 演時刻は未発表。\nhttps://abema.tv/channels/abema-special/slots/91
+ MzCRtoMFbnXq\nhttps://toki-sen.com/contents/1140674?tag=all\nhttps://www.m
+ omoclo.net/momoiroutagassen_10/\nhttps://www.momoclo.net/momoiroutagassen_
+ 10/images/IM_1.jpg\nhttps://www.momoclo.net/momoiroutagassen_10/images/TT.
+ jpg
 LOCATION:ABEMA SPECIAL
 URL:https://toki-sen.com/contents/1140674?tag=all
 STATUS:CONFIRMED
