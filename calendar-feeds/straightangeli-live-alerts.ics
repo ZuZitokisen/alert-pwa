@@ -180,23 +180,36 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-e473a724a9e5d4ae68432ea316437c66e5fc440ac0f2cff9bc92b845ce277
  b31@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T052002Z
+DTSTAMP:20261228T071827Z
 CREATED:20261211T111824Z
-LAST-MODIFIED:20261228T052002Z
-SEQUENCE:1
-DTSTART:20270119T070000Z
-SUMMARY:GiRLS POWER LiVE supported by STARIGHT（かも？）
-DESCRIPTION:高嶋杏は学業のため欠席。12/28時点の本人公式
- は開場16:00・開演17:00、主催FM FUJIとRE-GE公式は開場15:00
- ・開演16:00で不一致。早い方を暫定表示、出発前に要再
- 確認。個別出番・終演未発表。\n本人公式で欠席を確認
- 。公演日時は主催・他出演者と不一致、確認待ち。\nhtt
- ps://re-ge.com/news/girls-power-live-supported-by-starlght/\nhttps://strai
- ght-angeli.com/news/item-1398/\nhttps://www1.fmfuji.jp/topics/1568/
+LAST-MODIFIED:20261228T071827Z
+SEQUENCE:2
+DTSTART:20270119T102000Z
+DTEND:20270119T104000Z
+SUMMARY:GiRLS POWER LiVE supported by STARIGHT
+DESCRIPTION:12/28発表のタイムテーブルで個別出番を確認。
+ 開場15:00、開演16:00、全体エンディング21:05〜21:10予定。
+ 高嶋杏は学業のため欠席。本人告知本文の開場16:00／開
+ 演17:00とは相違が残るため、早いタイムテーブルの時刻
+ を案内。出演時刻は変更の可能性あり。\n12/28公開のRE-G
+ E公式タイムテーブルで出演時間を確認。\nhttps://re-ge.com
+ /news/girls-power-live-supported-by-starlght/\nhttps://re-ge.com/wp-conten
+ t/uploads/sites/15/2026/12/GiRLS-POWER-LiVE_TT_1228-724x1024.png\nhttps://
+ straight-angeli.com/news/item-1398/\nhttps://www1.fmfuji.jp/topics/1568/
 LOCATION:Zepp DiverCity（TOKYO）
 URL:https://straight-angeli.com/news/item-1398/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT11H20M
+DESCRIPTION:GiRLS POWER LiVE supported by STARIGHT
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:GiRLS POWER LiVE supported by STARIGHT
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-b6f07de538ca39cfc8635007275c8d3f13e8adc2ee9a76c94f2de421d7594

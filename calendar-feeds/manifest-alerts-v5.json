@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "curated-2026-12-28T05:20:02.485Z",
-  "dataGeneratedAt": "2026-12-28T05:20:02.485Z",
+  "dataVersion": "curated-2026-12-28T07:18:27.864Z",
+  "dataGeneratedAt": "2026-12-28T07:18:27.864Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "d6a7cfdcc45a9d1e7d6d5bcb02195678c225e40d7a91ac0b9de6052a7a6ea8e2",
+  "inputSha256": "d936fdf399255bbf4ec671daf0a7b285dc19565fe4da9cdd82a12d3af130158f",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -68,7 +68,7 @@
       "path": "calendar-feeds/re-ge-all-alerts.ics",
       "count": 105,
       "omittedUnknownDate": 0,
-      "sha256": "b569459f552f8a65ffbe7cc793cd0f7f8af7916ebb63032ce68a18a2759c6b45"
+      "sha256": "b51d81259bbdbef4bd25e9a7ddb38617bc009281db9c708fcc20a6be2485f32b"
     },
     {
       "id": "re-ge-live",
@@ -78,7 +78,7 @@
       "path": "calendar-feeds/re-ge-live-alerts.ics",
       "count": 22,
       "omittedUnknownDate": 0,
-      "sha256": "d5c3e8c9f7758d7f48b253adea3147c45adda7d80383467b7aa3eca14b563385"
+      "sha256": "0c8b2fe7dd1415bd08db74ac90081a16dfa7e39f077994ca95eaa7c6a2e0f704"
     },
     {
       "id": "re-ge-benefit",
@@ -118,7 +118,7 @@
       "path": "calendar-feeds/straightangeli-all-alerts.ics",
       "count": 62,
       "omittedUnknownDate": 0,
-      "sha256": "188f34ce8da017485dff7444003e9fdacee1b514edef7c3eee291977e52b6958"
+      "sha256": "f7e194a654e349990484fa9fab5d3fb3cc723cd55da10cb04289a90fc02219ce"
     },
     {
       "id": "straightangeli-live",
@@ -128,7 +128,7 @@
       "path": "calendar-feeds/straightangeli-live-alerts.ics",
       "count": 14,
       "omittedUnknownDate": 0,
-      "sha256": "8ff4798e9648bf68c9b94c2f7553338805d7643db699bf6a1906f03c309ccc02"
+      "sha256": "41e3fd77387d6d9bed96a4bc4c92ae0da5ac66d7a759d459d682781ece78e9f3"
     },
     {
       "id": "straightangeli-benefit",
