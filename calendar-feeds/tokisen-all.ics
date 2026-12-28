@@ -4690,21 +4690,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-e667fd6e4cb63916a7af93a24d06e8c4d40ecd1b3fa1dbf75b31ab2a7d2d2
  657@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T091603Z
+DTSTAMP:20261228T111802Z
 CREATED:20261228T091603Z
-LAST-MODIFIED:20261228T091603Z
-SEQUENCE:0
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:1
 DTSTART:20261231T003000Z
 DTEND:20261231T090000Z
 SUMMARY:第10回 ももいろ歌合戦 会場物販
 DESCRIPTION:チケット不要。9:30〜18:00、在庫限り。準備・混
  雑により開始時刻が前後する場合あり。現金・対応キ
- ャッシュレス決済。主催公式の出演者物販一覧に掲載
- 。商品・価格の詳細は本人公式の案内待ち。\n主催公式
- の出演者物販一覧・共通販売時間で確認。\nhttps://www.mom
- oclo.net/momoiroutagassen_10/
+ ャッシュレス決済。ライトスティックver.2 5\,800円、シ
+ ョッピングバッグ1\,100円、ときクリ2026ステッカーセッ
+ ト（辻野・小泉・坂井・吉川・菅田）各1\,200円、生写
+ 真第2弾・第3弾 各1\,000円。\n主催公式の会場物販時間と
+ 本人公式の12/28商品・価格告知で確認。\nhttps://toki-sen.co
+ m/contents/1141415?tag=all\nhttps://www.momoclo.net/momoiroutagassen_10/
 LOCATION:有明アリーナ 外物販テント
-URL:https://www.momoclo.net/momoiroutagassen_10/
+URL:https://toki-sen.com/contents/1141415?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5066,6 +5068,45 @@ DESCRIPTION:時刻未定。終日開催という意味ではありません
  側の公式発表で確認。\nhttps://toki-sen.com/contents/1125189
 LOCATION:
 URL:https://toki-sen.com/contents/1125189
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-7891b7fe124061bd7069c04ccb2b0e41b2258786d673b77692c7b467aed5c
+ 626@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 チケ
+ ット発売予定（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n1/19発売予定。時刻・受付方式・料金・締切・購入
+ 先は未発表。\n本人公式の告知で確認。\nhttps://toki-sen.co
+ m/contents/1143427?tag=all
+LOCATION:
+URL:https://toki-sen.com/contents/1143427?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-1d426de924b4b0b5254a4749168efa593fa0edf5533863e0a24b0b4e96048
+ f78@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 DAY1（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n女川町町制施行100周年記念。このグループは3/27の
+ み出演。個別出演時刻、開場・開演、料金未発表。チ
+ ケット1/19発売予定。\n本人公式の告知で確認。\nhttps://t
+ oki-sen.com/contents/1143427?tag=all
+LOCATION:宮城県 女川町総合運動場
+URL:https://toki-sen.com/contents/1143427?tag=all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -6492,6 +6533,24 @@ DESCRIPTION:12/20（日）深夜24:30〜24:50。MC：辻野かなみ・吉
  /www.1242.com/timetable/?target_date=20261220
 LOCATION:ニッポン放送
 URL:https://toki-sen.com/contents/1140030
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-45dc9ed930c0bb387572155b37b5382c8f6511ea56b5ac21652053dbd4685
+ 4b4@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART:20261228T145900Z
+SUMMARY:菅田愛貴 誕生日生配信 公式MOVIEアーカイブ公開終
+ 了
+DESCRIPTION:公式MOVIEページの限定公開期限。YouTube版・FCア
+ フタートーク別枠の期限は未確認。\n本人公式の告知で
+ 確認。\nhttps://toki-sen.com/movies/135848
+LOCATION:公式MOVIE
+URL:https://toki-sen.com/movies/135848
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

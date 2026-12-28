@@ -3,4 +3,22 @@ VERSION:2.0
 PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:RE-GE / その他
+BEGIN:VEVENT
+UID:public-v1-e0d4bb75654a2cdab15f102c607b35a733a5a897b8a3dc5df35a98aca11ef
+ 503@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270221
+SUMMARY:那須ほほみ RE-GE卒業（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\nRE-GEとしての活動終了日。卒業公演・時刻の発表は
+ なし。\n本人公式の告知で確認。\nhttps://re-ge.com/news/item-
+ 889/
+LOCATION:
+URL:https://re-ge.com/news/item-889/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

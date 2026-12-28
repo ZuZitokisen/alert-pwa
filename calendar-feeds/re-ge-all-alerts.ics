@@ -582,6 +582,83 @@ DESCRIPTION:第10回 ももいろ歌合戦 ABEMA生放送
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-e0d4bb75654a2cdab15f102c607b35a733a5a897b8a3dc5df35a98aca11ef
+ 503@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270221
+SUMMARY:那須ほほみ RE-GE卒業（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\nRE-GEとしての活動終了日。卒業公演・時刻の発表は
+ なし。\n本人公式の告知で確認。\nhttps://re-ge.com/news/item-
+ 889/
+LOCATION:
+URL:https://re-ge.com/news/item-889/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-08467a512b199fec87209410761a69aafa9f65c5448d5776b79134685d3f0
+ a15@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 チケ
+ ット発売予定（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n1/19発売予定。時刻・受付方式・料金・締切・購入
+ 先は未発表。\n本人公式の告知で確認。\nhttps://re-ge.com/n
+ ews/item-902/
+LOCATION:
+URL:https://re-ge.com/news/item-902/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-bb2e246d38e7e2f240aca897b36ae98914ef2a94293d2fa289e85278a9728
+ a25@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 DAY1（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n女川町町制施行100周年記念。3/27・28両日出演。個別
+ 出演時刻、開場・開演、料金未発表。チケット1/19発売
+ 予定。\n本人公式の告知で確認。\nhttps://re-ge.com/news/item-
+ 902/
+LOCATION:宮城県 女川町総合運動場
+URL:https://re-ge.com/news/item-902/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ee02e02e4fd00151675349abd5915b3bfb3e20a84f757e5098a2a22c82410
+ 5a8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270328
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 DAY2（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n女川町町制施行100周年記念。3/27・28両日出演。個別
+ 出演時刻、開場・開演、料金未発表。チケット1/19発売
+ 予定。\n本人公式の告知で確認。\nhttps://re-ge.com/news/item-
+ 902/
+LOCATION:宮城県 女川町総合運動場
+URL:https://re-ge.com/news/item-902/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-715fc75ae477565bc101eca59a585fdf106a72add18527229e2122bd7beda
  c6e@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261220T032039Z

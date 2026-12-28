@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2026-12-28T09:54:43.571Z",
-  "dataGeneratedAt": "2026-12-28T09:54:43.571Z",
-  "inputSha256": "866f38f92c93508327ea2a9409df15dab1e5fcfaecc0e875c9c6417b89f6f617",
+  "dataVersion": "curated-2026-12-28T11:18:02Z",
+  "dataGeneratedAt": "2026-12-28T11:18:02Z",
+  "inputSha256": "84b266e50d88971237554092eca5006acf7d6b0fe11c9a501902d41fa9eabd3d",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -2712,15 +2712,16 @@
         "end": "2026-12-31T18:00:00+09:00",
         "allDay": false,
         "location": "有明アリーナ 外物販テント",
-        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。主催公式の出演者物販一覧に掲載。商品・価格の詳細は本人公式の案内待ち。\n主催公式の出演者物販一覧・共通販売時間で確認。",
+        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。第90弾生写真1,000円。\n主催公式の会場物販時間と本人公式の12/28商品・価格告知で確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://battengirls.com/contents/1134645",
           "https://www.momoclo.net/momoiroutagassen_10/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-28T09:16:03Z",
-      "modified": "2026-12-28T09:16:03Z",
+      "modified": "2026-12-28T11:18:02Z",
       "lastTiming": {
         "start": "2026-12-31T09:30:00+09:00",
         "end": "2026-12-31T18:00:00+09:00",
@@ -3384,6 +3385,102 @@
       "memberships": [
         "batten-all",
         "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-onagawa-ukiuki-202703-ticket-open-20270119\"]",
+      "uid": "public-v1-5a05b8dba1fbf8e3e764e45b7c564dd10dfb45847287cc5a6161f10f3e39992b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-onagawa-ukiuki-202703-ticket-open-20270119",
+        "category": "benefit",
+        "title": "スターダスト☆ウキウキパーティー in 女川 チケット発売予定",
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1/19発売予定。時刻・受付方式・料金・締切・購入先は未発表。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1143396"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-onagawa-ukiuki-20270327\"]",
+      "uid": "public-v1-a668cc095a08d8a75862a48f4f4db495a078220882d5d9dcb2a5779a64a71f32@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-onagawa-ukiuki-20270327",
+        "category": "live",
+        "title": "スターダスト☆ウキウキパーティー in 女川 DAY1",
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false,
+        "location": "宮城県 女川町総合運動場",
+        "publicNote": "女川町町制施行100周年記念。3/27・28両日出演。個別出演時刻、開場・開演、料金未発表。チケット1/19発売予定。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1143396"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-live"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-onagawa-ukiuki-20270328\"]",
+      "uid": "public-v1-f135e2d6e12c0ab55bba18cd7c1e6ac0ee154a795691681a8ad838154468e7b2@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-onagawa-ukiuki-20270328",
+        "category": "live",
+        "title": "スターダスト☆ウキウキパーティー in 女川 DAY2",
+        "start": "2027-03-28",
+        "end": null,
+        "allDay": false,
+        "location": "宮城県 女川町総合運動場",
+        "publicNote": "女川町町制施行100周年記念。3/27・28両日出演。個別出演時刻、開場・開演、料金未発表。チケット1/19発売予定。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1143396"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-03-28",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-live"
       ]
     },
     {
@@ -11018,6 +11115,102 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-onagawa-ukiuki-202703-ticket-open-20270119\"]",
+      "uid": "public-v1-ae688659435d631623d1c2d536e9eedcda1bf590249ad7b720502bc3ec2fda1f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-onagawa-ukiuki-202703-ticket-open-20270119",
+        "category": "benefit",
+        "title": "スターダスト☆ウキウキパーティー in 女川 チケット発売予定",
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1/19発売予定。時刻・受付方式・料金・締切・購入先は未発表。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16357/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-onagawa-ukiuki-20270327\"]",
+      "uid": "public-v1-1a11412682c29b0680f55661cc713a26b9c74aa24b08924e63e5a52267798f75@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-onagawa-ukiuki-20270327",
+        "category": "live",
+        "title": "スターダスト☆ウキウキパーティー in 女川 DAY1",
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false,
+        "location": "宮城県 女川町総合運動場",
+        "publicNote": "女川町町制施行100周年記念。3/27・28両日出演。個別出演時刻、開場・開演、料金未発表。チケット1/19発売予定。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16357/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-onagawa-ukiuki-20270328\"]",
+      "uid": "public-v1-2067120c5fb097a1b76f56b495df40411b8432ed1960e11b5e36e1705a6add3e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-onagawa-ukiuki-20270328",
+        "category": "live",
+        "title": "スターダスト☆ウキウキパーティー in 女川 DAY2",
+        "start": "2027-03-28",
+        "end": null,
+        "allDay": false,
+        "location": "宮城県 女川町総合運動場",
+        "publicNote": "女川町町制施行100周年記念。3/27・28両日出演。個別出演時刻、開場・開演、料金未発表。チケット1/19発売予定。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/news/16357/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-03-28",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-one-man-tour-2027-20270504\"]",
       "uid": "public-v1-52e5457aa9f6523e0778d97fce44fbf0f4db05c34736dda5e65c88d0b759823f@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -13193,40 +13386,6 @@
       ]
     },
     {
-      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-hourly-fc-76f37f76-70e7-4fd3-92c7-3e37a77cf7d1\"]",
-      "uid": "public-v1-b135554fd620ca766a6bd65ebcf547245c8a5dff4bdc9116df5bf08b47f26c99@alert-pwa.zuzitokisen.github.io",
-      "event": {
-        "artistId": "oneloveoneheart",
-        "source": "curated-calendar",
-        "id": "oneloveoneheart-hourly-fc-76f37f76-70e7-4fd3-92c7-3e37a77cf7d1",
-        "category": "live",
-        "title": "★ONE LOVE ONE HEART 「愛の証明」リリース記念ポストカードお渡し会＠ヨドバシ梅田",
-        "start": "2027-01-09",
-        "end": null,
-        "allDay": false,
-        "location": "",
-        "publicNote": "公式FCカレンダー掲載日。開始時刻・終了時刻・会場詳細は未確認。一覧内部時刻は管理用の場合があるため採用していません。\n本人公式FCの一般公開カレンダーで日付・タイトルを確認。",
-        "status": "confirmed",
-        "sourceUrls": [
-          "https://oneloveoneheart.officialfc.jp/calendars/2027/1",
-          "https://oneloveoneheart.officialfc.jp/schedules/76f37f76-70e7-4fd3-92c7-3e37a77cf7d1"
-        ],
-        "sourceUrl": "https://oneloveoneheart.officialfc.jp/schedules/76f37f76-70e7-4fd3-92c7-3e37a77cf7d1"
-      },
-      "sequence": 0,
-      "created": "2026-12-28T09:54:43.571Z",
-      "modified": "2026-12-28T09:54:43.571Z",
-      "lastTiming": {
-        "start": "2027-01-09",
-        "end": null,
-        "allDay": false
-      },
-      "memberships": [
-        "oneloveoneheart-all",
-        "oneloveoneheart-live"
-      ]
-    },
-    {
       "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-hourly-fc-7c380b1a-c04e-4b05-83c8-8cf82f1d6a8d\"]",
       "uid": "public-v1-5bbdec08c5824098b72a8012b48b82c077ef6be57a7b6c9a336862dfa5cfc877@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -15033,6 +15192,358 @@
       ]
     },
     {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-tower-cafe-shibuya-2027-01-08\"]",
+      "uid": "public-v1-480aa8d6c13facc77a3f27287334b3d0e9373e2b10d0620360d0976186254ea7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-tower-cafe-shibuya-2027-01-08",
+        "category": "live",
+        "title": "5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウトコラボ",
+        "start": "2027-01-08T12:30:00+09:00",
+        "end": "2027-01-08T20:00:00+09:00",
+        "allDay": false,
+        "location": "TOWER RECORDS CAFE 渋谷店 2F",
+        "publicNote": "期間 01/08〜01/13、各日12:30〜20:00。テイクアウト限定、予約不要、店内利用不可。ポップコーン980円、ドリンク各990円、ボトル1点＋700円でランダムストロータグ（全9種）。各商品1会計2点まで、在庫限り。混雑時整理券の場合あり。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7643/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-08T12:30:00+09:00",
+        "end": "2027-01-08T20:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-tower-cafe-shibuya-2027-01-09\"]",
+      "uid": "public-v1-771bd27665f15e5608fb7748bec5c61485593a417ec74952c9d3f10dff4ef638@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-tower-cafe-shibuya-2027-01-09",
+        "category": "live",
+        "title": "5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウトコラボ",
+        "start": "2027-01-09T12:30:00+09:00",
+        "end": "2027-01-09T20:00:00+09:00",
+        "allDay": false,
+        "location": "TOWER RECORDS CAFE 渋谷店 2F",
+        "publicNote": "期間 01/08〜01/13、各日12:30〜20:00。テイクアウト限定、予約不要、店内利用不可。ポップコーン980円、ドリンク各990円、ボトル1点＋700円でランダムストロータグ（全9種）。各商品1会計2点まで、在庫限り。混雑時整理券の場合あり。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7643/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-09T12:30:00+09:00",
+        "end": "2027-01-09T20:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-tower-cafe-shibuya-2027-01-10\"]",
+      "uid": "public-v1-d05e5cf54a14865f4d8abeb886efcd031cba8e186a2dc487f35e381649a9074d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-tower-cafe-shibuya-2027-01-10",
+        "category": "live",
+        "title": "5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウトコラボ",
+        "start": "2027-01-10T12:30:00+09:00",
+        "end": "2027-01-10T20:00:00+09:00",
+        "allDay": false,
+        "location": "TOWER RECORDS CAFE 渋谷店 2F",
+        "publicNote": "期間 01/08〜01/13、各日12:30〜20:00。テイクアウト限定、予約不要、店内利用不可。ポップコーン980円、ドリンク各990円、ボトル1点＋700円でランダムストロータグ（全9種）。各商品1会計2点まで、在庫限り。混雑時整理券の場合あり。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7643/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-10T12:30:00+09:00",
+        "end": "2027-01-10T20:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-tower-cafe-shibuya-2027-01-11\"]",
+      "uid": "public-v1-9d932e294cd813ebaf63b039bd3d9358e68608ab92285963a27799428a566808@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-tower-cafe-shibuya-2027-01-11",
+        "category": "live",
+        "title": "5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウトコラボ",
+        "start": "2027-01-11T12:30:00+09:00",
+        "end": "2027-01-11T20:00:00+09:00",
+        "allDay": false,
+        "location": "TOWER RECORDS CAFE 渋谷店 2F",
+        "publicNote": "期間 01/08〜01/13、各日12:30〜20:00。テイクアウト限定、予約不要、店内利用不可。ポップコーン980円、ドリンク各990円、ボトル1点＋700円でランダムストロータグ（全9種）。各商品1会計2点まで、在庫限り。混雑時整理券の場合あり。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7643/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-11T12:30:00+09:00",
+        "end": "2027-01-11T20:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-tower-cafe-shibuya-2027-01-12\"]",
+      "uid": "public-v1-00e980085a457f3087906749bb6ea7af9679f43035a2bd63d0dc184aebe05908@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-tower-cafe-shibuya-2027-01-12",
+        "category": "live",
+        "title": "5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウトコラボ",
+        "start": "2027-01-12T12:30:00+09:00",
+        "end": "2027-01-12T20:00:00+09:00",
+        "allDay": false,
+        "location": "TOWER RECORDS CAFE 渋谷店 2F",
+        "publicNote": "期間 01/08〜01/13、各日12:30〜20:00。テイクアウト限定、予約不要、店内利用不可。ポップコーン980円、ドリンク各990円、ボトル1点＋700円でランダムストロータグ（全9種）。各商品1会計2点まで、在庫限り。混雑時整理券の場合あり。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7643/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-12T12:30:00+09:00",
+        "end": "2027-01-12T20:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-tower-cafe-shibuya-2027-01-13\"]",
+      "uid": "public-v1-874c9b38424f266aef8da0321a917c01beaa2107447ba9eef9661f6092928d6a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-tower-cafe-shibuya-2027-01-13",
+        "category": "live",
+        "title": "5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウトコラボ",
+        "start": "2027-01-13T12:30:00+09:00",
+        "end": "2027-01-13T20:00:00+09:00",
+        "allDay": false,
+        "location": "TOWER RECORDS CAFE 渋谷店 2F",
+        "publicNote": "期間 01/08〜01/13、各日12:30〜20:00。テイクアウト限定、予約不要、店内利用不可。ポップコーン980円、ドリンク各990円、ボトル1点＋700円でランダムストロータグ（全9種）。各商品1会計2点まで、在庫限り。混雑時整理券の場合あり。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7643/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-13T12:30:00+09:00",
+        "end": "2027-01-13T20:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-tower-cafe-umeda-2027-01-30\"]",
+      "uid": "public-v1-0bfa28df7fa2f5c00047cfeb8a8a5c0ad8e03c6d11ec8dda8f5c59a7c4b97461@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-tower-cafe-umeda-2027-01-30",
+        "category": "live",
+        "title": "5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウトコラボ",
+        "start": "2027-01-30T11:00:00+09:00",
+        "end": "2027-01-30T19:00:00+09:00",
+        "allDay": false,
+        "location": "TOWER RECORDS CAFE 梅田NU茶屋町店 6F",
+        "publicNote": "期間 01/30〜02/03、各日11:00〜19:00。テイクアウト限定、予約不要、店内利用不可。ポップコーン980円、ドリンク各990円、ボトル1点＋700円でランダムストロータグ（全9種）。各商品1会計2点まで、在庫限り。混雑時整理券の場合あり。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7643/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-30T11:00:00+09:00",
+        "end": "2027-01-30T19:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-tower-cafe-umeda-2027-01-31\"]",
+      "uid": "public-v1-91d30a959609e425d2f54082f5b727d87e19a5821557a38930c686054a119fab@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-tower-cafe-umeda-2027-01-31",
+        "category": "live",
+        "title": "5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウトコラボ",
+        "start": "2027-01-31T11:00:00+09:00",
+        "end": "2027-01-31T19:00:00+09:00",
+        "allDay": false,
+        "location": "TOWER RECORDS CAFE 梅田NU茶屋町店 6F",
+        "publicNote": "期間 01/30〜02/03、各日11:00〜19:00。テイクアウト限定、予約不要、店内利用不可。ポップコーン980円、ドリンク各990円、ボトル1点＋700円でランダムストロータグ（全9種）。各商品1会計2点まで、在庫限り。混雑時整理券の場合あり。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7643/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-31T11:00:00+09:00",
+        "end": "2027-01-31T19:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-tower-cafe-umeda-2027-02-01\"]",
+      "uid": "public-v1-b65da47bba41a19865a9db091f897aad859206fc1c63c6cd229a5c706707f822@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-tower-cafe-umeda-2027-02-01",
+        "category": "live",
+        "title": "5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウトコラボ",
+        "start": "2027-02-01T11:00:00+09:00",
+        "end": "2027-02-01T19:00:00+09:00",
+        "allDay": false,
+        "location": "TOWER RECORDS CAFE 梅田NU茶屋町店 6F",
+        "publicNote": "期間 01/30〜02/03、各日11:00〜19:00。テイクアウト限定、予約不要、店内利用不可。ポップコーン980円、ドリンク各990円、ボトル1点＋700円でランダムストロータグ（全9種）。各商品1会計2点まで、在庫限り。混雑時整理券の場合あり。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7643/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-02-01T11:00:00+09:00",
+        "end": "2027-02-01T19:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-tower-cafe-umeda-2027-02-02\"]",
+      "uid": "public-v1-bb1e476628ab08229d4d67e26a1fd8c24c1c55d121a8303e2a3ede3a9b18bb9b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-tower-cafe-umeda-2027-02-02",
+        "category": "live",
+        "title": "5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウトコラボ",
+        "start": "2027-02-02T11:00:00+09:00",
+        "end": "2027-02-02T19:00:00+09:00",
+        "allDay": false,
+        "location": "TOWER RECORDS CAFE 梅田NU茶屋町店 6F",
+        "publicNote": "期間 01/30〜02/03、各日11:00〜19:00。テイクアウト限定、予約不要、店内利用不可。ポップコーン980円、ドリンク各990円、ボトル1点＋700円でランダムストロータグ（全9種）。各商品1会計2点まで、在庫限り。混雑時整理券の場合あり。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7643/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-02-02T11:00:00+09:00",
+        "end": "2027-02-02T19:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
+      "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-tower-cafe-umeda-2027-02-03\"]",
+      "uid": "public-v1-2cc2f5e4507af137f43f3cb25ab83e722759fa892647dd33707acdf7fa9a88b8@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "oneloveoneheart",
+        "source": "curated-calendar",
+        "id": "oneloveoneheart-tower-cafe-umeda-2027-02-03",
+        "category": "live",
+        "title": "5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウトコラボ",
+        "start": "2027-02-03T11:00:00+09:00",
+        "end": "2027-02-03T19:00:00+09:00",
+        "allDay": false,
+        "location": "TOWER RECORDS CAFE 梅田NU茶屋町店 6F",
+        "publicNote": "期間 01/30〜02/03、各日11:00〜19:00。テイクアウト限定、予約不要、店内利用不可。ポップコーン980円、ドリンク各990円、ボトル1点＋700円でランダムストロータグ（全9種）。各商品1会計2点まで、在庫限り。混雑時整理券の場合あり。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://oneloveoneheart.jp/news/news-7643/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-02-03T11:00:00+09:00",
+        "end": "2027-02-03T19:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "oneloveoneheart-all",
+        "oneloveoneheart-live"
+      ]
+    },
+    {
       "key": "[\"oneloveoneheart\",\"curated-calendar\",\"oneloveoneheart-zenin-20261123\"]",
       "uid": "public-v1-ae8ee9b35e96b307ef51b59bd72ea862e7f0fe33e4e9335185109a67ed376c54@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -15794,6 +16305,134 @@
       "memberships": [
         "re-ge-all",
         "re-ge-media"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-nasu-hohomi-graduation-20270221\"]",
+      "uid": "public-v1-e0d4bb75654a2cdab15f102c607b35a733a5a897b8a3dc5df35a98aca11ef503@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-nasu-hohomi-graduation-20270221",
+        "category": "other",
+        "title": "那須ほほみ RE-GE卒業",
+        "start": "2027-02-21",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "RE-GEとしての活動終了日。卒業公演・時刻の発表はなし。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-889/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-02-21",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-other"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-onagawa-ukiuki-202703-ticket-open-20270119\"]",
+      "uid": "public-v1-08467a512b199fec87209410761a69aafa9f65c5448d5776b79134685d3f0a15@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-onagawa-ukiuki-202703-ticket-open-20270119",
+        "category": "benefit",
+        "title": "スターダスト☆ウキウキパーティー in 女川 チケット発売予定",
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1/19発売予定。時刻・受付方式・料金・締切・購入先は未発表。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-902/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-benefit"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-onagawa-ukiuki-20270327\"]",
+      "uid": "public-v1-bb2e246d38e7e2f240aca897b36ae98914ef2a94293d2fa289e85278a9728a25@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-onagawa-ukiuki-20270327",
+        "category": "live",
+        "title": "スターダスト☆ウキウキパーティー in 女川 DAY1",
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false,
+        "location": "宮城県 女川町総合運動場",
+        "publicNote": "女川町町制施行100周年記念。3/27・28両日出演。個別出演時刻、開場・開演、料金未発表。チケット1/19発売予定。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-902/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-live"
+      ]
+    },
+    {
+      "key": "[\"re-ge\",\"curated-calendar\",\"re-ge-onagawa-ukiuki-20270328\"]",
+      "uid": "public-v1-ee02e02e4fd00151675349abd5915b3bfb3e20a84f757e5098a2a22c824105a8@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "re-ge",
+        "source": "curated-calendar",
+        "id": "re-ge-onagawa-ukiuki-20270328",
+        "category": "live",
+        "title": "スターダスト☆ウキウキパーティー in 女川 DAY2",
+        "start": "2027-03-28",
+        "end": null,
+        "allDay": false,
+        "location": "宮城県 女川町総合運動場",
+        "publicNote": "女川町町制施行100周年記念。3/27・28両日出演。個別出演時刻、開場・開演、料金未発表。チケット1/19発売予定。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://re-ge.com/news/item-902/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-03-28",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "re-ge-all",
+        "re-ge-live"
       ]
     },
     {
@@ -19806,15 +20445,16 @@
         "end": "2026-12-31T18:00:00+09:00",
         "allDay": false,
         "location": "有明アリーナ 外物販テント",
-        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。主催公式の出演者物販一覧に掲載。商品・価格の詳細は本人公式の案内待ち。\n主催公式の出演者物販一覧・共通販売時間で確認。",
+        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。ランダム魔法のアンブレラチャーム500円、ぷっくりシール1,200円、Kawaii Rockアクリルスタンド6人各1,600円。\n主催公式の会場物販時間と本人公式の12/28商品・価格告知で確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://straight-angeli.com/news/item-1416/",
           "https://www.momoclo.net/momoiroutagassen_10/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-28T09:16:03Z",
-      "modified": "2026-12-28T09:16:03Z",
+      "modified": "2026-12-28T11:18:02Z",
       "lastTiming": {
         "start": "2026-12-31T09:30:00+09:00",
         "end": "2026-12-31T18:00:00+09:00",
@@ -20633,6 +21273,70 @@
       "memberships": [
         "straightangeli-all",
         "straightangeli-media"
+      ]
+    },
+    {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-onagawa-ukiuki-202703-ticket-open-20270119\"]",
+      "uid": "public-v1-5cd98c5fd8aa5b0d213012a8b768b16bd2c2ef67c4187995c8e89217aba79a81@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-onagawa-ukiuki-202703-ticket-open-20270119",
+        "category": "benefit",
+        "title": "スターダスト☆ウキウキパーティー in 女川 チケット発売予定",
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1/19発売予定。時刻・受付方式・料金・締切・購入先は未発表。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://straight-angeli.com/news/item-1413/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-benefit"
+      ]
+    },
+    {
+      "key": "[\"straightangeli\",\"curated-calendar\",\"straightangeli-onagawa-ukiuki-20270327\"]",
+      "uid": "public-v1-d5a1d7f9649ca2a8d68b0bc77be9930a630f9f2a690b6bedc0356a799bb985cf@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "straightangeli",
+        "source": "curated-calendar",
+        "id": "straightangeli-onagawa-ukiuki-20270327",
+        "category": "live",
+        "title": "スターダスト☆ウキウキパーティー in 女川 DAY1",
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false,
+        "location": "宮城県 女川町総合運動場",
+        "publicNote": "女川町町制施行100周年記念。このグループは3/27のみ出演。個別出演時刻、開場・開演、料金未発表。チケット1/19発売予定。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://straight-angeli.com/news/item-1413/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "straightangeli-all",
+        "straightangeli-live"
       ]
     },
     {
@@ -24334,6 +25038,102 @@
       "modified": "2026-11-29T11:12:10Z",
       "lastTiming": {
         "start": "2026-12-05T12:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-onagawa-ukiuki-202703-ticket-open-20270119\"]",
+      "uid": "public-v1-36982ba25e7a74a46b99115da99f8263da6d90e1d972c30779f84e96038e3b42@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-onagawa-ukiuki-202703-ticket-open-20270119",
+        "category": "benefit",
+        "title": "スターダスト☆ウキウキパーティー in 女川 チケット発売予定",
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1/19発売予定。時刻・受付方式・料金・締切・購入先は未発表。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1143406"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-benefit"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-onagawa-ukiuki-20270327\"]",
+      "uid": "public-v1-5222edc0514b0097e7641750019474e40f7f491f8e4d938a31f44499c55e2edf@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-onagawa-ukiuki-20270327",
+        "category": "live",
+        "title": "スターダスト☆ウキウキパーティー in 女川 DAY1",
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false,
+        "location": "宮城県 女川町総合運動場",
+        "publicNote": "女川町町制施行100周年記念。3/27・28両日出演。個別出演時刻、開場・開演、料金未発表。チケット1/19発売予定。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1143406"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-live"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-onagawa-ukiuki-20270328\"]",
+      "uid": "public-v1-c9313943d522954db5a109e5c7b884ded8f970b0eda6de24001e340092e1f370@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-onagawa-ukiuki-20270328",
+        "category": "live",
+        "title": "スターダスト☆ウキウキパーティー in 女川 DAY2",
+        "start": "2027-03-28",
+        "end": null,
+        "allDay": false,
+        "location": "宮城県 女川町総合運動場",
+        "publicNote": "女川町町制施行100周年記念。3/27・28両日出演。個別出演時刻、開場・開演、料金未発表。チケット1/19発売予定。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1143406"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-03-28",
         "end": null,
         "allDay": false
       },
@@ -33369,15 +34169,16 @@
         "end": "2026-12-31T18:00:00+09:00",
         "allDay": false,
         "location": "有明アリーナ 外物販テント",
-        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。主催公式の出演者物販一覧に掲載。商品・価格の詳細は本人公式の案内待ち。\n主催公式の出演者物販一覧・共通販売時間で確認。",
+        "publicNote": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。ライトスティックver.2 5,800円、ショッピングバッグ1,100円、ときクリ2026ステッカーセット（辻野・小泉・坂井・吉川・菅田）各1,200円、生写真第2弾・第3弾 各1,000円。\n主催公式の会場物販時間と本人公式の12/28商品・価格告知で確認。",
         "status": "confirmed",
         "sourceUrls": [
+          "https://toki-sen.com/contents/1141415?tag=all",
           "https://www.momoclo.net/momoiroutagassen_10/"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-28T09:16:03Z",
-      "modified": "2026-12-28T09:16:03Z",
+      "modified": "2026-12-28T11:18:02Z",
       "lastTiming": {
         "start": "2026-12-31T09:30:00+09:00",
         "end": "2026-12-31T18:00:00+09:00",
@@ -33980,6 +34781,70 @@
       "memberships": [
         "tokisen-all",
         "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-onagawa-ukiuki-202703-ticket-open-20270119\"]",
+      "uid": "public-v1-7891b7fe124061bd7069c04ccb2b0e41b2258786d673b77692c7b467aed5c626@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-onagawa-ukiuki-202703-ticket-open-20270119",
+        "category": "benefit",
+        "title": "スターダスト☆ウキウキパーティー in 女川 チケット発売予定",
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "1/19発売予定。時刻・受付方式・料金・締切・購入先は未発表。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1143427?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-01-19",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-onagawa-ukiuki-20270327\"]",
+      "uid": "public-v1-1d426de924b4b0b5254a4749168efa593fa0edf5533863e0a24b0b4e96048f78@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-onagawa-ukiuki-20270327",
+        "category": "live",
+        "title": "スターダスト☆ウキウキパーティー in 女川 DAY1",
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false,
+        "location": "宮城県 女川町総合運動場",
+        "publicNote": "女川町町制施行100周年記念。このグループは3/27のみ出演。個別出演時刻、開場・開演、料金未発表。チケット1/19発売予定。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1143427?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2027-03-27",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-live"
       ]
     },
     {
@@ -36524,6 +37389,38 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-suda-aki-birthday-archive-close-20261228\"]",
+      "uid": "public-v1-45dc9ed930c0bb387572155b37b5382c8f6511ea56b5ac21652053dbd46854b4@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-suda-aki-birthday-archive-close-20261228",
+        "category": "benefit",
+        "title": "菅田愛貴 誕生日生配信 公式MOVIEアーカイブ公開終了",
+        "start": "2026-12-28T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "公式MOVIE",
+        "publicNote": "公式MOVIEページの限定公開期限。YouTube版・FCアフタートーク別枠の期限は未確認。\n本人公式の告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/movies/135848"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-28T11:18:02Z",
+      "modified": "2026-12-28T11:18:02Z",
+      "lastTiming": {
+        "start": "2026-12-28T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-suda-aki-birthday-stream-20261220\"]",
       "uid": "public-v1-df3499a7e44840f02d37324cc4c1f2e1585e9f0291d3550fe86c86887df9df34@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -37743,5 +38640,5 @@
       ]
     }
   ],
-  "integritySha256": "e387e1373b7a23b3eefa6d23e10dcb1e5d9293fb7cf887ae3c70cee8826b3256"
+  "integritySha256": "fed86752c085e0a1404acd75cb42b46372efbb80dc1119d1b86e14530b7f390d"
 }

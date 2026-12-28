@@ -71,29 +71,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:public-v1-b135554fd620ca766a6bd65ebcf547245c8a5dff4bdc9116df5bf08b47f26
- c99@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T095443Z
-CREATED:20261228T095443Z
-LAST-MODIFIED:20261228T095443Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270109
-SUMMARY:★ONE LOVE ONE HEART 「愛の証明」リリース記念ポスト
- カードお渡し会＠ヨドバシ梅田（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n公式FCカレンダー掲載日。開始時刻・終了時刻・会
- 場詳細は未確認。一覧内部時刻は管理用の場合がある
- ため採用していません。\n本人公式FCの一般公開カレン
- ダーで日付・タイトルを確認。\nhttps://oneloveoneheart.offici
- alfc.jp/calendars/2027/1\nhttps://oneloveoneheart.officialfc.jp/schedules/
- 76f37f76-70e7-4fd3-92c7-3e37a77cf7d1
-LOCATION:
-URL:https://oneloveoneheart.officialfc.jp/schedules/76f37f76-70e7-4fd3-92c7
- -3e37a77cf7d1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:public-v1-5bbdec08c5824098b72a8012b48b82c077ef6be57a7b6c9a336862dfa5cfc
  877@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261214T154630Z
@@ -391,6 +368,248 @@ DESCRIPTION:時刻未定。終日開催という意味ではありません
 LOCATION:城島高原パーク ウッドパワースタジアム（大分
  県別府市）
 URL:https://oneloveoneheart.jp/news/news-7575/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-480aa8d6c13facc77a3f27287334b3d0e9373e2b10d0620360d0976186254
+ ea7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART:20270108T033000Z
+DTEND:20270108T110000Z
+SUMMARY:5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウト
+ コラボ
+DESCRIPTION:期間 01/08〜01/13、各日12:30〜20:00。テイクアウト
+ 限定、予約不要、店内利用不可。ポップコーン980円、
+ ドリンク各990円、ボトル1点＋700円でランダムストロー
+ タグ（全9種）。各商品1会計2点まで、在庫限り。混雑
+ 時整理券の場合あり。\n本人公式の告知で確認。\nhttps:/
+ /oneloveoneheart.jp/news/news-7643/
+LOCATION:TOWER RECORDS CAFE 渋谷店 2F
+URL:https://oneloveoneheart.jp/news/news-7643/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-771bd27665f15e5608fb7748bec5c61485593a417ec74952c9d3f10dff4ef
+ 638@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART:20270109T033000Z
+DTEND:20270109T110000Z
+SUMMARY:5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウト
+ コラボ
+DESCRIPTION:期間 01/08〜01/13、各日12:30〜20:00。テイクアウト
+ 限定、予約不要、店内利用不可。ポップコーン980円、
+ ドリンク各990円、ボトル1点＋700円でランダムストロー
+ タグ（全9種）。各商品1会計2点まで、在庫限り。混雑
+ 時整理券の場合あり。\n本人公式の告知で確認。\nhttps:/
+ /oneloveoneheart.jp/news/news-7643/
+LOCATION:TOWER RECORDS CAFE 渋谷店 2F
+URL:https://oneloveoneheart.jp/news/news-7643/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-d05e5cf54a14865f4d8abeb886efcd031cba8e186a2dc487f35e381649a90
+ 74d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART:20270110T033000Z
+DTEND:20270110T110000Z
+SUMMARY:5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウト
+ コラボ
+DESCRIPTION:期間 01/08〜01/13、各日12:30〜20:00。テイクアウト
+ 限定、予約不要、店内利用不可。ポップコーン980円、
+ ドリンク各990円、ボトル1点＋700円でランダムストロー
+ タグ（全9種）。各商品1会計2点まで、在庫限り。混雑
+ 時整理券の場合あり。\n本人公式の告知で確認。\nhttps:/
+ /oneloveoneheart.jp/news/news-7643/
+LOCATION:TOWER RECORDS CAFE 渋谷店 2F
+URL:https://oneloveoneheart.jp/news/news-7643/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9d932e294cd813ebaf63b039bd3d9358e68608ab92285963a27799428a566
+ 808@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART:20270111T033000Z
+DTEND:20270111T110000Z
+SUMMARY:5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウト
+ コラボ
+DESCRIPTION:期間 01/08〜01/13、各日12:30〜20:00。テイクアウト
+ 限定、予約不要、店内利用不可。ポップコーン980円、
+ ドリンク各990円、ボトル1点＋700円でランダムストロー
+ タグ（全9種）。各商品1会計2点まで、在庫限り。混雑
+ 時整理券の場合あり。\n本人公式の告知で確認。\nhttps:/
+ /oneloveoneheart.jp/news/news-7643/
+LOCATION:TOWER RECORDS CAFE 渋谷店 2F
+URL:https://oneloveoneheart.jp/news/news-7643/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-00e980085a457f3087906749bb6ea7af9679f43035a2bd63d0dc184aebe05
+ 908@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART:20270112T033000Z
+DTEND:20270112T110000Z
+SUMMARY:5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウト
+ コラボ
+DESCRIPTION:期間 01/08〜01/13、各日12:30〜20:00。テイクアウト
+ 限定、予約不要、店内利用不可。ポップコーン980円、
+ ドリンク各990円、ボトル1点＋700円でランダムストロー
+ タグ（全9種）。各商品1会計2点まで、在庫限り。混雑
+ 時整理券の場合あり。\n本人公式の告知で確認。\nhttps:/
+ /oneloveoneheart.jp/news/news-7643/
+LOCATION:TOWER RECORDS CAFE 渋谷店 2F
+URL:https://oneloveoneheart.jp/news/news-7643/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-874c9b38424f266aef8da0321a917c01beaa2107447ba9eef9661f6092928
+ d6a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART:20270113T033000Z
+DTEND:20270113T110000Z
+SUMMARY:5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウト
+ コラボ
+DESCRIPTION:期間 01/08〜01/13、各日12:30〜20:00。テイクアウト
+ 限定、予約不要、店内利用不可。ポップコーン980円、
+ ドリンク各990円、ボトル1点＋700円でランダムストロー
+ タグ（全9種）。各商品1会計2点まで、在庫限り。混雑
+ 時整理券の場合あり。\n本人公式の告知で確認。\nhttps:/
+ /oneloveoneheart.jp/news/news-7643/
+LOCATION:TOWER RECORDS CAFE 渋谷店 2F
+URL:https://oneloveoneheart.jp/news/news-7643/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-0bfa28df7fa2f5c00047cfeb8a8a5c0ad8e03c6d11ec8dda8f5c59a7c4b97
+ 461@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART:20270130T020000Z
+DTEND:20270130T100000Z
+SUMMARY:5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウト
+ コラボ
+DESCRIPTION:期間 01/30〜02/03、各日11:00〜19:00。テイクアウト
+ 限定、予約不要、店内利用不可。ポップコーン980円、
+ ドリンク各990円、ボトル1点＋700円でランダムストロー
+ タグ（全9種）。各商品1会計2点まで、在庫限り。混雑
+ 時整理券の場合あり。\n本人公式の告知で確認。\nhttps:/
+ /oneloveoneheart.jp/news/news-7643/
+LOCATION:TOWER RECORDS CAFE 梅田NU茶屋町店 6F
+URL:https://oneloveoneheart.jp/news/news-7643/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-91d30a959609e425d2f54082f5b727d87e19a5821557a38930c686054a119
+ fab@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART:20270131T020000Z
+DTEND:20270131T100000Z
+SUMMARY:5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウト
+ コラボ
+DESCRIPTION:期間 01/30〜02/03、各日11:00〜19:00。テイクアウト
+ 限定、予約不要、店内利用不可。ポップコーン980円、
+ ドリンク各990円、ボトル1点＋700円でランダムストロー
+ タグ（全9種）。各商品1会計2点まで、在庫限り。混雑
+ 時整理券の場合あり。\n本人公式の告知で確認。\nhttps:/
+ /oneloveoneheart.jp/news/news-7643/
+LOCATION:TOWER RECORDS CAFE 梅田NU茶屋町店 6F
+URL:https://oneloveoneheart.jp/news/news-7643/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b65da47bba41a19865a9db091f897aad859206fc1c63c6cd229a5c706707f
+ 822@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART:20270201T020000Z
+DTEND:20270201T100000Z
+SUMMARY:5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウト
+ コラボ
+DESCRIPTION:期間 01/30〜02/03、各日11:00〜19:00。テイクアウト
+ 限定、予約不要、店内利用不可。ポップコーン980円、
+ ドリンク各990円、ボトル1点＋700円でランダムストロー
+ タグ（全9種）。各商品1会計2点まで、在庫限り。混雑
+ 時整理券の場合あり。\n本人公式の告知で確認。\nhttps:/
+ /oneloveoneheart.jp/news/news-7643/
+LOCATION:TOWER RECORDS CAFE 梅田NU茶屋町店 6F
+URL:https://oneloveoneheart.jp/news/news-7643/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-bb1e476628ab08229d4d67e26a1fd8c24c1c55d121a8303e2a3ede3a9b18b
+ b9b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART:20270202T020000Z
+DTEND:20270202T100000Z
+SUMMARY:5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウト
+ コラボ
+DESCRIPTION:期間 01/30〜02/03、各日11:00〜19:00。テイクアウト
+ 限定、予約不要、店内利用不可。ポップコーン980円、
+ ドリンク各990円、ボトル1点＋700円でランダムストロー
+ タグ（全9種）。各商品1会計2点まで、在庫限り。混雑
+ 時整理券の場合あり。\n本人公式の告知で確認。\nhttps:/
+ /oneloveoneheart.jp/news/news-7643/
+LOCATION:TOWER RECORDS CAFE 梅田NU茶屋町店 6F
+URL:https://oneloveoneheart.jp/news/news-7643/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-2cc2f5e4507af137f43f3cb25ab83e722759fa892647dd33707acdf7fa9a8
+ 8b8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T111802Z
+CREATED:20261228T111802Z
+LAST-MODIFIED:20261228T111802Z
+SEQUENCE:0
+DTSTART:20270203T020000Z
+DTEND:20270203T100000Z
+SUMMARY:5th Anniversary LOVE PROJECT TOWER RECORDS CAFE テイクアウト
+ コラボ
+DESCRIPTION:期間 01/30〜02/03、各日11:00〜19:00。テイクアウト
+ 限定、予約不要、店内利用不可。ポップコーン980円、
+ ドリンク各990円、ボトル1点＋700円でランダムストロー
+ タグ（全9種）。各商品1会計2点まで、在庫限り。混雑
+ 時整理券の場合あり。\n本人公式の告知で確認。\nhttps:/
+ /oneloveoneheart.jp/news/news-7643/
+LOCATION:TOWER RECORDS CAFE 梅田NU茶屋町店 6F
+URL:https://oneloveoneheart.jp/news/news-7643/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
