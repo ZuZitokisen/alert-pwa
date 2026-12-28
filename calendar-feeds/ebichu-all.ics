@@ -3684,6 +3684,65 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-ae688659435d631623d1c2d536e9eedcda1bf590249ad7b720502bc3ec2fd
+ a1f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 チケ
+ ット発売予定（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n1/19発売予定。時刻・受付方式・料金・締切・購入
+ 先は未発表。\n本人公式の告知で確認。\nhttps://www.shirits
+ uebichu.jp/news/16357/
+LOCATION:
+URL:https://www.shiritsuebichu.jp/news/16357/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-1a11412682c29b0680f55661cc713a26b9c74aa24b08924e63e5a52267798
+ f75@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 DAY1（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n女川町町制施行100周年記念。3/27・28両日出演。個別
+ 出演時刻、開場・開演、料金未発表。チケット1/19発売
+ 予定。\n本人公式の告知で確認。\nhttps://www.shiritsuebichu.j
+ p/news/16357/
+LOCATION:宮城県 女川町総合運動場
+URL:https://www.shiritsuebichu.jp/news/16357/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-2067120c5fb097a1b76f56b495df40411b8432ed1960e11b5e36e1705a6ad
+ d3e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270328
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 DAY2（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n女川町町制施行100周年記念。3/27・28両日出演。個別
+ 出演時刻、開場・開演、料金未発表。チケット1/19発売
+ 予定。\n本人公式の告知で確認。\nhttps://www.shiritsuebichu.j
+ p/news/16357/
+LOCATION:宮城県 女川町総合運動場
+URL:https://www.shiritsuebichu.jp/news/16357/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-52e5457aa9f6523e0778d97fce44fbf0f4db05c34736dda5e65c88d0b7598
  23f@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261226T131958Z

@@ -564,6 +564,46 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-a668cc095a08d8a75862a48f4f4db495a078220882d5d9dcb2a5779a64a71
+ f32@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 DAY1（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n女川町町制施行100周年記念。3/27・28両日出演。個別
+ 出演時刻、開場・開演、料金未発表。チケット1/19発売
+ 予定。\n本人公式の告知で確認。\nhttps://battengirls.com/cont
+ ents/1143396
+LOCATION:宮城県 女川町総合運動場
+URL:https://battengirls.com/contents/1143396
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f135e2d6e12c0ab55bba18cd7c1e6ac0ee154a795691681a8ad838154468e
+ 7b2@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270328
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 DAY2（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n女川町町制施行100周年記念。3/27・28両日出演。個別
+ 出演時刻、開場・開演、料金未発表。チケット1/19発売
+ 予定。\n本人公式の告知で確認。\nhttps://battengirls.com/cont
+ ents/1143396
+LOCATION:宮城県 女川町総合運動場
+URL:https://battengirls.com/contents/1143396
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-0b3b541622bafdc40063f6effdbf0d3ff9140bf5b22ad0fd07574be471fa9
  cc3@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261226T131958Z

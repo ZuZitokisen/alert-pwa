@@ -698,21 +698,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-5b89c66892c054d6a06a37c7b3649351b224714d2ae88485b5a95631fd725
  1f0@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T091603Z
+DTSTAMP:20261228T112201Z
 CREATED:20261228T091603Z
-LAST-MODIFIED:20261228T091603Z
-SEQUENCE:0
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:1
 DTSTART:20261231T003000Z
 DTEND:20261231T090000Z
 SUMMARY:第10回 ももいろ歌合戦 会場物販
 DESCRIPTION:チケット不要。9:30〜18:00、在庫限り。準備・混
  雑により開始時刻が前後する場合あり。現金・対応キ
- ャッシュレス決済。主催公式の出演者物販一覧に掲載
- 。商品・価格の詳細は本人公式の案内待ち。\n主催公式
- の出演者物販一覧・共通販売時間で確認。\nhttps://www.mom
- oclo.net/momoiroutagassen_10/
+ ャッシュレス決済。第90弾生写真1\,000円。\n主催公式の
+ 会場物販時間と本人公式の12/28商品・価格告知で確認。
+ \nhttps://battengirls.com/contents/1134645\nhttps://www.momoclo.net/momoir
+ outagassen_10/
 LOCATION:有明アリーナ 外物販テント
-URL:https://www.momoclo.net/momoiroutagassen_10/
+URL:https://battengirls.com/contents/1134645
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -870,6 +870,25 @@ DESCRIPTION:時刻未定。終日開催という意味ではありません
  ngirls.com/contents/1124678
 LOCATION:
 URL:https://battengirls.com/contents/1124678
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5a05b8dba1fbf8e3e764e45b7c564dd10dfb45847287cc5a6161f10f3e399
+ 92b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 チケ
+ ット発売予定（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n1/19発売予定。時刻・受付方式・料金・締切・購入
+ 先は未発表。\n本人公式の告知で確認。\nhttps://battengirls
+ .com/contents/1143396
+LOCATION:
+URL:https://battengirls.com/contents/1143396
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

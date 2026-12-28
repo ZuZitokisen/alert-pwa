@@ -312,4 +312,24 @@ URL:https://straight-angeli.com/schedule/item-1386/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-d5a1d7f9649ca2a8d68b0bc77be9930a630f9f2a690b6bedc0356a799bb98
+ 5cf@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 DAY1（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n女川町町制施行100周年記念。このグループは3/27の
+ み出演。個別出演時刻、開場・開演、料金未発表。チ
+ ケット1/19発売予定。\n本人公式の告知で確認。\nhttps://s
+ traight-angeli.com/news/item-1413/
+LOCATION:宮城県 女川町総合運動場
+URL:https://straight-angeli.com/news/item-1413/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -228,6 +228,46 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-bb2e246d38e7e2f240aca897b36ae98914ef2a94293d2fa289e85278a9728
+ a25@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 DAY1（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n女川町町制施行100周年記念。3/27・28両日出演。個別
+ 出演時刻、開場・開演、料金未発表。チケット1/19発売
+ 予定。\n本人公式の告知で確認。\nhttps://re-ge.com/news/item-
+ 902/
+LOCATION:宮城県 女川町総合運動場
+URL:https://re-ge.com/news/item-902/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ee02e02e4fd00151675349abd5915b3bfb3e20a84f757e5098a2a22c82410
+ 5a8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270328
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 DAY2（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n女川町町制施行100周年記念。3/27・28両日出演。個別
+ 出演時刻、開場・開演、料金未発表。チケット1/19発売
+ 予定。\n本人公式の告知で確認。\nhttps://re-ge.com/news/item-
+ 902/
+LOCATION:宮城県 女川町総合運動場
+URL:https://re-ge.com/news/item-902/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-715fc75ae477565bc101eca59a585fdf106a72add18527229e2122bd7beda
  c6e@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261220T032039Z

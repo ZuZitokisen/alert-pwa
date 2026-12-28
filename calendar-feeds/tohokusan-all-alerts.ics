@@ -3155,6 +3155,65 @@ DESCRIPTION:大宮は仙台のとなりフリーライブfromステラタ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-36982ba25e7a74a46b99115da99f8263da6d90e1d972c30779f84e96038e3
+ b42@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 チケ
+ ット発売予定（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n1/19発売予定。時刻・受付方式・料金・締切・購入
+ 先は未発表。\n本人公式の告知で確認。\nhttps://madeintohok
+ u.com/contents/1143406
+LOCATION:
+URL:https://madeintohoku.com/contents/1143406
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5222edc0514b0097e7641750019474e40f7f491f8e4d938a31f44499c55e2
+ edf@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 DAY1（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n女川町町制施行100周年記念。3/27・28両日出演。個別
+ 出演時刻、開場・開演、料金未発表。チケット1/19発売
+ 予定。\n本人公式の告知で確認。\nhttps://madeintohoku.com/con
+ tents/1143406
+LOCATION:宮城県 女川町総合運動場
+URL:https://madeintohoku.com/contents/1143406
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-c9313943d522954db5a109e5c7b884ded8f970b0eda6de24001e340092e1f
+ 370@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T112201Z
+CREATED:20261228T112201Z
+LAST-MODIFIED:20261228T112201Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270328
+SUMMARY:スターダスト☆ウキウキパーティー in 女川 DAY2（
+ 時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n女川町町制施行100周年記念。3/27・28両日出演。個別
+ 出演時刻、開場・開演、料金未発表。チケット1/19発売
+ 予定。\n本人公式の告知で確認。\nhttps://madeintohoku.com/con
+ tents/1143406
+LOCATION:宮城県 女川町総合運動場
+URL:https://madeintohoku.com/contents/1143406
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-fe9b8b1f2658bb9b47e63102c3536d07b350003afcec20d8902bf8962f412
  c4f@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261127T131704Z
