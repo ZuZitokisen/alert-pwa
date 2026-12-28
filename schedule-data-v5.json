@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-28T12:32:16.243Z",
-  "generatedAt": "2026-12-28T12:32:16.243Z",
+  "version": "curated-2026-12-28T13:21:17Z",
+  "generatedAt": "2026-12-28T13:21:17Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -36115,17 +36115,22 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "有明アリーナ 外物販テント",
-      "note": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。主催公式の出演者物販一覧に掲載。商品・価格の詳細は本人公式の案内待ち。",
-      "evidence": "主催公式の出演者物販一覧・共通販売時間で確認。",
-      "sourceUrl": "https://www.momoclo.net/momoiroutagassen_10/",
+      "note": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。生写真2026（No.361〜405）1,000円、いぎなりZeppツアーペンライト4,000円、ランダム武道館トレカ800円、箱推しネームタオル2,200円。",
+      "evidence": "主催公式の物販時間と本人公式12/28の商品価格を確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1143323",
       "sources": [
         {
           "url": "https://www.momoclo.net/momoiroutagassen_10/",
           "type": "organizer_official",
-          "checkedAt": "2026-12-28T09:16:03Z"
+          "checkedAt": "2026-12-28T13:21:17Z"
+        },
+        {
+          "url": "https://madeintohoku.com/contents/1143323",
+          "type": "artist_official",
+          "checkedAt": "2026-12-28T13:21:17Z"
         }
       ],
-      "checkedAt": "2026-12-28T09:16:03Z",
+      "checkedAt": "2026-12-28T13:21:17Z",
       "timings": [],
       "deadline": null,
       "revision": 1,

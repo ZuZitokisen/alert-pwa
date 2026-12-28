@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-28T12:32:16.243Z",
-  "generatedAt": "2026-12-28T12:32:16.243Z",
+  "version": "curated-2026-12-28T13:21:17Z",
+  "generatedAt": "2026-12-28T13:21:17Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -40575,17 +40575,22 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "有明アリーナ 外物販テント",
-      "note": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。主催公式の出演者物販一覧に掲載。商品・価格の詳細は本人公式の案内待ち。",
-      "evidence": "主催公式の出演者物販一覧・共通販売時間で確認。",
-      "sourceUrl": "https://www.momoclo.net/momoiroutagassen_10/",
+      "note": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。生写真2026（No.361〜405）1,000円、いぎなりZeppツアーペンライト4,000円、ランダム武道館トレカ800円、箱推しネームタオル2,200円。",
+      "evidence": "主催公式の物販時間と本人公式12/28の商品価格を確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1143323",
       "sources": [
         {
           "url": "https://www.momoclo.net/momoiroutagassen_10/",
           "type": "organizer_official",
-          "checkedAt": "2026-12-28T09:16:03Z"
+          "checkedAt": "2026-12-28T13:21:17Z"
+        },
+        {
+          "url": "https://madeintohoku.com/contents/1143323",
+          "type": "artist_official",
+          "checkedAt": "2026-12-28T13:21:17Z"
         }
       ],
-      "checkedAt": "2026-12-28T09:16:03Z",
+      "checkedAt": "2026-12-28T13:21:17Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -41529,6 +41534,105 @@
       "revision": 1,
       "present": true,
       "groupId": "straightangeli-hourly-official-item-1415"
+    },
+    {
+      "id": "batten-dash-bash-fes-20270223",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "DASH BASH FES 2027 presented by @onefive",
+      "start": "2027-02-23T16:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "LIVE",
+      "location": "東京 TACHIKAWA STAGE GARDEN",
+      "note": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・入金時期は未発表。 個別出演時刻・終演時刻未発表。",
+      "evidence": "ばってん少女隊公式スケジュールと最新チケット情報で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1143531",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1143531",
+          "type": "artist_official",
+          "checkedAt": "2026-12-28T13:21:17Z"
+        },
+        {
+          "url": "https://battengirls.com/contents/654889",
+          "type": "artist_official",
+          "checkedAt": "2026-12-28T13:21:17Z"
+        }
+      ],
+      "checkedAt": "2026-12-28T13:21:17Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-dash-bash-fes-20270223"
+    },
+    {
+      "id": "batten-dash-bash-fes-20270223-lottery-open",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "DASH BASH FES 2027 抽選受付開始",
+      "start": "2027-01-01T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "ローソンチケット",
+      "note": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・入金時期は未発表。 受付1/1 12:00〜1/12 23:59。",
+      "evidence": "ばってん少女隊公式スケジュールと最新チケット情報で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1143531",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1143531",
+          "type": "artist_official",
+          "checkedAt": "2026-12-28T13:21:17Z"
+        },
+        {
+          "url": "https://battengirls.com/contents/654889",
+          "type": "artist_official",
+          "checkedAt": "2026-12-28T13:21:17Z"
+        }
+      ],
+      "checkedAt": "2026-12-28T13:21:17Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-dash-bash-fes-20270223"
+    },
+    {
+      "id": "batten-dash-bash-fes-20270223-lottery-close",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "DASH BASH FES 2027 抽選受付締切",
+      "start": "2027-01-12T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "ローソンチケット",
+      "note": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・入金時期は未発表。 受付1/1 12:00〜1/12 23:59。",
+      "evidence": "ばってん少女隊公式スケジュールと最新チケット情報で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1143531",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1143531",
+          "type": "artist_official",
+          "checkedAt": "2026-12-28T13:21:17Z"
+        },
+        {
+          "url": "https://battengirls.com/contents/654889",
+          "type": "artist_official",
+          "checkedAt": "2026-12-28T13:21:17Z"
+        }
+      ],
+      "checkedAt": "2026-12-28T13:21:17Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-dash-bash-fes-20270223"
     }
   ],
   "notes": [

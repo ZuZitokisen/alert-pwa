@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T07:18:27.864Z",
+  "generatedAt": "2026-12-28T13:21:17Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -6943,6 +6943,19 @@
       "note": "ホリデースペシャルにゲスト出演。AI・働き方、推し活など。個別出演時刻未発表。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/505719727",
       "checkedAt": "2026-12-28T07:18:27.864Z"
+    },
+    {
+      "id": "monaki-mamonaku-kohaku-20261231",
+      "artistId": "monaki",
+      "title": "NHK総合「まもなく紅白！今年もすごいぞスペシャル2026」",
+      "start": "2026-12-31T17:00:00+09:00",
+      "end": "2026-12-31T18:50:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "NHK総合",
+      "note": "公式放送枠17:00〜18:50（中断ニュースあり）。個別出演時刻は未発表。番組関連公式 https://www.nhk.or.jp/kouhaku/kanren77/kanren77-1.html",
+      "sourceUrl": "https://monaki.jp/news/detail/100989",
+      "checkedAt": "2026-12-28T13:21:17Z"
     }
   ]
 }
