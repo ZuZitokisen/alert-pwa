@@ -315,6 +315,68 @@ DESCRIPTION:「ちゅぴ」オンラインtalkportサイン会 受付開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-fd55680acedaa578813b4f06c9e542bed1d96172d4d2ed7d0e9905c9f69b3
+ 659@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T132117Z
+CREATED:20261228T132117Z
+LAST-MODIFIED:20261228T132117Z
+SEQUENCE:0
+DTSTART:20270112T145900Z
+SUMMARY:DASH BASH FES 2027 抽選受付締切
+DESCRIPTION:1階自由席6\,600円（後日アップグレードあり）
+ 、2階自由席4\,400円、整理番号付き。開場15:00／開演16:00
+ 。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・
+ 入金時期は未発表。 受付1/1 12:00〜1/12 23:59。\nばってん
+ 少女隊公式スケジュールと最新チケット情報で確認。\n
+ https://battengirls.com/contents/1143531\nhttps://battengirls.com/contents
+ /654889
+LOCATION:ローソンチケット
+URL:https://battengirls.com/contents/1143531
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H59M
+DESCRIPTION:DASH BASH FES 2027 抽選受付締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:DASH BASH FES 2027 抽選受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-1b75a5cf406ecc0e64b2fa77644b032b1f417747b9c8fde89c67900e514f1
+ 2fb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T132117Z
+CREATED:20261228T132117Z
+LAST-MODIFIED:20261228T132117Z
+SEQUENCE:0
+DTSTART:20270101T030000Z
+SUMMARY:DASH BASH FES 2027 抽選受付開始
+DESCRIPTION:1階自由席6\,600円（後日アップグレードあり）
+ 、2階自由席4\,400円、整理番号付き。開場15:00／開演16:00
+ 。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・
+ 入金時期は未発表。 受付1/1 12:00〜1/12 23:59。\nばってん
+ 少女隊公式スケジュールと最新チケット情報で確認。\n
+ https://battengirls.com/contents/1143531\nhttps://battengirls.com/contents
+ /654889
+LOCATION:ローソンチケット
+URL:https://battengirls.com/contents/1143531
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT4H
+DESCRIPTION:DASH BASH FES 2027 抽選受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:DASH BASH FES 2027 抽選受付開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-5019bf9702d1b4ab7ea1e9d1e8beaf98ff76b4bc66759c6a534b74c10005b
  761@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261202T132311Z

@@ -1011,21 +1011,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-f6becefa4c576ddf463ddc27b03e5ffa6e288487ce3a9722d2540bcccce18
  0ca@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T091603Z
+DTSTAMP:20261228T132117Z
 CREATED:20261228T091603Z
-LAST-MODIFIED:20261228T091603Z
-SEQUENCE:0
+LAST-MODIFIED:20261228T132117Z
+SEQUENCE:1
 DTSTART:20261231T003000Z
 DTEND:20261231T090000Z
 SUMMARY:第10回 ももいろ歌合戦 会場物販
 DESCRIPTION:チケット不要。9:30〜18:00、在庫限り。準備・混
  雑により開始時刻が前後する場合あり。現金・対応キ
- ャッシュレス決済。主催公式の出演者物販一覧に掲載
- 。商品・価格の詳細は本人公式の案内待ち。\n主催公式
- の出演者物販一覧・共通販売時間で確認。\nhttps://www.mom
- oclo.net/momoiroutagassen_10/
+ ャッシュレス決済。生写真2026（No.361〜405）1\,000円、い
+ ぎなりZeppツアーペンライト4\,000円、ランダム武道館ト
+ レカ800円、箱推しネームタオル2\,200円。\n主催公式の物
+ 販時間と本人公式12/28の商品価格を確認。\nhttps://madeinto
+ hoku.com/contents/1143323\nhttps://www.momoclo.net/momoiroutagassen_10/
 LOCATION:有明アリーナ 外物販テント
-URL:https://www.momoclo.net/momoiroutagassen_10/
+URL:https://madeintohoku.com/contents/1143323
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

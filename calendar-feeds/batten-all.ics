@@ -418,6 +418,69 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-6f5ac8231858b9d80301ffda22d8a059c842c20607db1c741a4f670f94a66
+ b42@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T132117Z
+CREATED:20261228T132117Z
+LAST-MODIFIED:20261228T132117Z
+SEQUENCE:0
+DTSTART:20270223T070000Z
+SUMMARY:DASH BASH FES 2027 presented by @onefive
+DESCRIPTION:1階自由席6\,600円（後日アップグレードあり）
+ 、2階自由席4\,400円、整理番号付き。開場15:00／開演16:00
+ 。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・
+ 入金時期は未発表。 個別出演時刻・終演時刻未発表。\
+ nばってん少女隊公式スケジュールと最新チケット情報
+ で確認。\nhttps://battengirls.com/contents/1143531\nhttps://battengirl
+ s.com/contents/654889
+LOCATION:東京 TACHIKAWA STAGE GARDEN
+URL:https://battengirls.com/contents/1143531
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-fd55680acedaa578813b4f06c9e542bed1d96172d4d2ed7d0e9905c9f69b3
+ 659@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T132117Z
+CREATED:20261228T132117Z
+LAST-MODIFIED:20261228T132117Z
+SEQUENCE:0
+DTSTART:20270112T145900Z
+SUMMARY:DASH BASH FES 2027 抽選受付締切
+DESCRIPTION:1階自由席6\,600円（後日アップグレードあり）
+ 、2階自由席4\,400円、整理番号付き。開場15:00／開演16:00
+ 。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・
+ 入金時期は未発表。 受付1/1 12:00〜1/12 23:59。\nばってん
+ 少女隊公式スケジュールと最新チケット情報で確認。\n
+ https://battengirls.com/contents/1143531\nhttps://battengirls.com/contents
+ /654889
+LOCATION:ローソンチケット
+URL:https://battengirls.com/contents/1143531
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-1b75a5cf406ecc0e64b2fa77644b032b1f417747b9c8fde89c67900e514f1
+ 2fb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T132117Z
+CREATED:20261228T132117Z
+LAST-MODIFIED:20261228T132117Z
+SEQUENCE:0
+DTSTART:20270101T030000Z
+SUMMARY:DASH BASH FES 2027 抽選受付開始
+DESCRIPTION:1階自由席6\,600円（後日アップグレードあり）
+ 、2階自由席4\,400円、整理番号付き。開場15:00／開演16:00
+ 。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・
+ 入金時期は未発表。 受付1/1 12:00〜1/12 23:59。\nばってん
+ 少女隊公式スケジュールと最新チケット情報で確認。\n
+ https://battengirls.com/contents/1143531\nhttps://battengirls.com/contents
+ /654889
+LOCATION:ローソンチケット
+URL:https://battengirls.com/contents/1143531
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-28b3d6054d5ab3d2d1280168704f7167a9af2bf0b18f77270425620f26fe1
  4ab@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T173209Z
