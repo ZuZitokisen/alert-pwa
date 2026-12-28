@@ -4,85 +4,226 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:私立恵比寿中学 / 全予定（通知あり）
 BEGIN:VEVENT
-UID:public-v1-8916f3fec65a3d0797ec64d921a05fecbebc3dea9d0ace1033b78cec41250
- 5d1@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261127T091519Z
-CREATED:20261127T091519Z
-LAST-MODIFIED:20261127T091519Z
+UID:public-v1-96460c8c36f6e5303984570c946c5c2da36cc0344990904c8184a99570031
+ 9d3@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T011521Z
+CREATED:20261228T011521Z
+LAST-MODIFIED:20261228T011521Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20270205
-SUMMARY:有明ガーデン限定クリアPPスタンド配布 最終日（
- 時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n非公演日1/27〜2/5限定。対象店3\,000円以上でトレカ2
- 枚＋クリアPPスタンド（全8種ランダム）。時刻未発表
- 。\n私立恵比寿中学公式ニュースで確認。時刻未発表。
- \nhttps://www.shiritsuebichu.jp/news/16305/
-LOCATION:有明ガーデン
+DTSTART:20270206T010000Z
+DTEND:20270206T140000Z
+SUMMARY:Ariake is GR8 館内BGM・動画ジャック
+DESCRIPTION:館内BGM 10:00〜23:00。5F水のテラス大型ビジョン
+ は毎時10分開始（21時以降無音・最終22時台・荒天時中
+ 止あり）、2Fフードステージ三面モニター10:00〜23:00。3F
+ ハウジングプラザ店頭LEDとコジマ×ビックカメラ店頭テ
+ レビ10:00〜21:00（LEDは無音）。\n12/28更新の有明ガーデン
+ 公式施策詳細・アーティスト公式のコラボ案内で確認
+ 。\nhttps://ariake.shopping-sumitomo-rd.com/event/5830/\nhttps://www.shir
+ itsuebichu.jp/news/16305/
+LOCATION:有明ガーデン館内
 URL:https://www.shiritsuebichu.jp/news/16305/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Ariake is GR8 館内BGM・動画ジャック
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Ariake is GR8 館内BGM・動画ジャック
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ac104778b23645b87daf80cb33cfb9e962d47208032db8cac7a670bb1df89
+ dad@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T011521Z
+CREATED:20261228T011521Z
+LAST-MODIFIED:20261228T011521Z
+SEQUENCE:0
+DTSTART:20270207T010000Z
+DTEND:20270207T140000Z
+SUMMARY:Ariake is GR8 館内BGM・動画ジャック
+DESCRIPTION:館内BGM 10:00〜23:00。5F水のテラス大型ビジョン
+ は毎時10分開始（21時以降無音・最終22時台・荒天時中
+ 止あり）、2Fフードステージ三面モニター10:00〜23:00。3F
+ ハウジングプラザ店頭LEDとコジマ×ビックカメラ店頭テ
+ レビ10:00〜21:00（LEDは無音）。\n12/28更新の有明ガーデン
+ 公式施策詳細・アーティスト公式のコラボ案内で確認
+ 。\nhttps://ariake.shopping-sumitomo-rd.com/event/5830/\nhttps://www.shir
+ itsuebichu.jp/news/16305/
+LOCATION:有明ガーデン館内
+URL:https://www.shiritsuebichu.jp/news/16305/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Ariake is GR8 館内BGM・動画ジャック
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Ariake is GR8 館内BGM・動画ジャック
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-8916f3fec65a3d0797ec64d921a05fecbebc3dea9d0ace1033b78cec41250
+ 5d1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T011521Z
+CREATED:20261127T091519Z
+LAST-MODIFIED:20261228T011521Z
+SEQUENCE:1
+DTSTART:20270205T010000Z
+DTEND:20270205T140000Z
+SUMMARY:有明ガーデン限定クリアPPスタンド配布 最終日
+DESCRIPTION:クリアPPスタンド配布の最終日。1/27〜2/5限定で
+ 3\,000円ごとにトレカ2枚＋ランダムクリアPPスタンド1枚
+ 。ノベルティ配布は各日10:00〜23:00、モール5F GiGO内。5F
+ 水のテラス映像は1/27〜2/7毎時10分、10:00〜23:00（21時以
+ 降無音、最終22時台、荒天時中止の場合）。対象店の当
+ 日紙レシート税込1\,500円ごとにランダムトレカ1枚（全8
+ 種、合算不可・在庫限り）。対象外：コラボ飲食店、
+ 公演物販・売店、宿泊・温浴等。コラボメニューは1/27
+ 〜2/7、店舗ごとの営業時間、対象メニュー1\,000円未満
+ でコースター1枚／以上で2枚（ランダム、在庫限り）、
+ 公演券不要。フォトスポット・Photomatic限定フレームあ
+ り、個別時刻未確認。\n12/28の私立恵比寿中学公式更新
+ および有明ガーデンの公式配布日時・条件で確認。\nhtt
+ ps://ariake.shopping-sumitomo-rd.com/event/5830/\nhttps://www.shiritsuebic
+ hu.jp/news/16305/
+LOCATION:有明ガーデン 5F GiGO内
+URL:https://www.shiritsuebichu.jp/news/16305/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:有明ガーデン限定クリアPPスタンド配布 最終日
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:有明ガーデン限定クリアPPスタンド配布 最終日
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-efcbc7674d61472dcbe01555b9f8eaab17186fdf48eadc9da554edef80abe
  028@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261127T091519Z
+DTSTAMP:20261228T011521Z
 CREATED:20261127T091519Z
-LAST-MODIFIED:20261127T091519Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270206
-SUMMARY:Ariake is GR8 公演日企画（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n対象店舗3\,000円以上でランダムトレカ2枚。館内BGM
- ・大型ビジョンジャック。コラボメニュー・フォトス
- ポット。\n私立恵比寿中学公式ニュースで確認。時刻未
- 発表。\nhttps://www.shiritsuebichu.jp/news/16305/
-LOCATION:有明ガーデン
+LAST-MODIFIED:20261228T011521Z
+SEQUENCE:1
+DTSTART:20270206T030000Z
+DTEND:20270206T130000Z
+SUMMARY:Ariake is GR8 公演日企画
+DESCRIPTION:2/6〜7の配布は12:00〜22:00、モール5F Dエレベータ
+ ー横。3\,000円分はトレカ2枚（PPスタンド対象外）。館
+ 内BGM・映像は別カードに時刻を掲載。対象店の当日紙
+ レシート税込1\,500円ごとにランダムトレカ1枚（全8種、
+ 合算不可・在庫限り）。対象外：コラボ飲食店、公演
+ 物販・売店、宿泊・温浴等。コラボメニューは1/27〜2/7
+ 、店舗ごとの営業時間、対象メニュー1\,000円未満でコ
+ ースター1枚／以上で2枚（ランダム、在庫限り）、公演
+ 券不要。フォトスポット・Photomatic限定フレームあり、
+ 個別時刻未確認。\n12/28の私立恵比寿中学公式更新およ
+ び有明ガーデンの公式配布日時・条件で確認。\nhttps://a
+ riake.shopping-sumitomo-rd.com/event/5830/\nhttps://www.shiritsuebichu.jp/
+ news/16305/
+LOCATION:有明ガーデン 5F Dエレベーター横
 URL:https://www.shiritsuebichu.jp/news/16305/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT4H
+DESCRIPTION:Ariake is GR8 公演日企画
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Ariake is GR8 公演日企画
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-b504d3403f3b7a382c519be84eebb3e2f391f7ec4419420f8ec9cea6e802b
  07c@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261127T091519Z
+DTSTAMP:20261228T011521Z
 CREATED:20261127T091519Z
-LAST-MODIFIED:20261127T091519Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270207
-SUMMARY:Ariake is GR8 公演日企画・コラボ最終日（時刻未定
- ）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n対象店舗3\,000円以上でランダムトレカ2枚。館内BGM
- ・大型ビジョンジャック。コラボ最終日。\n私立恵比寿
- 中学公式ニュースで確認。時刻未発表。\nhttps://www.shirit
- suebichu.jp/news/16305/
-LOCATION:有明ガーデン
+LAST-MODIFIED:20261228T011521Z
+SEQUENCE:1
+DTSTART:20270207T030000Z
+DTEND:20270207T130000Z
+SUMMARY:Ariake is GR8 公演日企画・コラボ最終日
+DESCRIPTION:コラボ最終日。2/6〜7の配布は12:00〜22:00、モー
+ ル5F Dエレベーター横。3\,000円分はトレカ2枚（PPスタン
+ ド対象外）。館内BGM・映像は別カードに時刻を掲載。
+ 対象店の当日紙レシート税込1\,500円ごとにランダムト
+ レカ1枚（全8種、合算不可・在庫限り）。対象外：コラ
+ ボ飲食店、公演物販・売店、宿泊・温浴等。コラボメ
+ ニューは1/27〜2/7、店舗ごとの営業時間、対象メニュー1
+ \,000円未満でコースター1枚／以上で2枚（ランダム、在
+ 庫限り）、公演券不要。フォトスポット・Photomatic限定
+ フレームあり、個別時刻未確認。\n12/28の私立恵比寿中
+ 学公式更新および有明ガーデンの公式配布日時・条件
+ で確認。\nhttps://ariake.shopping-sumitomo-rd.com/event/5830/\nhttps:/
+ /www.shiritsuebichu.jp/news/16305/
+LOCATION:有明ガーデン 5F Dエレベーター横
 URL:https://www.shiritsuebichu.jp/news/16305/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT4H
+DESCRIPTION:Ariake is GR8 公演日企画・コラボ最終日
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Ariake is GR8 公演日企画・コラボ最終日
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-682ef350bc391a9942bc1e24135edb67ffb513ece40a039403b49d0f0f6ea
  e0c@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261127T091519Z
+DTSTAMP:20261228T011521Z
 CREATED:20261127T091519Z
-LAST-MODIFIED:20261127T091519Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270127
-SUMMARY:えびちゅう×有明ガーデン「Ariake is GR8」開始（時
- 刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\nコラボ期間1/27〜2/7。対象店舗の1\,500円以上購入で
- ランダムトレカ1枚、1/27〜2/5の3\,000円以上でトレカ2枚
- ＋ランダムクリアPPスタンド。コラボメニュー・フォト
- スポット・Photomatic（追加詳細後日）。\n私立恵比寿中
- 学公式ニュースで確認。時刻未発表。\nhttps://www.shiritsue
- bichu.jp/news/16305/
-LOCATION:有明ガーデン
+LAST-MODIFIED:20261228T011521Z
+SEQUENCE:1
+DTSTART:20270127T010000Z
+DTEND:20270127T140000Z
+SUMMARY:えびちゅう×有明ガーデン「Ariake is GR8」開始
+DESCRIPTION:コラボ開始（期間1/27〜2/7）。1/27〜2/5限定で3\,0
+ 00円ごとにトレカ2枚＋ランダムクリアPPスタンド1枚。
+ ノベルティ配布は各日10:00〜23:00、モール5F GiGO内。5F水
+ のテラス映像は1/27〜2/7毎時10分、10:00〜23:00（21時以降
+ 無音、最終22時台、荒天時中止の場合）。対象店の当日
+ 紙レシート税込1\,500円ごとにランダムトレカ1枚（全8種
+ 、合算不可・在庫限り）。対象外：コラボ飲食店、公
+ 演物販・売店、宿泊・温浴等。コラボメニューは1/27〜2
+ /7、店舗ごとの営業時間、対象メニュー1\,000円未満でコ
+ ースター1枚／以上で2枚（ランダム、在庫限り）、公演
+ 券不要。フォトスポット・Photomatic限定フレームあり、
+ 個別時刻未確認。\n12/28の私立恵比寿中学公式更新およ
+ び有明ガーデンの公式配布日時・条件で確認。\nhttps://a
+ riake.shopping-sumitomo-rd.com/event/5830/\nhttps://www.shiritsuebichu.jp/
+ news/16305/
+LOCATION:有明ガーデン 5F GiGO内
 URL:https://www.shiritsuebichu.jp/news/16305/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:えびちゅう×有明ガーデン「Ariake is GR8」開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:えびちゅう×有明ガーデン「Ariake is GR8」開始
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-c3a65f1a4e83d7cc7de5a96909dba56a636e53a4755964ae42c630627ca1e
