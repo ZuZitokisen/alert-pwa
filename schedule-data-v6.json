@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "curated-2026-12-27T11:18:50.996Z",
-  "generatedAt": "2026-12-27T11:18:50.996Z",
+  "version": "curated-2026-12-28T01:15:21.959Z",
+  "generatedAt": "2026-12-28T01:15:21.959Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -20948,23 +20948,28 @@
       "source": "curated-calendar",
       "artistId": "ebichu",
       "title": "えびちゅう×有明ガーデン「Ariake is GR8」開始",
-      "start": "2027-01-27",
-      "end": null,
+      "start": "2027-01-27T10:00:00+09:00",
+      "end": "2027-01-27T23:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "有明ガーデン",
-      "note": "コラボ期間1/27〜2/7。対象店舗の1,500円以上購入でランダムトレカ1枚、1/27〜2/5の3,000円以上でトレカ2枚＋ランダムクリアPPスタンド。コラボメニュー・フォトスポット・Photomatic（追加詳細後日）。",
-      "evidence": "私立恵比寿中学公式ニュースで確認。時刻未発表。",
+      "location": "有明ガーデン 5F GiGO内",
+      "note": "コラボ開始（期間1/27〜2/7）。1/27〜2/5限定で3,000円ごとにトレカ2枚＋ランダムクリアPPスタンド1枚。ノベルティ配布は各日10:00〜23:00、モール5F GiGO内。5F水のテラス映像は1/27〜2/7毎時10分、10:00〜23:00（21時以降無音、最終22時台、荒天時中止の場合）。対象店の当日紙レシート税込1,500円ごとにランダムトレカ1枚（全8種、合算不可・在庫限り）。対象外：コラボ飲食店、公演物販・売店、宿泊・温浴等。コラボメニューは1/27〜2/7、店舗ごとの営業時間、対象メニュー1,000円未満でコースター1枚／以上で2枚（ランダム、在庫限り）、公演券不要。フォトスポット・Photomatic限定フレームあり、個別時刻未確認。",
+      "evidence": "12/28の私立恵比寿中学公式更新および有明ガーデンの公式配布日時・条件で確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16305/",
       "sources": [
         {
           "url": "https://www.shiritsuebichu.jp/news/16305/",
           "type": "artist_official",
-          "checkedAt": "2026-11-27T09:15:19Z"
+          "checkedAt": "2026-12-28T01:15:21.959Z"
+        },
+        {
+          "url": "https://ariake.shopping-sumitomo-rd.com/event/5830/",
+          "type": "venue_official",
+          "checkedAt": "2026-12-28T01:15:21.959Z"
         }
       ],
-      "checkedAt": "2026-11-27T09:15:19Z",
+      "checkedAt": "2026-12-28T01:15:21.959Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -20976,23 +20981,28 @@
       "source": "curated-calendar",
       "artistId": "ebichu",
       "title": "有明ガーデン限定クリアPPスタンド配布 最終日",
-      "start": "2027-02-05",
-      "end": null,
+      "start": "2027-02-05T10:00:00+09:00",
+      "end": "2027-02-05T23:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "有明ガーデン",
-      "note": "非公演日1/27〜2/5限定。対象店3,000円以上でトレカ2枚＋クリアPPスタンド（全8種ランダム）。時刻未発表。",
-      "evidence": "私立恵比寿中学公式ニュースで確認。時刻未発表。",
+      "location": "有明ガーデン 5F GiGO内",
+      "note": "クリアPPスタンド配布の最終日。1/27〜2/5限定で3,000円ごとにトレカ2枚＋ランダムクリアPPスタンド1枚。ノベルティ配布は各日10:00〜23:00、モール5F GiGO内。5F水のテラス映像は1/27〜2/7毎時10分、10:00〜23:00（21時以降無音、最終22時台、荒天時中止の場合）。対象店の当日紙レシート税込1,500円ごとにランダムトレカ1枚（全8種、合算不可・在庫限り）。対象外：コラボ飲食店、公演物販・売店、宿泊・温浴等。コラボメニューは1/27〜2/7、店舗ごとの営業時間、対象メニュー1,000円未満でコースター1枚／以上で2枚（ランダム、在庫限り）、公演券不要。フォトスポット・Photomatic限定フレームあり、個別時刻未確認。",
+      "evidence": "12/28の私立恵比寿中学公式更新および有明ガーデンの公式配布日時・条件で確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16305/",
       "sources": [
         {
           "url": "https://www.shiritsuebichu.jp/news/16305/",
           "type": "artist_official",
-          "checkedAt": "2026-11-27T09:15:19Z"
+          "checkedAt": "2026-12-28T01:15:21.959Z"
+        },
+        {
+          "url": "https://ariake.shopping-sumitomo-rd.com/event/5830/",
+          "type": "venue_official",
+          "checkedAt": "2026-12-28T01:15:21.959Z"
         }
       ],
-      "checkedAt": "2026-11-27T09:15:19Z",
+      "checkedAt": "2026-12-28T01:15:21.959Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -21004,23 +21014,28 @@
       "source": "curated-calendar",
       "artistId": "ebichu",
       "title": "Ariake is GR8 公演日企画",
-      "start": "2027-02-06",
-      "end": null,
+      "start": "2027-02-06T12:00:00+09:00",
+      "end": "2027-02-06T22:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "有明ガーデン",
-      "note": "対象店舗3,000円以上でランダムトレカ2枚。館内BGM・大型ビジョンジャック。コラボメニュー・フォトスポット。",
-      "evidence": "私立恵比寿中学公式ニュースで確認。時刻未発表。",
+      "location": "有明ガーデン 5F Dエレベーター横",
+      "note": "2/6〜7の配布は12:00〜22:00、モール5F Dエレベーター横。3,000円分はトレカ2枚（PPスタンド対象外）。館内BGM・映像は別カードに時刻を掲載。対象店の当日紙レシート税込1,500円ごとにランダムトレカ1枚（全8種、合算不可・在庫限り）。対象外：コラボ飲食店、公演物販・売店、宿泊・温浴等。コラボメニューは1/27〜2/7、店舗ごとの営業時間、対象メニュー1,000円未満でコースター1枚／以上で2枚（ランダム、在庫限り）、公演券不要。フォトスポット・Photomatic限定フレームあり、個別時刻未確認。",
+      "evidence": "12/28の私立恵比寿中学公式更新および有明ガーデンの公式配布日時・条件で確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16305/",
       "sources": [
         {
           "url": "https://www.shiritsuebichu.jp/news/16305/",
           "type": "artist_official",
-          "checkedAt": "2026-11-27T09:15:19Z"
+          "checkedAt": "2026-12-28T01:15:21.959Z"
+        },
+        {
+          "url": "https://ariake.shopping-sumitomo-rd.com/event/5830/",
+          "type": "venue_official",
+          "checkedAt": "2026-12-28T01:15:21.959Z"
         }
       ],
-      "checkedAt": "2026-11-27T09:15:19Z",
+      "checkedAt": "2026-12-28T01:15:21.959Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -21032,23 +21047,28 @@
       "source": "curated-calendar",
       "artistId": "ebichu",
       "title": "Ariake is GR8 公演日企画・コラボ最終日",
-      "start": "2027-02-07",
-      "end": null,
+      "start": "2027-02-07T12:00:00+09:00",
+      "end": "2027-02-07T22:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "有明ガーデン",
-      "note": "対象店舗3,000円以上でランダムトレカ2枚。館内BGM・大型ビジョンジャック。コラボ最終日。",
-      "evidence": "私立恵比寿中学公式ニュースで確認。時刻未発表。",
+      "location": "有明ガーデン 5F Dエレベーター横",
+      "note": "コラボ最終日。2/6〜7の配布は12:00〜22:00、モール5F Dエレベーター横。3,000円分はトレカ2枚（PPスタンド対象外）。館内BGM・映像は別カードに時刻を掲載。対象店の当日紙レシート税込1,500円ごとにランダムトレカ1枚（全8種、合算不可・在庫限り）。対象外：コラボ飲食店、公演物販・売店、宿泊・温浴等。コラボメニューは1/27〜2/7、店舗ごとの営業時間、対象メニュー1,000円未満でコースター1枚／以上で2枚（ランダム、在庫限り）、公演券不要。フォトスポット・Photomatic限定フレームあり、個別時刻未確認。",
+      "evidence": "12/28の私立恵比寿中学公式更新および有明ガーデンの公式配布日時・条件で確認。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16305/",
       "sources": [
         {
           "url": "https://www.shiritsuebichu.jp/news/16305/",
           "type": "artist_official",
-          "checkedAt": "2026-11-27T09:15:19Z"
+          "checkedAt": "2026-12-28T01:15:21.959Z"
+        },
+        {
+          "url": "https://ariake.shopping-sumitomo-rd.com/event/5830/",
+          "type": "venue_official",
+          "checkedAt": "2026-12-28T01:15:21.959Z"
         }
       ],
-      "checkedAt": "2026-11-27T09:15:19Z",
+      "checkedAt": "2026-12-28T01:15:21.959Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -39590,6 +39610,72 @@
       "revision": 1,
       "present": true,
       "groupId": "oneloveoneheart-5th-album-umeda-sign-20270109"
+    },
+    {
+      "id": "ebichu-ariake-gr8-bgm-video-2027-02-06",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "Ariake is GR8 館内BGM・動画ジャック",
+      "start": "2027-02-06T10:00:00+09:00",
+      "end": "2027-02-06T23:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "有明ガーデン館内",
+      "note": "館内BGM 10:00〜23:00。5F水のテラス大型ビジョンは毎時10分開始（21時以降無音・最終22時台・荒天時中止あり）、2Fフードステージ三面モニター10:00〜23:00。3Fハウジングプラザ店頭LEDとコジマ×ビックカメラ店頭テレビ10:00〜21:00（LEDは無音）。",
+      "evidence": "12/28更新の有明ガーデン公式施策詳細・アーティスト公式のコラボ案内で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16305/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16305/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-28T01:15:21.959Z"
+        },
+        {
+          "url": "https://ariake.shopping-sumitomo-rd.com/event/5830/",
+          "type": "venue_official",
+          "checkedAt": "2026-12-28T01:15:21.959Z"
+        }
+      ],
+      "checkedAt": "2026-12-28T01:15:21.959Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-ariake-gr8-2027"
+    },
+    {
+      "id": "ebichu-ariake-gr8-bgm-video-2027-02-07",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "Ariake is GR8 館内BGM・動画ジャック",
+      "start": "2027-02-07T10:00:00+09:00",
+      "end": "2027-02-07T23:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "有明ガーデン館内",
+      "note": "館内BGM 10:00〜23:00。5F水のテラス大型ビジョンは毎時10分開始（21時以降無音・最終22時台・荒天時中止あり）、2Fフードステージ三面モニター10:00〜23:00。3Fハウジングプラザ店頭LEDとコジマ×ビックカメラ店頭テレビ10:00〜21:00（LEDは無音）。",
+      "evidence": "12/28更新の有明ガーデン公式施策詳細・アーティスト公式のコラボ案内で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16305/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16305/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-28T01:15:21.959Z"
+        },
+        {
+          "url": "https://ariake.shopping-sumitomo-rd.com/event/5830/",
+          "type": "venue_official",
+          "checkedAt": "2026-12-28T01:15:21.959Z"
+        }
+      ],
+      "checkedAt": "2026-12-28T01:15:21.959Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-ariake-gr8-2027"
     }
   ],
   "notes": [
