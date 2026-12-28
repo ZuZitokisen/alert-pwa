@@ -802,6 +802,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-4ebd24af60d28c37e517484169d92312ea847e3eb8ab961ba03e2bf19141d
+ 614@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261228T091603Z
+CREATED:20261228T091603Z
+LAST-MODIFIED:20261228T091603Z
+SEQUENCE:0
+DTSTART:20261231T003000Z
+DTEND:20261231T090000Z
+SUMMARY:第10回 ももいろ歌合戦 会場物販
+DESCRIPTION:チケット不要。9:30〜18:00、在庫限り。準備・混
+ 雑により開始時刻が前後する場合あり。現金・対応キ
+ ャッシュレス決済。主催公式の出演者物販一覧に掲載
+ 。商品・価格の詳細は本人公式の案内待ち。\n主催公式
+ の出演者物販一覧・共通販売時間で確認。\nhttps://www.mom
+ oclo.net/momoiroutagassen_10/
+LOCATION:有明アリーナ 外物販テント
+URL:https://www.momoclo.net/momoiroutagassen_10/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-ca56988303a3842a5d3dd3687e490ff21df9938d94e8669fe1860a13fc043
  3ad@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261228T052002Z
