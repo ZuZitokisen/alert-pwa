@@ -373,6 +373,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-ece6a0afb8223ac461d5f9c63f5279014a05ab19a2401005a05344ebe2e60
+ 30b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261229T124122Z
+CREATED:20261229T124122Z
+LAST-MODIFIED:20261229T124122Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270117
+SUMMARY:Angel Winter♡♡2027＠ヨドバシカメラマルチメディア
+ 池袋 B1F特設ステージ（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://straight-angeli.com
+ /schedule/item-1426/
+LOCATION:
+URL:https://straight-angeli.com/schedule/item-1426/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-ca56988303a3842a5d3dd3687e490ff21df9938d94e8669fe1860a13fc043
  3ad@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261228T052002Z

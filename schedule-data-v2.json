@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "curated-2026-12-28T13:21:17Z",
-  "generatedAt": "2026-12-28T13:21:17Z",
+  "version": "hourly-2026-12-29T12:41:22.076Z",
+  "generatedAt": "2026-12-29T12:41:22.076Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -21203,6 +21203,34 @@
       "revision": 1,
       "present": true,
       "groupId": "straightangeli-hourly-official-item-1415"
+    },
+    {
+      "id": "straightangeli-hourly-official-item-1426",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "Angel Winter♡♡2027＠ヨドバシカメラマルチメディア池袋 B1F特設ステージ",
+      "start": "2027-01-17",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://straight-angeli.com/schedule/item-1426/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/schedule/item-1426/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-29T12:41:22.076Z"
+        }
+      ],
+      "checkedAt": "2026-12-29T12:41:22.076Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-hourly-official-item-1426"
     }
   ],
   "notes": [

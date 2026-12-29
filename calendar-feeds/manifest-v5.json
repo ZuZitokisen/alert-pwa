@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "curated-2026-12-28T13:21:17Z",
-  "dataGeneratedAt": "2026-12-28T13:21:17Z",
+  "dataVersion": "hourly-2026-12-29T12:41:22.076Z",
+  "dataGeneratedAt": "2026-12-29T12:41:22.076Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "0cd26a80f774be3237f4090f57167b8af1090e3b428902047e6c12ea53273a51",
+  "inputSha256": "b988175593d549b10f97b917dabe582fe394743072483f367aec7382b0fd2c68",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all.ics",
-      "count": 66,
+      "count": 67,
       "omittedUnknownDate": 0,
-      "sha256": "ea0b38f11d40c00d62410f603d296d5ce1e6b8f0ac0cb7e85ad6e4e32758a135"
+      "sha256": "af2ba38c146dce20446030281e8321f2dc16acf34f7bd87d654b5021c690369c"
     },
     {
       "id": "straightangeli-live",
@@ -126,9 +126,9 @@
       "category": "live",
       "label": "Straight Angeli / ライブ・イベント",
       "path": "calendar-feeds/straightangeli-live.ics",
-      "count": 16,
+      "count": 17,
       "omittedUnknownDate": 0,
-      "sha256": "330f56ea945c6b99946e87904c18be2ddd8fcb0342b64c8a4d276bc4b657e200"
+      "sha256": "5f532a1eb08dad4e036d3a63ffa64b7764b86cb8faa403a580bc5a35aa567901"
     },
     {
       "id": "straightangeli-benefit",
