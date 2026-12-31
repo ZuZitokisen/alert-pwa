@@ -384,6 +384,122 @@ DESCRIPTION:安杜羽加MC FM FUJI「音楽解放区」
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-2be5771707205317353f098c52e881a74f804be4addbaa3d8dc876d955fc3
+ 96f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270207T140000Z
+DTEND:20270207T150000Z
+SUMMARY:安杜羽加MC FM FUJI「音楽解放区」
+DESCRIPTION:安杜羽加がMC。公式2月カレンダー掲載日。日曜
+ 23:00から1時間の通常枠。\n本人公式の月間予定と個別の
+ 番組案内を照合。\nhttps://madeintohoku.com/contents/1106398\nhttps
+ ://madeintohoku.com/vertical_calendar/2027/2?category=schedule
+LOCATION:FM FUJI
+URL:https://madeintohoku.com/contents/1106398
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:安杜羽加MC FM FUJI「音楽解放区」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:安杜羽加MC FM FUJI「音楽解放区」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-578454f76c32434eda5a1dc498463f124af78a60fb9f142123f7078d5d9d0
+ 34b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270214T140000Z
+DTEND:20270214T150000Z
+SUMMARY:安杜羽加MC FM FUJI「音楽解放区」
+DESCRIPTION:安杜羽加がMC。公式2月カレンダー掲載日。日曜
+ 23:00から1時間の通常枠。\n本人公式の月間予定と個別の
+ 番組案内を照合。\nhttps://madeintohoku.com/contents/1106398\nhttps
+ ://madeintohoku.com/vertical_calendar/2027/2?category=schedule
+LOCATION:FM FUJI
+URL:https://madeintohoku.com/contents/1106398
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:安杜羽加MC FM FUJI「音楽解放区」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:安杜羽加MC FM FUJI「音楽解放区」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5c338b2d2eafe87cd6ed23b3842513b42659eabeddf959b305f4fb7ad17b6
+ 0e9@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270221T140000Z
+DTEND:20270221T150000Z
+SUMMARY:安杜羽加MC FM FUJI「音楽解放区」
+DESCRIPTION:安杜羽加がMC。公式2月カレンダー掲載日。日曜
+ 23:00から1時間の通常枠。\n本人公式の月間予定と個別の
+ 番組案内を照合。\nhttps://madeintohoku.com/contents/1106398\nhttps
+ ://madeintohoku.com/vertical_calendar/2027/2?category=schedule
+LOCATION:FM FUJI
+URL:https://madeintohoku.com/contents/1106398
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:安杜羽加MC FM FUJI「音楽解放区」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:安杜羽加MC FM FUJI「音楽解放区」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5b86d74526fd98a5867b504ea811df179d90cf6dd7ce302bbfc562bacacb2
+ 195@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270228T140000Z
+DTEND:20270228T150000Z
+SUMMARY:安杜羽加MC FM FUJI「音楽解放区」
+DESCRIPTION:安杜羽加がMC。公式2月カレンダー掲載日。日曜
+ 23:00から1時間の通常枠。\n本人公式の月間予定と個別の
+ 番組案内を照合。\nhttps://madeintohoku.com/contents/1106398\nhttps
+ ://madeintohoku.com/vertical_calendar/2027/2?category=schedule
+LOCATION:FM FUJI
+URL:https://madeintohoku.com/contents/1106398
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:安杜羽加MC FM FUJI「音楽解放区」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:安杜羽加MC FM FUJI「音楽解放区」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-95613eb4501d94d4e5847c368a3f3b5b224dd781da06dca0f7645b31d353c
  0d3@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261206T011513Z
@@ -791,6 +907,122 @@ DESCRIPTION:公式1月カレンダー掲載日。宮城ローカルの通
  載。\nhttps://madeintohoku.com/contents/1065646\nhttps://madeintohoku.co
  m/vertical_calendar/2027/1\nhttps://www.khb-tv.co.jp/khb/iginari/index.htm
  l
+LOCATION:khb東日本放送（宮城県ローカル）
+URL:https://madeintohoku.com/contents/1065646
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H30M
+DESCRIPTION:khb東日本放送「いぎなり放送中！」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:khb東日本放送「いぎなり放送中！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-608797fdc1a3b20cb3639dc1e8a529778c960228ea36f129e016b902c1a95
+ f02@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270207T013000Z
+SUMMARY:khb東日本放送「いぎなり放送中！」
+DESCRIPTION:公式2月カレンダー掲載日。宮城ローカルの通
+ 常枠。放送後にtopoで配信。終了時刻は未確認。\n本人
+ 公式の月間予定と個別の番組案内を照合。\nhttps://madeint
+ ohoku.com/contents/1065646\nhttps://madeintohoku.com/vertical_calendar/202
+ 7/2?category=schedule
+LOCATION:khb東日本放送（宮城県ローカル）
+URL:https://madeintohoku.com/contents/1065646
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H30M
+DESCRIPTION:khb東日本放送「いぎなり放送中！」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:khb東日本放送「いぎなり放送中！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-213a2d00c2b0cf96ddf830882dc23c5ca29772f239f1a4f077234ae1e5450
+ f7c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270214T013000Z
+SUMMARY:khb東日本放送「いぎなり放送中！」
+DESCRIPTION:公式2月カレンダー掲載日。宮城ローカルの通
+ 常枠。放送後にtopoで配信。終了時刻は未確認。\n本人
+ 公式の月間予定と個別の番組案内を照合。\nhttps://madeint
+ ohoku.com/contents/1065646\nhttps://madeintohoku.com/vertical_calendar/202
+ 7/2?category=schedule
+LOCATION:khb東日本放送（宮城県ローカル）
+URL:https://madeintohoku.com/contents/1065646
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H30M
+DESCRIPTION:khb東日本放送「いぎなり放送中！」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:khb東日本放送「いぎなり放送中！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-a70eecc33887e149a90b88ebca8bfaec1e7970d3df4801bd03adf7ce3dd7d
+ 336@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270221T013000Z
+SUMMARY:khb東日本放送「いぎなり放送中！」
+DESCRIPTION:公式2月カレンダー掲載日。宮城ローカルの通
+ 常枠。放送後にtopoで配信。終了時刻は未確認。\n本人
+ 公式の月間予定と個別の番組案内を照合。\nhttps://madeint
+ ohoku.com/contents/1065646\nhttps://madeintohoku.com/vertical_calendar/202
+ 7/2?category=schedule
+LOCATION:khb東日本放送（宮城県ローカル）
+URL:https://madeintohoku.com/contents/1065646
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H30M
+DESCRIPTION:khb東日本放送「いぎなり放送中！」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:khb東日本放送「いぎなり放送中！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-c52bd0ace145f27d30d112f6b5c5b908e3a75a150e2e520d377d883750205
+ 83e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270228T013000Z
+SUMMARY:khb東日本放送「いぎなり放送中！」
+DESCRIPTION:公式2月カレンダー掲載日。宮城ローカルの通
+ 常枠。放送後にtopoで配信。終了時刻は未確認。\n本人
+ 公式の月間予定と個別の番組案内を照合。\nhttps://madeint
+ ohoku.com/contents/1065646\nhttps://madeintohoku.com/vertical_calendar/202
+ 7/2?category=schedule
 LOCATION:khb東日本放送（宮城県ローカル）
 URL:https://madeintohoku.com/contents/1065646
 STATUS:CONFIRMED
