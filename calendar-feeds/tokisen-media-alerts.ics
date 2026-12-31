@@ -3566,20 +3566,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-f6ba63234e056067ac34190f9887d59bc502f75e8e2626bdc6ca79c9b7893
  43d@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261231T131528Z
+DTSTAMP:20261231T231817Z
 CREATED:20261222T091500Z
-LAST-MODIFIED:20261231T131528Z
-SEQUENCE:1
+LAST-MODIFIED:20261231T231817Z
+SEQUENCE:2
 DTSTART:20261231T120000Z
 DTEND:20261231T144500Z
 SUMMARY:日本テレビ系「年末大富豪バトル」
 DESCRIPTION:日テレ公式記載は辻野かなみ・小泉遥香・坂井
  仁香・吉川ひより・菅田愛貴。放送と同時にTVerでリア
- ルタイム配信。個別出番・見逃し配信は未確認。 同時
- 配信：https://tver.jp/live/simul/lewi4so3c5\n本人公式の出演告
- 知および日本テレビ公式番組一覧で放送枠を確認。\nhtt
- ps://toki-sen.com/contents/1138798\nhttps://tver.jp/live/simul/lewi4so3c5\
- nhttps://www.ntv.co.jp/nenmatsu-daifugou/\nhttps://www.ntv.co.jp/variety/
+ ルタイム配信。個別出番は未確認。TVer見逃し配信は前
+ 編・後編とも1/7 20:59まで。見逃し：https://tver.jp/episodes/e
+ p04eznccn 同時配信：https://tver.jp/live/simul/lewi4so3c5\n本人公
+ 式の出演告知および日本テレビ公式番組一覧で放送枠
+ を確認。\nhttps://toki-sen.com/contents/1138798\nhttps://tver.jp/episo
+ des/ep04eznccn\nhttps://tver.jp/live/simul/lewi4so3c5\nhttps://www.ntv.co.
+ jp/nenmatsu-daifugou/\nhttps://www.ntv.co.jp/variety/
 LOCATION:日本テレビ系列
 URL:https://toki-sen.com/contents/1138798
 STATUS:CONFIRMED

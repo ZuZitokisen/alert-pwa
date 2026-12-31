@@ -2564,6 +2564,26 @@ DESCRIPTION:第10回 ももいろ歌合戦 会場物販
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-1f1e66241d959068783001f19e52aaa6de6b29562044207d7b66a2e8de8a6
+ 469@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T231817Z
+CREATED:20261231T231817Z
+LAST-MODIFIED:20261231T231817Z
+SEQUENCE:0
+DTSTART:20270107T115900Z
+SUMMARY:「年末大富豪バトル」前編・後編 見逃し配信終了
+ （かも？）
+DESCRIPTION:12/31放送の日本テレビ系特番。前編（89分）・
+ 後編（46分）とも1/7 20:59まで。リンク先の「本編」から
+ 選択。\n出演はグループ公式、見逃し配信の終了日時は
+ TVerで確認。\nhttps://toki-sen.com/contents/1138798\nhttps://tver.jp/e
+ pisodes/ep04eznccn
+LOCATION:TVer
+URL:https://tver.jp/episodes/ep04eznccn
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-548f2109f0021600f24d99e3d7ba85ceeae765adb06c5b49a7b1dbddaadd0
  c4b@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261111T093246Z
