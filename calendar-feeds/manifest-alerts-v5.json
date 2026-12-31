@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2026-12-31T19:16:02Z",
-  "dataGeneratedAt": "2026-12-31T19:16:02Z",
+  "dataVersion": "official-2026-12-31T23:18:17Z",
+  "dataGeneratedAt": "2026-12-31T23:18:17Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "a9f6e6b58cf2a94f1abe295d0e382804e667374bcca20d75f80d7abcae5277c3",
+  "inputSha256": "fa4645943ac315e6077b6f48777847b83820335303524e6cc73edb1fa9e8ae3a",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 384,
+      "count": 385,
       "omittedUnknownDate": 10,
-      "sha256": "7d32b994b58fbc91b2a7185006236850dea118079250881a18ef7cc73dcf9661"
+      "sha256": "22e8faa1218abfb0b396359b7977f2d829bd30f3d6db4ae994bf26396396efbd"
     },
     {
       "id": "tokisen-live",
@@ -36,9 +36,9 @@
       "category": "benefit",
       "label": "超ときめき♡宣伝部 / 特典会・応募",
       "path": "calendar-feeds/tokisen-benefit-alerts.ics",
-      "count": 191,
+      "count": 192,
       "omittedUnknownDate": 5,
-      "sha256": "9ce83eb618ff35b98b7bc582e64e5e9fb1337dfaf003dfcb5af41b33b06b57f2"
+      "sha256": "01595a595a51be140174fcd9b9271fc1c9df74fdcf31a3d79d95d179921afeee"
     },
     {
       "id": "tokisen-media",
@@ -48,7 +48,7 @@
       "path": "calendar-feeds/tokisen-media-alerts.ics",
       "count": 150,
       "omittedUnknownDate": 2,
-      "sha256": "c7aff3b46d19e3ce4970931c8683a393487292761030a61cc94ac1256363ec55"
+      "sha256": "e30637e184185f743a9aacf8e4b466d604c823b16c5a2383a8b0b631221e8ea7"
     },
     {
       "id": "tokisen-other",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all-alerts.ics",
-      "count": 284,
+      "count": 285,
       "omittedUnknownDate": 0,
-      "sha256": "af321c60c7736243d4ffa1ef743d9df1bfe236074f7cae1db2426827a6b0f0fd"
+      "sha256": "22f6d50619e0dea540ca3bdaafa72187092aefe8ab0df83cec60a7d818da2800"
     },
     {
       "id": "ebichu-live",
@@ -296,9 +296,9 @@
       "category": "media",
       "label": "私立恵比寿中学 / メディア",
       "path": "calendar-feeds/ebichu-media-alerts.ics",
-      "count": 109,
+      "count": 110,
       "omittedUnknownDate": 0,
-      "sha256": "48a0fa2e808e5b6cc7a91feecf0211bebba3aed24195ae6d0a88321d1f5863ba"
+      "sha256": "655f9da98682c0d553210244769c27afae2b63f006f955228040daf26a39dc0b"
     },
     {
       "id": "ebichu-other",

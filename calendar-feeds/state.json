@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2026-12-31T19:16:02Z",
-  "dataGeneratedAt": "2026-12-31T19:16:02Z",
-  "inputSha256": "167658dcf07e7ee13c1369f68e7674e39851d3e7ccdf53d7e87f47344f9f0a85",
+  "dataVersion": "official-2026-12-31T23:18:17Z",
+  "dataGeneratedAt": "2026-12-31T23:18:17Z",
+  "inputSha256": "91dd770f84b2164f0928bbceb61bf77a0430a5b5a14d335fc7f71a7d8185a5a7",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -13439,6 +13439,38 @@
       "lastTiming": {
         "start": "2026-12-06T02:50:00+09:00",
         "end": "2026-12-06T03:20:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-rkk-nanyanen-20270105\"]",
+      "uid": "public-v1-1c8a6245d335a3566df5eef0af9becdd77181ba3298b48185e014c5fc896bbf3@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-rkk-nanyanen-20270105",
+        "category": "media",
+        "title": "RKKラジオ「えびちゅう☆なんやねん」",
+        "start": "2027-01-05T23:30:00+09:00",
+        "end": "2027-01-06T00:00:00+09:00",
+        "allDay": false,
+        "location": "RKKラジオ（熊本）",
+        "publicNote": "RKKラジオの放送枠。MBSラジオの1/5深夜26:00（1/6 2:00）とは別の放送時間。出演メンバーの個別記載なし。\nradikoのRKKラジオ個別番組表で日付・時間と番組名を確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://radiko.jp/mobile/events/14427866"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T23:18:17Z",
+      "modified": "2026-12-31T23:18:17Z",
+      "lastTiming": {
+        "start": "2027-01-05T23:30:00+09:00",
+        "end": "2027-01-06T00:00:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -37089,18 +37121,19 @@
         "end": "2026-12-31T23:45:00+09:00",
         "allDay": false,
         "location": "日本テレビ系列",
-        "publicNote": "日テレ公式記載は辻野かなみ・小泉遥香・坂井仁香・吉川ひより・菅田愛貴。放送と同時にTVerでリアルタイム配信。個別出番・見逃し配信は未確認。 同時配信：https://tver.jp/live/simul/lewi4so3c5\n本人公式の出演告知および日本テレビ公式番組一覧で放送枠を確認。",
+        "publicNote": "日テレ公式記載は辻野かなみ・小泉遥香・坂井仁香・吉川ひより・菅田愛貴。放送と同時にTVerでリアルタイム配信。個別出番は未確認。TVer見逃し配信は前編・後編とも1/7 20:59まで。見逃し：https://tver.jp/episodes/ep04eznccn 同時配信：https://tver.jp/live/simul/lewi4so3c5\n本人公式の出演告知および日本テレビ公式番組一覧で放送枠を確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://toki-sen.com/contents/1138798",
+          "https://tver.jp/episodes/ep04eznccn",
           "https://tver.jp/live/simul/lewi4so3c5",
           "https://www.ntv.co.jp/nenmatsu-daifugou/",
           "https://www.ntv.co.jp/variety/"
         ]
       },
-      "sequence": 1,
+      "sequence": 2,
       "created": "2026-12-22T09:15:00Z",
-      "modified": "2026-12-31T13:15:28Z",
+      "modified": "2026-12-31T23:18:17Z",
       "lastTiming": {
         "start": "2026-12-31T21:00:00+09:00",
         "end": "2026-12-31T23:45:00+09:00",
@@ -37109,6 +37142,40 @@
       "memberships": [
         "tokisen-all",
         "tokisen-media"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-nenmatsu-daifugo-battle-20261231-catchup-close\"]",
+      "uid": "public-v1-1f1e66241d959068783001f19e52aaa6de6b29562044207d7b66a2e8de8a6469@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-nenmatsu-daifugo-battle-20261231-catchup-close",
+        "category": "benefit",
+        "title": "「年末大富豪バトル」前編・後編 見逃し配信終了",
+        "start": "2027-01-07T20:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "TVer",
+        "publicNote": "12/31放送の日本テレビ系特番。前編（89分）・後編（46分）とも1/7 20:59まで。リンク先の「本編」から選択。\n出演はグループ公式、見逃し配信の終了日時はTVerで確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1138798",
+          "https://tver.jp/episodes/ep04eznccn"
+        ],
+        "sourceUrl": "https://tver.jp/episodes/ep04eznccn"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T23:18:17Z",
+      "modified": "2026-12-31T23:18:17Z",
+      "lastTiming": {
+        "start": "2027-01-07T20:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
       ]
     },
     {
@@ -41528,5 +41595,5 @@
       ]
     }
   ],
-  "integritySha256": "b4cc966252ede26795061d33e8579aa8b9c82029e2ee46c07128d61fd1444272"
+  "integritySha256": "1f283c812c2c3907dee1244d4e10b8cbf282735088b8d232c4741b97d5e6d3e3"
 }

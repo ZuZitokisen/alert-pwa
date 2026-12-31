@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-2026-12-31T19:16:02Z",
-  "generatedAt": "2026-12-31T19:16:02Z",
+  "version": "official-2026-12-31T23:18:17Z",
+  "generatedAt": "2026-12-31T23:18:17Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -19085,7 +19085,7 @@
       "status": "confirmed",
       "category": "TV",
       "location": "日本テレビ系列",
-      "note": "日テレ公式記載は辻野かなみ・小泉遥香・坂井仁香・吉川ひより・菅田愛貴。放送と同時にTVerでリアルタイム配信。個別出番・見逃し配信は未確認。 同時配信：https://tver.jp/live/simul/lewi4so3c5",
+      "note": "日テレ公式記載は辻野かなみ・小泉遥香・坂井仁香・吉川ひより・菅田愛貴。放送と同時にTVerでリアルタイム配信。個別出番は未確認。TVer見逃し配信は前編・後編とも1/7 20:59まで。見逃し：https://tver.jp/episodes/ep04eznccn 同時配信：https://tver.jp/live/simul/lewi4so3c5",
       "evidence": "本人公式の出演告知および日本テレビ公式番組一覧で放送枠を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1138798",
       "sources": [
@@ -19108,9 +19108,14 @@
           "url": "https://tver.jp/live/simul/lewi4so3c5",
           "type": "broadcaster_listing",
           "checkedAt": "2026-12-31T11:19:00Z"
+        },
+        {
+          "url": "https://tver.jp/episodes/ep04eznccn",
+          "type": "broadcaster_listing",
+          "checkedAt": "2026-12-31T23:18:17Z"
         }
       ],
-      "checkedAt": "2026-12-31T11:19:00Z",
+      "checkedAt": "2026-12-31T23:18:17Z",
       "timings": [],
       "revision": 1,
       "present": true
@@ -21439,6 +21444,39 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-momoiro-abema-gift-20270108"
+    },
+    {
+      "id": "tokisen-nenmatsu-daifugo-battle-20261231-catchup-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "「年末大富豪バトル」前編・後編 見逃し配信終了",
+      "start": "2027-01-07T20:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "REMIND",
+      "location": "TVer",
+      "note": "12/31放送の日本テレビ系特番。前編（89分）・後編（46分）とも1/7 20:59まで。リンク先の「本編」から選択。",
+      "evidence": "出演はグループ公式、見逃し配信の終了日時はTVerで確認。",
+      "sourceUrl": "https://tver.jp/episodes/ep04eznccn",
+      "sources": [
+        {
+          "url": "https://tver.jp/episodes/ep04eznccn",
+          "type": "broadcaster_listing",
+          "checkedAt": "2026-12-31T23:18:17Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1138798",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T23:18:17Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T23:18:17Z",
+      "timings": [],
+      "deadline": "2027-01-07T20:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-nenmatsu-daifugo-battle-20261231"
     }
   ],
   "notes": [

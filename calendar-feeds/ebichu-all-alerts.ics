@@ -6591,6 +6591,25 @@ DESCRIPTION:読売テレビ「すもももももも！ピーチCAFE」
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-1c8a6245d335a3566df5eef0af9becdd77181ba3298b48185e014c5fc896b
+ bf3@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T231817Z
+CREATED:20261231T231817Z
+LAST-MODIFIED:20261231T231817Z
+SEQUENCE:0
+DTSTART:20270105T143000Z
+DTEND:20270105T150000Z
+SUMMARY:RKKラジオ「えびちゅう☆なんやねん」（かも？）
+DESCRIPTION:RKKラジオの放送枠。MBSラジオの1/5深夜26:00（1/6 
+ 2:00）とは別の放送時間。出演メンバーの個別記載なし
+ 。\nradikoのRKKラジオ個別番組表で日付・時間と番組名を
+ 確認。\nhttps://radiko.jp/mobile/events/14427866
+LOCATION:RKKラジオ（熊本）
+URL:https://radiko.jp/mobile/events/14427866
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-8236cbd148fd79bdf34347d3aaab9792b0d233721d435d8dd6f7bd4d84b3e
  de2@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261202T092143Z
