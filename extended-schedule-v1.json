@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T15:15:22Z",
+  "generatedAt": "2026-12-31T17:14:48Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -7502,6 +7502,58 @@
       "note": "会場公式LINEの友だち登録が必要。入館料に加えて全席4,000円。無料の立ち見席なし。会場公式はチケット完売と案内。https://www.yu-t.com/information/detail/1047/",
       "sourceUrl": "https://monaki.jp/live_information/detail/48161",
       "checkedAt": "2026-12-31T15:15:22Z"
+    },
+    {
+      "id": "monaki-tsurunai-20270101",
+      "artistId": "monaki",
+      "title": "鶴瓶&ナイナイのちょっとあぶないお正月 2027",
+      "start": "2027-01-01T23:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "ABEMA",
+      "note": "英語禁止ボウリングにゲスト出演。番組の配信開始時刻。モナキの登場時刻・終了時刻は未確認。https://abema.tv/lp/tsurunai-onair",
+      "sourceUrl": "https://monaki.jp/news/detail/101136",
+      "checkedAt": "2026-12-31T17:14:48Z"
+    },
+    {
+      "id": "monaki-agestock-20270307",
+      "artistId": "monaki",
+      "title": "AGESTOCK2027 in 国立代々木競技場 第一体育館 supported by TGC CAMPUS",
+      "start": "2027-03-07T18:00:00+09:00",
+      "end": null,
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "国立代々木競技場 第一体育館",
+      "note": "17:00開場・18:00開演予定。モナキの出演時刻・終演時刻は未発表。https://2027.agestock.jp/",
+      "sourceUrl": "https://monaki.jp/news/detail/101138",
+      "checkedAt": "2026-12-31T17:14:48Z"
+    },
+    {
+      "id": "monaki-agestock-20270307-second-open",
+      "artistId": "monaki",
+      "title": "AGESTOCK2027 二次先行販売（先着）受付開始",
+      "start": "2026-12-25T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "possible",
+      "location": "チケットぴあ",
+      "note": "3/7公演。主催者発表の先着販売。税込3,000円、1人4枚まで。残席未確認。後日予定のアップグレード抽選とは別。https://2027.agestock.jp/ https://w.pia.jp/t/agestock2027/",
+      "sourceUrl": "https://monaki.jp/news/detail/101138",
+      "checkedAt": "2026-12-31T17:14:48Z"
+    },
+    {
+      "id": "monaki-agestock-20270307-second-close",
+      "artistId": "monaki",
+      "title": "AGESTOCK2027 二次先行販売（先着）受付締切",
+      "start": "2027-01-31T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "possible",
+      "location": "チケットぴあ",
+      "note": "3/7公演。主催者発表の先着販売。税込3,000円、1人4枚まで。残席未確認。後日予定のアップグレード抽選とは別。https://2027.agestock.jp/ https://w.pia.jp/t/agestock2027/",
+      "sourceUrl": "https://monaki.jp/news/detail/101138",
+      "checkedAt": "2026-12-31T17:14:48Z"
     }
   ]
 }

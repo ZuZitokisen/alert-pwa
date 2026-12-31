@@ -604,6 +604,82 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-f2f21f2ca9a35828ed94378d2c7bdb538e16f020d9ed633a832e391a7d1f1
+ d8a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270107T033000Z
+DTEND:20270107T073000Z
+SUMMARY:上田出演「DIG!!!!!!!!FUKUOKA」
+DESCRIPTION:上田理子が出演する木曜日の放送枠。\nばって
+ ん少女隊公式の1月カレンダーに放送・配信日を掲載。
+ 時刻は公式の番組案内に基づく。\nhttps://battengirls.com/con
+ tents/880213\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:FM福岡
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-7a8b123b6af9dae643ea1fe992b58c1eba53ccd2e23529a9704a0f80902c1
+ 809@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270114T033000Z
+DTEND:20270114T073000Z
+SUMMARY:上田出演「DIG!!!!!!!!FUKUOKA」
+DESCRIPTION:上田理子が出演する木曜日の放送枠。\nばって
+ ん少女隊公式の1月カレンダーに放送・配信日を掲載。
+ 時刻は公式の番組案内に基づく。\nhttps://battengirls.com/con
+ tents/880213\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:FM福岡
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-6f043077564d07a4c62b41c3ed110c73280380a8660f1ecef1b3f4de1ae88
+ 41f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270121T033000Z
+DTEND:20270121T073000Z
+SUMMARY:上田出演「DIG!!!!!!!!FUKUOKA」
+DESCRIPTION:上田理子が出演する木曜日の放送枠。\nばって
+ ん少女隊公式の1月カレンダーに放送・配信日を掲載。
+ 時刻は公式の番組案内に基づく。\nhttps://battengirls.com/con
+ tents/880213\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:FM福岡
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-86571a961ffb30c420f85d0e4affeaeb2faeac62fca24ba67a9176c9ec70e
+ 575@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270128T033000Z
+DTEND:20270128T073000Z
+SUMMARY:上田出演「DIG!!!!!!!!FUKUOKA」
+DESCRIPTION:上田理子が出演する木曜日の放送枠。\nばって
+ ん少女隊公式の1月カレンダーに放送・配信日を掲載。
+ 時刻は公式の番組案内に基づく。\nhttps://battengirls.com/con
+ tents/880213\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:FM福岡
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-c1909b63c35b3ceefbf8c398cf52d2023cbe6242ed70339863c1acc6d45a1
  719@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261226T051942Z
@@ -1450,6 +1526,86 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-431ace68cb22bc7c10ba93b44c4c1f3c011f1622633c239a0844b7022b915
+ 84f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270104T163000Z
+SUMMARY:希山愛出演「オレたちゴチャ・まぜっ！〜集まれ
+ ヤンヤン〜」
+DESCRIPTION:公式表記は1月4日25:30。希山愛のMBSラジオ・radik
+ o放送回。土曜のRadiotalk生配信とは別。\nばってん少女
+ 隊公式の1月カレンダーに放送・配信日を掲載。時刻は
+ 公式の番組案内に基づく。\nhttps://battengirls.com/contents/109
+ 5110\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:MBSラジオ
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f659307f583ee7de5944748154499e45f92ae805adff158b0602d5d761282
+ dfa@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270111T163000Z
+SUMMARY:希山愛出演「オレたちゴチャ・まぜっ！〜集まれ
+ ヤンヤン〜」
+DESCRIPTION:公式表記は1月11日25:30。希山愛のMBSラジオ・radi
+ ko放送回。土曜のRadiotalk生配信とは別。\nばってん少女
+ 隊公式の1月カレンダーに放送・配信日を掲載。時刻は
+ 公式の番組案内に基づく。\nhttps://battengirls.com/contents/109
+ 5110\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:MBSラジオ
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ca987dc3d810e80e2cb1423687be6e14d61179c099a4e0d5cd1c58cfbf47d
+ c50@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270118T163000Z
+SUMMARY:希山愛出演「オレたちゴチャ・まぜっ！〜集まれ
+ ヤンヤン〜」
+DESCRIPTION:公式表記は1月18日25:30。希山愛のMBSラジオ・radi
+ ko放送回。土曜のRadiotalk生配信とは別。\nばってん少女
+ 隊公式の1月カレンダーに放送・配信日を掲載。時刻は
+ 公式の番組案内に基づく。\nhttps://battengirls.com/contents/109
+ 5110\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:MBSラジオ
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ac8514311d339654398921d04bb33cde68b1bbd5bd633e7ded54352bd7ef7
+ 54a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270125T163000Z
+SUMMARY:希山愛出演「オレたちゴチャ・まぜっ！〜集まれ
+ ヤンヤン〜」
+DESCRIPTION:公式表記は1月25日25:30。希山愛のMBSラジオ・radi
+ ko放送回。土曜のRadiotalk生配信とは別。\nばってん少女
+ 隊公式の1月カレンダーに放送・配信日を掲載。時刻は
+ 公式の番組案内に基づく。\nhttps://battengirls.com/contents/109
+ 5110\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:MBSラジオ
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-24bde7b1de32cd724583044fe071226c8859d6d9403f687d6701f93a3ffe1
  91f@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261224T151922Z
@@ -1828,6 +1984,101 @@ DESCRIPTION:春乃・柳・逢里。\nばってん少女隊公式の案内
  。\nhttps://battengirls.com/contents/1074237
 LOCATION:NACK5 Podcast
 URL:https://battengirls.com/contents/1074237
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f1424479a97848db74ec969a273a335e237fd7379435be4196e3dc9da5b03
+ 91a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270103T110000Z
+SUMMARY:NACK5 Podcast「ばってん少女隊 ばってんな私もいい
+ よね？」（春乃・柳・逢里）
+DESCRIPTION:春乃・柳・逢里。日曜20:00配信。\nばってん少
+ 女隊公式の1月カレンダーに放送・配信日を掲載。時刻
+ は公式の番組案内に基づく。\nhttps://battengirls.com/contents/
+ 1074238\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:NACK5 Podcast
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-4be89585555e84a7beb05e67b5c53511047262f9cff1910b9e830549855eb
+ c04@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270110T110000Z
+SUMMARY:NACK5 Podcast「ばってん少女隊 ばってんな私もいい
+ よね？」（春乃・柳・逢里）
+DESCRIPTION:春乃・柳・逢里。日曜20:00配信。\nばってん少
+ 女隊公式の1月カレンダーに放送・配信日を掲載。時刻
+ は公式の番組案内に基づく。\nhttps://battengirls.com/contents/
+ 1074238\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:NACK5 Podcast
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-e8c8d27501794b2c2e454503f0d63928ed8cc438521c5b9cc49da1571963b
+ 0a1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270117T110000Z
+SUMMARY:NACK5 Podcast「ばってん少女隊 ばってんな私もいい
+ よね？」（春乃・柳・逢里）
+DESCRIPTION:春乃・柳・逢里。日曜20:00配信。\nばってん少
+ 女隊公式の1月カレンダーに放送・配信日を掲載。時刻
+ は公式の番組案内に基づく。\nhttps://battengirls.com/contents/
+ 1074238\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:NACK5 Podcast
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-1044c963db89ea9d919e1b10de2ad89654384680a5e2071dc2e32d6665042
+ 537@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270124T110000Z
+SUMMARY:NACK5 Podcast「ばってん少女隊 ばってんな私もいい
+ よね？」（春乃・柳・逢里）
+DESCRIPTION:春乃・柳・逢里。日曜20:00配信。\nばってん少
+ 女隊公式の1月カレンダーに放送・配信日を掲載。時刻
+ は公式の番組案内に基づく。\nhttps://battengirls.com/contents/
+ 1074238\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:NACK5 Podcast
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-cf9aaf7a41637cca1fd26ff18aa61973427cc312138cda07da8a9a16f3726
+ 9fe@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270131T110000Z
+SUMMARY:NACK5 Podcast「ばってん少女隊 ばってんな私もいい
+ よね？」（春乃・柳・逢里）
+DESCRIPTION:春乃・柳・逢里。日曜20:00配信。\nばってん少
+ 女隊公式の1月カレンダーに放送・配信日を掲載。時刻
+ は公式の番組案内に基づく。\nhttps://battengirls.com/contents/
+ 1074238\nhttps://battengirls.com/vertical_calendar/2027/1
+LOCATION:NACK5 Podcast
+URL:https://battengirls.com/vertical_calendar/2027/1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2418,6 +2669,86 @@ DESCRIPTION:ばってん少女隊公式の案内。\nhttps://battengirls.co
  m/contents/880217
 LOCATION:RKBラジオ
 URL:https://battengirls.com/contents/880217
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-347820cbc2382fadb6d17ba5046502093bd698d9f9bef1d0bfb8a2a46a418
+ 680@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270104T143000Z
+DTEND:20270104T145900Z
+SUMMARY:RKBラジオ「ばってん少女隊のばってんラジオたい
+ っ！」
+DESCRIPTION:月曜23:30〜23:59の放送枠。\nばってん少女隊公式
+ の1月カレンダーに放送・配信日を掲載。時刻は公式の
+ 番組案内に基づく。\nhttps://battengirls.com/contents/882323\nhttp
+ s://battengirls.com/vertical_calendar/2027/1
+LOCATION:RKBラジオ
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f08abe8f11d61b60efd3dc1744f416ddcd601841b100e62613d64aa8b4322
+ f40@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270111T143000Z
+DTEND:20270111T145900Z
+SUMMARY:RKBラジオ「ばってん少女隊のばってんラジオたい
+ っ！」
+DESCRIPTION:月曜23:30〜23:59の放送枠。\nばってん少女隊公式
+ の1月カレンダーに放送・配信日を掲載。時刻は公式の
+ 番組案内に基づく。\nhttps://battengirls.com/contents/882323\nhttp
+ s://battengirls.com/vertical_calendar/2027/1
+LOCATION:RKBラジオ
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-44bf666e0dbf15fad00cf5604adf162bd82aa9f3891b8a4a6516bbd66e687
+ a24@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270118T143000Z
+DTEND:20270118T145900Z
+SUMMARY:RKBラジオ「ばってん少女隊のばってんラジオたい
+ っ！」
+DESCRIPTION:月曜23:30〜23:59の放送枠。\nばってん少女隊公式
+ の1月カレンダーに放送・配信日を掲載。時刻は公式の
+ 番組案内に基づく。\nhttps://battengirls.com/contents/882323\nhttp
+ s://battengirls.com/vertical_calendar/2027/1
+LOCATION:RKBラジオ
+URL:https://battengirls.com/vertical_calendar/2027/1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-047c46d087c8a95f3f7162d24321009dc21cb6065afff93548fee79130c4d
+ ed5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T171448Z
+CREATED:20261231T171448Z
+LAST-MODIFIED:20261231T171448Z
+SEQUENCE:0
+DTSTART:20270125T143000Z
+DTEND:20270125T145900Z
+SUMMARY:RKBラジオ「ばってん少女隊のばってんラジオたい
+ っ！」
+DESCRIPTION:月曜23:30〜23:59の放送枠。\nばってん少女隊公式
+ の1月カレンダーに放送・配信日を掲載。時刻は公式の
+ 番組案内に基づく。\nhttps://battengirls.com/contents/882323\nhttp
+ s://battengirls.com/vertical_calendar/2027/1
+LOCATION:RKBラジオ
+URL:https://battengirls.com/vertical_calendar/2027/1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
