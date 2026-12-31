@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-2026-12-31T17:14:48Z",
-  "generatedAt": "2026-12-31T17:14:48Z",
+  "version": "official-2026-12-31T19:16:02Z",
+  "generatedAt": "2026-12-31T19:16:02Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -44058,13 +44058,13 @@
       "artistId": "batten",
       "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
       "start": "2027-01-04T23:30:00+09:00",
-      "end": "2027-01-04T23:59:00+09:00",
+      "end": "2027-01-05T00:00:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "RADIO",
       "location": "RKBラジオ",
-      "note": "月曜23:30〜23:59の放送枠。",
-      "evidence": "ばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+      "note": "1月4日放送分。グループ公式の通常枠は23:30〜23:59。今回は当日のRKB番組表に合わせて24:00終了と表示。",
+      "evidence": "出演日はばってん少女隊公式、放送枠は1月4日付のRKB番組表で確認。",
       "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1",
       "sources": [
         {
@@ -44076,10 +44076,22 @@
           "url": "https://battengirls.com/contents/882323",
           "type": "artist_official",
           "checkedAt": "2026-12-31T17:14:48Z"
+        },
+        {
+          "url": "https://radiko.jp/mobile/events/14412805",
+          "type": "公式番組表",
+          "checkedAt": "2026-12-31T19:16:02Z"
         }
       ],
-      "checkedAt": "2026-12-31T17:14:48Z",
-      "timings": [],
+      "checkedAt": "2026-12-31T19:16:02Z",
+      "timings": [
+        {
+          "kind": "broadcast_end",
+          "label": "放送終了",
+          "at": "2027-01-05T00:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
       "deadline": null,
       "revision": 1,
       "present": true,
@@ -44190,13 +44202,13 @@
       "artistId": "batten",
       "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
       "start": "2027-01-05T01:30:00+09:00",
-      "end": null,
+      "end": "2027-01-05T04:30:00+09:00",
       "allDay": false,
       "status": "confirmed",
       "category": "RADIO",
       "location": "MBSラジオ",
-      "note": "公式表記は1月4日25:30。希山愛のMBSラジオ・radiko放送回。土曜のRadiotalk生配信とは別。",
-      "evidence": "ばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+      "note": "1月4日深夜のMBSラジオ・radiko放送枠。前半25:30〜27:00、後半27:00〜28:30。希山愛の出演時間は未確認。土曜のRadiotalk生配信とは別。",
+      "evidence": "出演日はばってん少女隊公式、前後半の放送時間は1月4日付のMBS番組表で確認。",
       "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1",
       "sources": [
         {
@@ -44208,10 +44220,22 @@
           "url": "https://battengirls.com/contents/1095110",
           "type": "artist_official",
           "checkedAt": "2026-12-31T17:14:48Z"
+        },
+        {
+          "url": "https://radiko.jp/index/MBS/",
+          "type": "公式番組表",
+          "checkedAt": "2026-12-31T19:16:02Z"
         }
       ],
-      "checkedAt": "2026-12-31T17:14:48Z",
-      "timings": [],
+      "checkedAt": "2026-12-31T19:16:02Z",
+      "timings": [
+        {
+          "kind": "broadcast_end",
+          "label": "放送終了",
+          "at": "2027-01-05T04:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
       "deadline": null,
       "revision": 1,
       "present": true,
