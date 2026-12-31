@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2026-12-29T12:41:22.076Z",
-  "generatedAt": "2026-12-29T12:41:22.076Z",
+  "version": "official-2026-12-31T13:15:28Z",
+  "generatedAt": "2026-12-31T13:15:28Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -6672,17 +6672,22 @@
       "status": "possible",
       "category": "STREAM",
       "location": "東海道新幹線 車内限定",
-      "note": "コラボ先のみの情報。会員登録と乗車中の条件確認が必要。開始・終了時刻は未発表。",
-      "evidence": "外部発表による候補。本人側の一致確認が必要です。",
+      "note": "会員登録と乗車条件あり。終了時刻は未発表。壁紙ダウンロードの期限は別。",
+      "evidence": "JR東海と配信元が第9回の期間を11/30〜12/31と明記。本人の個別発表は未確認。",
       "sourceUrl": "https://recommend.jr-central.co.jp/oshi-tabi/tokisen-4th/",
       "sources": [
         {
           "url": "https://recommend.jr-central.co.jp/oshi-tabi/tokisen-4th/",
           "type": "collaborator",
           "checkedAt": "2026-11-11T08:36:33Z"
+        },
+        {
+          "url": "https://oshi-tabi.voistock.com/tokisen-4th/",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-11-11T08:36:33Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [
         {
           "label": "配信終了日",
@@ -8383,15 +8388,15 @@
       "id": "rege-anniversary-20270221-8974529ccc",
       "source": "curated-calendar",
       "artistId": "re-ge",
-      "title": "RE-GE 1st Anniversary Live 〜きっと、いまが青春。〜 一般先着 販売終了",
+      "title": "RE-GE 1st Anniversary Live 一般先着・予定枚数終了（旧締切）",
       "start": "2027-02-20T22:00:00+09:00",
       "end": null,
       "allDay": false,
-      "status": "confirmed",
+      "status": "cancelled",
       "category": "REMIND",
       "location": "恵比寿ガーデンルーム",
-      "note": "開催予定とは別の受付・販売日時です。在庫・当選・参加を保証しません。 ",
-      "evidence": "本人側の公式発表で確認。",
+      "note": "予定枚数終了のため従来の販売期限は無効。公演の中止ではありません。",
+      "evidence": "主催告知の一般発売欄とローチケの販売状況を照合。",
       "sourceUrl": "https://re-ge.com/news/item-779/",
       "sources": [
         {
@@ -8403,17 +8408,16 @@
           "url": "https://re-ge.com/schedule/item-781/",
           "type": "artist_official",
           "checkedAt": "2026-11-11T09:29:45Z"
-        }
-      ],
-      "checkedAt": "2026-11-11T09:29:45Z",
-      "timings": [
+        },
         {
-          "label": "RE-GE 1st Anniversary Live 〜きっと、いまが青春。〜 一般先着 販売終了",
-          "kind": "ticket_sales_end",
-          "at": "2027-02-20T22:00:00+09:00"
+          "url": "https://l-tike.com/concert/mevent/?mid=797901",
+          "type": "ticket_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "deadline": "2027-02-20T22:00:00+09:00",
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
       "revision": 1,
       "present": true,
       "groupId": "rege-anniversary-20270221"
@@ -8462,8 +8466,8 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "恵比寿ガーデンルーム",
-      "note": "",
-      "evidence": "本人側の公式発表で確認。",
+      "note": "一般先着は予定枚数終了。1部・2部ともニコニコ生放送で生中継。",
+      "evidence": "RE-GE公式の配信告知とローチケの販売状況を確認。",
       "sourceUrl": "https://re-ge.com/news/item-779/",
       "sources": [
         {
@@ -8475,9 +8479,14 @@
           "url": "https://re-ge.com/schedule/item-781/",
           "type": "artist_official",
           "checkedAt": "2026-11-11T09:29:45Z"
+        },
+        {
+          "url": "https://l-tike.com/concert/mevent/?mid=797901",
+          "type": "ticket_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-11-11T09:29:45Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [
         {
           "label": "1部開場",
@@ -8548,13 +8557,6 @@
           "label": "一般先着 発売開始",
           "kind": "ticket_sales_start",
           "at": "2026-12-25T20:00:00+09:00",
-          "note": "",
-          "status": "confirmed"
-        },
-        {
-          "label": "一般先着 販売終了",
-          "kind": "ticket_sales_end",
-          "at": "2027-02-20T22:00:00+09:00",
           "note": "",
           "status": "confirmed"
         }
@@ -8608,8 +8610,8 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "恵比寿ガーデンルーム",
-      "note": "",
-      "evidence": "本人側の公式発表で確認。",
+      "note": "一般先着は予定枚数終了。1部・2部ともニコニコ生放送で生中継。",
+      "evidence": "RE-GE公式の配信告知とローチケの販売状況を確認。",
       "sourceUrl": "https://re-ge.com/news/item-779/",
       "sources": [
         {
@@ -8621,9 +8623,14 @@
           "url": "https://re-ge.com/schedule/item-781/",
           "type": "artist_official",
           "checkedAt": "2026-11-11T09:29:45Z"
+        },
+        {
+          "url": "https://l-tike.com/concert/mevent/?mid=797901",
+          "type": "ticket_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-11-11T09:29:45Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [
         {
           "label": "1部開場",
@@ -8694,13 +8701,6 @@
           "label": "一般先着 発売開始",
           "kind": "ticket_sales_start",
           "at": "2026-12-25T20:00:00+09:00",
-          "note": "",
-          "status": "confirmed"
-        },
-        {
-          "label": "一般先着 販売終了",
-          "kind": "ticket_sales_end",
-          "at": "2027-02-20T22:00:00+09:00",
           "note": "",
           "status": "confirmed"
         }
@@ -21973,7 +21973,7 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "有明アリーナ",
-      "note": "開場11:30、開演13:00、現地終演20:30予定。セーラームーン企画後、アイドルメドレーより前の白組「愛のレンタル」を披露予定。その後アイドルメドレー出演。個別出演時刻未発表。メドレー曲の個人別割当・順番は未発表。",
+      "note": "開場11:30、開演13:00、現地終演20:30予定。セーラームーン企画後、アイドルメドレーより前の白組「愛のレンタル」を披露予定。その後アイドルメドレー出演。個別出演時刻未発表。メドレー曲の個人別割当・順番は未発表。 12/30発表：小久保柚乃は欠席。出演者変更に伴う払い戻しなし。",
       "evidence": "12/28主催公式の歌唱曲・組み分け・アイドルメドレー出演者画像、放送時間を確認。出演時刻は未発表。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16319/",
       "sources": [
@@ -22001,9 +22001,14 @@
           "url": "https://www.momoclo.net/momoiroutagassen_10/images/IM_1.jpg",
           "type": "organizer_official",
           "checkedAt": "2026-12-28T05:20:02.485Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16360/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-12-28T05:20:02.485Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [
         {
           "kind": "doors_open",
@@ -22040,7 +22045,7 @@
       "status": "confirmed",
       "category": "STREAM",
       "location": "ABEMA SPECIAL",
-      "note": "ABEMA本編11:30〜19:20予定（12/28主催公式で終了時刻更新）。セーラームーン企画後、アイドルメドレーより前の白組「愛のレンタル」を披露予定。その後アイドルメドレー出演。個別出演時刻未発表。現地の終演予定20:30と異なる。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq",
+      "note": "ABEMA本編11:30〜19:20予定（12/28主催公式で終了時刻更新）。セーラームーン企画後、アイドルメドレーより前の白組「愛のレンタル」を披露予定。その後アイドルメドレー出演。個別出演時刻未発表。現地の終演予定20:30と異なる。https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq 12/30発表：小久保柚乃は欠席。出演者変更に伴う払い戻しなし。",
       "evidence": "12/28主催公式の歌唱曲・組み分け・アイドルメドレー出演者画像、放送時間を確認。出演時刻は未発表。",
       "sourceUrl": "https://www.shiritsuebichu.jp/news/16319/",
       "sources": [
@@ -22068,9 +22073,14 @@
           "url": "https://www.momoclo.net/momoiroutagassen_10/images/IM_1.jpg",
           "type": "organizer_official",
           "checkedAt": "2026-12-28T05:20:02.485Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16360/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-12-28T05:20:02.485Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -28827,23 +28837,46 @@
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
-      "location": "ららぽーと名古屋みなとアクルス デカゴン",
-      "note": "イベント詳細は後日発表。",
-      "evidence": "本人側の公式発表で確認。",
-      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "location": "ららぽーと名古屋みなとアクルス 屋外イベントスペース デカゴン",
+      "note": "初心者優先入場12:20、ミニライブ13:00、特典会13:40。整理番号1〜100番は9:50集合。整理券なし・ループは11:00目安。商品・優先入場・特典券の確約なし。 https://livepocket.jp/e/95syc",
+      "evidence": "グループ公式の各会場のタイムテーブルで確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144046",
       "sources": [
         {
           "url": "https://madeintohoku.com/contents/1139286",
           "type": "artist_official",
           "checkedAt": "2026-12-19T13:17:06Z"
+        },
+        {
+          "url": "https://madeintohoku.com/contents/1144046",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-12-19T13:17:06Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [
         {
-          "label": "開始",
-          "kind": "event_start",
+          "kind": "sale_start",
+          "label": "CD予約販売",
+          "at": "2027-01-10T10:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "admission",
+          "label": "初心者優先入場",
+          "at": "2027-01-10T12:20:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "start",
+          "label": "ミニライブ",
           "at": "2027-01-10T13:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "benefit_start",
+          "label": "特典会",
+          "at": "2027-01-10T13:40:00+09:00",
           "status": "confirmed"
         }
       ],
@@ -28862,23 +28895,46 @@
       "allDay": false,
       "status": "confirmed",
       "category": "LIVE",
-      "location": "ららぽーと名古屋みなとアクルス デカゴン",
-      "note": "イベント詳細は後日発表。",
-      "evidence": "本人側の公式発表で確認。",
-      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "location": "ららぽーと名古屋みなとアクルス 屋外イベントスペース デカゴン",
+      "note": "優先入場16:00、ミニライブ16:30、特典会17:10。整理番号1〜100番は9:50集合。整理券なし・ループは11:00目安。商品・優先入場・特典券の確約なし。 https://livepocket.jp/e/95syc",
+      "evidence": "グループ公式の各会場のタイムテーブルで確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144046",
       "sources": [
         {
           "url": "https://madeintohoku.com/contents/1139286",
           "type": "artist_official",
           "checkedAt": "2026-12-19T13:17:06Z"
+        },
+        {
+          "url": "https://madeintohoku.com/contents/1144046",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-12-19T13:17:06Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [
         {
-          "label": "開始",
-          "kind": "event_start",
+          "kind": "sale_start",
+          "label": "CD予約販売",
+          "at": "2027-01-10T10:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "admission",
+          "label": "優先入場",
+          "at": "2027-01-10T16:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "start",
+          "label": "ミニライブ",
           "at": "2027-01-10T16:30:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "benefit_start",
+          "label": "特典会",
+          "at": "2027-01-10T17:10:00+09:00",
           "status": "confirmed"
         }
       ],
@@ -28898,22 +28954,45 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "もりのみやキューズモールBASE 1F BASEパーク",
-      "note": "イベント詳細は後日発表。",
-      "evidence": "本人側の公式発表で確認。",
-      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "note": "初心者優先入場12:20、ミニライブ13:00、特典会13:40。整理番号1〜100番は9:50集合。整理券なし・ループは11:00目安。商品・優先入場・特典券の確約なし。 https://livepocket.jp/e/aw36s",
+      "evidence": "グループ公式の各会場のタイムテーブルで確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144047",
       "sources": [
         {
           "url": "https://madeintohoku.com/contents/1139286",
           "type": "artist_official",
           "checkedAt": "2026-12-19T13:17:06Z"
+        },
+        {
+          "url": "https://madeintohoku.com/contents/1144047",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-12-19T13:17:06Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [
         {
-          "label": "開始",
-          "kind": "event_start",
+          "kind": "sale_start",
+          "label": "CD予約販売",
+          "at": "2027-01-11T10:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "admission",
+          "label": "初心者優先入場",
+          "at": "2027-01-11T12:20:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "start",
+          "label": "ミニライブ",
           "at": "2027-01-11T13:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "benefit_start",
+          "label": "特典会",
+          "at": "2027-01-11T13:40:00+09:00",
           "status": "confirmed"
         }
       ],
@@ -28933,22 +29012,45 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "もりのみやキューズモールBASE 1F BASEパーク",
-      "note": "イベント詳細は後日発表。",
-      "evidence": "本人側の公式発表で確認。",
-      "sourceUrl": "https://madeintohoku.com/contents/1139286",
+      "note": "優先入場16:00、ミニライブ16:30、特典会17:10。整理番号1〜100番は9:50集合。整理券なし・ループは11:00目安。商品・優先入場・特典券の確約なし。 https://livepocket.jp/e/aw36s",
+      "evidence": "グループ公式の各会場のタイムテーブルで確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144047",
       "sources": [
         {
           "url": "https://madeintohoku.com/contents/1139286",
           "type": "artist_official",
           "checkedAt": "2026-12-19T13:17:06Z"
+        },
+        {
+          "url": "https://madeintohoku.com/contents/1144047",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-12-19T13:17:06Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [
         {
-          "label": "開始",
-          "kind": "event_start",
+          "kind": "sale_start",
+          "label": "CD予約販売",
+          "at": "2027-01-11T10:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "admission",
+          "label": "優先入場",
+          "at": "2027-01-11T16:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "start",
+          "label": "ミニライブ",
           "at": "2027-01-11T16:30:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "benefit_start",
+          "label": "特典会",
+          "at": "2027-01-11T17:10:00+09:00",
           "status": "confirmed"
         }
       ],
@@ -29762,9 +29864,9 @@
       "category": "TV",
       "status": "confirmed",
       "location": "テレビ東京系6局",
-      "note": "23:45〜翌1:15は番組の放送枠。個別の出演時刻は未発表。",
+      "note": "23:45〜翌1:15は番組枠。スタジオライブと新春特別メッセージを予定。登場時刻未発表。",
       "sourceUrl": "https://toki-sen.com/contents/1140012",
-      "checkedAt": "2026-12-20T09:21:09Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "source": "curated-calendar",
       "allDay": false,
       "evidence": "本人公式の出演告知とテレビ東京の番組情報を確認。",
@@ -29778,6 +29880,11 @@
           "url": "https://www.tv-tokyo.co.jp/melodix_premium/sp2027/",
           "type": "broadcaster",
           "checkedAt": "2026-12-20T01:17:19Z"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202701/22545_202701032345.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
       "timings": [],
@@ -31240,7 +31347,7 @@
       "status": "confirmed",
       "category": "TV",
       "location": "日本テレビ系列",
-      "note": "番組の放送枠。個別出番・見逃し配信は未発表。",
+      "note": "日テレ公式記載は辻野かなみ・小泉遥香・坂井仁香・吉川ひより・菅田愛貴。放送と同時にTVerでリアルタイム配信。個別出番・見逃し配信は未確認。 同時配信：https://tver.jp/live/simul/lewi4so3c5",
       "evidence": "本人公式の出演告知および日本テレビ公式番組一覧で放送枠を確認。",
       "sourceUrl": "https://toki-sen.com/contents/1138798",
       "sources": [
@@ -31253,9 +31360,19 @@
           "url": "https://www.ntv.co.jp/variety/",
           "type": "broadcaster_official",
           "checkedAt": "2026-12-22T09:15:00Z"
+        },
+        {
+          "url": "https://www.ntv.co.jp/nenmatsu-daifugou/",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-31T11:19:00Z"
+        },
+        {
+          "url": "https://tver.jp/live/simul/lewi4so3c5",
+          "type": "broadcaster_listing",
+          "checkedAt": "2026-12-31T11:19:00Z"
         }
       ],
-      "checkedAt": "2026-12-22T09:15:00Z",
+      "checkedAt": "2026-12-31T11:19:00Z",
       "timings": [],
       "revision": 1,
       "present": true
@@ -31306,7 +31423,7 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "オンライン販売",
-      "note": "公式記載 現地18:00（日本18:00）開始。 一般チケットと日本在住者向けFC限定VIP抽選は別。販売先：https://ticket.yes24.com",
+      "note": "公式記載 現地18:00（日本18:00）開始。 一般チケットと日本在住者向けFC限定VIP抽選は別。販売先：https://ticket.yes24.com 。主催発表：現地GA 119,000ウォン、VIP 168,000ウォン（10人ごとの集合写真・サイン入りポスター・リハ見学）。",
       "evidence": "アーティスト公式の個別告知で確認。",
       "sourceUrl": "https://toki-sen.com/contents/1140730?tag=all",
       "sources": [
@@ -31314,9 +31431,14 @@
           "url": "https://toki-sen.com/contents/1140730?tag=all",
           "type": "artist_official",
           "checkedAt": "2026-12-22T11:15:00Z"
+        },
+        {
+          "url": "https://x.com/RUI_ENM/status/2134938572843302971",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-12-22T11:15:00Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [
         {
           "kind": "ticket_sales_start",
@@ -33308,22 +33430,27 @@
       "artistId": "ebichu",
       "title": "私立恵比寿中学 スペシャル（9月放送分） アンコール放送",
       "start": "2027-01-10T01:30:00+09:00",
-      "end": null,
+      "end": "2027-01-10T02:00:00+09:00",
       "allDay": false,
       "status": "possible",
       "category": "TV",
       "location": "ミュージック・ジャパンTV",
-      "note": "2026年9月の録画番組。1/9深夜25:30。終了時刻未確認。",
-      "evidence": "放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+      "note": "2026年9月の録画番組。1/9深夜25:30。",
+      "evidence": "局番組表で放送枠を確認。本人側の個別告知は未確認。",
       "sourceUrl": "https://www.mjtv.jp/encore2026_shosai/",
       "sources": [
         {
           "url": "https://www.mjtv.jp/encore2026_shosai/",
           "type": "broadcaster",
           "checkedAt": "2026-12-25T15:15:00Z"
+        },
+        {
+          "url": "https://www.mjtv.jp/program_timetable/",
+          "type": "broadcaster_listing",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-12-25T15:15:00Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -33336,22 +33463,27 @@
       "artistId": "tokisen",
       "title": "超ときめき♡宣伝部 スペシャル（4月放送分） アンコール放送",
       "start": "2027-01-10T03:00:00+09:00",
-      "end": null,
+      "end": "2027-01-10T03:30:00+09:00",
       "allDay": false,
       "status": "possible",
       "category": "TV",
       "location": "ミュージック・ジャパンTV",
-      "note": "坂井仁香・菅田愛貴の録画インタビュー。1/9深夜27:00。終了時刻未確認。",
-      "evidence": "放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+      "note": "坂井仁香・菅田愛貴の録画インタビュー。1/9深夜27:00。",
+      "evidence": "局番組表で放送枠を確認。本人側の個別告知は未確認。",
       "sourceUrl": "https://www.mjtv.jp/encore2026_shosai/",
       "sources": [
         {
           "url": "https://www.mjtv.jp/encore2026_shosai/",
           "type": "broadcaster",
           "checkedAt": "2026-12-25T15:15:00Z"
+        },
+        {
+          "url": "https://www.mjtv.jp/program_timetable/",
+          "type": "broadcaster_listing",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-12-25T15:15:00Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -33364,22 +33496,27 @@
       "artistId": "tokisen",
       "title": "超ときめき♡宣伝部 スペシャル（9月放送分） アンコール放送",
       "start": "2027-01-10T03:30:00+09:00",
-      "end": null,
+      "end": "2027-01-10T04:00:00+09:00",
       "allDay": false,
       "status": "possible",
       "category": "TV",
       "location": "ミュージック・ジャパンTV",
-      "note": "2026年9月の録画番組。1/9深夜27:30。終了時刻未確認。",
-      "evidence": "放送局公式の再放送案内で確認。本人公式の当該再放送日程は未確認。",
+      "note": "2026年9月の録画番組。1/9深夜27:30。",
+      "evidence": "局番組表で放送枠を確認。本人側の個別告知は未確認。",
       "sourceUrl": "https://www.mjtv.jp/encore2026_shosai/",
       "sources": [
         {
           "url": "https://www.mjtv.jp/encore2026_shosai/",
           "type": "broadcaster",
           "checkedAt": "2026-12-25T15:15:00Z"
+        },
+        {
+          "url": "https://www.mjtv.jp/program_timetable/",
+          "type": "broadcaster_listing",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-12-25T15:15:00Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -35590,30 +35727,50 @@
       "start": "2027-01-01T09:00:00+09:00",
       "end": "2027-01-01T14:30:00+09:00",
       "allDay": false,
-      "status": "possible",
+      "status": "confirmed",
       "category": "RADIO",
       "location": "TBSラジオ",
-      "note": "9:00〜11:00、11:00〜13:00、13:00〜14:30の3枠すべてにコメント出演と掲載。個別のコメント時刻は未発表。8:45の事前番組は出演記載なし。アーティスト公式では未確認。",
-      "evidence": "TBSラジオのradiko個別番組表3枠で確認。アーティスト公式未確認のため「かも？」扱い。",
-      "sourceUrl": "https://radiko.jp/mobile/events/14410857-1",
+      "note": "とき宣公式の番組全体は8:45〜14:30。TBSラジオは8:45〜9:00が事前番組、コメント出演掲載のある本編は9:00から。放送中に発表されるキーワードでプレゼント企画あり。登場時刻・回数は未発表。",
+      "evidence": "グループ公式スケジュール・公式Xとradikoの本編3枠を照合。個々の出演時刻は未確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1144289?tag=all",
       "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1144289?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T11:19:00Z"
+        },
+        {
+          "url": "https://x.com/sendenbu_staff/status/2138153286016581768",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T11:19:00Z"
+        },
         {
           "url": "https://radiko.jp/mobile/events/14410857-1",
           "type": "broadcaster_listing",
-          "checkedAt": "2026-12-28T03:18:37.618Z"
+          "checkedAt": "2026-12-31T11:19:00Z"
         },
         {
           "url": "https://radiko.jp/mobile/events/14410857-2",
           "type": "broadcaster_listing",
-          "checkedAt": "2026-12-28T03:18:37.618Z"
+          "checkedAt": "2026-12-31T11:19:00Z"
         },
         {
           "url": "https://radiko.jp/mobile/events/14410857-3",
           "type": "broadcaster_listing",
-          "checkedAt": "2026-12-28T03:18:37.618Z"
+          "checkedAt": "2026-12-31T11:19:00Z"
+        },
+        {
+          "url": "https://radiko.jp/mobile/events/14410856",
+          "type": "broadcaster_listing",
+          "checkedAt": "2026-12-31T11:19:00Z"
+        },
+        {
+          "url": "https://radiko.jp/mobile/events/14385372",
+          "type": "broadcaster_listing",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-12-28T03:18:37.618Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -36026,17 +36183,22 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "有明アリーナ 外物販テント",
-      "note": "チケット不要。9:30〜18:00、在庫限り。準備・混雑により開始時刻が前後する場合あり。現金・対応キャッシュレス決済。主催公式の出演者物販一覧に掲載。商品・価格の詳細は本人公式の案内待ち。",
-      "evidence": "主催公式の出演者物販一覧・共通販売時間で確認。",
-      "sourceUrl": "https://www.momoclo.net/momoiroutagassen_10/",
+      "note": "場外の共通レジ。チケット不要、在庫限り。ベルトバンド1,700円（小久保柚乃分は完売）、ポーチ1,500円、ペンライト3,700円、アクスタ3,000円、生写真Vol.8の5セット3,000円。現金・対応カード・QR決済・電子マネー。",
+      "evidence": "主催の物販時間と本人公式の商品案内を照合。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16359/",
       "sources": [
         {
           "url": "https://www.momoclo.net/momoiroutagassen_10/",
           "type": "organizer_official",
           "checkedAt": "2026-12-28T09:16:03Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16359/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
         }
       ],
-      "checkedAt": "2026-12-28T09:16:03Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -37001,9 +37163,9 @@
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "",
-      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
-      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "location": "ヨドバシカメラマルチメディア池袋 B1F特設ステージ",
+      "note": "特典会の詳細と開催時刻は後日発表。",
+      "evidence": "公式スケジュールで日付・会場を確認。",
       "sourceUrl": "https://straight-angeli.com/schedule/item-1426/",
       "sources": [
         {
@@ -37012,12 +37174,801 @@
           "checkedAt": "2026-12-29T12:41:22.076Z"
         }
       ],
-      "checkedAt": "2026-12-29T12:41:22.076Z",
+      "checkedAt": "2026-12-31T13:15:28Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
       "present": true,
       "groupId": "straightangeli-hourly-official-item-1426"
+    },
+    {
+      "id": "tokisen-newyear-youtube-20261231",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "ときめき♡年越し生配信すぺしゃる",
+      "start": "2026-12-31T23:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "YouTube",
+      "note": "超ときめき♡宣伝部 公式年越し生配信。終了・アーカイブ・個別出演者未発表。視聴：https://www.youtube.com/watch?v=TV8cNPaofiw 。ももいろ歌合戦のABEMA配信とは別番組。",
+      "evidence": "12/30アーティスト公式詳細で開始時刻・公式視聴先を確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1143930?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1143930?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-30T06:45:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-30T06:45:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "ebichu-famien-2026-youtube-20270101",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "FAMIEN 2026「サドンデス」ライブ映像公開",
+      "start": "2027-01-01T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "私立恵比寿中学 公式YouTube",
+      "note": "新春お正月スペシャル第1日。収録映像の公開で、生公演ではありません。https://www.youtube.com/@ebichuSMEJ",
+      "evidence": "グループ公式Xで三が日の各公開日、曲名、公開時刻を確認。",
+      "sourceUrl": "https://x.com/ebichu_staff/status/2138440044839084375",
+      "sources": [
+        {
+          "url": "https://x.com/ebichu_staff/status/2138440044839084375",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T09:14:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T09:14:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-famien-2026-youtube-20270101"
+    },
+    {
+      "id": "ebichu-famien-2026-youtube-20270102",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "FAMIEN 2026「Family Complex」ライブ映像公開",
+      "start": "2027-01-02T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "私立恵比寿中学 公式YouTube",
+      "note": "新春お正月スペシャル第2日。収録映像の公開で、生公演ではありません。https://www.youtube.com/@ebichuSMEJ",
+      "evidence": "グループ公式Xで三が日の各公開日、曲名、公開時刻を確認。",
+      "sourceUrl": "https://x.com/ebichu_staff/status/2138440044839084375",
+      "sources": [
+        {
+          "url": "https://x.com/ebichu_staff/status/2138440044839084375",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T09:14:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T09:14:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-famien-2026-youtube-20270102"
+    },
+    {
+      "id": "ebichu-famien-2026-youtube-20270103",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "FAMIEN 2026「新未来センセーション」ライブ映像公開",
+      "start": "2027-01-03T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "私立恵比寿中学 公式YouTube",
+      "note": "新春お正月スペシャル第3日。収録映像の公開で、生公演ではありません。https://www.youtube.com/@ebichuSMEJ",
+      "evidence": "グループ公式Xで三が日の各公開日、曲名、公開時刻を確認。",
+      "sourceUrl": "https://x.com/ebichu_staff/status/2138440044839084375",
+      "sources": [
+        {
+          "url": "https://x.com/ebichu_staff/status/2138440044839084375",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T09:14:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T09:14:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-famien-2026-youtube-20270103"
+    },
+    {
+      "id": "ebichu-nakanaka-mv-20261230",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "「なかよしになろ なにしよかな」MVプレミア公開",
+      "start": "2026-12-30T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "私立恵比寿中学 公式YouTube",
+      "note": "12月25日の楽曲配信や応援キャンペーンとは別の映像公開。https://youtu.be/dMIEAmPR23Y",
+      "evidence": "グループ公式Xでプレミア公開日時と公開報告を確認。",
+      "sourceUrl": "https://x.com/ebichu_staff/status/2138183330806071707",
+      "sources": [
+        {
+          "url": "https://x.com/ebichu_staff/status/2138183330806071707",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T09:14:00Z"
+        },
+        {
+          "url": "https://x.com/ebichu_staff/status/2138230303923880324",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T09:14:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T09:14:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-nakanaka-mv-20261230"
+    },
+    {
+      "id": "ebichu-mayama-anime300-20261217",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "真山りかのアニメ300％",
+      "start": "2026-12-17T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "ニコニコ生放送",
+      "note": "真山りか出演。12/23とは別の放送回。終了時刻未確認。",
+      "evidence": "私立恵比寿中学公式の個別スケジュールと12月の月別予定を照合。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/97512/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97512/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T11:19:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2026-12",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T11:19:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T11:19:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-mayama-anime300-20261217"
+    },
+    {
+      "id": "ebichu-scawaii-20261217",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "中山莉子掲載「S Cawaii! 2027年2月号」発売",
+      "start": "2026-12-17",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "MEMO",
+      "location": "",
+      "note": "レギュラーモデルページに中山莉子が掲載。発売時刻未発表。",
+      "evidence": "私立恵比寿中学公式の個別スケジュールと12月の月別予定を照合。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/media/97390/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/media/97390/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T11:19:00Z"
+        },
+        {
+          "url": "https://www.shiritsuebichu.jp/media/?ym=2026-12",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T11:19:00Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T11:19:00Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-scawaii-20261217"
+    },
+    {
+      "id": "rege-anniversary-20270221-niconico-stream",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "RE-GE 1st Anniversary Live ニコ生独占生中継",
+      "start": "2027-02-21T13:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "ニコニコ生放送",
+      "note": "1部13:00・2部18:00開演。終演時刻・アーカイブは未確認。視聴：https://live.nicovideo.jp/watch/lv352102666",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://re-ge.com/news/item-779/",
+      "sources": [
+        {
+          "url": "https://re-ge.com/news/item-779/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-anniversary-20270221"
+    },
+    {
+      "id": "tokisen-merci-lawson-event-general-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "写真集「Merci」個別イベント 一般先着販売開始",
+      "start": "2026-12-29T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "ローチケ",
+      "note": "1/23渋谷・1/30大手町。1会計1枚、1冊4,400円・2冊8,800円・3冊13,200円。在庫限り。6ショット抽選とは別。https://l-tike.com/tokisen-pb/",
+      "evidence": "グループ公式が案内した出版社のイベント要項と販売元を照合。",
+      "sourceUrl": "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html",
+      "sources": [
+        {
+          "url": "https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html",
+          "type": "organizer_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        },
+        {
+          "url": "https://toki-sen.com/contents/1137398?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        },
+        {
+          "url": "https://l-tike.com/tokisen-pb/",
+          "type": "ticket_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-merci-lawson-event"
+    },
+    {
+      "id": "ebichu-natslive-kazami-20270113",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "風見和香SPクッキング 生配信",
+      "start": "2027-01-13T19:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "STREAM",
+      "location": "NATSLIVE",
+      "note": "終了時刻未発表。ライブ観覧の申込は別受付。https://natslive.jp/",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16358/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16358/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-natslive-kazami-20270113"
+    },
+    {
+      "id": "ebichu-natslive-kazami-20270113-platinum-open",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "1/13 風見和香SPクッキング 観覧プラチナ会員先行受付開始",
+      "start": "2026-12-29T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "NATSLIVE",
+      "note": "締切時刻・当落発表・入金期限は未確認。申込先：https://cafe.natslive.jp/live_viewing",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16358/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16358/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-natslive-kazami-20270113"
+    },
+    {
+      "id": "ebichu-natslive-kazami-20270113-platinum-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "1/13 風見和香SPクッキング 観覧プラチナ会員先行受付締切",
+      "start": "2026-12-31",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "NATSLIVE",
+      "note": "締切時刻・当落発表・入金期限は未確認。申込先：https://cafe.natslive.jp/live_viewing",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16358/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16358/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-natslive-kazami-20270113"
+    },
+    {
+      "id": "ebichu-natslive-kazami-20270113-general-open",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "1/13 風見和香SPクッキング 観覧一般抽選受付開始",
+      "start": "2027-01-01T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "NATSLIVE",
+      "note": "締切時刻・当落発表・入金期限は未確認。申込先：https://fortune-cookie.natslive.jp/events/3104/lotteries/VnfSM7",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16358/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16358/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-natslive-kazami-20270113"
+    },
+    {
+      "id": "ebichu-natslive-kazami-20270113-general-close",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "1/13 風見和香SPクッキング 観覧一般抽選受付締切",
+      "start": "2027-01-07",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "NATSLIVE",
+      "note": "締切時刻・当落発表・入金期限は未確認。申込先：https://fortune-cookie.natslive.jp/events/3104/lotteries/VnfSM7",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://www.shiritsuebichu.jp/news/16358/",
+      "sources": [
+        {
+          "url": "https://www.shiritsuebichu.jp/news/16358/",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-natslive-kazami-20270113"
+    },
+    {
+      "id": "tokisen-ninonanoni-20270102",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "菅田愛貴 TBS系「ニノなのに」新春3時間スペシャル",
+      "start": "2027-01-02T21:00:00+09:00",
+      "end": "2027-01-03T00:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "TBS系",
+      "note": "スタジオゲスト。番組全体の放送枠で、登場時刻は未発表。リアルタイム配信あり。",
+      "evidence": "公式出演情報と放送局の番組表を照合。",
+      "sourceUrl": "https://toki-sen.com/contents/1143489",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1143489",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        },
+        {
+          "url": "https://www.tbs.co.jp/tv/20270102_CC5D.html",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        },
+        {
+          "url": "https://www.tbs.co.jp/tv/index.html",
+          "type": "broadcaster_listing",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "tohokusan-gachikenage-nagoya-20270110-ticket-start",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」名古屋 CD購入整理券 受付開始",
+      "start": "2027-01-09T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "LivePocket",
+      "note": "受付形式欄は先着・無料・1人1回。公式本文に抽選の表記もあるため受付画面を確認。 https://livepocket.jp/e/95syc",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144046",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1144046",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-nagoya-20270110"
+    },
+    {
+      "id": "tohokusan-gachikenage-nagoya-20270110-ticket-close",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」名古屋 CD購入整理券 受付締切",
+      "start": "2027-01-10T08:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "LivePocket",
+      "note": "受付形式欄は先着・無料・1人1回。公式本文に抽選の表記もあるため受付画面を確認。 https://livepocket.jp/e/95syc",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144046",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1144046",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": "2027-01-10T08:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-nagoya-20270110"
+    },
+    {
+      "id": "tohokusan-gachikenage-nagoya-20270110-goods-start",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」名古屋 CD予約販売開始",
+      "start": "2027-01-10T10:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "ららぽーと名古屋みなとアクルス 屋外イベントスペース デカゴン",
+      "note": "整理番号1〜100番は9:50集合。整理券なし・ループは11:00目安。商品・優先入場・特典券の確約なし。 https://livepocket.jp/e/95syc",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144046",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1144046",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-nagoya-20270110"
+    },
+    {
+      "id": "tohokusan-gachikenage-nagoya-20270110-part1-benefit",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」名古屋 第1部 お見送り会",
+      "start": "2027-01-10T13:40:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "ららぽーと名古屋みなとアクルス 屋外イベントスペース デカゴン",
+      "note": "全員お見送り→スマホ撮可お見送り（1台・動画のみ）。通常盤1,200円、3枚で通常3回または撮影可1回。1会計10枚まで。終了時刻未発表。 https://livepocket.jp/e/95syc",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144046",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1144046",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-nagoya-20270110"
+    },
+    {
+      "id": "tohokusan-gachikenage-nagoya-20270110-part2-benefit",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」名古屋 第2部 お見送り会",
+      "start": "2027-01-10T17:10:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "ららぽーと名古屋みなとアクルス 屋外イベントスペース デカゴン",
+      "note": "全員お見送り→スマホ撮可お見送り（1台・動画のみ）。通常盤1,200円、3枚で通常3回または撮影可1回。1会計10枚まで。終了時刻未発表。 https://livepocket.jp/e/95syc",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144046",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1144046",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-nagoya-20270110"
+    },
+    {
+      "id": "tohokusan-gachikenage-morinomiya-20270111-ticket-start",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」森ノ宮 CD購入整理券 受付開始",
+      "start": "2027-01-10T20:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "LivePocket",
+      "note": "受付形式欄は先着・無料・1人1回。公式本文に抽選の表記もあるため受付画面を確認。 https://livepocket.jp/e/aw36s",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144047",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1144047",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-morinomiya-20270111"
+    },
+    {
+      "id": "tohokusan-gachikenage-morinomiya-20270111-ticket-close",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」森ノ宮 CD購入整理券 受付締切",
+      "start": "2027-01-11T08:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "LivePocket",
+      "note": "受付形式欄は先着・無料・1人1回。公式本文に抽選の表記もあるため受付画面を確認。 https://livepocket.jp/e/aw36s",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144047",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1144047",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": "2027-01-11T08:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-morinomiya-20270111"
+    },
+    {
+      "id": "tohokusan-gachikenage-morinomiya-20270111-goods-start",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」森ノ宮 CD予約販売開始",
+      "start": "2027-01-11T10:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "もりのみやキューズモールBASE 1F BASEパーク",
+      "note": "整理番号1〜100番は9:50集合。整理券なし・ループは11:00目安。商品・優先入場・特典券の確約なし。 https://livepocket.jp/e/aw36s",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144047",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1144047",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-morinomiya-20270111"
+    },
+    {
+      "id": "tohokusan-gachikenage-morinomiya-20270111-part1-benefit",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」森ノ宮 第1部 お見送り会",
+      "start": "2027-01-11T13:40:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "もりのみやキューズモールBASE 1F BASEパーク",
+      "note": "全員お見送り→スマホ撮可お見送り（1台・動画のみ）。通常盤1,200円、3枚で通常3回または撮影可1回。1会計10枚まで。終了時刻未発表。 https://livepocket.jp/e/aw36s",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144047",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1144047",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-morinomiya-20270111"
+    },
+    {
+      "id": "tohokusan-gachikenage-morinomiya-20270111-part2-benefit",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "「ガチ健気」森ノ宮 第2部 お見送り会",
+      "start": "2027-01-11T17:10:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "BENEFIT",
+      "location": "もりのみやキューズモールBASE 1F BASEパーク",
+      "note": "全員お見送り→スマホ撮可お見送り（1台・動画のみ）。通常盤1,200円、3枚で通常3回または撮影可1回。1会計10枚まで。終了時刻未発表。 https://livepocket.jp/e/aw36s",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://madeintohoku.com/contents/1144047",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1144047",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-gachikenage-morinomiya-20270111"
+    },
+    {
+      "id": "tokisen-momoiro-abema-gift-20270108",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "超とき宣 ももいろ歌合戦 サイン色紙 応募締切",
+      "start": "2027-01-08T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "REMIND",
+      "location": "X（ABEMA）",
+      "note": "@ABEMAをフォローし、対象投稿を引用して #ももいろ歌合戦 と感想を投稿。抽選で1名。発表日は未確認。",
+      "evidence": "放送元ABEMAの公式投稿で確認。アーティスト側での個別告知は未確認。",
+      "sourceUrl": "https://x.com/ABEMA/status/2138570593452900436",
+      "sources": [
+        {
+          "url": "https://x.com/ABEMA/status/2138570593452900436",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-momoiro-abema-gift-20270108"
+    },
+    {
+      "id": "ebichu-momoiro-abema-gift-20270108",
+      "source": "curated-calendar",
+      "artistId": "ebichu",
+      "title": "私立恵比寿中学 ももいろ歌合戦 チェキ＆サイン色紙 応募締切",
+      "start": "2027-01-08T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "REMIND",
+      "location": "X（ABEMA）",
+      "note": "@ABEMAをフォローし、対象投稿を引用して #ももいろ歌合戦 と感想を投稿。抽選で1名。発表日は未確認。",
+      "evidence": "放送元ABEMAの公式投稿で確認。アーティスト側での個別告知は未確認。",
+      "sourceUrl": "https://x.com/ABEMA/status/2138533153358905550",
+      "sources": [
+        {
+          "url": "https://x.com/ABEMA/status/2138533153358905550",
+          "type": "broadcaster_official",
+          "checkedAt": "2026-12-31T13:15:28Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T13:15:28Z",
+      "timings": [],
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "ebichu-momoiro-abema-gift-20270108"
     }
   ],
   "notes": [
