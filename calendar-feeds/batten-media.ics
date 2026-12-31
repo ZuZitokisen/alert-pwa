@@ -333,18 +333,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-431ace68cb22bc7c10ba93b44c4c1f3c011f1622633c239a0844b7022b915
  84f@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261231T171448Z
+DTSTAMP:20261231T191602Z
 CREATED:20261231T171448Z
-LAST-MODIFIED:20261231T171448Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T191602Z
+SEQUENCE:1
 DTSTART:20270104T163000Z
+DTEND:20270104T193000Z
 SUMMARY:希山愛出演「オレたちゴチャ・まぜっ！〜集まれ
  ヤンヤン〜」
-DESCRIPTION:公式表記は1月4日25:30。希山愛のMBSラジオ・radik
- o放送回。土曜のRadiotalk生配信とは別。\nばってん少女
- 隊公式の1月カレンダーに放送・配信日を掲載。時刻は
- 公式の番組案内に基づく。\nhttps://battengirls.com/contents/109
- 5110\nhttps://battengirls.com/vertical_calendar/2027/1
+DESCRIPTION:1月4日深夜のMBSラジオ・radiko放送枠。前半25:30
+ 〜27:00、後半27:00〜28:30。希山愛の出演時間は未確認。
+ 土曜のRadiotalk生配信とは別。\n出演日はばってん少女隊
+ 公式、前後半の放送時間は1月4日付のMBS番組表で確認。
+ \nhttps://battengirls.com/contents/1095110\nhttps://battengirls.com/vertic
+ al_calendar/2027/1\nhttps://radiko.jp/index/MBS/
 LOCATION:MBSラジオ
 URL:https://battengirls.com/vertical_calendar/2027/1
 STATUS:CONFIRMED
@@ -817,18 +819,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-347820cbc2382fadb6d17ba5046502093bd698d9f9bef1d0bfb8a2a46a418
  680@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261231T171448Z
+DTSTAMP:20261231T191602Z
 CREATED:20261231T171448Z
-LAST-MODIFIED:20261231T171448Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T191602Z
+SEQUENCE:1
 DTSTART:20270104T143000Z
-DTEND:20270104T145900Z
+DTEND:20270104T150000Z
 SUMMARY:RKBラジオ「ばってん少女隊のばってんラジオたい
  っ！」
-DESCRIPTION:月曜23:30〜23:59の放送枠。\nばってん少女隊公式
- の1月カレンダーに放送・配信日を掲載。時刻は公式の
- 番組案内に基づく。\nhttps://battengirls.com/contents/882323\nhttp
- s://battengirls.com/vertical_calendar/2027/1
+DESCRIPTION:1月4日放送分。グループ公式の通常枠は23:30〜23
+ :59。今回は当日のRKB番組表に合わせて24:00終了と表示。
+ \n出演日はばってん少女隊公式、放送枠は1月4日付のRKB
+ 番組表で確認。\nhttps://battengirls.com/contents/882323\nhttps://ba
+ ttengirls.com/vertical_calendar/2027/1\nhttps://radiko.jp/mobile/events/14
+ 412805
 LOCATION:RKBラジオ
 URL:https://battengirls.com/vertical_calendar/2027/1
 STATUS:CONFIRMED

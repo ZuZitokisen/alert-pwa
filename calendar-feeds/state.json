@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2026-12-31T17:14:48Z",
-  "dataGeneratedAt": "2026-12-31T17:14:48Z",
-  "inputSha256": "396075c177deb1ba803ee2a2aaecc6758f8c2caf52c85d03fadb54f8bf08a5cb",
+  "dataVersion": "official-2026-12-31T19:16:02Z",
+  "dataGeneratedAt": "2026-12-31T19:16:02Z",
+  "inputSha256": "167658dcf07e7ee13c1369f68e7674e39851d3e7ccdf53d7e87f47344f9f0a85",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -2740,23 +2740,24 @@
         "category": "media",
         "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
         "start": "2027-01-05T01:30:00+09:00",
-        "end": null,
+        "end": "2027-01-05T04:30:00+09:00",
         "allDay": false,
         "location": "MBSラジオ",
-        "publicNote": "公式表記は1月4日25:30。希山愛のMBSラジオ・radiko放送回。土曜のRadiotalk生配信とは別。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "publicNote": "1月4日深夜のMBSラジオ・radiko放送枠。前半25:30〜27:00、後半27:00〜28:30。希山愛の出演時間は未確認。土曜のRadiotalk生配信とは別。\n出演日はばってん少女隊公式、前後半の放送時間は1月4日付のMBS番組表で確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://battengirls.com/contents/1095110",
-          "https://battengirls.com/vertical_calendar/2027/1"
+          "https://battengirls.com/vertical_calendar/2027/1",
+          "https://radiko.jp/index/MBS/"
         ],
         "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-31T17:14:48Z",
-      "modified": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T19:16:02Z",
       "lastTiming": {
         "start": "2027-01-05T01:30:00+09:00",
-        "end": null,
+        "end": "2027-01-05T04:30:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -4711,23 +4712,24 @@
         "category": "media",
         "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
         "start": "2027-01-04T23:30:00+09:00",
-        "end": "2027-01-04T23:59:00+09:00",
+        "end": "2027-01-05T00:00:00+09:00",
         "allDay": false,
         "location": "RKBラジオ",
-        "publicNote": "月曜23:30〜23:59の放送枠。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "publicNote": "1月4日放送分。グループ公式の通常枠は23:30〜23:59。今回は当日のRKB番組表に合わせて24:00終了と表示。\n出演日はばってん少女隊公式、放送枠は1月4日付のRKB番組表で確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://battengirls.com/contents/882323",
-          "https://battengirls.com/vertical_calendar/2027/1"
+          "https://battengirls.com/vertical_calendar/2027/1",
+          "https://radiko.jp/mobile/events/14412805"
         ],
         "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-31T17:14:48Z",
-      "modified": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T19:16:02Z",
       "lastTiming": {
         "start": "2027-01-04T23:30:00+09:00",
-        "end": "2027-01-04T23:59:00+09:00",
+        "end": "2027-01-05T00:00:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -41526,5 +41528,5 @@
       ]
     }
   ],
-  "integritySha256": "f307bc38f5894a4f18ab684c79b961109680f7ade6e93ba079368416e3d043bc"
+  "integritySha256": "b4cc966252ede26795061d33e8579aa8b9c82029e2ee46c07128d61fd1444272"
 }

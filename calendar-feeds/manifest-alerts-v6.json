@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2026-12-31T17:14:48Z",
-  "dataGeneratedAt": "2026-12-31T17:14:48Z",
+  "dataVersion": "official-2026-12-31T19:16:02Z",
+  "dataGeneratedAt": "2026-12-31T19:16:02Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "396075c177deb1ba803ee2a2aaecc6758f8c2caf52c85d03fadb54f8bf08a5cb",
+  "inputSha256": "167658dcf07e7ee13c1369f68e7674e39851d3e7ccdf53d7e87f47344f9f0a85",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -318,7 +318,7 @@
       "path": "calendar-feeds/batten-all-alerts.ics",
       "count": 165,
       "omittedUnknownDate": 0,
-      "sha256": "5cd44b7539ac9d3c01d1b5e649452fc08c490fbdd7a22eb98780c2915940ffa8"
+      "sha256": "cfdc6975ad44558bcddab4e799a15ce6799bf743b81dd6a22bf14f77cc26ed0a"
     },
     {
       "id": "batten-live",
@@ -348,7 +348,7 @@
       "path": "calendar-feeds/batten-media-alerts.ics",
       "count": 50,
       "omittedUnknownDate": 0,
-      "sha256": "f7925adfa630b9a8abf2d8dadca3d5713f4d46a20e6c91a184da8069bd25354d"
+      "sha256": "d743cb8cb793a28d1f9292d986658a1114efd1fd4037bc32bcf437bcf6cc2e20"
     },
     {
       "id": "batten-other",
