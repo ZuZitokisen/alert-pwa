@@ -454,18 +454,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-8e37acc26ec5dc57d1806c3b214410617e56e3a0ec09529149123c8c26e1e
  a6f@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261111T093246Z
+DTSTAMP:20261231T131528Z
 CREATED:20261111T093246Z
-LAST-MODIFIED:20261111T093246Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261231
 SUMMARY:ときめき♡推てがみ!!放送部 第4弾 第9回 配信終了
  日（かも？）（時刻未定）
 DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\nコラボ先のみの情報。会員登録と乗車中の条件確認
- が必要。開始・終了時刻は未発表。\n外部発表による候
- 補。本人側の一致確認が必要です。\nhttps://recommend.jr-cen
- tral.co.jp/oshi-tabi/tokisen-4th/
+ 。\n会員登録と乗車条件あり。終了時刻は未発表。壁紙
+ ダウンロードの期限は別。\nJR東海と配信元が第9回の期
+ 間を11/30〜12/31と明記。本人の個別発表は未確認。\nhttps
+ ://oshi-tabi.voistock.com/tokisen-4th/\nhttps://recommend.jr-central.co.jp
+ /oshi-tabi/tokisen-4th/
 LOCATION:東海道新幹線 車内限定
 URL:https://recommend.jr-central.co.jp/oshi-tabi/tokisen-4th/
 STATUS:TENTATIVE
@@ -2403,17 +2404,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-d7935858e398fde395751b6ec606c2ac4d7948aaff3caa9fabf42e87f6737
  21f@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261220T092109Z
+DTSTAMP:20261231T131528Z
 CREATED:20261220T011719Z
-LAST-MODIFIED:20261220T092109Z
-SEQUENCE:1
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:2
 DTSTART:20270103T144500Z
 DTEND:20270103T161500Z
 SUMMARY:テレビ東京系「プレミアMelodiX!スペシャル2027」
-DESCRIPTION:23:45〜翌1:15は番組の放送枠。個別の出演時刻は
- 未発表。\n本人公式の出演告知とテレビ東京の番組情報
- を確認。\nhttps://toki-sen.com/contents/1140012\nhttps://www.tv-tokyo.
- co.jp/melodix_premium/sp2027/
+DESCRIPTION:23:45〜翌1:15は番組枠。スタジオライブと新春特
+ 別メッセージを予定。登場時刻未発表。\n本人公式の出
+ 演告知とテレビ東京の番組情報を確認。\nhttps://toki-sen.c
+ om/contents/1140012\nhttps://www.tv-tokyo.co.jp/broad_tvtokyo/program/deta
+ il/202701/22545_202701032345.html\nhttps://www.tv-tokyo.co.jp/melodix_prem
+ ium/sp2027/
 LOCATION:テレビ東京系6局
 URL:https://toki-sen.com/contents/1140012
 STATUS:CONFIRMED
@@ -2442,17 +2445,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-cc81d0d3360ec48d99b1ae1fe8a1f880764c9947ff7217472e42306d2e257
  20e@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261225T151500Z
+DTSTAMP:20261231T131528Z
 CREATED:20261225T151500Z
-LAST-MODIFIED:20261225T151500Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270109T180000Z
+DTEND:20270109T183000Z
 SUMMARY:超ときめき♡宣伝部 スペシャル（4月放送分） ア
  ンコール放送（かも？）
 DESCRIPTION:坂井仁香・菅田愛貴の録画インタビュー。1/9深
- 夜27:00。終了時刻未確認。\n放送局公式の再放送案内で
- 確認。本人公式の当該再放送日程は未確認。\nhttps://www.
- mjtv.jp/encore2026_shosai/
+ 夜27:00。\n局番組表で放送枠を確認。本人側の個別告知
+ は未確認。\nhttps://www.mjtv.jp/encore2026_shosai/\nhttps://www.mjtv.
+ jp/program_timetable/
 LOCATION:ミュージック・ジャパンTV
 URL:https://www.mjtv.jp/encore2026_shosai/
 STATUS:TENTATIVE
@@ -2480,16 +2484,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-949170cef2725f1e2bd3ac445ef4dc34b5bb176d4a63054c43fa9d08bbd7d
  e8c@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261225T151500Z
+DTSTAMP:20261231T131528Z
 CREATED:20261225T151500Z
-LAST-MODIFIED:20261225T151500Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270109T183000Z
+DTEND:20270109T190000Z
 SUMMARY:超ときめき♡宣伝部 スペシャル（9月放送分） ア
  ンコール放送（かも？）
-DESCRIPTION:2026年9月の録画番組。1/9深夜27:30。終了時刻未
- 確認。\n放送局公式の再放送案内で確認。本人公式の当
- 該再放送日程は未確認。\nhttps://www.mjtv.jp/encore2026_shosai/
+DESCRIPTION:2026年9月の録画番組。1/9深夜27:30。\n局番組表で
+ 放送枠を確認。本人側の個別告知は未確認。\nhttps://www.
+ mjtv.jp/encore2026_shosai/\nhttps://www.mjtv.jp/program_timetable/
 LOCATION:ミュージック・ジャパンTV
 URL:https://www.mjtv.jp/encore2026_shosai/
 STATUS:TENTATIVE
@@ -2525,17 +2530,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-f6ba63234e056067ac34190f9887d59bc502f75e8e2626bdc6ca79c9b7893
  43d@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261222T091500Z
+DTSTAMP:20261231T131528Z
 CREATED:20261222T091500Z
-LAST-MODIFIED:20261222T091500Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20261231T120000Z
 DTEND:20261231T144500Z
 SUMMARY:日本テレビ系「年末大富豪バトル」
-DESCRIPTION:番組の放送枠。個別出番・見逃し配信は未発表
- 。\n本人公式の出演告知および日本テレビ公式番組一覧
- で放送枠を確認。\nhttps://toki-sen.com/contents/1138798\nhttps://w
- ww.ntv.co.jp/variety/
+DESCRIPTION:日テレ公式記載は辻野かなみ・小泉遥香・坂井
+ 仁香・吉川ひより・菅田愛貴。放送と同時にTVerでリア
+ ルタイム配信。個別出番・見逃し配信は未確認。 同時
+ 配信：https://tver.jp/live/simul/lewi4so3c5\n本人公式の出演告
+ 知および日本テレビ公式番組一覧で放送枠を確認。\nhtt
+ ps://toki-sen.com/contents/1138798\nhttps://tver.jp/live/simul/lewi4so3c5\
+ nhttps://www.ntv.co.jp/nenmatsu-daifugou/\nhttps://www.ntv.co.jp/variety/
 LOCATION:日本テレビ系列
 URL:https://toki-sen.com/contents/1138798
 STATUS:CONFIRMED
@@ -2544,24 +2552,67 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-0262dbbdb3e1429c831a6a9a9ffdd00ae04bf4c7c5c36a32d27af2806dfd0
  511@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T031837Z
+DTSTAMP:20261231T131528Z
 CREATED:20261228T031837Z
-LAST-MODIFIED:20261228T031837Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270101T000000Z
 DTEND:20270101T053000Z
 SUMMARY:TBSラジオ「ヤマザキ新春スポーツスペシャル ニュ
- ーイヤー駅伝2027」コメント出演（かも？）
-DESCRIPTION:9:00〜11:00、11:00〜13:00、13:00〜14:30の3枠すべてに
- コメント出演と掲載。個別のコメント時刻は未発表。8:
- 45の事前番組は出演記載なし。アーティスト公式では未
- 確認。\nTBSラジオのradiko個別番組表3枠で確認。アーテ
- ィスト公式未確認のため「かも？」扱い。\nhttps://radiko.
- jp/mobile/events/14410857-1\nhttps://radiko.jp/mobile/events/14410857-2\nh
- ttps://radiko.jp/mobile/events/14410857-3
+ ーイヤー駅伝2027」コメント出演
+DESCRIPTION:とき宣公式の番組全体は8:45〜14:30。TBSラジオは
+ 8:45〜9:00が事前番組、コメント出演掲載のある本編は9:0
+ 0から。放送中に発表されるキーワードでプレゼント企
+ 画あり。登場時刻・回数は未発表。\nグループ公式スケ
+ ジュール・公式Xとradikoの本編3枠を照合。個々の出演時
+ 刻は未確認。\nhttps://radiko.jp/mobile/events/14385372\nhttps://radi
+ ko.jp/mobile/events/14410856\nhttps://radiko.jp/mobile/events/14410857-1\n
+ https://radiko.jp/mobile/events/14410857-2\nhttps://radiko.jp/mobile/event
+ s/14410857-3\nhttps://toki-sen.com/contents/1144289?tag=all\nhttps://x.com
+ /sendenbu_staff/status/2138153286016581768
 LOCATION:TBSラジオ
-URL:https://radiko.jp/mobile/events/14410857-1
-STATUS:TENTATIVE
+URL:https://toki-sen.com/contents/1144289?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ae14ee10bac37475b8280b9eb1dcbf260168e6d89ded9e9d03ec3654e7bc5
+ fca@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20261231T143000Z
+SUMMARY:ときめき♡年越し生配信すぺしゃる
+DESCRIPTION:超ときめき♡宣伝部 公式年越し生配信。終了
+ ・アーカイブ・個別出演者未発表。視聴：https://www.youtu
+ be.com/watch?v=TV8cNPaofiw 。ももいろ歌合戦のABEMA配信とは別
+ 番組。\n12/30アーティスト公式詳細で開始時刻・公式視
+ 聴先を確認。\nhttps://toki-sen.com/contents/1143930?tag=all
+LOCATION:YouTube
+URL:https://toki-sen.com/contents/1143930?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-bb04f211f838c4d3be12484f527f7008a50d968e5c62384e9653aa4723c6f
+ 7bb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270102T120000Z
+DTEND:20270102T150000Z
+SUMMARY:菅田愛貴 TBS系「ニノなのに」新春3時間スペシャ
+ ル
+DESCRIPTION:スタジオゲスト。番組全体の放送枠で、登場時
+ 刻は未発表。リアルタイム配信あり。\n公式出演情報と
+ 放送局の番組表を照合。\nhttps://toki-sen.com/contents/1143489\n
+ https://www.tbs.co.jp/tv/20270102_CC5D.html\nhttps://www.tbs.co.jp/tv/inde
+ x.html
+LOCATION:TBS系
+URL:https://toki-sen.com/contents/1143489
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

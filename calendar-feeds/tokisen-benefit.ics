@@ -209,16 +209,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-f750583f4cea21f5287862818c257c3e732cc24bce72c4bfe68ef9eb701a4
  425@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261222T111500Z
+DTSTAMP:20261231T131528Z
 CREATED:20261222T111500Z
-LAST-MODIFIED:20261222T111500Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270106T090000Z
 SUMMARY:アジアツアー ソウル 一般チケット販売開始
 DESCRIPTION:公式記載 現地18:00（日本18:00）開始。 一般チケ
  ットと日本在住者向けFC限定VIP抽選は別。販売先：https:
- //ticket.yes24.com\nアーティスト公式の個別告知で確認。\nh
- ttps://toki-sen.com/contents/1140730?tag=all
+ //ticket.yes24.com 。主催発表：現地GA 119\,000ウォン、VIP 168\
+ ,000ウォン（10人ごとの集合写真・サイン入りポスター
+ ・リハ見学）。\nアーティスト公式の個別告知で確認。
+ \nhttps://toki-sen.com/contents/1140730?tag=all\nhttps://x.com/RUI_ENM/sta
+ tus/2134938572843302971
 LOCATION:オンライン販売
 URL:https://toki-sen.com/contents/1140730?tag=all
 STATUS:CONFIRMED
@@ -1082,6 +1085,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-c15253141409af76900f128b3dcbf0f564f539c0137b80ff6403ee492792c
+ c94@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20261229T090000Z
+SUMMARY:写真集「Merci」個別イベント 一般先着販売開始
+DESCRIPTION:1/23渋谷・1/30大手町。1会計1枚、1冊4\,400円・2冊
+ 8\,800円・3冊13\,200円。在庫限り。6ショット抽選とは別
+ 。https://l-tike.com/tokisen-pb/\nグループ公式が案内した出版
+ 社のイベント要項と販売元を照合。\nhttps://l-tike.com/tokis
+ en-pb/\nhttps://toki-sen.com/contents/1137398?tag=all\nhttps://www.stardus
+ tpictures.co.jp/book/2027/toki-senbook_event.html
+LOCATION:ローチケ
+URL:https://www.stardustpictures.co.jp/book/2027/toki-senbook_event.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-0edd3e56ab4c7e107f9450113d6eedb2f8f96524bca3674f62b2593275265
  9af@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261212T133427Z
@@ -1628,6 +1651,26 @@ DESCRIPTION:指定席・着席指定席10\,800円。受付12/23 15:00〜1/5
 LOCATION:
 URL:https://toki-sen.com/contents/1140834?tag=all
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ff541f5f2392ff0ab6681d754fcd6b4b6ba2e365e4d83c33f4f9d027aa602
+ ea3@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270108T145900Z
+SUMMARY:超とき宣 ももいろ歌合戦 サイン色紙 応募締切（
+ かも？）
+DESCRIPTION:@ABEMAをフォローし、対象投稿を引用して #もも
+ いろ歌合戦 と感想を投稿。抽選で1名。発表日は未確認
+ 。\n放送元ABEMAの公式投稿で確認。アーティスト側での
+ 個別告知は未確認。\nhttps://x.com/ABEMA/status/213857059345290043
+ 6
+LOCATION:X（ABEMA）
+URL:https://x.com/ABEMA/status/2138570593452900436
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

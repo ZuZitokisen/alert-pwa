@@ -83,6 +83,27 @@ DESCRIPTION:希山愛「IDOL FILE Vol.44」トレーディングカード
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-7a2585691042cfe758771663ef0e7d158e561c5ea7db2858d52a872f7e242
+ 7d5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270228
+SUMMARY:希山愛 朗読劇「百鬼騒然!廃寮撤回大作戦!」公演
+ 期間（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n世界立ナンデモアリーナアカデミー01。期間は劇全
+ 体。本人の出演回・開演時刻・チケット詳細は後日発
+ 表。\nアーティスト公式の個別告知で確認。\nhttps://batte
+ ngirls.com/contents/1143998
+LOCATION:東京・テアトルBONBON
+URL:https://battengirls.com/contents/1143998
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-5e97b936e6f65367627a5d5a006d46c6fc9c9a3a860153b6bf501ff904bb4
  b3b@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261210T112318Z

@@ -80,6 +80,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-c06fcb3fdd537900b84d6ee9a851e0d1ff9acfb215e95120ec96fda485202
+ c3d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261217
+SUMMARY:中山莉子掲載「S Cawaii! 2027年2月号」発売（時刻未
+ 定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\nレギュラーモデルページに中山莉子が掲載。発売時
+ 刻未発表。\n私立恵比寿中学公式の個別スケジュールと
+ 12月の月別予定を照合。\nhttps://www.shiritsuebichu.jp/media/9739
+ 0/\nhttps://www.shiritsuebichu.jp/media/?ym=2026-12
+LOCATION:
+URL:https://www.shiritsuebichu.jp/media/97390/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-d075a3ac611258468df0a28526b436688eb44b2804bf1ab52f9e60f1f4506
  cc2@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261226T071248Z

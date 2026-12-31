@@ -1577,19 +1577,51 @@ DESCRIPTION:1/9「ガチ健気」川崎 購入整理券受付開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-c9c7dd12e63649b7730239fcca7520d7123c3d0c10af12f5035f583055391
+ 228@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270111T010000Z
+SUMMARY:「ガチ健気」森ノ宮 CD予約販売開始
+DESCRIPTION:整理番号1〜100番は9:50集合。整理券なし・ルー
+ プは11:00目安。商品・優先入場・特典券の確約なし。 ht
+ tps://livepocket.jp/e/aw36s\nアーティスト公式の個別告知で確
+ 認。\nhttps://madeintohoku.com/contents/1144047
+LOCATION:もりのみやキューズモールBASE 1F BASEパーク
+URL:https://madeintohoku.com/contents/1144047
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:「ガチ健気」森ノ宮 CD予約販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「ガチ健気」森ノ宮 CD予約販売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-3f66de982b684d8f8988542edda2f764db84e64c5f0aa5ee842e21811d250
  820@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T131706Z
+DTSTAMP:20261231T131528Z
 CREATED:20261219T131706Z
-LAST-MODIFIED:20261219T131706Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270111T040000Z
 SUMMARY:「ガチ健気」リリース記念フリーライブ＆特典会 
  第1部
-DESCRIPTION:イベント詳細は後日発表。\n本人側の公式発表
- で確認。\nhttps://madeintohoku.com/contents/1139286
+DESCRIPTION:初心者優先入場12:20、ミニライブ13:00、特典会13
+ :40。整理番号1〜100番は9:50集合。整理券なし・ループは
+ 11:00目安。商品・優先入場・特典券の確約なし。 https://
+ livepocket.jp/e/aw36s\nグループ公式の各会場のタイムテーブ
+ ルで確認。\nhttps://madeintohoku.com/contents/1139286\nhttps://madein
+ tohoku.com/contents/1144047
 LOCATION:もりのみやキューズモールBASE 1F BASEパーク
-URL:https://madeintohoku.com/contents/1139286
+URL:https://madeintohoku.com/contents/1144047
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1606,19 +1638,52 @@ DESCRIPTION:「ガチ健気」リリース記念フリーライブ＆特典
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-03f7f4f6631765fa36a6d32611e7c1086612be41d057a4844d60b3db89df1
+ 676@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270111T044000Z
+SUMMARY:「ガチ健気」森ノ宮 第1部 お見送り会
+DESCRIPTION:全員お見送り→スマホ撮可お見送り（1台・動
+ 画のみ）。通常盤1\,200円、3枚で通常3回または撮影可1
+ 回。1会計10枚まで。終了時刻未発表。 https://livepocket.jp/
+ e/aw36s\nアーティスト公式の個別告知で確認。\nhttps://made
+ intohoku.com/contents/1144047
+LOCATION:もりのみやキューズモールBASE 1F BASEパーク
+URL:https://madeintohoku.com/contents/1144047
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H40M
+DESCRIPTION:「ガチ健気」森ノ宮 第1部 お見送り会
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「ガチ健気」森ノ宮 第1部 お見送り会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-719a3eb73ee25dcf320d63d20bc5065d6f82db0855daf444720f34e0b7dcc
  c61@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T131706Z
+DTSTAMP:20261231T131528Z
 CREATED:20261219T131706Z
-LAST-MODIFIED:20261219T131706Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270111T073000Z
 SUMMARY:「ガチ健気」リリース記念フリーライブ＆特典会 
  第2部
-DESCRIPTION:イベント詳細は後日発表。\n本人側の公式発表
- で確認。\nhttps://madeintohoku.com/contents/1139286
+DESCRIPTION:優先入場16:00、ミニライブ16:30、特典会17:10。整
+ 理番号1〜100番は9:50集合。整理券なし・ループは11:00目
+ 安。商品・優先入場・特典券の確約なし。 https://livepock
+ et.jp/e/aw36s\nグループ公式の各会場のタイムテーブルで
+ 確認。\nhttps://madeintohoku.com/contents/1139286\nhttps://madeintohoku
+ .com/contents/1144047
 LOCATION:もりのみやキューズモールBASE 1F BASEパーク
-URL:https://madeintohoku.com/contents/1139286
+URL:https://madeintohoku.com/contents/1144047
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1632,6 +1697,91 @@ ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:「ガチ健気」リリース記念フリーライブ＆特典
  会 第2部
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-4c1b10bfd2d3703472bb3d2c02a3da7b0c5329b0f281efc84768b0e999548
+ d8c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270111T081000Z
+SUMMARY:「ガチ健気」森ノ宮 第2部 お見送り会
+DESCRIPTION:全員お見送り→スマホ撮可お見送り（1台・動
+ 画のみ）。通常盤1\,200円、3枚で通常3回または撮影可1
+ 回。1会計10枚まで。終了時刻未発表。 https://livepocket.jp/
+ e/aw36s\nアーティスト公式の個別告知で確認。\nhttps://made
+ intohoku.com/contents/1144047
+LOCATION:もりのみやキューズモールBASE 1F BASEパーク
+URL:https://madeintohoku.com/contents/1144047
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT9H10M
+DESCRIPTION:「ガチ健気」森ノ宮 第2部 お見送り会
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「ガチ健気」森ノ宮 第2部 お見送り会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-7dfbe5b7f69b10d0c38ebf9bb864f55eb52242fcd04f41edb7c4eeae15cad
+ 5c4@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270110T235900Z
+SUMMARY:「ガチ健気」森ノ宮 CD購入整理券 受付締切
+DESCRIPTION:受付形式欄は先着・無料・1人1回。公式本文に
+ 抽選の表記もあるため受付画面を確認。 https://livepocket.
+ jp/e/aw36s\nアーティスト公式の個別告知で確認。\nhttps://m
+ adeintohoku.com/contents/1144047
+LOCATION:LivePocket
+URL:https://madeintohoku.com/contents/1144047
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「ガチ健気」森ノ宮 CD購入整理券 受付締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:「ガチ健気」森ノ宮 CD購入整理券 受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-2d63e83b8dbf3d68b66d56082139d9d58df8d58cecbbbc549e6766afa6b7b
+ 133@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270110T110000Z
+SUMMARY:「ガチ健気」森ノ宮 CD購入整理券 受付開始
+DESCRIPTION:受付形式欄は先着・無料・1人1回。公式本文に
+ 抽選の表記もあるため受付画面を確認。 https://livepocket.
+ jp/e/aw36s\nアーティスト公式の個別告知で確認。\nhttps://m
+ adeintohoku.com/contents/1144047
+LOCATION:LivePocket
+URL:https://madeintohoku.com/contents/1144047
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:「ガチ健気」森ノ宮 CD購入整理券 受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「ガチ健気」森ノ宮 CD購入整理券 受付開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1663,19 +1813,53 @@ DESCRIPTION:「ガチ健気」リリース記念フリーライブ＆特典
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-efc4de7eba42993ebdd6b4f7431a44930dfa4897bac15869bfeab533e6c0d
+ 290@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270110T010000Z
+SUMMARY:「ガチ健気」名古屋 CD予約販売開始
+DESCRIPTION:整理番号1〜100番は9:50集合。整理券なし・ルー
+ プは11:00目安。商品・優先入場・特典券の確約なし。 ht
+ tps://livepocket.jp/e/95syc\nアーティスト公式の個別告知で確
+ 認。\nhttps://madeintohoku.com/contents/1144046
+LOCATION:ららぽーと名古屋みなとアクルス 屋外イベント
+ スペース デカゴン
+URL:https://madeintohoku.com/contents/1144046
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:「ガチ健気」名古屋 CD予約販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「ガチ健気」名古屋 CD予約販売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b2d7057a8cd5118f0c0a754f3454bf7c996b73cbf1c5991ea39b0db093467
  144@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T131706Z
+DTSTAMP:20261231T131528Z
 CREATED:20261219T131706Z
-LAST-MODIFIED:20261219T131706Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270110T040000Z
 SUMMARY:「ガチ健気」リリース記念フリーライブ＆特典会 
  第1部
-DESCRIPTION:イベント詳細は後日発表。\n本人側の公式発表
- で確認。\nhttps://madeintohoku.com/contents/1139286
-LOCATION:ららぽーと名古屋みなとアクルス デカゴン
-URL:https://madeintohoku.com/contents/1139286
+DESCRIPTION:初心者優先入場12:20、ミニライブ13:00、特典会13
+ :40。整理番号1〜100番は9:50集合。整理券なし・ループは
+ 11:00目安。商品・優先入場・特典券の確約なし。 https://
+ livepocket.jp/e/95syc\nグループ公式の各会場のタイムテーブ
+ ルで確認。\nhttps://madeintohoku.com/contents/1139286\nhttps://madein
+ tohoku.com/contents/1144046
+LOCATION:ららぽーと名古屋みなとアクルス 屋外イベント
+ スペース デカゴン
+URL:https://madeintohoku.com/contents/1144046
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1692,19 +1876,54 @@ DESCRIPTION:「ガチ健気」リリース記念フリーライブ＆特典
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-0b6e06e6522ffc7ceeb7b4e552ee7680663d5c058061e71fac8c8f590363e
+ e5f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270110T044000Z
+SUMMARY:「ガチ健気」名古屋 第1部 お見送り会
+DESCRIPTION:全員お見送り→スマホ撮可お見送り（1台・動
+ 画のみ）。通常盤1\,200円、3枚で通常3回または撮影可1
+ 回。1会計10枚まで。終了時刻未発表。 https://livepocket.jp/
+ e/95syc\nアーティスト公式の個別告知で確認。\nhttps://made
+ intohoku.com/contents/1144046
+LOCATION:ららぽーと名古屋みなとアクルス 屋外イベント
+ スペース デカゴン
+URL:https://madeintohoku.com/contents/1144046
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H40M
+DESCRIPTION:「ガチ健気」名古屋 第1部 お見送り会
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「ガチ健気」名古屋 第1部 お見送り会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b83ab2d7e97e6a0992a2f1d646e8d400891ed77fe35a731497f01f4a127f7
  f3c@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T131706Z
+DTSTAMP:20261231T131528Z
 CREATED:20261219T131706Z
-LAST-MODIFIED:20261219T131706Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270110T073000Z
 SUMMARY:「ガチ健気」リリース記念フリーライブ＆特典会 
  第2部
-DESCRIPTION:イベント詳細は後日発表。\n本人側の公式発表
- で確認。\nhttps://madeintohoku.com/contents/1139286
-LOCATION:ららぽーと名古屋みなとアクルス デカゴン
-URL:https://madeintohoku.com/contents/1139286
+DESCRIPTION:優先入場16:00、ミニライブ16:30、特典会17:10。整
+ 理番号1〜100番は9:50集合。整理券なし・ループは11:00目
+ 安。商品・優先入場・特典券の確約なし。 https://livepock
+ et.jp/e/95syc\nグループ公式の各会場のタイムテーブルで
+ 確認。\nhttps://madeintohoku.com/contents/1139286\nhttps://madeintohoku
+ .com/contents/1144046
+LOCATION:ららぽーと名古屋みなとアクルス 屋外イベント
+ スペース デカゴン
+URL:https://madeintohoku.com/contents/1144046
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1718,6 +1937,92 @@ ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:「ガチ健気」リリース記念フリーライブ＆特典
  会 第2部
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-93793e67bbc3405df0dd7ed22a498d69a27fc7cde42d2a590603b1a167e82
+ c07@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270110T081000Z
+SUMMARY:「ガチ健気」名古屋 第2部 お見送り会
+DESCRIPTION:全員お見送り→スマホ撮可お見送り（1台・動
+ 画のみ）。通常盤1\,200円、3枚で通常3回または撮影可1
+ 回。1会計10枚まで。終了時刻未発表。 https://livepocket.jp/
+ e/95syc\nアーティスト公式の個別告知で確認。\nhttps://made
+ intohoku.com/contents/1144046
+LOCATION:ららぽーと名古屋みなとアクルス 屋外イベント
+ スペース デカゴン
+URL:https://madeintohoku.com/contents/1144046
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT9H10M
+DESCRIPTION:「ガチ健気」名古屋 第2部 お見送り会
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「ガチ健気」名古屋 第2部 お見送り会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-299cc3bc7a75119fb9005ae8225fc401dca719dfa8ae0f63306381aff9b2d
+ ca0@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270109T235900Z
+SUMMARY:「ガチ健気」名古屋 CD購入整理券 受付締切
+DESCRIPTION:受付形式欄は先着・無料・1人1回。公式本文に
+ 抽選の表記もあるため受付画面を確認。 https://livepocket.
+ jp/e/95syc\nアーティスト公式の個別告知で確認。\nhttps://m
+ adeintohoku.com/contents/1144046
+LOCATION:LivePocket
+URL:https://madeintohoku.com/contents/1144046
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「ガチ健気」名古屋 CD購入整理券 受付締切
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT59M
+DESCRIPTION:「ガチ健気」名古屋 CD購入整理券 受付締切
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-252be0bc84b1a13e960e0a8f8951c0d47349c3ad359b6b70a8400cae4947c
+ 1e4@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270109T110000Z
+SUMMARY:「ガチ健気」名古屋 CD購入整理券 受付開始
+DESCRIPTION:受付形式欄は先着・無料・1人1回。公式本文に
+ 抽選の表記もあるため受付画面を確認。 https://livepocket.
+ jp/e/95syc\nアーティスト公式の個別告知で確認。\nhttps://m
+ adeintohoku.com/contents/1144046
+LOCATION:LivePocket
+URL:https://madeintohoku.com/contents/1144046
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:「ガチ健気」名古屋 CD購入整理券 受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「ガチ健気」名古屋 CD購入整理券 受付開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

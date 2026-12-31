@@ -255,20 +255,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-b32af1cadb46ddb817308de4dba351e52ac97f0c3ff8309ef922d806b72f4
  10e@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261111T093246Z
+DTSTAMP:20261231T131528Z
 CREATED:20261111T093246Z
-LAST-MODIFIED:20261111T093246Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270220T130000Z
-SUMMARY:RE-GE 1st Anniversary Live 〜きっと、いまが青春。〜 一
- 般先着 販売終了
-DESCRIPTION:開催予定とは別の受付・販売日時です。在庫・
- 当選・参加を保証しません。 \n本人側の公式発表で確
- 認。\nhttps://re-ge.com/news/item-779/\nhttps://re-ge.com/schedule/item-
- 781/
+SUMMARY:RE-GE 1st Anniversary Live 一般先着・予定枚数終了（旧
+ 締切）（中止）
+DESCRIPTION:予定枚数終了のため従来の販売期限は無効。公
+ 演の中止ではありません。\n主催告知の一般発売欄とロ
+ ーチケの販売状況を照合。\nhttps://l-tike.com/concert/mevent/?m
+ id=797901\nhttps://re-ge.com/news/item-779/\nhttps://re-ge.com/schedule/it
+ em-781/
 LOCATION:恵比寿ガーデンルーム
 URL:https://re-ge.com/news/item-779/
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
