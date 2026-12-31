@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-2026-12-31T13:15:28Z",
-  "generatedAt": "2026-12-31T13:15:28Z",
+  "version": "official-2026-12-31T15:15:22Z",
+  "generatedAt": "2026-12-31T15:15:22Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -29309,6 +29309,270 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-momoiro-abema-gift-20270108"
+    },
+    {
+      "id": "tohokusan-khb-20270207",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-02-07T10:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "khb東日本放送（宮城県ローカル）",
+      "note": "公式2月カレンダー掲載日。宮城ローカルの通常枠。放送後にtopoで配信。終了時刻は未確認。",
+      "evidence": "本人公式の月間予定と個別の番組案内を照合。",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:15:22Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270207"
+    },
+    {
+      "id": "tohokusan-fmfuji-20270207",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-02-07T23:00:00+09:00",
+      "end": "2027-02-08T00:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "FM FUJI",
+      "note": "安杜羽加がMC。公式2月カレンダー掲載日。日曜23:00から1時間の通常枠。",
+      "evidence": "本人公式の月間予定と個別の番組案内を照合。",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:15:22Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270207"
+    },
+    {
+      "id": "tohokusan-khb-20270214",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-02-14T10:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "khb東日本放送（宮城県ローカル）",
+      "note": "公式2月カレンダー掲載日。宮城ローカルの通常枠。放送後にtopoで配信。終了時刻は未確認。",
+      "evidence": "本人公式の月間予定と個別の番組案内を照合。",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:15:22Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270214"
+    },
+    {
+      "id": "tohokusan-fmfuji-20270214",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-02-14T23:00:00+09:00",
+      "end": "2027-02-15T00:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "FM FUJI",
+      "note": "安杜羽加がMC。公式2月カレンダー掲載日。日曜23:00から1時間の通常枠。",
+      "evidence": "本人公式の月間予定と個別の番組案内を照合。",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:15:22Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270214"
+    },
+    {
+      "id": "tohokusan-khb-20270221",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-02-21T10:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "khb東日本放送（宮城県ローカル）",
+      "note": "公式2月カレンダー掲載日。宮城ローカルの通常枠。放送後にtopoで配信。終了時刻は未確認。",
+      "evidence": "本人公式の月間予定と個別の番組案内を照合。",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:15:22Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270221"
+    },
+    {
+      "id": "tohokusan-fmfuji-20270221",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-02-21T23:00:00+09:00",
+      "end": "2027-02-22T00:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "FM FUJI",
+      "note": "安杜羽加がMC。公式2月カレンダー掲載日。日曜23:00から1時間の通常枠。",
+      "evidence": "本人公式の月間予定と個別の番組案内を照合。",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:15:22Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270221"
+    },
+    {
+      "id": "tohokusan-khb-20270228",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "khb東日本放送「いぎなり放送中！」",
+      "start": "2027-02-28T10:30:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "TV",
+      "location": "khb東日本放送（宮城県ローカル）",
+      "note": "公式2月カレンダー掲載日。宮城ローカルの通常枠。放送後にtopoで配信。終了時刻は未確認。",
+      "evidence": "本人公式の月間予定と個別の番組案内を照合。",
+      "sourceUrl": "https://madeintohoku.com/contents/1065646",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1065646",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:15:22Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-khb-20270228"
+    },
+    {
+      "id": "tohokusan-fmfuji-20270228",
+      "source": "curated-calendar",
+      "artistId": "tohokusan",
+      "title": "安杜羽加MC FM FUJI「音楽解放区」",
+      "start": "2027-02-28T23:00:00+09:00",
+      "end": "2027-03-01T00:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "FM FUJI",
+      "note": "安杜羽加がMC。公式2月カレンダー掲載日。日曜23:00から1時間の通常枠。",
+      "evidence": "本人公式の月間予定と個別の番組案内を照合。",
+      "sourceUrl": "https://madeintohoku.com/contents/1106398",
+      "sources": [
+        {
+          "url": "https://madeintohoku.com/contents/1106398",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        },
+        {
+          "url": "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule",
+          "type": "artist_official",
+          "checkedAt": "2026-12-31T15:15:22Z"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:15:22Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tohokusan-fmfuji-20270228"
     }
   ],
   "notes": [

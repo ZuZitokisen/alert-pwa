@@ -996,6 +996,72 @@ DESCRIPTION:小久保柚乃 生誕ソロライブ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-9ca248d077d6847dca90252e23411218ad5c9fe4bfad0d2b4c8c7fc1ab063
+ f74@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270213T080000Z
+SUMMARY:安本彩花・仲村悠菜 ゲスト出演「ラブライブ！フ
+ ェス Encore in TOKYO DOME」Day.1
+DESCRIPTION:開場15:00。スクールアイドルミュージカルより
+ 安本彩花（若槻ミスズ役）・仲村悠菜（来栖トア役）
+ が出演。登場・終演時刻は未発表。\n本人公式の公演別
+ 告知と主催サイトの出演者・時間を照合。\nhttps://www.lov
+ elive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore\nht
+ tps://www.shiritsuebichu.jp/media/97283/
+LOCATION:東京ドーム
+URL:https://www.shiritsuebichu.jp/media/97283/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT9H
+DESCRIPTION:安本彩花・仲村悠菜 ゲスト出演「ラブライブ
+ ！フェス Encore in TOKYO DOME」Day.1
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:安本彩花・仲村悠菜 ゲスト出演「ラブライブ
+ ！フェス Encore in TOKYO DOME」Day.1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-1615a79996bb59e5af745f883863078d0b0fc7d44a5563105936ccd3bb4ba
+ 498@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270214T080000Z
+SUMMARY:安本彩花・仲村悠菜 ゲスト出演「ラブライブ！フ
+ ェス Encore in TOKYO DOME」Day.2
+DESCRIPTION:開場15:00。スクールアイドルミュージカルより
+ 安本彩花（若槻ミスズ役）・仲村悠菜（来栖トア役）
+ が出演。登場・終演時刻は未発表。\n本人公式の公演別
+ 告知と主催サイトの出演者・時間を照合。\nhttps://www.lov
+ elive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore\nht
+ tps://www.shiritsuebichu.jp/media/97284/
+LOCATION:東京ドーム
+URL:https://www.shiritsuebichu.jp/media/97284/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT9H
+DESCRIPTION:安本彩花・仲村悠菜 ゲスト出演「ラブライブ
+ ！フェス Encore in TOKYO DOME」Day.2
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:安本彩花・仲村悠菜 ゲスト出演「ラブライブ
+ ！フェス Encore in TOKYO DOME」Day.2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-8a1d79e74fad9c7b575806fec7a9f47ecf6df87ba2198d54d8ca5032d84e9
  a24@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261221T111450Z

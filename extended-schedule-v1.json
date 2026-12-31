@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T13:15:28Z",
+  "generatedAt": "2026-12-31T15:15:22Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -7411,6 +7411,97 @@
       "note": "本人公式の終了時刻は12:44。Gガイド水戸では12:45までと記載。",
       "sourceUrl": "https://helloproject.com/morningmusume/",
       "checkedAt": "2026-12-31T13:15:28Z"
+    },
+    {
+      "id": "monaki-yamafes-osaka-20270226",
+      "artistId": "monaki",
+      "title": "超★山フェス2027 〜SUPER WEST〜 大阪公演",
+      "start": "2027-02-26T18:00:00+09:00",
+      "end": null,
+      "category": "EVENT",
+      "status": "confirmed",
+      "location": "大阪国際会議場（グランキューブ大阪）メインホール",
+      "note": "17:00開場・18:00開演。全席指定11,000円。モナキの登場時刻・終演時刻は未発表。主催：https://event.1242.com/events/yamafes/",
+      "sourceUrl": "https://monaki.jp/live_information/detail/47016",
+      "checkedAt": "2026-12-31T15:15:22Z"
+    },
+    {
+      "id": "monaki-yamafes-osaka-20270226-fc-open",
+      "artistId": "monaki",
+      "title": "超★山フェス2027 大阪 モナキFC先行抽選 受付開始",
+      "start": "2026-11-09T15:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "モナキファミリークラブ",
+      "note": "2/26大阪公演。1人4枚まで。モナキFC枠の発表・入金時刻は未確認。他の出演者のFC受付とは別。",
+      "sourceUrl": "https://monaki.jp/news/detail/95423",
+      "checkedAt": "2026-12-31T15:15:22Z"
+    },
+    {
+      "id": "monaki-yamafes-osaka-20270226-fc-close",
+      "artistId": "monaki",
+      "title": "超★山フェス2027 大阪 モナキFC先行抽選 受付締切",
+      "start": "2026-11-15T23:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "モナキファミリークラブ",
+      "note": "2/26大阪公演。1人4枚まで。モナキFC枠の発表・入金時刻は未確認。他の出演者のFC受付とは別。",
+      "sourceUrl": "https://monaki.jp/news/detail/95423",
+      "checkedAt": "2026-12-31T15:15:22Z"
+    },
+    {
+      "id": "monaki-yamafes-osaka-20270226-general-open",
+      "artistId": "monaki",
+      "title": "超★山フェス2027 大阪 一般先着発売",
+      "start": "2026-12-26T10:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "possible",
+      "location": "ticketbook",
+      "note": "2/26大阪公演。本人公式が案内した主催サイトの一般発売日程。予定枚数に達し次第終了。在庫未確認。https://event.1242.com/events/yamafes/",
+      "sourceUrl": "https://monaki.jp/live_information/detail/47016",
+      "checkedAt": "2026-12-31T15:15:22Z"
+    },
+    {
+      "id": "monaki-yutopia-20270228-part1",
+      "artistId": "monaki",
+      "title": "湯～とぴあ宝 モナキ スペシャルライブ 第1部",
+      "start": "2027-02-28T11:30:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "湯～とぴあ宝（愛知県名古屋市）",
+      "note": "11:00開場。終演時刻未発表。入館料に加えて全席4,000円。無料の立ち見席なし。会場公式はチケット完売と案内。https://www.yu-t.com/information/detail/1047/",
+      "sourceUrl": "https://monaki.jp/live_information/detail/48161",
+      "checkedAt": "2026-12-31T15:15:22Z"
+    },
+    {
+      "id": "monaki-yutopia-20270228-part2",
+      "artistId": "monaki",
+      "title": "湯～とぴあ宝 モナキ スペシャルライブ 第2部",
+      "start": "2027-02-28T16:00:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "湯～とぴあ宝（愛知県名古屋市）",
+      "note": "15:30開場。終演時刻未発表。入館料に加えて全席4,000円。無料の立ち見席なし。会場公式はチケット完売と案内。https://www.yu-t.com/information/detail/1047/",
+      "sourceUrl": "https://monaki.jp/live_information/detail/48161",
+      "checkedAt": "2026-12-31T15:15:22Z"
+    },
+    {
+      "id": "monaki-yutopia-20270228-sale-open",
+      "artistId": "monaki",
+      "title": "2/28 湯～とぴあ宝 モナキ スペシャルライブ チケット発売（完売）",
+      "start": "2026-12-25T12:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "湯～とぴあ宝 WEB販売",
+      "note": "会場公式LINEの友だち登録が必要。入館料に加えて全席4,000円。無料の立ち見席なし。会場公式はチケット完売と案内。https://www.yu-t.com/information/detail/1047/",
+      "sourceUrl": "https://monaki.jp/live_information/detail/48161",
+      "checkedAt": "2026-12-31T15:15:22Z"
     }
   ]
 }

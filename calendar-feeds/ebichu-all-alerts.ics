@@ -517,6 +517,118 @@ DESCRIPTION:artistspoken「幼馴染なふたり」
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-32f43275afd8a388913988d3d31d1ebe66b186292fbe505a3bbd732ed91c9
+ 696@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270207T110000Z
+SUMMARY:artistspoken「幼馴染なふたり」
+DESCRIPTION:真山りか出演。公式の配信日。終了時刻未発表
+ 。\n本人公式の月間予定と個別の番組案内を照合。\nhttp
+ s://www.shiritsuebichu.jp/media/94633/\nhttps://www.shiritsuebichu.jp/medi
+ a/?ym=2027-02
+LOCATION:artistspoken
+URL:https://www.shiritsuebichu.jp/media/94633/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-3b78c307edbb1aa0daa716c40d0e3cb18a296ccd4d7998bb70017f9fc4d71
+ 3ad@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270214T110000Z
+SUMMARY:artistspoken「幼馴染なふたり」
+DESCRIPTION:真山りか出演。公式の配信日。終了時刻未発表
+ 。\n本人公式の月間予定と個別の番組案内を照合。\nhttp
+ s://www.shiritsuebichu.jp/media/94634/\nhttps://www.shiritsuebichu.jp/medi
+ a/?ym=2027-02
+LOCATION:artistspoken
+URL:https://www.shiritsuebichu.jp/media/94634/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-4967fb53a5822adf6368589ebc43738f2ff136088936d5d10ffca948da573
+ 663@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270221T110000Z
+SUMMARY:artistspoken「幼馴染なふたり」
+DESCRIPTION:真山りか出演。公式の配信日。終了時刻未発表
+ 。\n本人公式の月間予定と個別の番組案内を照合。\nhttp
+ s://www.shiritsuebichu.jp/media/94635/\nhttps://www.shiritsuebichu.jp/medi
+ a/?ym=2027-02
+LOCATION:artistspoken
+URL:https://www.shiritsuebichu.jp/media/94635/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-41e6e84777729d1408d65cf7a02c6533ae2bab8c9ea1d1679952826a61936
+ 2b4@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270228T110000Z
+SUMMARY:artistspoken「幼馴染なふたり」
+DESCRIPTION:真山りか出演。公式の配信日。終了時刻未発表
+ 。\n本人公式の月間予定と個別の番組案内を照合。\nhttp
+ s://www.shiritsuebichu.jp/media/94636/\nhttps://www.shiritsuebichu.jp/medi
+ a/?ym=2027-02
+LOCATION:artistspoken
+URL:https://www.shiritsuebichu.jp/media/94636/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:artistspoken「幼馴染なふたり」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-7dd97459939d55edc2e6cce001402a38ef1500761714d117703d5002667f7
  6a3@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T031233Z
@@ -866,6 +978,122 @@ DESCRIPTION:小久保柚乃出演。「推シマシ」内、23:10ごろか
  /?ym=2027-01
 LOCATION:CBCラジオ
 URL:https://www.shiritsuebichu.jp/media/96216/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H10M
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-fa75916e922b221d0f1fb2b25596f53d7de7c446508b87e4ebe2ab72c003a
+ 66c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270211T141000Z
+DTEND:20270211T142000Z
+SUMMARY:CBCラジオ「小ラ保柚乃」
+DESCRIPTION:小久保柚乃出演。「推シマシ」内、23:10ごろか
+ ら約10分。\n本人公式の月間予定と個別の番組案内を照
+ 合。\nhttps://www.shiritsuebichu.jp/media/96217/\nhttps://www.shiritsueb
+ ichu.jp/media/?ym=2027-02
+LOCATION:CBCラジオ
+URL:https://www.shiritsuebichu.jp/media/96217/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H10M
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-a6a01834cab7289c1bb3676892a40edae1b260e87f5cd19fdd488690d3d5c
+ 27e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270218T141000Z
+DTEND:20270218T142000Z
+SUMMARY:CBCラジオ「小ラ保柚乃」
+DESCRIPTION:小久保柚乃出演。「推シマシ」内、23:10ごろか
+ ら約10分。\n本人公式の月間予定と個別の番組案内を照
+ 合。\nhttps://www.shiritsuebichu.jp/media/96218/\nhttps://www.shiritsueb
+ ichu.jp/media/?ym=2027-02
+LOCATION:CBCラジオ
+URL:https://www.shiritsuebichu.jp/media/96218/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H10M
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b4d1e1605343bf573af608af5a3aac101b6fd46d1be45b85176d7dca613a8
+ 2f0@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270225T141000Z
+DTEND:20270225T142000Z
+SUMMARY:CBCラジオ「小ラ保柚乃」
+DESCRIPTION:小久保柚乃出演。「推シマシ」内、23:10ごろか
+ ら約10分。\n本人公式の月間予定と個別の番組案内を照
+ 合。\nhttps://www.shiritsuebichu.jp/media/96219/\nhttps://www.shiritsueb
+ ichu.jp/media/?ym=2027-02
+LOCATION:CBCラジオ
+URL:https://www.shiritsuebichu.jp/media/96219/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H10M
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:CBCラジオ「小ラ保柚乃」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-687602bef99f46749ef6d9c6f950d7b16c36efb6bca50c8f4c6122f9776d7
+ a75@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270304T141000Z
+DTEND:20270304T142000Z
+SUMMARY:CBCラジオ「小ラ保柚乃」
+DESCRIPTION:小久保柚乃出演。「推シマシ」内、23:10ごろか
+ ら約10分。\n本人公式の月間予定と個別の番組案内を照
+ 合。\nhttps://www.shiritsuebichu.jp/media/96220/\nhttps://www.shiritsueb
+ ichu.jp/media/?ym=2027-02
+LOCATION:CBCラジオ
+URL:https://www.shiritsuebichu.jp/media/96220/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2886,6 +3114,122 @@ DESCRIPTION:文化放送「私立恵比寿中学 放送部」
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-5bb103e14f213e8113e1a3d5ce291ffb6d62bf0881c04b0d4b917431f7d97
+ 3b3@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270210T120000Z
+DTEND:20270210T123000Z
+SUMMARY:文化放送「私立恵比寿中学 放送部」
+DESCRIPTION:真山りかがメインパーソナリティー。文化放送
+ の番組枠。\n本人公式の月間予定と個別の番組案内を照
+ 合。\nhttps://www.joqr.co.jp/qr/program/ebichu\nhttps://www.shiritsuebic
+ hu.jp/media/94581/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-02
+LOCATION:文化放送
+URL:https://www.shiritsuebichu.jp/media/94581/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5277817d51af66f6e99d76f10c54fc416b0495a4ab1ccabccdffb4c7fa43e
+ 6e8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270217T120000Z
+DTEND:20270217T123000Z
+SUMMARY:文化放送「私立恵比寿中学 放送部」
+DESCRIPTION:真山りかがメインパーソナリティー。文化放送
+ の番組枠。\n本人公式の月間予定と個別の番組案内を照
+ 合。\nhttps://www.joqr.co.jp/qr/program/ebichu\nhttps://www.shiritsuebic
+ hu.jp/media/94582/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-02
+LOCATION:文化放送
+URL:https://www.shiritsuebichu.jp/media/94582/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-360042076a0b81f761643ca449cbf1be506f9b28a8b3716784f3695b5ea75
+ 15b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270224T120000Z
+DTEND:20270224T123000Z
+SUMMARY:文化放送「私立恵比寿中学 放送部」
+DESCRIPTION:真山りかがメインパーソナリティー。文化放送
+ の番組枠。\n本人公式の月間予定と個別の番組案内を照
+ 合。\nhttps://www.joqr.co.jp/qr/program/ebichu\nhttps://www.shiritsuebic
+ hu.jp/media/94583/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-02
+LOCATION:文化放送
+URL:https://www.shiritsuebichu.jp/media/94583/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-c6deaf62feea2a52cf141d24d710a43d7ad53585f77029b8f8d5edfeb3966
+ 9b6@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270303T120000Z
+DTEND:20270303T123000Z
+SUMMARY:文化放送「私立恵比寿中学 放送部」
+DESCRIPTION:真山りかがメインパーソナリティー。文化放送
+ の番組枠。\n本人公式の月間予定と個別の番組案内を照
+ 合。\nhttps://www.joqr.co.jp/qr/program/ebichu\nhttps://www.shiritsuebic
+ hu.jp/media/94584/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-02
+LOCATION:文化放送
+URL:https://www.shiritsuebichu.jp/media/94584/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:文化放送「私立恵比寿中学 放送部」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-257e9cf86c40f3525876e11760ab209403859cde5cb6aa00ced1d0f8f1fb9
  127@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261223T111500Z
@@ -3288,6 +3632,282 @@ LOCATION:TOKYO MX
 URL:https://www.shiritsuebichu.jp/news/16222/
 STATUS:CANCELLED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-bc1c87618aca2d06ef67f9472b6d1e226b2ba8d8accf8d3c28774976c1065
+ ca5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270104T145900Z
+SUMMARY:ラブライブ！フェス 東京ドーム 公演グッズ第2回
+ 事前通販 受付締切（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 公演共通のグッズ。メンバー別商品の案内ではありま
+ せん。数量限定。\n主催者の公演ページに掲載。エビ中
+ 公式で出演を確認、当該の受付日程は主催者発表のみ
+ 。\nhttps://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lov
+ elivefest_encore\nhttps://www.shiritsuebichu.jp/media/97283/\nhttps://www.
+ shiritsuebichu.jp/media/97284/
+LOCATION:公演公式通販
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-cdc565895c38b3b6689cd3092c25bff11f888cc3f3120e279da25e8377dcd
+ c9e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20261221T090000Z
+SUMMARY:ラブライブ！フェス 東京ドーム 公演グッズ第2回
+ 事前通販 受付開始（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 公演共通のグッズ。メンバー別商品の案内ではありま
+ せん。数量限定。\n主催者の公演ページに掲載。エビ中
+ 公式で出演を確認、当該の受付日程は主催者発表のみ
+ 。\nhttps://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lov
+ elivefest_encore\nhttps://www.shiritsuebichu.jp/media/97283/\nhttps://www.
+ shiritsuebichu.jp/media/97284/
+LOCATION:公演公式通販
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-fdb991fcfb48f97e74ccc480cf9c15397f1b90e92d0f2ea40dcf40a7c1598
+ 416@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270103T145900Z
+SUMMARY:ラブライブ！フェス 東京ドーム オフィシャル先
+ 行抽選 受付締切（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 1公演につき全席指定15\,000円は4枚まで、U-20割引7\,500円
+ は2枚まで。https://eplus.jp/ll15th/\n主催者の公演ページに
+ 掲載。エビ中公式で出演を確認、当該の受付日程は主
+ 催者発表のみ。\nhttps://www.lovelive-anime.jp/special/live/live_det
+ ail.php?p=15th_lovelivefest_encore\nhttps://www.shiritsuebichu.jp/media/97
+ 283/\nhttps://www.shiritsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5db9c122de0cb77cf3d6d57284b9e68bb584924cf536da60722ba1b223191
+ aed@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20261221T030000Z
+SUMMARY:ラブライブ！フェス 東京ドーム オフィシャル先
+ 行抽選 受付開始（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 1公演につき全席指定15\,000円は4枚まで、U-20割引7\,500円
+ は2枚まで。https://eplus.jp/ll15th/\n主催者の公演ページに
+ 掲載。エビ中公式で出演を確認、当該の受付日程は主
+ 催者発表のみ。\nhttps://www.lovelive-anime.jp/special/live/live_det
+ ail.php?p=15th_lovelivefest_encore\nhttps://www.shiritsuebichu.jp/media/97
+ 283/\nhttps://www.shiritsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f09f356b8056131d7b254a5544df9c265011fedadd593b03e429513ae9510
+ 428@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270112T120000Z
+SUMMARY:ラブライブ！フェス 東京ドーム オフィシャル先
+ 行抽選 入金期限（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 当選後に入金が必要な場合の期限。クレジットカード
+ 限定のアップグレード抽選は対象外。\n主催者の公演ペ
+ ージに掲載。エビ中公式で出演を確認、当該の受付日
+ 程は主催者発表のみ。\nhttps://www.lovelive-anime.jp/special/live
+ /live_detail.php?p=15th_lovelivefest_encore\nhttps://www.shiritsuebichu.jp
+ /media/97283/\nhttps://www.shiritsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-dfb61bce5df57dfe4e93af2fe5a93d9931f0269965d607091db6b2435f840
+ 680@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270109T040000Z
+SUMMARY:ラブライブ！フェス 東京ドーム オフィシャル先
+ 行抽選 当落発表予定（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 13:00予定。入金期間は1/9 13:00〜1/12 21:00。アップグレー
+ ド抽選とは別。\n主催者の公演ページに掲載。エビ中公
+ 式で出演を確認、当該の受付日程は主催者発表のみ。\n
+ https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelive
+ fest_encore\nhttps://www.shiritsuebichu.jp/media/97283/\nhttps://www.shiri
+ tsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-36ea2d47150e6a9cde7841b0c63a84d2b19f142f524682eec147921ea8d30
+ 598@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270103T145900Z
+SUMMARY:ラブライブ！フェス 東京ドーム アップグレード2
+ 次抽選 受付締切（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 最速先行で全席指定に当選・入金済みの申込者本人の
+ み。イープラスよりメール案内。カード決済のみ。S席
+ は追加15\,000円、A席は追加10\,000円。\n主催者の公演ペー
+ ジに掲載。エビ中公式で出演を確認、当該の受付日程
+ は主催者発表のみ。\nhttps://www.lovelive-anime.jp/special/live/li
+ ve_detail.php?p=15th_lovelivefest_encore\nhttps://www.shiritsuebichu.jp/me
+ dia/97283/\nhttps://www.shiritsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-4f5e4c0157a74729d1b31dc8ad68e114170aaef224891300d856e2ae33600
+ 6eb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20261226T030000Z
+SUMMARY:ラブライブ！フェス 東京ドーム アップグレード2
+ 次抽選 受付開始（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 最速先行で全席指定に当選・入金済みの申込者本人の
+ み。イープラスよりメール案内。カード決済のみ。S席
+ は追加15\,000円、A席は追加10\,000円。\n主催者の公演ペー
+ ジに掲載。エビ中公式で出演を確認、当該の受付日程
+ は主催者発表のみ。\nhttps://www.lovelive-anime.jp/special/live/li
+ ve_detail.php?p=15th_lovelivefest_encore\nhttps://www.shiritsuebichu.jp/me
+ dia/97283/\nhttps://www.shiritsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-bf3c46e58bad894d9f7bf52caadb3dfc67b994447d7f27dd854a876d1a5cc
+ 59a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270109T040000Z
+SUMMARY:ラブライブ！フェス 東京ドーム アップグレード2
+ 次抽選 当落発表（13時以降）（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 最速先行で全席指定に当選・入金済みの申込者本人の
+ み。イープラスよりメール案内。カード決済のみ。S席
+ は追加15\,000円、A席は追加10\,000円。\n主催者の公演ペー
+ ジに掲載。エビ中公式で出演を確認、当該の受付日程
+ は主催者発表のみ。\nhttps://www.lovelive-anime.jp/special/live/li
+ ve_detail.php?p=15th_lovelivefest_encore\nhttps://www.shiritsuebichu.jp/me
+ dia/97283/\nhttps://www.shiritsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9ca248d077d6847dca90252e23411218ad5c9fe4bfad0d2b4c8c7fc1ab063
+ f74@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270213T080000Z
+SUMMARY:安本彩花・仲村悠菜 ゲスト出演「ラブライブ！フ
+ ェス Encore in TOKYO DOME」Day.1
+DESCRIPTION:開場15:00。スクールアイドルミュージカルより
+ 安本彩花（若槻ミスズ役）・仲村悠菜（来栖トア役）
+ が出演。登場・終演時刻は未発表。\n本人公式の公演別
+ 告知と主催サイトの出演者・時間を照合。\nhttps://www.lov
+ elive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore\nht
+ tps://www.shiritsuebichu.jp/media/97283/
+LOCATION:東京ドーム
+URL:https://www.shiritsuebichu.jp/media/97283/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT9H
+DESCRIPTION:安本彩花・仲村悠菜 ゲスト出演「ラブライブ
+ ！フェス Encore in TOKYO DOME」Day.1
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:安本彩花・仲村悠菜 ゲスト出演「ラブライブ
+ ！フェス Encore in TOKYO DOME」Day.1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-1615a79996bb59e5af745f883863078d0b0fc7d44a5563105936ccd3bb4ba
+ 498@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270214T080000Z
+SUMMARY:安本彩花・仲村悠菜 ゲスト出演「ラブライブ！フ
+ ェス Encore in TOKYO DOME」Day.2
+DESCRIPTION:開場15:00。スクールアイドルミュージカルより
+ 安本彩花（若槻ミスズ役）・仲村悠菜（来栖トア役）
+ が出演。登場・終演時刻は未発表。\n本人公式の公演別
+ 告知と主催サイトの出演者・時間を照合。\nhttps://www.lov
+ elive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore\nht
+ tps://www.shiritsuebichu.jp/media/97284/
+LOCATION:東京ドーム
+URL:https://www.shiritsuebichu.jp/media/97284/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT9H
+DESCRIPTION:安本彩花・仲村悠菜 ゲスト出演「ラブライブ
+ ！フェス Encore in TOKYO DOME」Day.2
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:安本彩花・仲村悠菜 ゲスト出演「ラブライブ
+ ！フェス Encore in TOKYO DOME」Day.2
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-8a1d79e74fad9c7b575806fec7a9f47ecf6df87ba2198d54d8ca5032d84e9
@@ -4534,6 +5154,102 @@ DESCRIPTION:公式表記は2月2日26:00。実際の放送日は翌日。\n
  suebichu.jp/media/96675/\nhttps://www.shiritsuebichu.jp/media/?ym=2027-01
 LOCATION:MBSラジオ
 URL:https://www.shiritsuebichu.jp/media/96675/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:MBSラジオ「えびちゅう☆なんやねん！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-a2d0163ad24892fa3366d45041d50351cd33ff46c005086d38dfc43852414
+ b7d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270209T170000Z
+DTEND:20270209T173000Z
+SUMMARY:MBSラジオ「えびちゅう☆なんやねん！」
+DESCRIPTION:公式表記は2月9日26:00〜26:30。実際の放送日は翌
+ 日。\n本人公式の月間予定と個別の番組案内を照合。\nh
+ ttps://www.shiritsuebichu.jp/media/96676/\nhttps://www.shiritsuebichu.jp/m
+ edia/?ym=2027-02
+LOCATION:MBSラジオ
+URL:https://www.shiritsuebichu.jp/media/96676/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:MBSラジオ「えびちゅう☆なんやねん！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-215972a6b42b8e022459a44bd83b5da91d19923ca262da1b9387738d06511
+ 3fa@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270216T170000Z
+DTEND:20270216T173000Z
+SUMMARY:MBSラジオ「えびちゅう☆なんやねん！」
+DESCRIPTION:公式表記は2月16日26:00〜26:30。実際の放送日は
+ 翌日。\n本人公式の月間予定と個別の番組案内を照合。
+ \nhttps://www.shiritsuebichu.jp/media/96677/\nhttps://www.shiritsuebichu.j
+ p/media/?ym=2027-02
+LOCATION:MBSラジオ
+URL:https://www.shiritsuebichu.jp/media/96677/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:MBSラジオ「えびちゅう☆なんやねん！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-3dffc3de25f6678e76f52c1f15afbd2d4aa57ec9746488bd292cf02dd63d1
+ f72@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270223T170000Z
+DTEND:20270223T173000Z
+SUMMARY:MBSラジオ「えびちゅう☆なんやねん！」
+DESCRIPTION:公式表記は2月23日26:00〜26:30。実際の放送日は
+ 翌日。\n本人公式の月間予定と個別の番組案内を照合。
+ \nhttps://www.shiritsuebichu.jp/media/96678/\nhttps://www.shiritsuebichu.j
+ p/media/?ym=2027-02
+LOCATION:MBSラジオ
+URL:https://www.shiritsuebichu.jp/media/96678/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:MBSラジオ「えびちゅう☆なんやねん！」
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ddc1417bfd9ec52c3b784c18059ee4f6aa40e131dd58a7a2c307f41371b62
+ 59f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270302T170000Z
+DTEND:20270302T173000Z
+SUMMARY:MBSラジオ「えびちゅう☆なんやねん！」
+DESCRIPTION:公式表記は3月2日26:00〜26:30。実際の放送日は翌
+ 日。\n本人公式の月間予定と個別の番組案内を照合。\nh
+ ttps://www.shiritsuebichu.jp/media/96679/\nhttps://www.shiritsuebichu.jp/m
+ edia/?ym=2027-02
+LOCATION:MBSラジオ
+URL:https://www.shiritsuebichu.jp/media/96679/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

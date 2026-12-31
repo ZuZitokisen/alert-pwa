@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2026-12-31T13:15:28Z",
-  "dataGeneratedAt": "2026-12-31T13:15:28Z",
-  "inputSha256": "0117a9be4002fc3b39239d8fc0809858f46a650690565cc170c48e255ff96b44",
+  "dataVersion": "official-2026-12-31T15:15:22Z",
+  "dataGeneratedAt": "2026-12-31T15:15:22Z",
+  "inputSha256": "3a88dfdef20586c41ff53243e2e321f589445907ae897a4e549c85d7e01ff226",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -5372,6 +5372,138 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-artistspoken-mayama-20270207\"]",
+      "uid": "public-v1-32f43275afd8a388913988d3d31d1ebe66b186292fbe505a3bbd732ed91c9696@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-artistspoken-mayama-20270207",
+        "category": "media",
+        "title": "artistspoken「幼馴染なふたり」",
+        "start": "2027-02-07T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "artistspoken",
+        "publicNote": "真山りか出演。公式の配信日。終了時刻未発表。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/94633/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-07T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-artistspoken-mayama-20270214\"]",
+      "uid": "public-v1-3b78c307edbb1aa0daa716c40d0e3cb18a296ccd4d7998bb70017f9fc4d713ad@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-artistspoken-mayama-20270214",
+        "category": "media",
+        "title": "artistspoken「幼馴染なふたり」",
+        "start": "2027-02-14T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "artistspoken",
+        "publicNote": "真山りか出演。公式の配信日。終了時刻未発表。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/94634/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-14T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-artistspoken-mayama-20270221\"]",
+      "uid": "public-v1-4967fb53a5822adf6368589ebc43738f2ff136088936d5d10ffca948da573663@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-artistspoken-mayama-20270221",
+        "category": "media",
+        "title": "artistspoken「幼馴染なふたり」",
+        "start": "2027-02-21T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "artistspoken",
+        "publicNote": "真山りか出演。公式の配信日。終了時刻未発表。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/94635/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-21T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-artistspoken-mayama-20270228\"]",
+      "uid": "public-v1-41e6e84777729d1408d65cf7a02c6533ae2bab8c9ea1d1679952826a619362b4@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-artistspoken-mayama-20270228",
+        "category": "media",
+        "title": "artistspoken「幼馴染なふたり」",
+        "start": "2027-02-28T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "artistspoken",
+        "publicNote": "真山りか出演。公式の配信日。終了時刻未発表。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/94636/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-28T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-bstbs-sasuke-idol-backstage-20261206\"]",
       "uid": "public-v1-7dd97459939d55edc2e6cce001402a38ef1500761714d117703d5002667f76a3@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -5797,6 +5929,138 @@
       "lastTiming": {
         "start": "2027-02-04T23:10:00+09:00",
         "end": "2027-02-04T23:20:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-cbc-korahoyuno-20270211\"]",
+      "uid": "public-v1-fa75916e922b221d0f1fb2b25596f53d7de7c446508b87e4ebe2ab72c003a66c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-cbc-korahoyuno-20270211",
+        "category": "media",
+        "title": "CBCラジオ「小ラ保柚乃」",
+        "start": "2027-02-11T23:10:00+09:00",
+        "end": "2027-02-11T23:20:00+09:00",
+        "allDay": false,
+        "location": "CBCラジオ",
+        "publicNote": "小久保柚乃出演。「推シマシ」内、23:10ごろから約10分。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/96217/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-11T23:10:00+09:00",
+        "end": "2027-02-11T23:20:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-cbc-korahoyuno-20270218\"]",
+      "uid": "public-v1-a6a01834cab7289c1bb3676892a40edae1b260e87f5cd19fdd488690d3d5c27e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-cbc-korahoyuno-20270218",
+        "category": "media",
+        "title": "CBCラジオ「小ラ保柚乃」",
+        "start": "2027-02-18T23:10:00+09:00",
+        "end": "2027-02-18T23:20:00+09:00",
+        "allDay": false,
+        "location": "CBCラジオ",
+        "publicNote": "小久保柚乃出演。「推シマシ」内、23:10ごろから約10分。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/96218/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-18T23:10:00+09:00",
+        "end": "2027-02-18T23:20:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-cbc-korahoyuno-20270225\"]",
+      "uid": "public-v1-b4d1e1605343bf573af608af5a3aac101b6fd46d1be45b85176d7dca613a82f0@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-cbc-korahoyuno-20270225",
+        "category": "media",
+        "title": "CBCラジオ「小ラ保柚乃」",
+        "start": "2027-02-25T23:10:00+09:00",
+        "end": "2027-02-25T23:20:00+09:00",
+        "allDay": false,
+        "location": "CBCラジオ",
+        "publicNote": "小久保柚乃出演。「推シマシ」内、23:10ごろから約10分。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/96219/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-25T23:10:00+09:00",
+        "end": "2027-02-25T23:20:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-cbc-korahoyuno-20270304\"]",
+      "uid": "public-v1-687602bef99f46749ef6d9c6f950d7b16c36efb6bca50c8f4c6122f9776d7a75@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-cbc-korahoyuno-20270304",
+        "category": "media",
+        "title": "CBCラジオ「小ラ保柚乃」",
+        "start": "2027-03-04T23:10:00+09:00",
+        "end": "2027-03-04T23:20:00+09:00",
+        "allDay": false,
+        "location": "CBCラジオ",
+        "publicNote": "小久保柚乃出演。「推シマシ」内、23:10ごろから約10分。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/96220/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-03-04T23:10:00+09:00",
+        "end": "2027-03-04T23:20:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -8143,6 +8407,146 @@
       ]
     },
     {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-joqr-housoubu-20270210\"]",
+      "uid": "public-v1-5bb103e14f213e8113e1a3d5ce291ffb6d62bf0881c04b0d4b917431f7d973b3@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-joqr-housoubu-20270210",
+        "category": "media",
+        "title": "文化放送「私立恵比寿中学 放送部」",
+        "start": "2027-02-10T21:00:00+09:00",
+        "end": "2027-02-10T21:30:00+09:00",
+        "allDay": false,
+        "location": "文化放送",
+        "publicNote": "真山りかがメインパーソナリティー。文化放送の番組枠。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.joqr.co.jp/qr/program/ebichu",
+          "https://www.shiritsuebichu.jp/media/94581/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/media/94581/"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-10T21:00:00+09:00",
+        "end": "2027-02-10T21:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-joqr-housoubu-20270217\"]",
+      "uid": "public-v1-5277817d51af66f6e99d76f10c54fc416b0495a4ab1ccabccdffb4c7fa43e6e8@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-joqr-housoubu-20270217",
+        "category": "media",
+        "title": "文化放送「私立恵比寿中学 放送部」",
+        "start": "2027-02-17T21:00:00+09:00",
+        "end": "2027-02-17T21:30:00+09:00",
+        "allDay": false,
+        "location": "文化放送",
+        "publicNote": "真山りかがメインパーソナリティー。文化放送の番組枠。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.joqr.co.jp/qr/program/ebichu",
+          "https://www.shiritsuebichu.jp/media/94582/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/media/94582/"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-17T21:00:00+09:00",
+        "end": "2027-02-17T21:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-joqr-housoubu-20270224\"]",
+      "uid": "public-v1-360042076a0b81f761643ca449cbf1be506f9b28a8b3716784f3695b5ea7515b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-joqr-housoubu-20270224",
+        "category": "media",
+        "title": "文化放送「私立恵比寿中学 放送部」",
+        "start": "2027-02-24T21:00:00+09:00",
+        "end": "2027-02-24T21:30:00+09:00",
+        "allDay": false,
+        "location": "文化放送",
+        "publicNote": "真山りかがメインパーソナリティー。文化放送の番組枠。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.joqr.co.jp/qr/program/ebichu",
+          "https://www.shiritsuebichu.jp/media/94583/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/media/94583/"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-24T21:00:00+09:00",
+        "end": "2027-02-24T21:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-joqr-housoubu-20270303\"]",
+      "uid": "public-v1-c6deaf62feea2a52cf141d24d710a43d7ad53585f77029b8f8d5edfeb39669b6@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-joqr-housoubu-20270303",
+        "category": "media",
+        "title": "文化放送「私立恵比寿中学 放送部」",
+        "start": "2027-03-03T21:00:00+09:00",
+        "end": "2027-03-03T21:30:00+09:00",
+        "allDay": false,
+        "location": "文化放送",
+        "publicNote": "真山りかがメインパーソナリティー。文化放送の番組枠。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.joqr.co.jp/qr/program/ebichu",
+          "https://www.shiritsuebichu.jp/media/94584/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/media/94584/"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-03-03T21:00:00+09:00",
+        "end": "2027-03-03T21:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
       "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-kazami-tbs-sports-20261231\"]",
       "uid": "public-v1-257e9cf86c40f3525876e11760ab209403859cde5cb6aa00ced1d0f8f1fb9127@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -8669,6 +9073,380 @@
       "memberships": [
         "ebichu-all",
         "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-lovelive-encore-202702-goods2-close\"]",
+      "uid": "public-v1-bc1c87618aca2d06ef67f9472b6d1e226b2ba8d8accf8d3c28774976c1065ca5@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-lovelive-encore-202702-goods2-close",
+        "category": "benefit",
+        "title": "ラブライブ！フェス 東京ドーム 公演グッズ第2回事前通販 受付締切",
+        "start": "2027-01-04T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "公演公式通販",
+        "publicNote": "2/13・14の安本彩花・仲村悠菜ゲスト出演公演。公演共通のグッズ。メンバー別商品の案内ではありません。数量限定。\n主催者の公演ページに掲載。エビ中公式で出演を確認、当該の受付日程は主催者発表のみ。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
+          "https://www.shiritsuebichu.jp/media/97283/",
+          "https://www.shiritsuebichu.jp/media/97284/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-01-04T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-lovelive-encore-202702-goods2-open\"]",
+      "uid": "public-v1-cdc565895c38b3b6689cd3092c25bff11f888cc3f3120e279da25e8377dcdc9e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-lovelive-encore-202702-goods2-open",
+        "category": "benefit",
+        "title": "ラブライブ！フェス 東京ドーム 公演グッズ第2回事前通販 受付開始",
+        "start": "2026-12-21T18:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "公演公式通販",
+        "publicNote": "2/13・14の安本彩花・仲村悠菜ゲスト出演公演。公演共通のグッズ。メンバー別商品の案内ではありません。数量限定。\n主催者の公演ページに掲載。エビ中公式で出演を確認、当該の受付日程は主催者発表のみ。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
+          "https://www.shiritsuebichu.jp/media/97283/",
+          "https://www.shiritsuebichu.jp/media/97284/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2026-12-21T18:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-lovelive-encore-202702-official-close\"]",
+      "uid": "public-v1-fdb991fcfb48f97e74ccc480cf9c15397f1b90e92d0f2ea40dcf40a7c1598416@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-lovelive-encore-202702-official-close",
+        "category": "benefit",
+        "title": "ラブライブ！フェス 東京ドーム オフィシャル先行抽選 受付締切",
+        "start": "2027-01-03T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イープラス",
+        "publicNote": "2/13・14の安本彩花・仲村悠菜ゲスト出演公演。1公演につき全席指定15,000円は4枚まで、U-20割引7,500円は2枚まで。https://eplus.jp/ll15th/\n主催者の公演ページに掲載。エビ中公式で出演を確認、当該の受付日程は主催者発表のみ。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
+          "https://www.shiritsuebichu.jp/media/97283/",
+          "https://www.shiritsuebichu.jp/media/97284/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-01-03T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-lovelive-encore-202702-official-open\"]",
+      "uid": "public-v1-5db9c122de0cb77cf3d6d57284b9e68bb584924cf536da60722ba1b223191aed@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-lovelive-encore-202702-official-open",
+        "category": "benefit",
+        "title": "ラブライブ！フェス 東京ドーム オフィシャル先行抽選 受付開始",
+        "start": "2026-12-21T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イープラス",
+        "publicNote": "2/13・14の安本彩花・仲村悠菜ゲスト出演公演。1公演につき全席指定15,000円は4枚まで、U-20割引7,500円は2枚まで。https://eplus.jp/ll15th/\n主催者の公演ページに掲載。エビ中公式で出演を確認、当該の受付日程は主催者発表のみ。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
+          "https://www.shiritsuebichu.jp/media/97283/",
+          "https://www.shiritsuebichu.jp/media/97284/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2026-12-21T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-lovelive-encore-202702-official-payment-close\"]",
+      "uid": "public-v1-f09f356b8056131d7b254a5544df9c265011fedadd593b03e429513ae9510428@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-lovelive-encore-202702-official-payment-close",
+        "category": "benefit",
+        "title": "ラブライブ！フェス 東京ドーム オフィシャル先行抽選 入金期限",
+        "start": "2027-01-12T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イープラス",
+        "publicNote": "2/13・14の安本彩花・仲村悠菜ゲスト出演公演。当選後に入金が必要な場合の期限。クレジットカード限定のアップグレード抽選は対象外。\n主催者の公演ページに掲載。エビ中公式で出演を確認、当該の受付日程は主催者発表のみ。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
+          "https://www.shiritsuebichu.jp/media/97283/",
+          "https://www.shiritsuebichu.jp/media/97284/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-01-12T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-lovelive-encore-202702-official-result\"]",
+      "uid": "public-v1-dfb61bce5df57dfe4e93af2fe5a93d9931f0269965d607091db6b2435f840680@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-lovelive-encore-202702-official-result",
+        "category": "benefit",
+        "title": "ラブライブ！フェス 東京ドーム オフィシャル先行抽選 当落発表予定",
+        "start": "2027-01-09T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イープラス",
+        "publicNote": "2/13・14の安本彩花・仲村悠菜ゲスト出演公演。13:00予定。入金期間は1/9 13:00〜1/12 21:00。アップグレード抽選とは別。\n主催者の公演ページに掲載。エビ中公式で出演を確認、当該の受付日程は主催者発表のみ。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
+          "https://www.shiritsuebichu.jp/media/97283/",
+          "https://www.shiritsuebichu.jp/media/97284/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-01-09T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-lovelive-encore-202702-upgrade2-close\"]",
+      "uid": "public-v1-36ea2d47150e6a9cde7841b0c63a84d2b19f142f524682eec147921ea8d30598@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-lovelive-encore-202702-upgrade2-close",
+        "category": "benefit",
+        "title": "ラブライブ！フェス 東京ドーム アップグレード2次抽選 受付締切",
+        "start": "2027-01-03T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イープラス",
+        "publicNote": "2/13・14の安本彩花・仲村悠菜ゲスト出演公演。最速先行で全席指定に当選・入金済みの申込者本人のみ。イープラスよりメール案内。カード決済のみ。S席は追加15,000円、A席は追加10,000円。\n主催者の公演ページに掲載。エビ中公式で出演を確認、当該の受付日程は主催者発表のみ。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
+          "https://www.shiritsuebichu.jp/media/97283/",
+          "https://www.shiritsuebichu.jp/media/97284/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-01-03T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-lovelive-encore-202702-upgrade2-open\"]",
+      "uid": "public-v1-4f5e4c0157a74729d1b31dc8ad68e114170aaef224891300d856e2ae336006eb@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-lovelive-encore-202702-upgrade2-open",
+        "category": "benefit",
+        "title": "ラブライブ！フェス 東京ドーム アップグレード2次抽選 受付開始",
+        "start": "2026-12-26T12:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イープラス",
+        "publicNote": "2/13・14の安本彩花・仲村悠菜ゲスト出演公演。最速先行で全席指定に当選・入金済みの申込者本人のみ。イープラスよりメール案内。カード決済のみ。S席は追加15,000円、A席は追加10,000円。\n主催者の公演ページに掲載。エビ中公式で出演を確認、当該の受付日程は主催者発表のみ。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
+          "https://www.shiritsuebichu.jp/media/97283/",
+          "https://www.shiritsuebichu.jp/media/97284/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2026-12-26T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-lovelive-encore-202702-upgrade2-result\"]",
+      "uid": "public-v1-bf3c46e58bad894d9f7bf52caadb3dfc67b994447d7f27dd854a876d1a5cc59a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-lovelive-encore-202702-upgrade2-result",
+        "category": "benefit",
+        "title": "ラブライブ！フェス 東京ドーム アップグレード2次抽選 当落発表（13時以降）",
+        "start": "2027-01-09T13:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "イープラス",
+        "publicNote": "2/13・14の安本彩花・仲村悠菜ゲスト出演公演。最速先行で全席指定に当選・入金済みの申込者本人のみ。イープラスよりメール案内。カード決済のみ。S席は追加15,000円、A席は追加10,000円。\n主催者の公演ページに掲載。エビ中公式で出演を確認、当該の受付日程は主催者発表のみ。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
+          "https://www.shiritsuebichu.jp/media/97283/",
+          "https://www.shiritsuebichu.jp/media/97284/"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-01-09T13:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-lovelive-encore-20270213\"]",
+      "uid": "public-v1-9ca248d077d6847dca90252e23411218ad5c9fe4bfad0d2b4c8c7fc1ab063f74@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-lovelive-encore-20270213",
+        "category": "live",
+        "title": "安本彩花・仲村悠菜 ゲスト出演「ラブライブ！フェス Encore in TOKYO DOME」Day.1",
+        "start": "2027-02-13T17:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "東京ドーム",
+        "publicNote": "開場15:00。スクールアイドルミュージカルより安本彩花（若槻ミスズ役）・仲村悠菜（来栖トア役）が出演。登場・終演時刻は未発表。\n本人公式の公演別告知と主催サイトの出演者・時間を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
+          "https://www.shiritsuebichu.jp/media/97283/"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/media/97283/"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-13T17:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-lovelive-encore-20270214\"]",
+      "uid": "public-v1-1615a79996bb59e5af745f883863078d0b0fc7d44a5563105936ccd3bb4ba498@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-lovelive-encore-20270214",
+        "category": "live",
+        "title": "安本彩花・仲村悠菜 ゲスト出演「ラブライブ！フェス Encore in TOKYO DOME」Day.2",
+        "start": "2027-02-14T17:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "東京ドーム",
+        "publicNote": "開場15:00。スクールアイドルミュージカルより安本彩花（若槻ミスズ役）・仲村悠菜（来栖トア役）が出演。登場・終演時刻は未発表。\n本人公式の公演別告知と主催サイトの出演者・時間を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
+          "https://www.shiritsuebichu.jp/media/97284/"
+        ],
+        "sourceUrl": "https://www.shiritsuebichu.jp/media/97284/"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-14T17:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-live"
       ]
     },
     {
@@ -10202,6 +10980,138 @@
       "lastTiming": {
         "start": "2027-02-03T02:00:00+09:00",
         "end": "2027-02-03T02:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mbs-nanyanen-20270210\"]",
+      "uid": "public-v1-a2d0163ad24892fa3366d45041d50351cd33ff46c005086d38dfc43852414b7d@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mbs-nanyanen-20270210",
+        "category": "media",
+        "title": "MBSラジオ「えびちゅう☆なんやねん！」",
+        "start": "2027-02-10T02:00:00+09:00",
+        "end": "2027-02-10T02:30:00+09:00",
+        "allDay": false,
+        "location": "MBSラジオ",
+        "publicNote": "公式表記は2月9日26:00〜26:30。実際の放送日は翌日。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/96676/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-10T02:00:00+09:00",
+        "end": "2027-02-10T02:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mbs-nanyanen-20270217\"]",
+      "uid": "public-v1-215972a6b42b8e022459a44bd83b5da91d19923ca262da1b9387738d065113fa@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mbs-nanyanen-20270217",
+        "category": "media",
+        "title": "MBSラジオ「えびちゅう☆なんやねん！」",
+        "start": "2027-02-17T02:00:00+09:00",
+        "end": "2027-02-17T02:30:00+09:00",
+        "allDay": false,
+        "location": "MBSラジオ",
+        "publicNote": "公式表記は2月16日26:00〜26:30。実際の放送日は翌日。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/96677/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-17T02:00:00+09:00",
+        "end": "2027-02-17T02:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mbs-nanyanen-20270224\"]",
+      "uid": "public-v1-3dffc3de25f6678e76f52c1f15afbd2d4aa57ec9746488bd292cf02dd63d1f72@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mbs-nanyanen-20270224",
+        "category": "media",
+        "title": "MBSラジオ「えびちゅう☆なんやねん！」",
+        "start": "2027-02-24T02:00:00+09:00",
+        "end": "2027-02-24T02:30:00+09:00",
+        "allDay": false,
+        "location": "MBSラジオ",
+        "publicNote": "公式表記は2月23日26:00〜26:30。実際の放送日は翌日。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/96678/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-24T02:00:00+09:00",
+        "end": "2027-02-24T02:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-mbs-nanyanen-20270303\"]",
+      "uid": "public-v1-ddc1417bfd9ec52c3b784c18059ee4f6aa40e131dd58a7a2c307f41371b6259f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-mbs-nanyanen-20270303",
+        "category": "media",
+        "title": "MBSラジオ「えびちゅう☆なんやねん！」",
+        "start": "2027-03-03T02:00:00+09:00",
+        "end": "2027-03-03T02:30:00+09:00",
+        "allDay": false,
+        "location": "MBSラジオ",
+        "publicNote": "公式表記は3月2日26:00〜26:30。実際の放送日は翌日。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://www.shiritsuebichu.jp/media/96679/",
+          "https://www.shiritsuebichu.jp/media/?ym=2027-02"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-03-03T02:00:00+09:00",
+        "end": "2027-03-03T02:30:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -23378,6 +24288,138 @@
       ]
     },
     {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-fmfuji-20270207\"]",
+      "uid": "public-v1-2be5771707205317353f098c52e881a74f804be4addbaa3d8dc876d955fc396f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-fmfuji-20270207",
+        "category": "media",
+        "title": "安杜羽加MC FM FUJI「音楽解放区」",
+        "start": "2027-02-07T23:00:00+09:00",
+        "end": "2027-02-08T00:00:00+09:00",
+        "allDay": false,
+        "location": "FM FUJI",
+        "publicNote": "安杜羽加がMC。公式2月カレンダー掲載日。日曜23:00から1時間の通常枠。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1106398",
+          "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-07T23:00:00+09:00",
+        "end": "2027-02-08T00:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-fmfuji-20270214\"]",
+      "uid": "public-v1-578454f76c32434eda5a1dc498463f124af78a60fb9f142123f7078d5d9d034b@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-fmfuji-20270214",
+        "category": "media",
+        "title": "安杜羽加MC FM FUJI「音楽解放区」",
+        "start": "2027-02-14T23:00:00+09:00",
+        "end": "2027-02-15T00:00:00+09:00",
+        "allDay": false,
+        "location": "FM FUJI",
+        "publicNote": "安杜羽加がMC。公式2月カレンダー掲載日。日曜23:00から1時間の通常枠。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1106398",
+          "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-14T23:00:00+09:00",
+        "end": "2027-02-15T00:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-fmfuji-20270221\"]",
+      "uid": "public-v1-5c338b2d2eafe87cd6ed23b3842513b42659eabeddf959b305f4fb7ad17b60e9@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-fmfuji-20270221",
+        "category": "media",
+        "title": "安杜羽加MC FM FUJI「音楽解放区」",
+        "start": "2027-02-21T23:00:00+09:00",
+        "end": "2027-02-22T00:00:00+09:00",
+        "allDay": false,
+        "location": "FM FUJI",
+        "publicNote": "安杜羽加がMC。公式2月カレンダー掲載日。日曜23:00から1時間の通常枠。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1106398",
+          "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-21T23:00:00+09:00",
+        "end": "2027-02-22T00:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-fmfuji-20270228\"]",
+      "uid": "public-v1-5b86d74526fd98a5867b504ea811df179d90cf6dd7ce302bbfc562bacacb2195@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-fmfuji-20270228",
+        "category": "media",
+        "title": "安杜羽加MC FM FUJI「音楽解放区」",
+        "start": "2027-02-28T23:00:00+09:00",
+        "end": "2027-03-01T00:00:00+09:00",
+        "allDay": false,
+        "location": "FM FUJI",
+        "publicNote": "安杜羽加がMC。公式2月カレンダー掲載日。日曜23:00から1時間の通常枠。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1106398",
+          "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-28T23:00:00+09:00",
+        "end": "2027-03-01T00:00:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
       "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-fujitani-miumi-yamagata-choice-20261212\"]",
       "uid": "public-v1-95613eb4501d94d4e5847c368a3f3b5b224dd781da06dca0f7645b31d353c0d3@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -25275,6 +26317,138 @@
       "modified": "2026-12-26T23:20:00Z",
       "lastTiming": {
         "start": "2027-01-31T10:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-khb-20270207\"]",
+      "uid": "public-v1-608797fdc1a3b20cb3639dc1e8a529778c960228ea36f129e016b902c1a95f02@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-khb-20270207",
+        "category": "media",
+        "title": "khb東日本放送「いぎなり放送中！」",
+        "start": "2027-02-07T10:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "khb東日本放送（宮城県ローカル）",
+        "publicNote": "公式2月カレンダー掲載日。宮城ローカルの通常枠。放送後にtopoで配信。終了時刻は未確認。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1065646",
+          "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-07T10:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-khb-20270214\"]",
+      "uid": "public-v1-213a2d00c2b0cf96ddf830882dc23c5ca29772f239f1a4f077234ae1e5450f7c@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-khb-20270214",
+        "category": "media",
+        "title": "khb東日本放送「いぎなり放送中！」",
+        "start": "2027-02-14T10:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "khb東日本放送（宮城県ローカル）",
+        "publicNote": "公式2月カレンダー掲載日。宮城ローカルの通常枠。放送後にtopoで配信。終了時刻は未確認。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1065646",
+          "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-14T10:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-khb-20270221\"]",
+      "uid": "public-v1-a70eecc33887e149a90b88ebca8bfaec1e7970d3df4801bd03adf7ce3dd7d336@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-khb-20270221",
+        "category": "media",
+        "title": "khb東日本放送「いぎなり放送中！」",
+        "start": "2027-02-21T10:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "khb東日本放送（宮城県ローカル）",
+        "publicNote": "公式2月カレンダー掲載日。宮城ローカルの通常枠。放送後にtopoで配信。終了時刻は未確認。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1065646",
+          "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-21T10:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tohokusan-all",
+        "tohokusan-media"
+      ]
+    },
+    {
+      "key": "[\"tohokusan\",\"curated-calendar\",\"tohokusan-khb-20270228\"]",
+      "uid": "public-v1-c52bd0ace145f27d30d112f6b5c5b908e3a75a150e2e520d377d88375020583e@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tohokusan",
+        "source": "curated-calendar",
+        "id": "tohokusan-khb-20270228",
+        "category": "media",
+        "title": "khb東日本放送「いぎなり放送中！」",
+        "start": "2027-02-28T10:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "khb東日本放送（宮城県ローカル）",
+        "publicNote": "公式2月カレンダー掲載日。宮城ローカルの通常枠。放送後にtopoで配信。終了時刻は未確認。\n本人公式の月間予定と個別の番組案内を照合。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://madeintohoku.com/contents/1065646",
+          "https://madeintohoku.com/vertical_calendar/2027/2?category=schedule"
+        ]
+      },
+      "sequence": 0,
+      "created": "2026-12-31T15:15:22Z",
+      "modified": "2026-12-31T15:15:22Z",
+      "lastTiming": {
+        "start": "2027-02-28T10:30:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -39774,5 +40948,5 @@
       ]
     }
   ],
-  "integritySha256": "9641cfd9bc8f033f7a8b2a280580c81e59496cadd47d2c492c8a545ec634758e"
+  "integritySha256": "161e64516e7d8d8455800cd23669c281a3a9d6a04608d9e2c80a3cfb3c5ca610"
 }

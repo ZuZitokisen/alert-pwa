@@ -591,6 +591,216 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-bc1c87618aca2d06ef67f9472b6d1e226b2ba8d8accf8d3c28774976c1065
+ ca5@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270104T145900Z
+SUMMARY:ラブライブ！フェス 東京ドーム 公演グッズ第2回
+ 事前通販 受付締切（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 公演共通のグッズ。メンバー別商品の案内ではありま
+ せん。数量限定。\n主催者の公演ページに掲載。エビ中
+ 公式で出演を確認、当該の受付日程は主催者発表のみ
+ 。\nhttps://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lov
+ elivefest_encore\nhttps://www.shiritsuebichu.jp/media/97283/\nhttps://www.
+ shiritsuebichu.jp/media/97284/
+LOCATION:公演公式通販
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-cdc565895c38b3b6689cd3092c25bff11f888cc3f3120e279da25e8377dcd
+ c9e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20261221T090000Z
+SUMMARY:ラブライブ！フェス 東京ドーム 公演グッズ第2回
+ 事前通販 受付開始（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 公演共通のグッズ。メンバー別商品の案内ではありま
+ せん。数量限定。\n主催者の公演ページに掲載。エビ中
+ 公式で出演を確認、当該の受付日程は主催者発表のみ
+ 。\nhttps://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lov
+ elivefest_encore\nhttps://www.shiritsuebichu.jp/media/97283/\nhttps://www.
+ shiritsuebichu.jp/media/97284/
+LOCATION:公演公式通販
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-fdb991fcfb48f97e74ccc480cf9c15397f1b90e92d0f2ea40dcf40a7c1598
+ 416@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270103T145900Z
+SUMMARY:ラブライブ！フェス 東京ドーム オフィシャル先
+ 行抽選 受付締切（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 1公演につき全席指定15\,000円は4枚まで、U-20割引7\,500円
+ は2枚まで。https://eplus.jp/ll15th/\n主催者の公演ページに
+ 掲載。エビ中公式で出演を確認、当該の受付日程は主
+ 催者発表のみ。\nhttps://www.lovelive-anime.jp/special/live/live_det
+ ail.php?p=15th_lovelivefest_encore\nhttps://www.shiritsuebichu.jp/media/97
+ 283/\nhttps://www.shiritsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5db9c122de0cb77cf3d6d57284b9e68bb584924cf536da60722ba1b223191
+ aed@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20261221T030000Z
+SUMMARY:ラブライブ！フェス 東京ドーム オフィシャル先
+ 行抽選 受付開始（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 1公演につき全席指定15\,000円は4枚まで、U-20割引7\,500円
+ は2枚まで。https://eplus.jp/ll15th/\n主催者の公演ページに
+ 掲載。エビ中公式で出演を確認、当該の受付日程は主
+ 催者発表のみ。\nhttps://www.lovelive-anime.jp/special/live/live_det
+ ail.php?p=15th_lovelivefest_encore\nhttps://www.shiritsuebichu.jp/media/97
+ 283/\nhttps://www.shiritsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f09f356b8056131d7b254a5544df9c265011fedadd593b03e429513ae9510
+ 428@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270112T120000Z
+SUMMARY:ラブライブ！フェス 東京ドーム オフィシャル先
+ 行抽選 入金期限（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 当選後に入金が必要な場合の期限。クレジットカード
+ 限定のアップグレード抽選は対象外。\n主催者の公演ペ
+ ージに掲載。エビ中公式で出演を確認、当該の受付日
+ 程は主催者発表のみ。\nhttps://www.lovelive-anime.jp/special/live
+ /live_detail.php?p=15th_lovelivefest_encore\nhttps://www.shiritsuebichu.jp
+ /media/97283/\nhttps://www.shiritsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-dfb61bce5df57dfe4e93af2fe5a93d9931f0269965d607091db6b2435f840
+ 680@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270109T040000Z
+SUMMARY:ラブライブ！フェス 東京ドーム オフィシャル先
+ 行抽選 当落発表予定（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 13:00予定。入金期間は1/9 13:00〜1/12 21:00。アップグレー
+ ド抽選とは別。\n主催者の公演ページに掲載。エビ中公
+ 式で出演を確認、当該の受付日程は主催者発表のみ。\n
+ https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelive
+ fest_encore\nhttps://www.shiritsuebichu.jp/media/97283/\nhttps://www.shiri
+ tsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-36ea2d47150e6a9cde7841b0c63a84d2b19f142f524682eec147921ea8d30
+ 598@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270103T145900Z
+SUMMARY:ラブライブ！フェス 東京ドーム アップグレード2
+ 次抽選 受付締切（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 最速先行で全席指定に当選・入金済みの申込者本人の
+ み。イープラスよりメール案内。カード決済のみ。S席
+ は追加15\,000円、A席は追加10\,000円。\n主催者の公演ペー
+ ジに掲載。エビ中公式で出演を確認、当該の受付日程
+ は主催者発表のみ。\nhttps://www.lovelive-anime.jp/special/live/li
+ ve_detail.php?p=15th_lovelivefest_encore\nhttps://www.shiritsuebichu.jp/me
+ dia/97283/\nhttps://www.shiritsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-4f5e4c0157a74729d1b31dc8ad68e114170aaef224891300d856e2ae33600
+ 6eb@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20261226T030000Z
+SUMMARY:ラブライブ！フェス 東京ドーム アップグレード2
+ 次抽選 受付開始（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 最速先行で全席指定に当選・入金済みの申込者本人の
+ み。イープラスよりメール案内。カード決済のみ。S席
+ は追加15\,000円、A席は追加10\,000円。\n主催者の公演ペー
+ ジに掲載。エビ中公式で出演を確認、当該の受付日程
+ は主催者発表のみ。\nhttps://www.lovelive-anime.jp/special/live/li
+ ve_detail.php?p=15th_lovelivefest_encore\nhttps://www.shiritsuebichu.jp/me
+ dia/97283/\nhttps://www.shiritsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-bf3c46e58bad894d9f7bf52caadb3dfc67b994447d7f27dd854a876d1a5cc
+ 59a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T151522Z
+CREATED:20261231T151522Z
+LAST-MODIFIED:20261231T151522Z
+SEQUENCE:0
+DTSTART:20270109T040000Z
+SUMMARY:ラブライブ！フェス 東京ドーム アップグレード2
+ 次抽選 当落発表（13時以降）（かも？）
+DESCRIPTION:2/13・14の安本彩花・仲村悠菜ゲスト出演公演。
+ 最速先行で全席指定に当選・入金済みの申込者本人の
+ み。イープラスよりメール案内。カード決済のみ。S席
+ は追加15\,000円、A席は追加10\,000円。\n主催者の公演ペー
+ ジに掲載。エビ中公式で出演を確認、当該の受付日程
+ は主催者発表のみ。\nhttps://www.lovelive-anime.jp/special/live/li
+ ve_detail.php?p=15th_lovelivefest_encore\nhttps://www.shiritsuebichu.jp/me
+ dia/97283/\nhttps://www.shiritsuebichu.jp/media/97284/
+LOCATION:イープラス
+URL:https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovel
+ ivefest_encore
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-9bb4ecd3d064e71f729568afbc2d0aa2be97dfb1f1759a57be4d9fd7e5770
  3e7@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261221T111450Z

@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2026-12-31T13:15:28Z",
-  "dataGeneratedAt": "2026-12-31T13:15:28Z",
+  "dataVersion": "official-2026-12-31T15:15:22Z",
+  "dataGeneratedAt": "2026-12-31T15:15:22Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "002bc52913255efab748211a8e93fdd165ba3c4e0eb77d261a9e4bb7db281f5e",
+  "inputSha256": "486f10b4c0f6ae49b0a95cc48d0ee51cfdf66357b1469daa80ef70361f86b403",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all.ics",
-      "count": 149,
+      "count": 157,
       "omittedUnknownDate": 0,
-      "sha256": "7ee7a1566a6dda3ca9fcac8d4ec57be8e6038086eb31abf65dea7fb5136ec0a8"
+      "sha256": "f87eda7d1a9397610d7895db022810f74f6d477b2c09cbfe15acedc6e8ebb0c1"
     },
     {
       "id": "tohokusan-live",
@@ -246,9 +246,9 @@
       "category": "media",
       "label": "いぎなり東北産 / メディア",
       "path": "calendar-feeds/tohokusan-media.ics",
-      "count": 38,
+      "count": 46,
       "omittedUnknownDate": 0,
-      "sha256": "e0febec94899e8dc173f2f5a84e870f4122ec0da46a6c8f47603fa71f22dfdb0"
+      "sha256": "730f7a4e7fa979a5816abbc33efbfe5e36f9b4c4f435698c72d263983e279d13"
     },
     {
       "id": "tohokusan-other",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all.ics",
-      "count": 257,
+      "count": 284,
       "omittedUnknownDate": 0,
-      "sha256": "b8afedc95f019766f626f818e396475d7e4aa5e66b261bc8d719b927c694d827"
+      "sha256": "394cfddd2d3a5b104ce8daf3688641dca4cf08b6dd71391dbe543d2099a93240"
     },
     {
       "id": "ebichu-live",
@@ -276,9 +276,9 @@
       "category": "live",
       "label": "私立恵比寿中学 / ライブ・イベント",
       "path": "calendar-feeds/ebichu-live.ics",
-      "count": 70,
+      "count": 72,
       "omittedUnknownDate": 0,
-      "sha256": "84e9678db52063fd7ed35c9df51ef01fb3e21b2d02933bf4cb6bd22a738cc730"
+      "sha256": "340bf931f4d3d6ebddd317237615ce26c1fa668c0c211146091d5ce0045d2eff"
     },
     {
       "id": "ebichu-benefit",
@@ -286,9 +286,9 @@
       "category": "benefit",
       "label": "私立恵比寿中学 / 特典会・応募",
       "path": "calendar-feeds/ebichu-benefit.ics",
-      "count": 87,
+      "count": 96,
       "omittedUnknownDate": 0,
-      "sha256": "023093cc7b02764a431f3a4d3b47f2ea9702188acc848aa39d80088490d61d5a"
+      "sha256": "37eff29896e8c3ab1912645c79de04a0261b60dc4a8b33c7e5d7b71112d37e11"
     },
     {
       "id": "ebichu-media",
@@ -296,9 +296,9 @@
       "category": "media",
       "label": "私立恵比寿中学 / メディア",
       "path": "calendar-feeds/ebichu-media.ics",
-      "count": 93,
+      "count": 109,
       "omittedUnknownDate": 0,
-      "sha256": "d5a04b9287acdff13b7776b7f9aa964dd495facbcff2d37903fc14512753e9dc"
+      "sha256": "b0d27c5e2c479e5c59614638f894201a475067d463a36095a85dd7916881da0c"
     },
     {
       "id": "ebichu-other",
