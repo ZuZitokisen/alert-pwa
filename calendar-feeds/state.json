@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2026-12-31T15:15:22Z",
-  "dataGeneratedAt": "2026-12-31T15:15:22Z",
-  "inputSha256": "3a88dfdef20586c41ff53243e2e321f589445907ae897a4e549c85d7e01ff226",
+  "dataVersion": "official-2026-12-31T17:14:48Z",
+  "dataGeneratedAt": "2026-12-31T17:14:48Z",
+  "inputSha256": "396075c177deb1ba803ee2a2aaecc6758f8c2caf52c85d03fadb54f8bf08a5cb",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -1066,6 +1066,142 @@
       "lastTiming": {
         "start": "2026-12-31T12:30:00+09:00",
         "end": "2026-12-31T16:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-dig-20270107\"]",
+      "uid": "public-v1-f2f21f2ca9a35828ed94378d2c7bdb538e16f020d9ed633a832e391a7d1f1d8a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-dig-20270107",
+        "category": "media",
+        "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+        "start": "2027-01-07T12:30:00+09:00",
+        "end": "2027-01-07T16:30:00+09:00",
+        "allDay": false,
+        "location": "FM福岡",
+        "publicNote": "上田理子が出演する木曜日の放送枠。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/880213",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-07T12:30:00+09:00",
+        "end": "2027-01-07T16:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-dig-20270114\"]",
+      "uid": "public-v1-7a8b123b6af9dae643ea1fe992b58c1eba53ccd2e23529a9704a0f80902c1809@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-dig-20270114",
+        "category": "media",
+        "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+        "start": "2027-01-14T12:30:00+09:00",
+        "end": "2027-01-14T16:30:00+09:00",
+        "allDay": false,
+        "location": "FM福岡",
+        "publicNote": "上田理子が出演する木曜日の放送枠。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/880213",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-14T12:30:00+09:00",
+        "end": "2027-01-14T16:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-dig-20270121\"]",
+      "uid": "public-v1-6f043077564d07a4c62b41c3ed110c73280380a8660f1ecef1b3f4de1ae8841f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-dig-20270121",
+        "category": "media",
+        "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+        "start": "2027-01-21T12:30:00+09:00",
+        "end": "2027-01-21T16:30:00+09:00",
+        "allDay": false,
+        "location": "FM福岡",
+        "publicNote": "上田理子が出演する木曜日の放送枠。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/880213",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-21T12:30:00+09:00",
+        "end": "2027-01-21T16:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-dig-20270128\"]",
+      "uid": "public-v1-86571a961ffb30c420f85d0e4affeaeb2faeac62fca24ba67a9176c9ec70e575@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-dig-20270128",
+        "category": "media",
+        "title": "上田出演「DIG!!!!!!!!FUKUOKA」",
+        "start": "2027-01-28T12:30:00+09:00",
+        "end": "2027-01-28T16:30:00+09:00",
+        "allDay": false,
+        "location": "FM福岡",
+        "publicNote": "上田理子が出演する木曜日の放送枠。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/880213",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-28T12:30:00+09:00",
+        "end": "2027-01-28T16:30:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -2595,6 +2731,142 @@
       ]
     },
     {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-mbs-yanyan-20270104\"]",
+      "uid": "public-v1-431ace68cb22bc7c10ba93b44c4c1f3c011f1622633c239a0844b7022b91584f@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-mbs-yanyan-20270104",
+        "category": "media",
+        "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
+        "start": "2027-01-05T01:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MBSラジオ",
+        "publicNote": "公式表記は1月4日25:30。希山愛のMBSラジオ・radiko放送回。土曜のRadiotalk生配信とは別。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1095110",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-05T01:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-mbs-yanyan-20270111\"]",
+      "uid": "public-v1-f659307f583ee7de5944748154499e45f92ae805adff158b0602d5d761282dfa@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-mbs-yanyan-20270111",
+        "category": "media",
+        "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
+        "start": "2027-01-12T01:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MBSラジオ",
+        "publicNote": "公式表記は1月11日25:30。希山愛のMBSラジオ・radiko放送回。土曜のRadiotalk生配信とは別。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1095110",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-12T01:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-mbs-yanyan-20270118\"]",
+      "uid": "public-v1-ca987dc3d810e80e2cb1423687be6e14d61179c099a4e0d5cd1c58cfbf47dc50@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-mbs-yanyan-20270118",
+        "category": "media",
+        "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
+        "start": "2027-01-19T01:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MBSラジオ",
+        "publicNote": "公式表記は1月18日25:30。希山愛のMBSラジオ・radiko放送回。土曜のRadiotalk生配信とは別。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1095110",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-19T01:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-mbs-yanyan-20270125\"]",
+      "uid": "public-v1-ac8514311d339654398921d04bb33cde68b1bbd5bd633e7ded54352bd7ef754a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-mbs-yanyan-20270125",
+        "category": "media",
+        "title": "希山愛出演「オレたちゴチャ・まぜっ！〜集まれヤンヤン〜」",
+        "start": "2027-01-26T01:30:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "MBSラジオ",
+        "publicNote": "公式表記は1月25日25:30。希山愛のMBSラジオ・radiko放送回。土曜のRadiotalk生配信とは別。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1095110",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-26T01:30:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
       "key": "[\"batten\",\"curated-calendar\",\"batten-miu-idolfile43-goods-close-20270131\"]",
       "uid": "public-v1-24bde7b1de32cd724583044fe071226c8859d6d9403f687d6701f93a3ffe191f@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -3248,6 +3520,176 @@
       "modified": "2026-11-30T03:20:05Z",
       "lastTiming": {
         "start": "2026-12-27T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-nack5-podcast-20270103\"]",
+      "uid": "public-v1-f1424479a97848db74ec969a273a335e237fd7379435be4196e3dc9da5b0391a@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-nack5-podcast-20270103",
+        "category": "media",
+        "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+        "start": "2027-01-03T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "NACK5 Podcast",
+        "publicNote": "春乃・柳・逢里。日曜20:00配信。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1074238",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-03T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-nack5-podcast-20270110\"]",
+      "uid": "public-v1-4be89585555e84a7beb05e67b5c53511047262f9cff1910b9e830549855ebc04@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-nack5-podcast-20270110",
+        "category": "media",
+        "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+        "start": "2027-01-10T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "NACK5 Podcast",
+        "publicNote": "春乃・柳・逢里。日曜20:00配信。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1074238",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-10T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-nack5-podcast-20270117\"]",
+      "uid": "public-v1-e8c8d27501794b2c2e454503f0d63928ed8cc438521c5b9cc49da1571963b0a1@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-nack5-podcast-20270117",
+        "category": "media",
+        "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+        "start": "2027-01-17T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "NACK5 Podcast",
+        "publicNote": "春乃・柳・逢里。日曜20:00配信。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1074238",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-17T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-nack5-podcast-20270124\"]",
+      "uid": "public-v1-1044c963db89ea9d919e1b10de2ad89654384680a5e2071dc2e32d6665042537@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-nack5-podcast-20270124",
+        "category": "media",
+        "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+        "start": "2027-01-24T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "NACK5 Podcast",
+        "publicNote": "春乃・柳・逢里。日曜20:00配信。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1074238",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-24T20:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-nack5-podcast-20270131\"]",
+      "uid": "public-v1-cf9aaf7a41637cca1fd26ff18aa61973427cc312138cda07da8a9a16f37269fe@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-nack5-podcast-20270131",
+        "category": "media",
+        "title": "NACK5 Podcast「ばってん少女隊 ばってんな私もいいよね？」（春乃・柳・逢里）",
+        "start": "2027-01-31T20:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "NACK5 Podcast",
+        "publicNote": "春乃・柳・逢里。日曜20:00配信。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1074238",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-31T20:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -4252,6 +4694,142 @@
       "lastTiming": {
         "start": "2026-12-28T23:30:00+09:00",
         "end": "2026-12-28T23:59:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-rkb-20270104\"]",
+      "uid": "public-v1-347820cbc2382fadb6d17ba5046502093bd698d9f9bef1d0bfb8a2a46a418680@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-rkb-20270104",
+        "category": "media",
+        "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
+        "start": "2027-01-04T23:30:00+09:00",
+        "end": "2027-01-04T23:59:00+09:00",
+        "allDay": false,
+        "location": "RKBラジオ",
+        "publicNote": "月曜23:30〜23:59の放送枠。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/882323",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-04T23:30:00+09:00",
+        "end": "2027-01-04T23:59:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-rkb-20270111\"]",
+      "uid": "public-v1-f08abe8f11d61b60efd3dc1744f416ddcd601841b100e62613d64aa8b4322f40@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-rkb-20270111",
+        "category": "media",
+        "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
+        "start": "2027-01-11T23:30:00+09:00",
+        "end": "2027-01-11T23:59:00+09:00",
+        "allDay": false,
+        "location": "RKBラジオ",
+        "publicNote": "月曜23:30〜23:59の放送枠。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/882323",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-11T23:30:00+09:00",
+        "end": "2027-01-11T23:59:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-rkb-20270118\"]",
+      "uid": "public-v1-44bf666e0dbf15fad00cf5604adf162bd82aa9f3891b8a4a6516bbd66e687a24@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-rkb-20270118",
+        "category": "media",
+        "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
+        "start": "2027-01-18T23:30:00+09:00",
+        "end": "2027-01-18T23:59:00+09:00",
+        "allDay": false,
+        "location": "RKBラジオ",
+        "publicNote": "月曜23:30〜23:59の放送枠。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/882323",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-18T23:30:00+09:00",
+        "end": "2027-01-18T23:59:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-media"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-rkb-20270125\"]",
+      "uid": "public-v1-047c46d087c8a95f3f7162d24321009dc21cb6065afff93548fee79130c4ded5@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-rkb-20270125",
+        "category": "media",
+        "title": "RKBラジオ「ばってん少女隊のばってんラジオたいっ！」",
+        "start": "2027-01-25T23:30:00+09:00",
+        "end": "2027-01-25T23:59:00+09:00",
+        "allDay": false,
+        "location": "RKBラジオ",
+        "publicNote": "月曜23:30〜23:59の放送枠。\nばってん少女隊公式の1月カレンダーに放送・配信日を掲載。時刻は公式の番組案内に基づく。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/882323",
+          "https://battengirls.com/vertical_calendar/2027/1"
+        ],
+        "sourceUrl": "https://battengirls.com/vertical_calendar/2027/1"
+      },
+      "sequence": 0,
+      "created": "2026-12-31T17:14:48Z",
+      "modified": "2026-12-31T17:14:48Z",
+      "lastTiming": {
+        "start": "2027-01-25T23:30:00+09:00",
+        "end": "2027-01-25T23:59:00+09:00",
         "allDay": false
       },
       "memberships": [
@@ -40948,5 +41526,5 @@
       ]
     }
   ],
-  "integritySha256": "161e64516e7d8d8455800cd23669c281a3a9d6a04608d9e2c80a3cfb3c5ca610"
+  "integritySha256": "f307bc38f5894a4f18ab684c79b961109680f7ade6e93ba079368416e3d043bc"
 }
