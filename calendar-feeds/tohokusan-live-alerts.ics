@@ -424,17 +424,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-3f66de982b684d8f8988542edda2f764db84e64c5f0aa5ee842e21811d250
  820@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T131706Z
+DTSTAMP:20261231T131528Z
 CREATED:20261219T131706Z
-LAST-MODIFIED:20261219T131706Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270111T040000Z
 SUMMARY:「ガチ健気」リリース記念フリーライブ＆特典会 
  第1部
-DESCRIPTION:イベント詳細は後日発表。\n本人側の公式発表
- で確認。\nhttps://madeintohoku.com/contents/1139286
+DESCRIPTION:初心者優先入場12:20、ミニライブ13:00、特典会13
+ :40。整理番号1〜100番は9:50集合。整理券なし・ループは
+ 11:00目安。商品・優先入場・特典券の確約なし。 https://
+ livepocket.jp/e/aw36s\nグループ公式の各会場のタイムテーブ
+ ルで確認。\nhttps://madeintohoku.com/contents/1139286\nhttps://madein
+ tohoku.com/contents/1144047
 LOCATION:もりのみやキューズモールBASE 1F BASEパーク
-URL:https://madeintohoku.com/contents/1139286
+URL:https://madeintohoku.com/contents/1144047
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -453,17 +457,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-719a3eb73ee25dcf320d63d20bc5065d6f82db0855daf444720f34e0b7dcc
  c61@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T131706Z
+DTSTAMP:20261231T131528Z
 CREATED:20261219T131706Z
-LAST-MODIFIED:20261219T131706Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270111T073000Z
 SUMMARY:「ガチ健気」リリース記念フリーライブ＆特典会 
  第2部
-DESCRIPTION:イベント詳細は後日発表。\n本人側の公式発表
- で確認。\nhttps://madeintohoku.com/contents/1139286
+DESCRIPTION:優先入場16:00、ミニライブ16:30、特典会17:10。整
+ 理番号1〜100番は9:50集合。整理券なし・ループは11:00目
+ 安。商品・優先入場・特典券の確約なし。 https://livepock
+ et.jp/e/aw36s\nグループ公式の各会場のタイムテーブルで
+ 確認。\nhttps://madeintohoku.com/contents/1139286\nhttps://madeintohoku
+ .com/contents/1144047
 LOCATION:もりのみやキューズモールBASE 1F BASEパーク
-URL:https://madeintohoku.com/contents/1139286
+URL:https://madeintohoku.com/contents/1144047
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -510,17 +518,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-b2d7057a8cd5118f0c0a754f3454bf7c996b73cbf1c5991ea39b0db093467
  144@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T131706Z
+DTSTAMP:20261231T131528Z
 CREATED:20261219T131706Z
-LAST-MODIFIED:20261219T131706Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270110T040000Z
 SUMMARY:「ガチ健気」リリース記念フリーライブ＆特典会 
  第1部
-DESCRIPTION:イベント詳細は後日発表。\n本人側の公式発表
- で確認。\nhttps://madeintohoku.com/contents/1139286
-LOCATION:ららぽーと名古屋みなとアクルス デカゴン
-URL:https://madeintohoku.com/contents/1139286
+DESCRIPTION:初心者優先入場12:20、ミニライブ13:00、特典会13
+ :40。整理番号1〜100番は9:50集合。整理券なし・ループは
+ 11:00目安。商品・優先入場・特典券の確約なし。 https://
+ livepocket.jp/e/95syc\nグループ公式の各会場のタイムテーブ
+ ルで確認。\nhttps://madeintohoku.com/contents/1139286\nhttps://madein
+ tohoku.com/contents/1144046
+LOCATION:ららぽーと名古屋みなとアクルス 屋外イベント
+ スペース デカゴン
+URL:https://madeintohoku.com/contents/1144046
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -539,17 +552,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-b83ab2d7e97e6a0992a2f1d646e8d400891ed77fe35a731497f01f4a127f7
  f3c@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261219T131706Z
+DTSTAMP:20261231T131528Z
 CREATED:20261219T131706Z
-LAST-MODIFIED:20261219T131706Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270110T073000Z
 SUMMARY:「ガチ健気」リリース記念フリーライブ＆特典会 
  第2部
-DESCRIPTION:イベント詳細は後日発表。\n本人側の公式発表
- で確認。\nhttps://madeintohoku.com/contents/1139286
-LOCATION:ららぽーと名古屋みなとアクルス デカゴン
-URL:https://madeintohoku.com/contents/1139286
+DESCRIPTION:優先入場16:00、ミニライブ16:30、特典会17:10。整
+ 理番号1〜100番は9:50集合。整理券なし・ループは11:00目
+ 安。商品・優先入場・特典券の確約なし。 https://livepock
+ et.jp/e/95syc\nグループ公式の各会場のタイムテーブルで
+ 確認。\nhttps://madeintohoku.com/contents/1139286\nhttps://madeintohoku
+ .com/contents/1144046
+LOCATION:ららぽーと名古屋みなとアクルス 屋外イベント
+ スペース デカゴン
+URL:https://madeintohoku.com/contents/1144046
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

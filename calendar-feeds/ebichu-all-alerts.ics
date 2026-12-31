@@ -1541,6 +1541,93 @@ DESCRIPTION:「FAMIEN 2026」オンライン個別サイン会 第2次抽
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-2a5334710d168ce9ce99ce6f6dcdbd22356a11ccc72ce509431d7df043a1c
+ 793@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270101T030000Z
+SUMMARY:FAMIEN 2026「サドンデス」ライブ映像公開
+DESCRIPTION:新春お正月スペシャル第1日。収録映像の公開
+ で、生公演ではありません。https://www.youtube.com/@ebichuSMEJ
+ \nグループ公式Xで三が日の各公開日、曲名、公開時刻
+ を確認。\nhttps://x.com/ebichu_staff/status/2138440044839084375
+LOCATION:私立恵比寿中学 公式YouTube
+URL:https://x.com/ebichu_staff/status/2138440044839084375
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT4H
+DESCRIPTION:FAMIEN 2026「サドンデス」ライブ映像公開
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:FAMIEN 2026「サドンデス」ライブ映像公開
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f400ac890f052b24351ea7422f820c7719ee82d026b69f847dfbd97a99456
+ 193@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270102T030000Z
+SUMMARY:FAMIEN 2026「Family Complex」ライブ映像公開
+DESCRIPTION:新春お正月スペシャル第2日。収録映像の公開
+ で、生公演ではありません。https://www.youtube.com/@ebichuSMEJ
+ \nグループ公式Xで三が日の各公開日、曲名、公開時刻
+ を確認。\nhttps://x.com/ebichu_staff/status/2138440044839084375
+LOCATION:私立恵比寿中学 公式YouTube
+URL:https://x.com/ebichu_staff/status/2138440044839084375
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT4H
+DESCRIPTION:FAMIEN 2026「Family Complex」ライブ映像公開
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:FAMIEN 2026「Family Complex」ライブ映像公開
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-6f93aaca4f482bca169f0924886c6845a0b84c3d8aacb772397907db3635c
+ 1e2@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270103T030000Z
+SUMMARY:FAMIEN 2026「新未来センセーション」ライブ映像公
+ 開
+DESCRIPTION:新春お正月スペシャル第3日。収録映像の公開
+ で、生公演ではありません。https://www.youtube.com/@ebichuSMEJ
+ \nグループ公式Xで三が日の各公開日、曲名、公開時刻
+ を確認。\nhttps://x.com/ebichu_staff/status/2138440044839084375
+LOCATION:私立恵比寿中学 公式YouTube
+URL:https://x.com/ebichu_staff/status/2138440044839084375
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT4H
+DESCRIPTION:FAMIEN 2026「新未来センセーション」ライブ映像
+ 公開
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:FAMIEN 2026「新未来センセーション」ライブ映像
+ 公開
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-3d9513924e34f2a208463ff756628e36a74d48429333ba376f21925a4a57e
  529@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261201T232049Z
@@ -3362,6 +3449,34 @@ DESCRIPTION:真山りか30歳記念ファンツアー 需要調査アンケ
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-f87a1c4af988eef00cfbd57c35908c86497981f74d4adb903314b18a5af82
+ 1fa@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20261217T110000Z
+SUMMARY:真山りかのアニメ300％
+DESCRIPTION:真山りか出演。12/23とは別の放送回。終了時刻
+ 未確認。\n私立恵比寿中学公式の個別スケジュールと12
+ 月の月別予定を照合。\nhttps://www.shiritsuebichu.jp/media/97512/
+ \nhttps://www.shiritsuebichu.jp/media/?ym=2026-12
+LOCATION:ニコニコ生放送
+URL:https://www.shiritsuebichu.jp/media/97512/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:真山りかのアニメ300％
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:真山りかのアニメ300％
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-6b6ae630814f145a838834dc63462cea04a138df533cab7f2e0e4f86c2787
  44c@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261223T031500Z
@@ -4633,16 +4748,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-97c9620cf871f3b18e77d16fc0627e936dd6f413c435ced5235ce84341ee8
  425@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261225T151500Z
+DTSTAMP:20261231T131528Z
 CREATED:20261225T151500Z
-LAST-MODIFIED:20261225T151500Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270109T163000Z
+DTEND:20270109T170000Z
 SUMMARY:私立恵比寿中学 スペシャル（9月放送分） アンコ
  ール放送（かも？）
-DESCRIPTION:2026年9月の録画番組。1/9深夜25:30。終了時刻未
- 確認。\n放送局公式の再放送案内で確認。本人公式の当
- 該再放送日程は未確認。\nhttps://www.mjtv.jp/encore2026_shosai/
+DESCRIPTION:2026年9月の録画番組。1/9深夜25:30。\n局番組表で
+ 放送枠を確認。本人側の個別告知は未確認。\nhttps://www.
+ mjtv.jp/encore2026_shosai/\nhttps://www.mjtv.jp/program_timetable/
 LOCATION:ミュージック・ジャパンTV
 URL:https://www.mjtv.jp/encore2026_shosai/
 STATUS:TENTATIVE
@@ -4749,6 +4865,26 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-4ee117899968d0f9216b18cfc77182fc7a797979ada78ce9ad7b27bd28fdb
+ 253@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270108T145900Z
+SUMMARY:私立恵比寿中学 ももいろ歌合戦 チェキ＆サイン
+ 色紙 応募締切（かも？）
+DESCRIPTION:@ABEMAをフォローし、対象投稿を引用して #もも
+ いろ歌合戦 と感想を投稿。抽選で1名。発表日は未確認
+ 。\n放送元ABEMAの公式投稿で確認。アーティスト側での
+ 個別告知は未確認。\nhttps://x.com/ABEMA/status/213853315335890555
+ 0
+LOCATION:X（ABEMA）
+URL:https://x.com/ABEMA/status/2138533153358905550
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-c13ba2a38c609754ffbcadd45f7b78198ccb09d18ea899b23a662c839bdff
  f4e@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261228T052002Z
@@ -4811,21 +4947,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-35c22b97d924f0b5500d178be79ba484afba4367dae4b53131eb934827018
  de4@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T091603Z
+DTSTAMP:20261231T131528Z
 CREATED:20261228T091603Z
-LAST-MODIFIED:20261228T091603Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20261231T003000Z
 DTEND:20261231T090000Z
 SUMMARY:第10回 ももいろ歌合戦 会場物販
-DESCRIPTION:チケット不要。9:30〜18:00、在庫限り。準備・混
- 雑により開始時刻が前後する場合あり。現金・対応キ
- ャッシュレス決済。主催公式の出演者物販一覧に掲載
- 。商品・価格の詳細は本人公式の案内待ち。\n主催公式
- の出演者物販一覧・共通販売時間で確認。\nhttps://www.mom
- oclo.net/momoiroutagassen_10/
+DESCRIPTION:場外の共通レジ。チケット不要、在庫限り。ベ
+ ルトバンド1\,700円（小久保柚乃分は完売）、ポーチ1\,50
+ 0円、ペンライト3\,700円、アクスタ3\,000円、生写真Vol.8
+ の5セット3\,000円。現金・対応カード・QR決済・電子マ
+ ネー。\n主催の物販時間と本人公式の商品案内を照合。
+ \nhttps://www.momoclo.net/momoiroutagassen_10/\nhttps://www.shiritsuebichu
+ .jp/news/16359/
 LOCATION:有明アリーナ 外物販テント
-URL:https://www.momoclo.net/momoiroutagassen_10/
+URL:https://www.shiritsuebichu.jp/news/16359/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -4842,10 +4979,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-5ea5e0a5989233240a4b4c2b66ac3db832dee3eda4f70654c80819f552414
  10c@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T052002Z
+DTSTAMP:20261231T131528Z
 CREATED:20261204T072054Z
-LAST-MODIFIED:20261228T052002Z
-SEQUENCE:1
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261231
 SUMMARY:第10回 ももいろ歌合戦（時刻未定）
 DESCRIPTION:時刻未定。終日開催という意味ではありません
@@ -4853,11 +4990,13 @@ DESCRIPTION:時刻未定。終日開催という意味ではありません
  ーン企画後、アイドルメドレーより前の白組「愛のレ
  ンタル」を披露予定。その後アイドルメドレー出演。
  個別出演時刻未発表。メドレー曲の個人別割当・順番
- は未発表。\n12/28主催公式の歌唱曲・組み分け・アイド
- ルメドレー出演者画像、放送時間を確認。出演時刻は
- 未発表。\nhttps://www.momoclo.net/momoiroutagassen_10/\nhttps://www.mo
- moclo.net/momoiroutagassen_10/images/IM_1.jpg\nhttps://www.momoclo.net/mom
- oiroutagassen_10/images/TT.jpg\nhttps://www.shiritsuebichu.jp/news/16319/
+ は未発表。 12/30発表：小久保柚乃は欠席。出演者変更
+ に伴う払い戻しなし。\n12/28主催公式の歌唱曲・組み分
+ け・アイドルメドレー出演者画像、放送時間を確認。
+ 出演時刻は未発表。\nhttps://www.momoclo.net/momoiroutagassen_10/\
+ nhttps://www.momoclo.net/momoiroutagassen_10/images/IM_1.jpg\nhttps://www.
+ momoclo.net/momoiroutagassen_10/images/TT.jpg\nhttps://www.shiritsuebichu.
+ jp/news/16319/\nhttps://www.shiritsuebichu.jp/news/16360/
 LOCATION:有明アリーナ
 URL:https://www.shiritsuebichu.jp/news/16319/
 STATUS:CONFIRMED
@@ -4955,10 +5094,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-79a656ce2383de6d2edd1c6b0b384aa13b29e2bcaa7afb6edbf1c1bf8232c
  820@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T052002Z
+DTSTAMP:20261231T131528Z
 CREATED:20261204T072054Z
-LAST-MODIFIED:20261228T052002Z
-SEQUENCE:1
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:2
 DTSTART:20261231T023000Z
 DTEND:20261231T102000Z
 SUMMARY:第10回 ももいろ歌合戦 ABEMA生放送
@@ -4967,11 +5106,13 @@ DESCRIPTION:ABEMA本編11:30〜19:20予定（12/28主催公式で終了時
  より前の白組「愛のレンタル」を披露予定。その後ア
  イドルメドレー出演。個別出演時刻未発表。現地の終
  演予定20:30と異なる。https://abema.tv/channels/abema-special/slots
- /91MzCRtoMFbnXq\n12/28主催公式の歌唱曲・組み分け・アイド
- ルメドレー出演者画像、放送時間を確認。出演時刻は
- 未発表。\nhttps://www.momoclo.net/momoiroutagassen_10/\nhttps://www.mo
- moclo.net/momoiroutagassen_10/images/IM_1.jpg\nhttps://www.momoclo.net/mom
- oiroutagassen_10/images/TT.jpg\nhttps://www.shiritsuebichu.jp/news/16319/
+ /91MzCRtoMFbnXq 12/30発表：小久保柚乃は欠席。出演者変更
+ に伴う払い戻しなし。\n12/28主催公式の歌唱曲・組み分
+ け・アイドルメドレー出演者画像、放送時間を確認。
+ 出演時刻は未発表。\nhttps://www.momoclo.net/momoiroutagassen_10/\
+ nhttps://www.momoclo.net/momoiroutagassen_10/images/IM_1.jpg\nhttps://www.
+ momoclo.net/momoiroutagassen_10/images/TT.jpg\nhttps://www.shiritsuebichu.
+ jp/news/16319/\nhttps://www.shiritsuebichu.jp/news/16360/
 LOCATION:ABEMA SPECIAL
 URL:https://www.shiritsuebichu.jp/news/16319/
 STATUS:CONFIRMED
@@ -5071,6 +5212,37 @@ LOCATION:kino cinéma新宿／池袋HUMAXシネマズ
 URL:https://www.shiritsuebichu.jp/media/?ym=2026-11
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-dff9b8fabbafd656bdebbfaa21645216d6f031fffd0a6f1b0732f63a49a8f
+ 17a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20261230T110000Z
+SUMMARY:「なかよしになろ なにしよかな」MVプレミア公開
+DESCRIPTION:12月25日の楽曲配信や応援キャンペーンとは別
+ の映像公開。https://youtu.be/dMIEAmPR23Y\nグループ公式Xでプ
+ レミア公開日時と公開報告を確認。\nhttps://x.com/ebichu_sta
+ ff/status/2138183330806071707\nhttps://x.com/ebichu_staff/status/213823030
+ 3923880324
+LOCATION:私立恵比寿中学 公式YouTube
+URL:https://x.com/ebichu_staff/status/2138183330806071707
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT12H
+DESCRIPTION:「なかよしになろ なにしよかな」MVプレミア公
+ 開
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:「なかよしになろ なにしよかな」MVプレミア公
+ 開
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-39947b0d4ea24f23f41cd19630663d8039eb7b75da1de43d8b78954b3528d
@@ -5252,6 +5424,132 @@ ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:namco TOKYOコラボカフェ・プレミアムイベント 私
  立恵比寿中学 トークショー
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-606c23ebea30fc8265385a0f77827ebf5e20eb0f08dc38243bf0ba6c1a092
+ 348@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270113T100000Z
+SUMMARY:風見和香SPクッキング 生配信
+DESCRIPTION:終了時刻未発表。ライブ観覧の申込は別受付。
+ https://natslive.jp/\nアーティスト公式の個別告知で確認。\
+ nhttps://www.shiritsuebichu.jp/news/16358/
+LOCATION:NATSLIVE
+URL:https://www.shiritsuebichu.jp/news/16358/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT11H
+DESCRIPTION:風見和香SPクッキング 生配信
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:風見和香SPクッキング 生配信
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-13ef41eb76b21ec939ea06aedbfe6fcb9346ce5847da65c92a9abe88d6d1b
+ dd7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270107
+SUMMARY:1/13 風見和香SPクッキング 観覧一般抽選受付締切
+ （時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n締切時刻・当落発表・入金期限は未確認。申込先：
+ https://fortune-cookie.natslive.jp/events/3104/lotteries/VnfSM7\nアーテ
+ ィスト公式の個別告知で確認。\nhttps://www.shiritsuebichu.jp/
+ news/16358/
+LOCATION:NATSLIVE
+URL:https://www.shiritsuebichu.jp/news/16358/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9b45b801c8d81ddb8843da370b510c9822330dc96e369eb340c42a6f2e4dc
+ 8f8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270101T060000Z
+SUMMARY:1/13 風見和香SPクッキング 観覧一般抽選受付開始
+DESCRIPTION:締切時刻・当落発表・入金期限は未確認。申込
+ 先：https://fortune-cookie.natslive.jp/events/3104/lotteries/VnfSM7\nア
+ ーティスト公式の個別告知で確認。\nhttps://www.shiritsuebic
+ hu.jp/news/16358/
+LOCATION:NATSLIVE
+URL:https://www.shiritsuebichu.jp/news/16358/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:1/13 風見和香SPクッキング 観覧一般抽選受付開
+ 始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:1/13 風見和香SPクッキング 観覧一般抽選受付開
+ 始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b241d31e4c09ba3c0b41a32a40861f5d3d136b72a8d810ff177dcca9ccb35
+ d4a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+SUMMARY:1/13 風見和香SPクッキング 観覧プラチナ会員先行
+ 受付締切（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n締切時刻・当落発表・入金期限は未確認。申込先：
+ https://cafe.natslive.jp/live_viewing\nアーティスト公式の個別
+ 告知で確認。\nhttps://www.shiritsuebichu.jp/news/16358/
+LOCATION:NATSLIVE
+URL:https://www.shiritsuebichu.jp/news/16358/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-a464f5ec148a1e74b5dd5a2db7785c0490a8e455f2b8b0d6d0006164d696e
+ 8d8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20261229T060000Z
+SUMMARY:1/13 風見和香SPクッキング 観覧プラチナ会員先行
+ 受付開始
+DESCRIPTION:締切時刻・当落発表・入金期限は未確認。申込
+ 先：https://cafe.natslive.jp/live_viewing\nアーティスト公式の
+ 個別告知で確認。\nhttps://www.shiritsuebichu.jp/news/16358/
+LOCATION:NATSLIVE
+URL:https://www.shiritsuebichu.jp/news/16358/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:1/13 風見和香SPクッキング 観覧プラチナ会員先
+ 行受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:1/13 風見和香SPクッキング 観覧プラチナ会員先
+ 行受付開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -5700,6 +5998,26 @@ ACTION:DISPLAY
 TRIGGER:-PT59M
 DESCRIPTION:桜井えま kitson me コラボアイテム受注締切
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-c06fcb3fdd537900b84d6ee9a851e0d1ff9acfb215e95120ec96fda485202
+ c3d@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261217
+SUMMARY:中山莉子掲載「S Cawaii! 2027年2月号」発売（時刻未
+ 定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\nレギュラーモデルページに中山莉子が掲載。発売時
+ 刻未発表。\n私立恵比寿中学公式の個別スケジュールと
+ 12月の月別予定を照合。\nhttps://www.shiritsuebichu.jp/media/9739
+ 0/\nhttps://www.shiritsuebichu.jp/media/?ym=2026-12
+LOCATION:
+URL:https://www.shiritsuebichu.jp/media/97390/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-1fc662f3c90c9670cdcba4c9a0f3bac86dbfaf731bed0086b9763138b2917

@@ -85,6 +85,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-c15cd08887ad98c7c7cd6c38ae148edad3676a4a528822f9519819d85341e
+ 3af@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270221T040000Z
+SUMMARY:RE-GE 1st Anniversary Live ニコ生独占生中継
+DESCRIPTION:1部13:00・2部18:00開演。終演時刻・アーカイブは
+ 未確認。視聴：https://live.nicovideo.jp/watch/lv352102666\nアー
+ ティスト公式の個別告知で確認。\nhttps://re-ge.com/news/item
+ -779/
+LOCATION:ニコニコ生放送
+URL:https://re-ge.com/news/item-779/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b0e3ec3d515fa3fb28941e77e7b68e348acaaca1d2192301c4031fd5cb80b
  672@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261116T033812Z

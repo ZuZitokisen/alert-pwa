@@ -904,10 +904,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-5ea5e0a5989233240a4b4c2b66ac3db832dee3eda4f70654c80819f552414
  10c@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T052002Z
+DTSTAMP:20261231T131528Z
 CREATED:20261204T072054Z
-LAST-MODIFIED:20261228T052002Z
-SEQUENCE:1
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261231
 SUMMARY:第10回 ももいろ歌合戦（時刻未定）
 DESCRIPTION:時刻未定。終日開催という意味ではありません
@@ -915,11 +915,13 @@ DESCRIPTION:時刻未定。終日開催という意味ではありません
  ーン企画後、アイドルメドレーより前の白組「愛のレ
  ンタル」を披露予定。その後アイドルメドレー出演。
  個別出演時刻未発表。メドレー曲の個人別割当・順番
- は未発表。\n12/28主催公式の歌唱曲・組み分け・アイド
- ルメドレー出演者画像、放送時間を確認。出演時刻は
- 未発表。\nhttps://www.momoclo.net/momoiroutagassen_10/\nhttps://www.mo
- moclo.net/momoiroutagassen_10/images/IM_1.jpg\nhttps://www.momoclo.net/mom
- oiroutagassen_10/images/TT.jpg\nhttps://www.shiritsuebichu.jp/news/16319/
+ は未発表。 12/30発表：小久保柚乃は欠席。出演者変更
+ に伴う払い戻しなし。\n12/28主催公式の歌唱曲・組み分
+ け・アイドルメドレー出演者画像、放送時間を確認。
+ 出演時刻は未発表。\nhttps://www.momoclo.net/momoiroutagassen_10/\
+ nhttps://www.momoclo.net/momoiroutagassen_10/images/IM_1.jpg\nhttps://www.
+ momoclo.net/momoiroutagassen_10/images/TT.jpg\nhttps://www.shiritsuebichu.
+ jp/news/16319/\nhttps://www.shiritsuebichu.jp/news/16360/
 LOCATION:有明アリーナ
 URL:https://www.shiritsuebichu.jp/news/16319/
 STATUS:CONFIRMED

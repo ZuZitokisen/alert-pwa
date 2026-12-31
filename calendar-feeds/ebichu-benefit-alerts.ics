@@ -1422,6 +1422,26 @@ DESCRIPTION:真山りか「まやまにあ-Level.11-」アーカイブ配
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-4ee117899968d0f9216b18cfc77182fc7a797979ada78ce9ad7b27bd28fdb
+ 253@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270108T145900Z
+SUMMARY:私立恵比寿中学 ももいろ歌合戦 チェキ＆サイン
+ 色紙 応募締切（かも？）
+DESCRIPTION:@ABEMAをフォローし、対象投稿を引用して #もも
+ いろ歌合戦 と感想を投稿。抽選で1名。発表日は未確認
+ 。\n放送元ABEMAの公式投稿で確認。アーティスト側での
+ 個別告知は未確認。\nhttps://x.com/ABEMA/status/213853315335890555
+ 0
+LOCATION:X（ABEMA）
+URL:https://x.com/ABEMA/status/2138533153358905550
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-c13ba2a38c609754ffbcadd45f7b78198ccb09d18ea899b23a662c839bdff
  f4e@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261228T052002Z
@@ -1484,21 +1504,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-35c22b97d924f0b5500d178be79ba484afba4367dae4b53131eb934827018
  de4@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T091603Z
+DTSTAMP:20261231T131528Z
 CREATED:20261228T091603Z
-LAST-MODIFIED:20261228T091603Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20261231T003000Z
 DTEND:20261231T090000Z
 SUMMARY:第10回 ももいろ歌合戦 会場物販
-DESCRIPTION:チケット不要。9:30〜18:00、在庫限り。準備・混
- 雑により開始時刻が前後する場合あり。現金・対応キ
- ャッシュレス決済。主催公式の出演者物販一覧に掲載
- 。商品・価格の詳細は本人公式の案内待ち。\n主催公式
- の出演者物販一覧・共通販売時間で確認。\nhttps://www.mom
- oclo.net/momoiroutagassen_10/
+DESCRIPTION:場外の共通レジ。チケット不要、在庫限り。ベ
+ ルトバンド1\,700円（小久保柚乃分は完売）、ポーチ1\,50
+ 0円、ペンライト3\,700円、アクスタ3\,000円、生写真Vol.8
+ の5セット3\,000円。現金・対応カード・QR決済・電子マ
+ ネー。\n主催の物販時間と本人公式の商品案内を照合。
+ \nhttps://www.momoclo.net/momoiroutagassen_10/\nhttps://www.shiritsuebichu
+ .jp/news/16359/
 LOCATION:有明アリーナ 外物販テント
-URL:https://www.momoclo.net/momoiroutagassen_10/
+URL:https://www.shiritsuebichu.jp/news/16359/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1687,6 +1708,105 @@ ACTION:DISPLAY
 TRIGGER:PT899H
 DESCRIPTION:「なかよしになろ なにしよかな」ストリーミ
  ング応援キャンペーン 応募開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-13ef41eb76b21ec939ea06aedbfe6fcb9346ce5847da65c92a9abe88d6d1b
+ dd7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270107
+SUMMARY:1/13 風見和香SPクッキング 観覧一般抽選受付締切
+ （時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n締切時刻・当落発表・入金期限は未確認。申込先：
+ https://fortune-cookie.natslive.jp/events/3104/lotteries/VnfSM7\nアーテ
+ ィスト公式の個別告知で確認。\nhttps://www.shiritsuebichu.jp/
+ news/16358/
+LOCATION:NATSLIVE
+URL:https://www.shiritsuebichu.jp/news/16358/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9b45b801c8d81ddb8843da370b510c9822330dc96e369eb340c42a6f2e4dc
+ 8f8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270101T060000Z
+SUMMARY:1/13 風見和香SPクッキング 観覧一般抽選受付開始
+DESCRIPTION:締切時刻・当落発表・入金期限は未確認。申込
+ 先：https://fortune-cookie.natslive.jp/events/3104/lotteries/VnfSM7\nア
+ ーティスト公式の個別告知で確認。\nhttps://www.shiritsuebic
+ hu.jp/news/16358/
+LOCATION:NATSLIVE
+URL:https://www.shiritsuebichu.jp/news/16358/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:1/13 風見和香SPクッキング 観覧一般抽選受付開
+ 始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:1/13 風見和香SPクッキング 観覧一般抽選受付開
+ 始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-b241d31e4c09ba3c0b41a32a40861f5d3d136b72a8d810ff177dcca9ccb35
+ d4a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+SUMMARY:1/13 風見和香SPクッキング 観覧プラチナ会員先行
+ 受付締切（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n締切時刻・当落発表・入金期限は未確認。申込先：
+ https://cafe.natslive.jp/live_viewing\nアーティスト公式の個別
+ 告知で確認。\nhttps://www.shiritsuebichu.jp/news/16358/
+LOCATION:NATSLIVE
+URL:https://www.shiritsuebichu.jp/news/16358/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-a464f5ec148a1e74b5dd5a2db7785c0490a8e455f2b8b0d6d0006164d696e
+ 8d8@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20261229T060000Z
+SUMMARY:1/13 風見和香SPクッキング 観覧プラチナ会員先行
+ 受付開始
+DESCRIPTION:締切時刻・当落発表・入金期限は未確認。申込
+ 先：https://cafe.natslive.jp/live_viewing\nアーティスト公式の
+ 個別告知で確認。\nhttps://www.shiritsuebichu.jp/news/16358/
+LOCATION:NATSLIVE
+URL:https://www.shiritsuebichu.jp/news/16358/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:1/13 風見和香SPクッキング 観覧プラチナ会員先
+ 行受付開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:1/13 風見和香SPクッキング 観覧プラチナ会員先
+ 行受付開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

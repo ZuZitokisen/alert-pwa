@@ -428,6 +428,61 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-2a5334710d168ce9ce99ce6f6dcdbd22356a11ccc72ce509431d7df043a1c
+ 793@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270101T030000Z
+SUMMARY:FAMIEN 2026「サドンデス」ライブ映像公開
+DESCRIPTION:新春お正月スペシャル第1日。収録映像の公開
+ で、生公演ではありません。https://www.youtube.com/@ebichuSMEJ
+ \nグループ公式Xで三が日の各公開日、曲名、公開時刻
+ を確認。\nhttps://x.com/ebichu_staff/status/2138440044839084375
+LOCATION:私立恵比寿中学 公式YouTube
+URL:https://x.com/ebichu_staff/status/2138440044839084375
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f400ac890f052b24351ea7422f820c7719ee82d026b69f847dfbd97a99456
+ 193@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270102T030000Z
+SUMMARY:FAMIEN 2026「Family Complex」ライブ映像公開
+DESCRIPTION:新春お正月スペシャル第2日。収録映像の公開
+ で、生公演ではありません。https://www.youtube.com/@ebichuSMEJ
+ \nグループ公式Xで三が日の各公開日、曲名、公開時刻
+ を確認。\nhttps://x.com/ebichu_staff/status/2138440044839084375
+LOCATION:私立恵比寿中学 公式YouTube
+URL:https://x.com/ebichu_staff/status/2138440044839084375
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-6f93aaca4f482bca169f0924886c6845a0b84c3d8aacb772397907db3635c
+ 1e2@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270103T030000Z
+SUMMARY:FAMIEN 2026「新未来センセーション」ライブ映像公
+ 開
+DESCRIPTION:新春お正月スペシャル第3日。収録映像の公開
+ で、生公演ではありません。https://www.youtube.com/@ebichuSMEJ
+ \nグループ公式Xで三が日の各公開日、曲名、公開時刻
+ を確認。\nhttps://x.com/ebichu_staff/status/2138440044839084375
+LOCATION:私立恵比寿中学 公式YouTube
+URL:https://x.com/ebichu_staff/status/2138440044839084375
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b71672a4a8f683820ba044e2cb017e7a0368e076d70bd98311eefe210ca52
  aac@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T151602Z
@@ -862,6 +917,24 @@ DESCRIPTION:12/18更新：この日本語吹替版の放送は中止。TOKY
 LOCATION:TOKYO MX
 URL:https://www.shiritsuebichu.jp/news/16222/
 STATUS:CANCELLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f87a1c4af988eef00cfbd57c35908c86497981f74d4adb903314b18a5af82
+ 1fa@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20261217T110000Z
+SUMMARY:真山りかのアニメ300％
+DESCRIPTION:真山りか出演。12/23とは別の放送回。終了時刻
+ 未確認。\n私立恵比寿中学公式の個別スケジュールと12
+ 月の月別予定を照合。\nhttps://www.shiritsuebichu.jp/media/97512/
+ \nhttps://www.shiritsuebichu.jp/media/?ym=2026-12
+LOCATION:ニコニコ生放送
+URL:https://www.shiritsuebichu.jp/media/97512/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1305,16 +1378,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-97c9620cf871f3b18e77d16fc0627e936dd6f413c435ced5235ce84341ee8
  425@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261225T151500Z
+DTSTAMP:20261231T131528Z
 CREATED:20261225T151500Z
-LAST-MODIFIED:20261225T151500Z
-SEQUENCE:0
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:1
 DTSTART:20270109T163000Z
+DTEND:20270109T170000Z
 SUMMARY:私立恵比寿中学 スペシャル（9月放送分） アンコ
  ール放送（かも？）
-DESCRIPTION:2026年9月の録画番組。1/9深夜25:30。終了時刻未
- 確認。\n放送局公式の再放送案内で確認。本人公式の当
- 該再放送日程は未確認。\nhttps://www.mjtv.jp/encore2026_shosai/
+DESCRIPTION:2026年9月の録画番組。1/9深夜25:30。\n局番組表で
+ 放送枠を確認。本人側の個別告知は未確認。\nhttps://www.
+ mjtv.jp/encore2026_shosai/\nhttps://www.mjtv.jp/program_timetable/
 LOCATION:ミュージック・ジャパンTV
 URL:https://www.mjtv.jp/encore2026_shosai/
 STATUS:TENTATIVE
@@ -1423,10 +1497,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-79a656ce2383de6d2edd1c6b0b384aa13b29e2bcaa7afb6edbf1c1bf8232c
  820@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T052002Z
+DTSTAMP:20261231T131528Z
 CREATED:20261204T072054Z
-LAST-MODIFIED:20261228T052002Z
-SEQUENCE:1
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:2
 DTSTART:20261231T023000Z
 DTEND:20261231T102000Z
 SUMMARY:第10回 ももいろ歌合戦 ABEMA生放送
@@ -1435,11 +1509,13 @@ DESCRIPTION:ABEMA本編11:30〜19:20予定（12/28主催公式で終了時
  より前の白組「愛のレンタル」を披露予定。その後ア
  イドルメドレー出演。個別出演時刻未発表。現地の終
  演予定20:30と異なる。https://abema.tv/channels/abema-special/slots
- /91MzCRtoMFbnXq\n12/28主催公式の歌唱曲・組み分け・アイド
- ルメドレー出演者画像、放送時間を確認。出演時刻は
- 未発表。\nhttps://www.momoclo.net/momoiroutagassen_10/\nhttps://www.mo
- moclo.net/momoiroutagassen_10/images/IM_1.jpg\nhttps://www.momoclo.net/mom
- oiroutagassen_10/images/TT.jpg\nhttps://www.shiritsuebichu.jp/news/16319/
+ /91MzCRtoMFbnXq 12/30発表：小久保柚乃は欠席。出演者変更
+ に伴う払い戻しなし。\n12/28主催公式の歌唱曲・組み分
+ け・アイドルメドレー出演者画像、放送時間を確認。
+ 出演時刻は未発表。\nhttps://www.momoclo.net/momoiroutagassen_10/\
+ nhttps://www.momoclo.net/momoiroutagassen_10/images/IM_1.jpg\nhttps://www.
+ momoclo.net/momoiroutagassen_10/images/TT.jpg\nhttps://www.shiritsuebichu.
+ jp/news/16319/\nhttps://www.shiritsuebichu.jp/news/16360/
 LOCATION:ABEMA SPECIAL
 URL:https://www.shiritsuebichu.jp/news/16319/
 STATUS:CONFIRMED
@@ -1459,6 +1535,42 @@ DESCRIPTION:番組内のイマドキに出演。終了時刻は未発表。
  確認。\nhttps://www.shiritsuebichu.jp/media/97511/
 LOCATION:フジテレビ
 URL:https://www.shiritsuebichu.jp/media/97511/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-dff9b8fabbafd656bdebbfaa21645216d6f031fffd0a6f1b0732f63a49a8f
+ 17a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20261230T110000Z
+SUMMARY:「なかよしになろ なにしよかな」MVプレミア公開
+DESCRIPTION:12月25日の楽曲配信や応援キャンペーンとは別
+ の映像公開。https://youtu.be/dMIEAmPR23Y\nグループ公式Xでプ
+ レミア公開日時と公開報告を確認。\nhttps://x.com/ebichu_sta
+ ff/status/2138183330806071707\nhttps://x.com/ebichu_staff/status/213823030
+ 3923880324
+LOCATION:私立恵比寿中学 公式YouTube
+URL:https://x.com/ebichu_staff/status/2138183330806071707
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-606c23ebea30fc8265385a0f77827ebf5e20eb0f08dc38243bf0ba6c1a092
+ 348@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20261231T131528Z
+CREATED:20261231T131528Z
+LAST-MODIFIED:20261231T131528Z
+SEQUENCE:0
+DTSTART:20270113T100000Z
+SUMMARY:風見和香SPクッキング 生配信
+DESCRIPTION:終了時刻未発表。ライブ観覧の申込は別受付。
+ https://natslive.jp/\nアーティスト公式の個別告知で確認。\
+ nhttps://www.shiritsuebichu.jp/news/16358/
+LOCATION:NATSLIVE
+URL:https://www.shiritsuebichu.jp/news/16358/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
