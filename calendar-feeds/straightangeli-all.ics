@@ -521,6 +521,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-4f131876c0aafe6bd4cdfce8da0b4cf8b0688b04e74c586a008c77a9a1e2f
+ c9b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T031855Z
+CREATED:20270101T031855Z
+LAST-MODIFIED:20270101T031855Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+SUMMARY:「初恋のディストーション」デジタルシングル配
+ 信リリース（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\nTVアニメ「黒岩メダカに私の可愛いが通じない Season
+ 2」のエンディングテーマ。楽曲の配信開始時刻は未発
+ 表。\nアーティスト公式の個別告知で確認。\nhttps://strai
+ ght-angeli.com/news/item-1429/
+LOCATION:
+URL:https://straight-angeli.com/news/item-1429/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b6f07de538ca39cfc8635007275c8d3f13e8adc2ee9a76c94f2de421d7594
  54f@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261118T072647Z
