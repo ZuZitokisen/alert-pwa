@@ -2243,6 +2243,84 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-d491500224f2c6fc1a5ace8309e064c12505d4c26d81337838a76ba7ed024
+ 709@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T031855Z
+CREATED:20270101T031855Z
+LAST-MODIFIED:20270101T031855Z
+SEQUENCE:0
+DTSTART:20270101T010000Z
+DTEND:20270103T145900Z
+SUMMARY:デジタル年賀状 配布期間
+DESCRIPTION:1/3 23:59まで、公式サイトのトップページで誰で
+ も受け取り可能。直筆サイン入り年賀状の会員抽選と
+ は別。\nアーティスト公式の個別告知で確認。\nhttps://ba
+ ttengirls.com/contents/1135383
+LOCATION:ばってん少女隊公式サイト
+URL:https://battengirls.com/contents/1135383
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-49a016cf6d62a40b71c1d40328199d929c82213518030033c96c5b6665c6c
+ 2e4@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T031855Z
+CREATED:20270101T031855Z
+LAST-MODIFIED:20270101T031855Z
+SEQUENCE:0
+DTSTART:20270103T150000Z
+SUMMARY:直筆サイン入り年賀状 登録住所・推しメンの基準
+ 時刻
+DESCRIPTION:1/4 0:00時点の登録住所・推しメンに基づいて発
+ 送。B賞で箱推しの場合はランダム。シリアルの発行は1
+ /3 23:59まで。当選番号の発表時刻ではありません。\nア
+ ーティスト公式の個別告知で確認。\nhttps://battengirls.com/
+ contents/1135383
+LOCATION:秘密基地X
+URL:https://battengirls.com/contents/1135383
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-2b608b9c86d1e7ff8dd1b9a89220eed13bd9e36953c3382f102a0eea525ad
+ 411@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T031855Z
+CREATED:20270101T031855Z
+LAST-MODIFIED:20270101T031855Z
+SEQUENCE:0
+DTSTART:20270103T145900Z
+SUMMARY:直筆サイン入り年賀状 抽選シリアル発行締切
+DESCRIPTION:秘密基地X会員限定。期間中の入会も対象。全
+ 員のサイン入り1名、推しメンのサイン入り16名。先着
+ 順ではなく、当選番号の発表日は未定。発行済みの番
+ 号はマイページで確認可能。一般向けのデジタル年賀
+ 状配布も同時に終了。\nアーティスト公式の個別告知で
+ 確認。\nhttps://battengirls.com/contents/1135383
+LOCATION:秘密基地X
+URL:https://battengirls.com/contents/1135383
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-5cce45c82041dd93223b3428fe195dea60f3b959b4899e4e46b08ee820bf5
+ 5b1@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T031855Z
+CREATED:20270101T031855Z
+LAST-MODIFIED:20270101T031855Z
+SEQUENCE:0
+DTSTART:20270101T010000Z
+SUMMARY:直筆サイン入り年賀状 抽選シリアル発行開始
+DESCRIPTION:1/3 23:59まで。秘密基地X会員限定。期間中の入
+ 会も対象。全員のサイン入り1名、推しメンのサイン入
+ り16名。先着順ではなく、当選番号の発表日は未定。\n
+ アーティスト公式の個別告知で確認。\nhttps://battengirls.c
+ om/contents/1135383
+LOCATION:秘密基地X
+URL:https://battengirls.com/contents/1135383
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-5a05b8dba1fbf8e3e764e45b7c564dd10dfb45847287cc5a6161f10f3e399
  92b@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261228T112201Z

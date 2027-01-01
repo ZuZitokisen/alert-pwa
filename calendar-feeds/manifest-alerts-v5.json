@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2027-01-01T01:13:46Z",
-  "dataGeneratedAt": "2027-01-01T01:13:46Z",
+  "dataVersion": "official-2027-01-01T03:18:55Z",
+  "dataGeneratedAt": "2027-01-01T03:18:55Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "26be466d75996f54524545cdcc93593442dd9ca2892ee2a516768cccb4a78f85",
+  "inputSha256": "c30cdfb07e607a34ecb2d43ddf3152f78d8b3589cc3a00bb79321ac9510200d4",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -18,7 +18,7 @@
       "path": "calendar-feeds/tokisen-all-alerts.ics",
       "count": 386,
       "omittedUnknownDate": 10,
-      "sha256": "756ded5d6663e5b78d7cf0346ac16f63fdaee4937e2b4b04a58b0d6ca3fa0039"
+      "sha256": "caaf6d0bf5251d56983303e29460e94b1de3992807aa79153572654d74e745dc"
     },
     {
       "id": "tokisen-live",
@@ -48,7 +48,7 @@
       "path": "calendar-feeds/tokisen-media-alerts.ics",
       "count": 151,
       "omittedUnknownDate": 2,
-      "sha256": "20392a370d51dc4cd5d240061b2fc1a9573877cc1437a8c3c21d16a448565619"
+      "sha256": "3537d3baeb44ce2da66bc4c601085241e0c0d2ff4add829fd63e9c881f6e4a57"
     },
     {
       "id": "tokisen-other",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all-alerts.ics",
-      "count": 67,
+      "count": 68,
       "omittedUnknownDate": 0,
-      "sha256": "c84f242b589a59ab66bf2b7e07513ddb41d89ba44f2cf8fc79c7156d0a266cd0"
+      "sha256": "2e13ff8c41fbacea7cc552c5ba35d36c40364e3a208c47bcb6c641379b66ea91"
     },
     {
       "id": "straightangeli-live",
@@ -146,9 +146,9 @@
       "category": "media",
       "label": "Straight Angeli / メディア",
       "path": "calendar-feeds/straightangeli-media-alerts.ics",
-      "count": 30,
+      "count": 31,
       "omittedUnknownDate": 0,
-      "sha256": "42b18ae63ddb1f2cf2e18cfd903d6932c1afbbb3c0013de3cd4ca715ab735e13"
+      "sha256": "9c0dfca61b19cdad672f8e4a70307d1a957ef1618db8150b062f8212fced833a"
     },
     {
       "id": "straightangeli-other",
@@ -168,7 +168,7 @@
       "path": "calendar-feeds/oneloveoneheart-all-alerts.ics",
       "count": 86,
       "omittedUnknownDate": 0,
-      "sha256": "23d3f694ef14d352d026237fb835c97b8255f80a7e288a7dd78a9f4f9e4091c7"
+      "sha256": "fd9b78cc5b58014ca1bec3d3dab635952ae7484cfd89f29a29de42c2f86f96ca"
     },
     {
       "id": "oneloveoneheart-live",
@@ -198,7 +198,7 @@
       "path": "calendar-feeds/oneloveoneheart-media-alerts.ics",
       "count": 27,
       "omittedUnknownDate": 0,
-      "sha256": "22faf7d07c12519597aac7ed8057ef371599284eefcaa7ab8d68ef5573a63bb5"
+      "sha256": "9cbf972b0736c6acd4876e6640ada558588f9421047df46ea049ad75e81d0bca"
     },
     {
       "id": "oneloveoneheart-other",
@@ -216,9 +216,9 @@
       "category": "all",
       "label": "いぎなり東北産 / 全予定",
       "path": "calendar-feeds/tohokusan-all-alerts.ics",
-      "count": 157,
+      "count": 160,
       "omittedUnknownDate": 0,
-      "sha256": "c06ab25fd06ecec6e171f7b8fceb1f929eb465ca245b1d7a320a88a3dc77bf5a"
+      "sha256": "acee3dd7af4f1bdf078b8bc1152c1d8b3be5d249a4c52ff816a8a74c4195e08e"
     },
     {
       "id": "tohokusan-live",
@@ -236,9 +236,9 @@
       "category": "benefit",
       "label": "いぎなり東北産 / 特典会・応募",
       "path": "calendar-feeds/tohokusan-benefit-alerts.ics",
-      "count": 58,
+      "count": 61,
       "omittedUnknownDate": 0,
-      "sha256": "2e7c34c55575273c37616bf297911e99898d2b2e62493f0e6eb25c4156e5f437"
+      "sha256": "18808841a561e9f572124d4c8b9eaaa4088902a2bd5b9c06ef5a7829481a3a7b"
     },
     {
       "id": "tohokusan-media",

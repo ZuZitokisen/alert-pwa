@@ -482,18 +482,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-e3a1b12f5da72e18dd1ed0efdec07e5eb79707eabd837e133ed41fe02a3e9
  df9@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261222T091500Z
+DTSTAMP:20270101T031855Z
 CREATED:20261222T091500Z
-LAST-MODIFIED:20261222T091500Z
-SEQUENCE:0
+LAST-MODIFIED:20270101T031855Z
+SEQUENCE:1
 DTSTART:20270110T060000Z
+DTEND:20270110T103000Z
 SUMMARY:LIVE SDD 2027 radiko音声生配信（かも？）
-DESCRIPTION:全国無料・登録不要、タイムフリー対象外。ラ
- イブ本編は16:00開演、音声配信は15:00からライブ終了ま
- で。個別出番・終了時刻は未発表。聴取：https://radiko.jp
- /r_seasons/10034408\n配信元radiko公式で出演者を確認。アー
- ティスト個別の配信告知は未確認。\nhttps://prtimes.com/main
- /html/rd/p/000000163.000007490.html
+DESCRIPTION:音声配信は15:00〜19:30予定、ライブ本編は16:00開
+ 演。19:30は配信の終了予定で、公演の終演確定時刻では
+ ありません。個別の出番は未発表。全国無料・登録不
+ 要、タイムフリー対象外。聴取：https://radiko.jp/r_seasons/1
+ 0034408\n配信元radikoの告知で1/10の予定時間と出演者を確
+ 認。実際の終了時刻は変更の可能性あり。\nhttps://prtimes
+ .com/main/html/rd/p/000000163.000007490.html\nhttps://radiko.jp/mobile/eve
+ nts/14431837
 LOCATION:radikoオリジナルチャンネル
 URL:https://prtimes.com/main/html/rd/p/000000163.000007490.html
 STATUS:TENTATIVE

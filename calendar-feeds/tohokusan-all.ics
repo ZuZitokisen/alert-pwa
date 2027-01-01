@@ -2406,6 +2406,65 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-fcca7b2d0ec6dc7eeb4da0220b418bac0efa99238cdcd7d0e39e08e0fd3ad
+ 06f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T031855Z
+CREATED:20270101T031855Z
+LAST-MODIFIED:20270101T031855Z
+SEQUENCE:0
+DTSTART:20270109T145900Z
+SUMMARY:直筆新年レター 抽選応募締切・登録住所の基準時
+ 刻
+DESCRIPTION:1/9 23:59時点の登録住所を使用。同時刻に日替わ
+ りレターの公開も終了。FC会員が対象。公式案内のアン
+ ケートから1人1回。期間中の入会も対象。直筆のソロレ
+ ターを計9名にプレゼント。当選発表は発送をもって代
+ 替。発送日は未発表。\nアーティスト公式の個別告知で
+ 確認。\nhttps://madeintohoku.com/contents/1143400
+LOCATION:いぎなり東北ファン倶楽部
+URL:https://madeintohoku.com/contents/1143400
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ce3d1999c2ae427847e1cf49d9ba100432c0101a3a9883f550d84c9cc7026
+ 46f@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T031855Z
+CREATED:20270101T031855Z
+LAST-MODIFIED:20270101T031855Z
+SEQUENCE:0
+DTSTART:20270101T030000Z
+SUMMARY:直筆新年レター プレゼント抽選応募開始
+DESCRIPTION:FC会員が対象。公式案内のアンケートから1人1
+ 回。期間中の入会も対象。直筆のソロレターを計9名に
+ プレゼント。当選発表は発送をもって代替。発送日は
+ 未発表。締切は1/9 23:59。\nアーティスト公式の個別告知
+ で確認。\nhttps://madeintohoku.com/contents/1143400
+LOCATION:いぎなり東北ファン倶楽部
+URL:https://madeintohoku.com/contents/1143400
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-7c50459b2629d9fa66c9f652cd9474165ab1ccbbeec78e85536fb3875c0d8
+ e9c@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T031855Z
+CREATED:20270101T031855Z
+LAST-MODIFIED:20270101T031855Z
+SEQUENCE:0
+DTSTART:20270101T030000Z
+DTEND:20270109T145900Z
+SUMMARY:FC限定「2027年新年レター」日替わり公開
+DESCRIPTION:会員ログイン後にトップページで表示。毎日正
+ 午に画像が替わり、過去分は閲覧不可。最終日は1/9 23:5
+ 9まで。\nアーティスト公式の個別告知で確認。\nhttps://m
+ adeintohoku.com/contents/1143400
+LOCATION:いぎなり東北産公式サイト
+URL:https://madeintohoku.com/contents/1143400
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-ba7b06149c32ef23e84ade000aab777c884efed16a0bb9de267e5e3981283
  313@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261221T040347Z
