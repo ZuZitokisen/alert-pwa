@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2026-12-31T23:18:17Z",
-  "dataGeneratedAt": "2026-12-31T23:18:17Z",
-  "inputSha256": "91dd770f84b2164f0928bbceb61bf77a0430a5b5a14d335fc7f71a7d8185a5a7",
+  "dataVersion": "official-2027-01-01T01:13:46Z",
+  "dataGeneratedAt": "2027-01-01T01:13:46Z",
+  "inputSha256": "85aa5ee20df8f11d07d27f7bd93bec92a3a8c0aaeb8db2a9c5a6fc2cd48c6700",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -5388,6 +5388,40 @@
       "memberships": [
         "batten-all",
         "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"ebichu\",\"curated-calendar\",\"ebichu-abs-housoubu-20270101\"]",
+      "uid": "public-v1-ff6db2525e933882bef5dff4f5a665c84293754b67900f2214d3322f162e0291@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "ebichu",
+        "source": "curated-calendar",
+        "id": "ebichu-abs-housoubu-20270101",
+        "category": "media",
+        "title": "ABSラジオ「私立恵比寿中学 放送部」",
+        "start": "2027-01-01T23:00:00+09:00",
+        "end": "2027-01-01T23:30:00+09:00",
+        "allDay": false,
+        "location": "ABSラジオ（秋田）",
+        "publicNote": "秋田放送では1/1（金）23:00〜23:30。文化放送とは別の放送枠。\nradikoのABSラジオ個別番組情報と当日の番組表で確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://radiko.jp/index/ABS/",
+          "https://radiko.jp/mobile/events/14404000"
+        ],
+        "sourceUrl": "https://radiko.jp/mobile/events/14404000"
+      },
+      "sequence": 0,
+      "created": "2027-01-01T01:13:46Z",
+      "modified": "2027-01-01T01:13:46Z",
+      "lastTiming": {
+        "start": "2027-01-01T23:00:00+09:00",
+        "end": "2027-01-01T23:30:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "ebichu-all",
+        "ebichu-media"
       ]
     },
     {
@@ -40344,6 +40378,40 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-style-20270103\"]",
+      "uid": "public-v1-50e811120c383691d1abe5069371355aa44b8657a7e7eda3caa0db85354891b7@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-style-20270103",
+        "category": "media",
+        "title": "ニッポン放送「超ときめき♡STYLE」",
+        "start": "2027-01-04T00:30:00+09:00",
+        "end": "2027-01-04T00:50:00+09:00",
+        "allDay": false,
+        "location": "ニッポン放送",
+        "publicNote": "番組表の表記は1/3（日）深夜24:30〜24:50。担当メンバーとゲストは番組表に記載なし。\nニッポン放送の1月3日番組表とradikoの個別番組情報で確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://radiko.jp/mobile/events/14409427",
+          "https://www.1242.com/timetable/?target_date=20270103"
+        ],
+        "sourceUrl": "https://www.1242.com/timetable/?target_date=20270103"
+      },
+      "sequence": 0,
+      "created": "2027-01-01T01:13:46Z",
+      "modified": "2027-01-01T01:13:46Z",
+      "lastTiming": {
+        "start": "2027-01-04T00:30:00+09:00",
+        "end": "2027-01-04T00:50:00+09:00",
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-media"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-suda-aki-birthday-archive-close-20261228\"]",
       "uid": "public-v1-45dc9ed930c0bb387572155b37b5382c8f6511ea56b5ac21652053dbd46854b4@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -41595,5 +41663,5 @@
       ]
     }
   ],
-  "integritySha256": "1f283c812c2c3907dee1244d4e10b8cbf282735088b8d232c4741b97d5e6d3e3"
+  "integritySha256": "6fe07148999f1f5585fbc3d564e6ed75b58a5d46165804ee799db1ee12d51103"
 }

@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2026-12-31T23:18:17Z",
-  "dataGeneratedAt": "2026-12-31T23:18:17Z",
+  "dataVersion": "official-2027-01-01T01:13:46Z",
+  "dataGeneratedAt": "2027-01-01T01:13:46Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "fa4645943ac315e6077b6f48777847b83820335303524e6cc73edb1fa9e8ae3a",
+  "inputSha256": "26be466d75996f54524545cdcc93593442dd9ca2892ee2a516768cccb4a78f85",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 385,
+      "count": 386,
       "omittedUnknownDate": 10,
-      "sha256": "22e8faa1218abfb0b396359b7977f2d829bd30f3d6db4ae994bf26396396efbd"
+      "sha256": "756ded5d6663e5b78d7cf0346ac16f63fdaee4937e2b4b04a58b0d6ca3fa0039"
     },
     {
       "id": "tokisen-live",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media-alerts.ics",
-      "count": 150,
+      "count": 151,
       "omittedUnknownDate": 2,
-      "sha256": "e30637e184185f743a9aacf8e4b466d604c823b16c5a2383a8b0b631221e8ea7"
+      "sha256": "20392a370d51dc4cd5d240061b2fc1a9573877cc1437a8c3c21d16a448565619"
     },
     {
       "id": "tokisen-other",
@@ -266,9 +266,9 @@
       "category": "all",
       "label": "私立恵比寿中学 / 全予定",
       "path": "calendar-feeds/ebichu-all-alerts.ics",
-      "count": 285,
+      "count": 286,
       "omittedUnknownDate": 0,
-      "sha256": "22f6d50619e0dea540ca3bdaafa72187092aefe8ab0df83cec60a7d818da2800"
+      "sha256": "a6b21336bd943a1113697d691c284fe1b707c30830154aeb0c5260d55d1e7e0d"
     },
     {
       "id": "ebichu-live",
@@ -296,9 +296,9 @@
       "category": "media",
       "label": "私立恵比寿中学 / メディア",
       "path": "calendar-feeds/ebichu-media-alerts.ics",
-      "count": 110,
+      "count": 111,
       "omittedUnknownDate": 0,
-      "sha256": "655f9da98682c0d553210244769c27afae2b63f006f955228040daf26a39dc0b"
+      "sha256": "b17113690e11d1dcc2c009df86eb84ff9424f674922cf636540e383a67a51c13"
     },
     {
       "id": "ebichu-other",
