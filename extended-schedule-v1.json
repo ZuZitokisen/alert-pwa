@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T19:16:02Z",
+  "generatedAt": "2027-01-01T05:13:50Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -7554,6 +7554,32 @@
       "note": "3/7公演。主催者発表の先着販売。税込3,000円、1人4枚まで。残席未確認。後日予定のアップグレード抽選とは別。https://2027.agestock.jp/ https://w.pia.jp/t/agestock2027/",
       "sourceUrl": "https://monaki.jp/news/detail/101138",
       "checkedAt": "2026-12-31T17:14:48Z"
+    },
+    {
+      "id": "akb48-17ken-100-101-archive-20270101",
+      "artistId": "akb48",
+      "title": "AKB48グループ映像倉庫「AKB48 17研究所！」#100・#101 配信開始",
+      "start": "2027-01-01",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48グループ映像倉庫",
+      "note": "第100回は思い出トーク、第101回はラジオDJに挑戦。配信開始時刻は記載なし。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506601788",
+      "checkedAt": "2027-01-01T05:13:50Z"
+    },
+    {
+      "id": "akb48-spring-2026-bonus-videos-20270101",
+      "artistId": "akb48",
+      "title": "AKB48 春コンサート2026 特典映像6本 配信開始",
+      "start": "2027-01-01",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48グループ映像倉庫",
+      "note": "「私たちだけじゃダメですか？」の初回限定盤特典映像。コンサート本編とは別。配信開始時刻は記載なし。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506601788",
+      "checkedAt": "2027-01-01T05:13:50Z"
     }
   ]
 }
