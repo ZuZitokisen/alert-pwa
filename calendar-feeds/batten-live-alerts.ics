@@ -507,20 +507,97 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-55b1ef935731c28bf33de08252534c7963ab38db8b14830fe1a65f0e2f5da
  b01@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261122T011755Z
+DTSTAMP:20270101T071801Z
 CREATED:20261122T011755Z
-LAST-MODIFIED:20261122T011755Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270221
-SUMMARY:GREATEST EVER SHOW アフターイベント（時刻未定）
-DESCRIPTION:時刻未定。終日開催という意味ではありません
- 。\n都内開催。会場名と開始時刻は後日発表。\nばって
- ん少女隊公式の個別告知で開催日を確認。\nhttps://batteng
- irls.com/contents/1128077
-LOCATION:
+LAST-MODIFIED:20270101T071801Z
+SEQUENCE:1
+DTSTART:20270221T040000Z
+SUMMARY:第1部「GREATEST EVER SHOW」アフターイベント（仮）
+DESCRIPTION:12:30開場。ライブ披露なし。全席指定6\,800円、U
+ -22指定3\,500円。お土産付き、別途ドリンク代。U-22は公
+ 演当日22歳まで、年齢確認書類が必要。電子チケット、
+ 1人2枚まで。同行者分は入場前に分配が必要。\nばって
+ ん少女隊公式の1/1更新とチケット案内で会場、各部の
+ 開場・開演、FC受付期間を確認。\nhttps://battengirls.com/cont
+ ents/1128077\nhttps://battengirls.com/contents/654889
+LOCATION:SHIBUYA PLEASURE PLEASURE（東京）
 URL:https://battengirls.com/contents/1128077
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:第1部「GREATEST EVER SHOW」アフターイベント（仮
+ ）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第1部「GREATEST EVER SHOW」アフターイベント（仮
+ ）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-596790bb4efe4372af633b145b881dd05401293f573a5d90049ff84977c68
+ 09e@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T071801Z
+CREATED:20270101T071801Z
+LAST-MODIFIED:20270101T071801Z
+SEQUENCE:0
+DTSTART:20270221T090000Z
+SUMMARY:第2部 FC「秘密基地X」イベント（仮）
+DESCRIPTION:17:30開場。企画とミニライブ。FC会員限定、1会
+ 員1枚まで。電子チケット。全席指定6\,800円、U-22指定3\,
+ 500円。お土産付き、別途ドリンク代。U-22は公演当日22
+ 歳まで、年齢確認書類が必要。\nばってん少女隊公式の
+ 1/1更新とチケット案内で会場、各部の開場・開演、FC受
+ 付期間を確認。\nhttps://battengirls.com/contents/1128077\nhttps://b
+ attengirls.com/contents/654889
+LOCATION:SHIBUYA PLEASURE PLEASURE（東京）
+URL:https://battengirls.com/contents/1128077
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10H
+DESCRIPTION:第2部 FC「秘密基地X」イベント（仮）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第2部 FC「秘密基地X」イベント（仮）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-0c33435c82a3dfd3ce2029ca6a1fa15ece11af20e85f6f0043afd468c4ba8
+ 87b@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T071801Z
+CREATED:20270101T071801Z
+LAST-MODIFIED:20270101T071801Z
+SEQUENCE:0
+DTSTART:20270221T120000Z
+SUMMARY:第3部 姉メンバートークショー（仮）
+DESCRIPTION:20:30開場。出演は希山愛・上田理子・春乃きい
+ な。ライブ披露なし。全席指定3\,500円、別途ドリンク
+ 代。電子チケット、1人2枚まで。同行者分は入場前に分
+ 配が必要。\nばってん少女隊公式の1/1更新とチケット案
+ 内で会場、各部の開場・開演、FC受付期間を確認。\nhttp
+ s://battengirls.com/contents/1128077\nhttps://battengirls.com/contents/654
+ 889
+LOCATION:SHIBUYA PLEASURE PLEASURE（東京）
+URL:https://battengirls.com/contents/1128077
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:第3部 姉メンバートークショー（仮）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:第3部 姉メンバートークショー（仮）
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-e1642e26a55f86b29a41cc4909d82602a865eb985304f08ca56192c20483b
