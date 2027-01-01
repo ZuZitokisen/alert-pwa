@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T05:13:50Z",
+  "generatedAt": "2027-01-01T07:18:01Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -7580,6 +7580,58 @@
       "note": "「私たちだけじゃダメですか？」の初回限定盤特典映像。コンサート本編とは別。配信開始時刻は記載なし。",
       "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506601788",
       "checkedAt": "2027-01-01T05:13:50Z"
+    },
+    {
+      "id": "monaki-greenland-20270314-1",
+      "artistId": "monaki",
+      "title": "モナキスペシャルライブ 第1回",
+      "start": "2027-03-14T11:00:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "グリーンランド レインボードーム（熊本）",
+      "note": "熊本・グリーンランド遊園地で11:00と14:00の2回公演。観覧無料、別途遊園地入園料が必要。詳細は主催者の案内を参照。https://www.greenland.co.jp/park/event/monaki_splive/",
+      "sourceUrl": "https://monaki.jp/news/detail/101165",
+      "checkedAt": "2027-01-01T07:18:01Z"
+    },
+    {
+      "id": "monaki-greenland-20270314-2",
+      "artistId": "monaki",
+      "title": "モナキスペシャルライブ 第2回",
+      "start": "2027-03-14T14:00:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "グリーンランド レインボードーム（熊本）",
+      "note": "熊本・グリーンランド遊園地で11:00と14:00の2回公演。観覧無料、別途遊園地入園料が必要。詳細は主催者の案内を参照。https://www.greenland.co.jp/park/event/monaki_splive/",
+      "sourceUrl": "https://monaki.jp/news/detail/101165",
+      "checkedAt": "2027-01-01T07:18:01Z"
+    },
+    {
+      "id": "monaki-sanspo-20270101",
+      "artistId": "monaki",
+      "title": "サンケイスポーツ 新春インタビュー掲載",
+      "start": "2027-01-01",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "",
+      "note": "1月1日付の一面・芸能面に掲載。プレゼント企画あり。",
+      "sourceUrl": "https://monaki.jp/news/detail/101161",
+      "checkedAt": "2027-01-01T07:18:01Z"
+    },
+    {
+      "id": "monaki-dailysports-20270101",
+      "artistId": "monaki",
+      "title": "デイリースポーツ インタビュー掲載",
+      "start": "2027-01-01",
+      "end": null,
+      "category": "MEMO",
+      "status": "confirmed",
+      "location": "",
+      "note": "1月1日付の紙面に写真とインタビューを掲載。",
+      "sourceUrl": "https://monaki.jp/news/detail/101163",
+      "checkedAt": "2027-01-01T07:18:01Z"
     }
   ]
 }

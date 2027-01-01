@@ -430,6 +430,46 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-90c28c2029393fcb2b04a404eb9d7c8a883c057f6025319ba20dea502591d
+ e70@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T071801Z
+CREATED:20270101T071801Z
+LAST-MODIFIED:20270101T071801Z
+SEQUENCE:0
+DTSTART:20270117T145900Z
+SUMMARY:2/21 アフターイベント全3部 FC先行抽選受付締切
+DESCRIPTION:1/9 12:00〜1/17 23:59。第1部・第3部は1人2枚まで。
+ 第2部はFC会員限定で1会員1枚まで。すべて電子チケット
+ 。当落発表日と入金期限は未発表。\nばってん少女隊公
+ 式の1/1更新とチケット案内で会場、各部の開場・開演
+ 、FC受付期間を確認。\nhttps://battengirls.com/contents/1128077\nh
+ ttps://battengirls.com/contents/654889
+LOCATION:秘密基地X
+URL:https://battengirls.com/contents/1128077
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-add3f0cfda7718f83728514a69c4b4bdaf0e17fda56a0ff257f5ab7b31935
+ 576@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T071801Z
+CREATED:20270101T071801Z
+LAST-MODIFIED:20270101T071801Z
+SEQUENCE:0
+DTSTART:20270109T030000Z
+SUMMARY:2/21 アフターイベント全3部 FC先行抽選受付開始
+DESCRIPTION:1/9 12:00〜1/17 23:59。第1部・第3部は1人2枚まで。
+ 第2部はFC会員限定で1会員1枚まで。すべて電子チケット
+ 。当落発表日と入金期限は未発表。\nばってん少女隊公
+ 式の1/1更新とチケット案内で会場、各部の開場・開演
+ 、FC受付期間を確認。\nhttps://battengirls.com/contents/1128077\nh
+ ttps://battengirls.com/contents/654889
+LOCATION:秘密基地X
+URL:https://battengirls.com/contents/1128077
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-2f594189c117f2b77712395cfe0a61cbeecc693718adbaefb0017ceeca773
  e47@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T191634Z

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-2027-01-01T05:13:50Z",
-  "generatedAt": "2027-01-01T05:13:50Z",
+  "version": "official-2027-01-01T07:18:01Z",
+  "generatedAt": "2027-01-01T07:18:01Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -18991,25 +18991,37 @@
       "id": "batten-greatest-ever-show-after-20270221",
       "source": "curated-calendar",
       "artistId": "batten",
-      "title": "GREATEST EVER SHOW アフターイベント",
-      "start": "2027-02-21",
+      "title": "第1部「GREATEST EVER SHOW」アフターイベント（仮）",
+      "start": "2027-02-21T13:00:00+09:00",
       "end": null,
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "",
-      "note": "都内開催。会場名と開始時刻は後日発表。",
-      "evidence": "ばってん少女隊公式の個別告知で開催日を確認。",
+      "location": "SHIBUYA PLEASURE PLEASURE（東京）",
+      "note": "12:30開場。ライブ披露なし。全席指定6,800円、U-22指定3,500円。お土産付き、別途ドリンク代。U-22は公演当日22歳まで、年齢確認書類が必要。電子チケット、1人2枚まで。同行者分は入場前に分配が必要。",
+      "evidence": "ばってん少女隊公式の1/1更新とチケット案内で会場、各部の開場・開演、FC受付期間を確認。",
       "sourceUrl": "https://battengirls.com/contents/1128077",
       "sources": [
         {
           "url": "https://battengirls.com/contents/1128077",
           "type": "artist_official",
-          "checkedAt": "2026-11-22T01:17:55.785Z"
+          "checkedAt": "2027-01-01T07:18:01Z"
+        },
+        {
+          "url": "https://battengirls.com/contents/654889",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T07:18:01Z"
         }
       ],
-      "checkedAt": "2026-11-22T01:17:55.785Z",
-      "timings": [],
+      "checkedAt": "2027-01-01T07:18:01Z",
+      "timings": [
+        {
+          "kind": "doors_open",
+          "label": "開場",
+          "at": "2027-02-21T12:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
       "deadline": null,
       "revision": 1,
       "present": true,
@@ -44992,6 +45004,152 @@
       "revision": 1,
       "present": true,
       "groupId": "batten-dash-bash-fes-20270223"
+    },
+    {
+      "id": "batten-greatest-ever-show-after-20270221-part2",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "第2部 FC「秘密基地X」イベント（仮）",
+      "start": "2027-02-21T18:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "SHIBUYA PLEASURE PLEASURE（東京）",
+      "note": "17:30開場。企画とミニライブ。FC会員限定、1会員1枚まで。電子チケット。全席指定6,800円、U-22指定3,500円。お土産付き、別途ドリンク代。U-22は公演当日22歳まで、年齢確認書類が必要。",
+      "evidence": "ばってん少女隊公式の1/1更新とチケット案内で会場、各部の開場・開演、FC受付期間を確認。",
+      "sourceUrl": "https://battengirls.com/contents/1128077",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1128077",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T07:18:01Z"
+        },
+        {
+          "url": "https://battengirls.com/contents/654889",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T07:18:01Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T07:18:01Z",
+      "timings": [
+        {
+          "kind": "doors_open",
+          "label": "開場",
+          "at": "2027-02-21T17:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-greatest-ever-show-after-20270221-part2"
+    },
+    {
+      "id": "batten-greatest-ever-show-after-20270221-part3",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "第3部 姉メンバートークショー（仮）",
+      "start": "2027-02-21T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "SHIBUYA PLEASURE PLEASURE（東京）",
+      "note": "20:30開場。出演は希山愛・上田理子・春乃きいな。ライブ披露なし。全席指定3,500円、別途ドリンク代。電子チケット、1人2枚まで。同行者分は入場前に分配が必要。",
+      "evidence": "ばってん少女隊公式の1/1更新とチケット案内で会場、各部の開場・開演、FC受付期間を確認。",
+      "sourceUrl": "https://battengirls.com/contents/1128077",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1128077",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T07:18:01Z"
+        },
+        {
+          "url": "https://battengirls.com/contents/654889",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T07:18:01Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T07:18:01Z",
+      "timings": [
+        {
+          "kind": "doors_open",
+          "label": "開場",
+          "at": "2027-02-21T20:30:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-greatest-ever-show-after-20270221-part3"
+    },
+    {
+      "id": "batten-greatest-ever-show-after-20270221-fc-open",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "2/21 アフターイベント全3部 FC先行抽選受付開始",
+      "start": "2027-01-09T12:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "秘密基地X",
+      "note": "1/9 12:00〜1/17 23:59。第1部・第3部は1人2枚まで。第2部はFC会員限定で1会員1枚まで。すべて電子チケット。当落発表日と入金期限は未発表。",
+      "evidence": "ばってん少女隊公式の1/1更新とチケット案内で会場、各部の開場・開演、FC受付期間を確認。",
+      "sourceUrl": "https://battengirls.com/contents/1128077",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1128077",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T07:18:01Z"
+        },
+        {
+          "url": "https://battengirls.com/contents/654889",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T07:18:01Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T07:18:01Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-greatest-ever-show-after-20270221"
+    },
+    {
+      "id": "batten-greatest-ever-show-after-20270221-fc-close",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "2/21 アフターイベント全3部 FC先行抽選受付締切",
+      "start": "2027-01-17T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "秘密基地X",
+      "note": "1/9 12:00〜1/17 23:59。第1部・第3部は1人2枚まで。第2部はFC会員限定で1会員1枚まで。すべて電子チケット。当落発表日と入金期限は未発表。",
+      "evidence": "ばってん少女隊公式の1/1更新とチケット案内で会場、各部の開場・開演、FC受付期間を確認。",
+      "sourceUrl": "https://battengirls.com/contents/1128077",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1128077",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T07:18:01Z"
+        },
+        {
+          "url": "https://battengirls.com/contents/654889",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T07:18:01Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T07:18:01Z",
+      "timings": [],
+      "deadline": "2027-01-17T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-greatest-ever-show-after-20270221"
     }
   ],
   "notes": [
