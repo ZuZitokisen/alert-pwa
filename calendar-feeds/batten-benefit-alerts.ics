@@ -317,19 +317,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-fd55680acedaa578813b4f06c9e542bed1d96172d4d2ed7d0e9905c9f69b3
  659@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T132117Z
+DTSTAMP:20270101T051350Z
 CREATED:20261228T132117Z
-LAST-MODIFIED:20261228T132117Z
-SEQUENCE:0
+LAST-MODIFIED:20270101T051350Z
+SEQUENCE:1
 DTSTART:20270112T145900Z
 SUMMARY:DASH BASH FES 2027 抽選受付締切
 DESCRIPTION:1階自由席6\,600円（後日アップグレードあり）
  、2階自由席4\,400円、整理番号付き。開場15:00／開演16:00
- 。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・
- 入金時期は未発表。 受付1/1 12:00〜1/12 23:59。\nばってん
- 少女隊公式スケジュールと最新チケット情報で確認。\n
- https://battengirls.com/contents/1143531\nhttps://battengirls.com/contents
- /654889
+ 。ローソンチケット https://l-tike.com/onefive/ 。Lコード93840
+ 。1階はスマホ申込・電子チケットのみ、2階はスマホ・
+ PC申込で紙または電子。抽選結果は1/16 15:00頃。入金期
+ 限は公開案内に記載なし。 受付1/1 12:00〜1/12 23:59。\n公
+ 演と受付期間はグループ公式、席種別の申込方法と当
+ 落予定はローチケの両受付ページで確認。\nhttps://batteng
+ irls.com/contents/1143531\nhttps://battengirls.com/contents/654889\nhttps:
+ //l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=
+ 93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%B
+ C%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%
+ A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=3\nht
+ tps://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLc
+ ode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%
+ EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF
+ %BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=4
 LOCATION:ローソンチケット
 URL:https://battengirls.com/contents/1143531
 STATUS:CONFIRMED
@@ -348,19 +358,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-1b75a5cf406ecc0e64b2fa77644b032b1f417747b9c8fde89c67900e514f1
  2fb@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261228T132117Z
+DTSTAMP:20270101T051350Z
 CREATED:20261228T132117Z
-LAST-MODIFIED:20261228T132117Z
-SEQUENCE:0
+LAST-MODIFIED:20270101T051350Z
+SEQUENCE:1
 DTSTART:20270101T030000Z
 SUMMARY:DASH BASH FES 2027 抽選受付開始
 DESCRIPTION:1階自由席6\,600円（後日アップグレードあり）
  、2階自由席4\,400円、整理番号付き。開場15:00／開演16:00
- 。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・
- 入金時期は未発表。 受付1/1 12:00〜1/12 23:59。\nばってん
- 少女隊公式スケジュールと最新チケット情報で確認。\n
- https://battengirls.com/contents/1143531\nhttps://battengirls.com/contents
- /654889
+ 。ローソンチケット https://l-tike.com/onefive/ 。Lコード93840
+ 。1階はスマホ申込・電子チケットのみ、2階はスマホ・
+ PC申込で紙または電子。抽選結果は1/16 15:00頃。入金期
+ 限は公開案内に記載なし。 受付1/1 12:00〜1/12 23:59。\n公
+ 演と受付期間はグループ公式、席種別の申込方法と当
+ 落予定はローチケの両受付ページで確認。\nhttps://batteng
+ irls.com/contents/1143531\nhttps://battengirls.com/contents/654889\nhttps:
+ //l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=
+ 93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%B
+ C%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%
+ A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=3\nht
+ tps://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLc
+ ode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%
+ EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF
+ %BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=4
 LOCATION:ローソンチケット
 URL:https://battengirls.com/contents/1143531
 STATUS:CONFIRMED
@@ -375,6 +395,33 @@ ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:DASH BASH FES 2027 抽選受付開始
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-9acabe1a02673a80fb577d404155127a79a7b6becdd32d3815f6f056d3c5f
+ cff@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T051350Z
+CREATED:20270101T051350Z
+LAST-MODIFIED:20270101T051350Z
+SEQUENCE:0
+DTSTART:20270116T060000Z
+SUMMARY:DASH BASH FES 2027 抽選結果発表（15:00頃）（かも？）
+DESCRIPTION:2/23 立川公演。1/1 12:00〜1/12 23:59受付の1階・2階
+ 自由席ともに15:00頃を予定。Lコード93840。入金期限は未
+ 確認。\nローチケの1階・2階の個別受付で発表予定を確
+ 認。\nhttps://battengirls.com/contents/1143531\nhttps://l-tike.com/onefi
+ ve/\nhttps://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd
+ =03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF
+ %BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%B
+ C%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gSched
+ uleNo=3\nhttps://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntry
+ Mthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A
+ 1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%
+ EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gS
+ cheduleNo=4
+LOCATION:ローソンチケット
+URL:https://l-tike.com/onefive/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-5019bf9702d1b4ab7ea1e9d1e8beaf98ff76b4bc66759c6a534b74c10005b
