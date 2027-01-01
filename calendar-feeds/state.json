@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2027-01-01T07:18:01Z",
-  "dataGeneratedAt": "2027-01-01T07:18:01Z",
-  "inputSha256": "0ff4677d2ce1d4536c6a9feb3f5cf539598badd6b115424f79e8d226899d5ddf",
+  "dataVersion": "official-2027-01-01T09:18:45Z",
+  "dataGeneratedAt": "2027-01-01T09:18:45Z",
+  "inputSha256": "8d1c4e16e62f30efcd40067e6601bcb92a954b4dcdcbbbaa07a36e8ca129edbf",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -4614,6 +4614,74 @@
       "memberships": [
         "batten-all",
         "batten-live"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-random-cheki-hitsuji-2027-close\"]",
+      "uid": "public-v1-14114e8a57d81a073bb192cb42486b128dd4e76e86bfbb800ff5b3f789440432@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-random-cheki-hitsuji-2027-close",
+        "category": "benefit",
+        "title": "ランダムチェキ ver.未 販売締切（予定）",
+        "start": "2027-01-07T21:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "BATTEN Store",
+        "publicNote": "羊姿の宛名・日付・サイン入りチェキ。各3,000円。先着順で予定数に達し次第終了、在庫は商品ごとに要確認。1/7 21時ごろ終了予定（前後する場合あり）。オンラインサイン会や配信はなし。https://store.battengirls.com/collections/202701chk\n公式ニュースで販売期間、BATTEN Storeで商品仕様と終了時刻が目安であることを確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1144173",
+          "https://store.battengirls.com/collections/202701chk",
+          "https://store.battengirls.com/collections/202701chk/products/202701chk-a"
+        ]
+      },
+      "sequence": 0,
+      "created": "2027-01-01T09:18:45Z",
+      "modified": "2027-01-01T09:18:45Z",
+      "lastTiming": {
+        "start": "2027-01-07T21:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-random-cheki-hitsuji-2027-open\"]",
+      "uid": "public-v1-ff444482065e0342d8dc0521c5e9dad1483923f8727b8dbef08fc78ead48f854@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-random-cheki-hitsuji-2027-open",
+        "category": "benefit",
+        "title": "ランダムチェキ ver.未 販売開始",
+        "start": "2027-01-01T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "BATTEN Store",
+        "publicNote": "羊姿の宛名・日付・サイン入りチェキ。各3,000円。先着順で予定数に達し次第終了、在庫は商品ごとに要確認。1/7 21時ごろ終了予定（前後する場合あり）。オンラインサイン会や配信はなし。https://store.battengirls.com/collections/202701chk\n公式ニュースで販売期間、BATTEN Storeで商品仕様と終了時刻が目安であることを確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1144173",
+          "https://store.battengirls.com/collections/202701chk",
+          "https://store.battengirls.com/collections/202701chk/products/202701chk-a"
+        ]
+      },
+      "sequence": 0,
+      "created": "2027-01-01T09:18:45Z",
+      "modified": "2027-01-01T09:18:45Z",
+      "lastTiming": {
+        "start": "2027-01-01T15:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
       ]
     },
     {
@@ -42192,5 +42260,5 @@
       ]
     }
   ],
-  "integritySha256": "a408f4011c575a648f38bf1975130a6adefb85d9a9ef628e65c9370ce726b315"
+  "integritySha256": "d0621dcd3110b492189fbfb65c095898ca224806fe7864d1b5bb36a976f06ae2"
 }

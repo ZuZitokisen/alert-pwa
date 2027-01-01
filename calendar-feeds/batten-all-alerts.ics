@@ -3937,6 +3937,72 @@ DESCRIPTION:オンライントーク会 上田・柳
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-14114e8a57d81a073bb192cb42486b128dd4e76e86bfbb800ff5b3f789440
+ 432@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T091845Z
+CREATED:20270101T091845Z
+LAST-MODIFIED:20270101T091845Z
+SEQUENCE:0
+DTSTART:20270107T120000Z
+SUMMARY:ランダムチェキ ver.未 販売締切（予定）
+DESCRIPTION:羊姿の宛名・日付・サイン入りチェキ。各3\,000
+ 円。先着順で予定数に達し次第終了、在庫は商品ごと
+ に要確認。1/7 21時ごろ終了予定（前後する場合あり）
+ 。オンラインサイン会や配信はなし。https://store.battengir
+ ls.com/collections/202701chk\n公式ニュースで販売期間、BATTEN S
+ toreで商品仕様と終了時刻が目安であることを確認。\nht
+ tps://battengirls.com/contents/1144173\nhttps://store.battengirls.com/coll
+ ections/202701chk\nhttps://store.battengirls.com/collections/202701chk/pro
+ ducts/202701chk-a
+LOCATION:BATTEN Store
+URL:https://battengirls.com/contents/1144173
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT13H
+DESCRIPTION:ランダムチェキ ver.未 販売締切（予定）
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:ランダムチェキ ver.未 販売締切（予定）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-ff444482065e0342d8dc0521c5e9dad1483923f8727b8dbef08fc78ead48f
+ 854@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T091845Z
+CREATED:20270101T091845Z
+LAST-MODIFIED:20270101T091845Z
+SEQUENCE:0
+DTSTART:20270101T060000Z
+SUMMARY:ランダムチェキ ver.未 販売開始
+DESCRIPTION:羊姿の宛名・日付・サイン入りチェキ。各3\,000
+ 円。先着順で予定数に達し次第終了、在庫は商品ごと
+ に要確認。1/7 21時ごろ終了予定（前後する場合あり）
+ 。オンラインサイン会や配信はなし。https://store.battengir
+ ls.com/collections/202701chk\n公式ニュースで販売期間、BATTEN S
+ toreで商品仕様と終了時刻が目安であることを確認。\nht
+ tps://battengirls.com/contents/1144173\nhttps://store.battengirls.com/coll
+ ections/202701chk\nhttps://store.battengirls.com/collections/202701chk/pro
+ ducts/202701chk-a
+LOCATION:BATTEN Store
+URL:https://battengirls.com/contents/1144173
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT7H
+DESCRIPTION:ランダムチェキ ver.未 販売開始
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:ランダムチェキ ver.未 販売開始
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-7982e52123653761ad35e23472089859e97f4c0f28e8ed62a5245ecd5ad46
  f9c@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261209T192320Z
