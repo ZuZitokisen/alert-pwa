@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-2027-01-01T07:18:01Z",
-  "generatedAt": "2027-01-01T07:18:01Z",
+  "version": "official-2027-01-01T09:18:45Z",
+  "generatedAt": "2027-01-01T09:18:45Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -45150,6 +45150,89 @@
       "revision": 1,
       "present": true,
       "groupId": "batten-greatest-ever-show-after-20270221"
+    },
+    {
+      "id": "batten-random-cheki-hitsuji-2027-open",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "ランダムチェキ ver.未 販売開始",
+      "start": "2027-01-01T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "BATTEN Store",
+      "note": "羊姿の宛名・日付・サイン入りチェキ。各3,000円。先着順で予定数に達し次第終了、在庫は商品ごとに要確認。1/7 21時ごろ終了予定（前後する場合あり）。オンラインサイン会や配信はなし。https://store.battengirls.com/collections/202701chk",
+      "evidence": "公式ニュースで販売期間、BATTEN Storeで商品仕様と終了時刻が目安であることを確認。",
+      "sourceUrl": "https://battengirls.com/contents/1144173",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1144173",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T09:18:45Z"
+        },
+        {
+          "url": "https://store.battengirls.com/collections/202701chk",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T09:18:45Z"
+        },
+        {
+          "url": "https://store.battengirls.com/collections/202701chk/products/202701chk-a",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T09:18:45Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T09:18:45Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-random-cheki-hitsuji-2027"
+    },
+    {
+      "id": "batten-random-cheki-hitsuji-2027-close",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "ランダムチェキ ver.未 販売締切（予定）",
+      "start": "2027-01-07T21:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "BATTEN Store",
+      "note": "羊姿の宛名・日付・サイン入りチェキ。各3,000円。先着順で予定数に達し次第終了、在庫は商品ごとに要確認。1/7 21時ごろ終了予定（前後する場合あり）。オンラインサイン会や配信はなし。https://store.battengirls.com/collections/202701chk",
+      "evidence": "公式ニュースで販売期間、BATTEN Storeで商品仕様と終了時刻が目安であることを確認。",
+      "sourceUrl": "https://battengirls.com/contents/1144173",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1144173",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T09:18:45Z"
+        },
+        {
+          "url": "https://store.battengirls.com/collections/202701chk",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T09:18:45Z"
+        },
+        {
+          "url": "https://store.battengirls.com/collections/202701chk/products/202701chk-a",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T09:18:45Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T09:18:45Z",
+      "timings": [
+        {
+          "label": "販売締切（予定）",
+          "kind": "application_deadline",
+          "at": "2027-01-07T21:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": "2027-01-07T21:00:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-random-cheki-hitsuji-2027"
     }
   ],
   "notes": [
