@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-2027-01-01T09:18:45Z",
-  "generatedAt": "2027-01-01T09:18:45Z",
+  "version": "hourly-2027-01-01T11:15:23.405Z",
+  "generatedAt": "2027-01-01T11:15:23.405Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -29821,6 +29821,230 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-omikuji-2027"
+    },
+    {
+      "id": "straightangeli-hourly-official-item-1434",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "メジャー1stEPリリースイベント＠エミテラス所沢",
+      "start": "2027-01-30",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://straight-angeli.com/schedule/item-1434/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/schedule/item-1434/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T11:15:23.405Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-hourly-official-item-1434"
+    },
+    {
+      "id": "straightangeli-hourly-official-item-1435",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "メジャー1stEPリリースイベント＠オンラインサイン会",
+      "start": "2027-01-31",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://straight-angeli.com/schedule/item-1435/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/schedule/item-1435/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T11:15:23.405Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-hourly-official-item-1435"
+    },
+    {
+      "id": "straightangeli-hourly-official-item-1436",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "メジャー1stEPリリースイベント＠TOWER MUSIC THEATER SHIBUYA",
+      "start": "2027-02-07",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://straight-angeli.com/schedule/item-1436/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/schedule/item-1436/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T11:15:23.405Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-hourly-official-item-1436"
+    },
+    {
+      "id": "straightangeli-hourly-official-item-1437",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "メジャー1stEPリリースイベント＠ヴィレッジヴァンガードさっぽろ東急",
+      "start": "2027-02-11",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://straight-angeli.com/schedule/item-1437/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/schedule/item-1437/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T11:15:23.405Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-hourly-official-item-1437"
+    },
+    {
+      "id": "straightangeli-hourly-official-item-1438",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "メジャー1stEPリリースイベント＠横浜ワールドポーターズ屋上",
+      "start": "2027-02-14",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://straight-angeli.com/schedule/item-1438/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/schedule/item-1438/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T11:15:23.405Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-hourly-official-item-1438"
+    },
+    {
+      "id": "straightangeli-hourly-official-item-1439",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "メジャー1stEPリリースイベント＠オンライントークイベント",
+      "start": "2027-02-20",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://straight-angeli.com/schedule/item-1439/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/schedule/item-1439/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T11:15:23.405Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-hourly-official-item-1439"
+    },
+    {
+      "id": "straightangeli-hourly-official-item-1440",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "メジャー1stEPリリースイベント＠ららぽーとTOKYO-BAY",
+      "start": "2027-02-23",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://straight-angeli.com/schedule/item-1440/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/schedule/item-1440/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T11:15:23.405Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-hourly-official-item-1440"
+    },
+    {
+      "id": "straightangeli-hourly-official-item-1441",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "メジャー1stEPリリースイベント＠テラスモール松戸",
+      "start": "2027-02-28",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
+      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "sourceUrl": "https://straight-angeli.com/schedule/item-1441/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/schedule/item-1441/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T11:15:23.405Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-hourly-official-item-1441"
     }
   ],
   "notes": [

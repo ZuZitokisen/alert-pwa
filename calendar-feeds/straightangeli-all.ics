@@ -768,6 +768,174 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-2a14b85fac4f840452c6b0c56b9532cc81446341140d6451cc8debfd57143
+ 33a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T111523Z
+CREATED:20270101T111523Z
+LAST-MODIFIED:20270101T111523Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+SUMMARY:メジャー1stEPリリースイベント＠エミテラス所沢
+ （時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://straight-angeli.com
+ /schedule/item-1434/
+LOCATION:
+URL:https://straight-angeli.com/schedule/item-1434/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-8fe3d985fcdc27e2386c517c0234c185432c146e4ae3a78de25cf83cd155c
+ 4f7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T111523Z
+CREATED:20270101T111523Z
+LAST-MODIFIED:20270101T111523Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+SUMMARY:メジャー1stEPリリースイベント＠オンラインサイ
+ ン会（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://straight-angeli.com
+ /schedule/item-1435/
+LOCATION:
+URL:https://straight-angeli.com/schedule/item-1435/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-16c9198d5744032b6b390c1a675fce4f76e17afbfca3fae1c51c6ee2e6a7e
+ 5e4@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T111523Z
+CREATED:20270101T111523Z
+LAST-MODIFIED:20270101T111523Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270207
+SUMMARY:メジャー1stEPリリースイベント＠TOWER MUSIC THEATER SHI
+ BUYA（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://straight-angeli.com
+ /schedule/item-1436/
+LOCATION:
+URL:https://straight-angeli.com/schedule/item-1436/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-bae8bad573498c6639215104665525fa4d1894e37a21e2c26dc38f5a6e711
+ a66@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T111523Z
+CREATED:20270101T111523Z
+LAST-MODIFIED:20270101T111523Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+SUMMARY:メジャー1stEPリリースイベント＠ヴィレッジヴァ
+ ンガードさっぽろ東急（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://straight-angeli.com
+ /schedule/item-1437/
+LOCATION:
+URL:https://straight-angeli.com/schedule/item-1437/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f90e47051a844833ba18ee03199f772acf86a265bdc20bbaf4cbc93247530
+ 6ab@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T111523Z
+CREATED:20270101T111523Z
+LAST-MODIFIED:20270101T111523Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270214
+SUMMARY:メジャー1stEPリリースイベント＠横浜ワールドポ
+ ーターズ屋上（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://straight-angeli.com
+ /schedule/item-1438/
+LOCATION:
+URL:https://straight-angeli.com/schedule/item-1438/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-79b592e903dd59a624416b71b033a31a2bceead6655f20cec7c8e3f82974b
+ 20a@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T111523Z
+CREATED:20270101T111523Z
+LAST-MODIFIED:20270101T111523Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+SUMMARY:メジャー1stEPリリースイベント＠オンライントー
+ クイベント（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://straight-angeli.com
+ /schedule/item-1439/
+LOCATION:
+URL:https://straight-angeli.com/schedule/item-1439/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-13060f6883b42b4a501b026b11a96b38d36e6f39da50738889cdb98086140
+ 451@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T111523Z
+CREATED:20270101T111523Z
+LAST-MODIFIED:20270101T111523Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270223
+SUMMARY:メジャー1stEPリリースイベント＠ららぽーとTOKYO-BA
+ Y（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://straight-angeli.com
+ /schedule/item-1440/
+LOCATION:
+URL:https://straight-angeli.com/schedule/item-1440/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-a9142aca8658fd943e48f7a4a03c395aa9c4b4c9de6439206b238867c9652
+ 0fe@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T111523Z
+CREATED:20270101T111523Z
+LAST-MODIFIED:20270101T111523Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270228
+SUMMARY:メジャー1stEPリリースイベント＠テラスモール松
+ 戸（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n本人公式スケジュールの日付を確認。開始・終了時
+ 刻と会場は自動抽出対象外。\n本人公式スケジュール詳
+ 細のイベント日付属性・見出し・カテゴリ。公開日を
+ 開催日として使用していません。\nhttps://straight-angeli.com
+ /schedule/item-1441/
+LOCATION:
+URL:https://straight-angeli.com/schedule/item-1441/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-b2fd06c612f6aff9de289b4d0a47f31c7e250e24d7073e4b35b673e60cfd9
  4bb@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261128T111519Z
