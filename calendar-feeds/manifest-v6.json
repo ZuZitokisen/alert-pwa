@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2027-01-01T07:18:01Z",
-  "dataGeneratedAt": "2027-01-01T07:18:01Z",
+  "dataVersion": "official-2027-01-01T09:18:45Z",
+  "dataGeneratedAt": "2027-01-01T09:18:45Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "0ff4677d2ce1d4536c6a9feb3f5cf539598badd6b115424f79e8d226899d5ddf",
+  "inputSha256": "8d1c4e16e62f30efcd40067e6601bcb92a954b4dcdcbbbaa07a36e8ca129edbf",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all.ics",
-      "count": 175,
+      "count": 177,
       "omittedUnknownDate": 0,
-      "sha256": "b885d42b68ae2d95c47265e7052ebeaee1ef322a59e2e11b517dfaaca5c6b773"
+      "sha256": "db0c5594463a5ef0e10071b43abe2ecda4c03cabfc941738eebe2e85542b3c78"
     },
     {
       "id": "batten-live",
@@ -336,9 +336,9 @@
       "category": "benefit",
       "label": "ばってん少女隊 / 特典会・応募",
       "path": "calendar-feeds/batten-benefit.ics",
-      "count": 76,
+      "count": 78,
       "omittedUnknownDate": 0,
-      "sha256": "3a06b062d61b60ee71c59e62e4082bc0ef70b04b5c8d13bbc2d019b9ddd04384"
+      "sha256": "66e1a79d08adbd63e571c0118acb6c173a7e39ddcf703fd34c3142c685a34cc1"
     },
     {
       "id": "batten-media",
