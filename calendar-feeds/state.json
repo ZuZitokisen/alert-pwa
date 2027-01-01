@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "official-2027-01-01T03:18:55Z",
-  "dataGeneratedAt": "2027-01-01T03:18:55Z",
-  "inputSha256": "39358e7db118bfca7778b52628302246d2e1f24621113bf066888fd9522931dc",
+  "dataVersion": "official-2027-01-01T05:13:50Z",
+  "dataGeneratedAt": "2027-01-01T05:13:50Z",
+  "inputSha256": "1c7ead5c9043ddff023f7b4f3202a8bae16e79e34ffc2ffc930321db6e5de9fe",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -131,6 +131,38 @@
       "lastTiming": {
         "start": "2027-02-20",
         "end": "2027-02-28",
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-live"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-album-on-20270310\"]",
+      "uid": "public-v1-109cd933be9c2db0df657640e2896f3b8a6ae05d57a29b88d59e67149e87ab28@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-album-on-20270310",
+        "category": "live",
+        "title": "6thアルバム「◯N」（オン）発売",
+        "start": "2027-03-10",
+        "end": null,
+        "allDay": false,
+        "location": "",
+        "publicNote": "GOEN盤・GOON盤の2枚組。通常盤6,600円、豪華盤16,500円。イベント盤（Mカード）は各ディスク別売、各3,000円。発売時刻の記載なし。\nアーティスト公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1144367"
+        ]
+      },
+      "sequence": 0,
+      "created": "2027-01-01T05:13:50Z",
+      "modified": "2027-01-01T05:13:50Z",
+      "lastTiming": {
+        "start": "2027-03-10",
+        "end": null,
         "allDay": false
       },
       "memberships": [
@@ -795,16 +827,18 @@
         "end": null,
         "allDay": false,
         "location": "東京 TACHIKAWA STAGE GARDEN",
-        "publicNote": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・入金時期は未発表。 個別出演時刻・終演時刻未発表。\nばってん少女隊公式スケジュールと最新チケット情報で確認。",
+        "publicNote": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。Lコード93840。1階はスマホ申込・電子チケットのみ、2階はスマホ・PC申込で紙または電子。抽選結果は1/16 15:00頃。入金期限は公開案内に記載なし。 個別出演時刻・終演時刻未発表。\n公演と受付期間はグループ公式、席種別の申込方法と当落予定はローチケの両受付ページで確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://battengirls.com/contents/1143531",
-          "https://battengirls.com/contents/654889"
+          "https://battengirls.com/contents/654889",
+          "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=3",
+          "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=4"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-28T13:21:17Z",
-      "modified": "2026-12-28T13:21:17Z",
+      "modified": "2027-01-01T05:13:50Z",
       "lastTiming": {
         "start": "2027-02-23T16:00:00+09:00",
         "end": null,
@@ -828,16 +862,18 @@
         "end": null,
         "allDay": false,
         "location": "ローソンチケット",
-        "publicNote": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・入金時期は未発表。 受付1/1 12:00〜1/12 23:59。\nばってん少女隊公式スケジュールと最新チケット情報で確認。",
+        "publicNote": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。Lコード93840。1階はスマホ申込・電子チケットのみ、2階はスマホ・PC申込で紙または電子。抽選結果は1/16 15:00頃。入金期限は公開案内に記載なし。 受付1/1 12:00〜1/12 23:59。\n公演と受付期間はグループ公式、席種別の申込方法と当落予定はローチケの両受付ページで確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://battengirls.com/contents/1143531",
-          "https://battengirls.com/contents/654889"
+          "https://battengirls.com/contents/654889",
+          "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=3",
+          "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=4"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-28T13:21:17Z",
-      "modified": "2026-12-28T13:21:17Z",
+      "modified": "2027-01-01T05:13:50Z",
       "lastTiming": {
         "start": "2027-01-12T23:59:00+09:00",
         "end": null,
@@ -861,18 +897,56 @@
         "end": null,
         "allDay": false,
         "location": "ローソンチケット",
-        "publicNote": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・入金時期は未発表。 受付1/1 12:00〜1/12 23:59。\nばってん少女隊公式スケジュールと最新チケット情報で確認。",
+        "publicNote": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。Lコード93840。1階はスマホ申込・電子チケットのみ、2階はスマホ・PC申込で紙または電子。抽選結果は1/16 15:00頃。入金期限は公開案内に記載なし。 受付1/1 12:00〜1/12 23:59。\n公演と受付期間はグループ公式、席種別の申込方法と当落予定はローチケの両受付ページで確認。",
         "status": "confirmed",
         "sourceUrls": [
           "https://battengirls.com/contents/1143531",
-          "https://battengirls.com/contents/654889"
+          "https://battengirls.com/contents/654889",
+          "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=3",
+          "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=4"
         ]
       },
-      "sequence": 0,
+      "sequence": 1,
       "created": "2026-12-28T13:21:17Z",
-      "modified": "2026-12-28T13:21:17Z",
+      "modified": "2027-01-01T05:13:50Z",
       "lastTiming": {
         "start": "2027-01-01T12:00:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "batten-all",
+        "batten-benefit"
+      ]
+    },
+    {
+      "key": "[\"batten\",\"curated-calendar\",\"batten-dash-bash-fes-20270223-lottery-result\"]",
+      "uid": "public-v1-9acabe1a02673a80fb577d404155127a79a7b6becdd32d3815f6f056d3c5fcff@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "batten",
+        "source": "curated-calendar",
+        "id": "batten-dash-bash-fes-20270223-lottery-result",
+        "category": "benefit",
+        "title": "DASH BASH FES 2027 抽選結果発表（15:00頃）",
+        "start": "2027-01-16T15:00:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "ローソンチケット",
+        "publicNote": "2/23 立川公演。1/1 12:00〜1/12 23:59受付の1階・2階自由席ともに15:00頃を予定。Lコード93840。入金期限は未確認。\nローチケの1階・2階の個別受付で発表予定を確認。",
+        "status": "possible",
+        "sourceUrls": [
+          "https://battengirls.com/contents/1143531",
+          "https://l-tike.com/onefive/",
+          "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=3",
+          "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=4"
+        ],
+        "sourceUrl": "https://l-tike.com/onefive/"
+      },
+      "sequence": 0,
+      "created": "2027-01-01T05:13:50Z",
+      "modified": "2027-01-01T05:13:50Z",
+      "lastTiming": {
+        "start": "2027-01-16T15:00:00+09:00",
         "end": null,
         "allDay": false
       },
@@ -38030,6 +38104,70 @@
       ]
     },
     {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-omikuji-2027-close\"]",
+      "uid": "public-v1-8237e1f1147b349da0e5600d93eb25e5613f05bc4d313507638c4ad95f9ee605@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-omikuji-2027-close",
+        "category": "benefit",
+        "title": "FC限定「ときめき♡おみくじ2027」終了",
+        "start": "2027-01-12T23:59:00+09:00",
+        "end": null,
+        "allDay": false,
+        "location": "超ときめき♡宣伝本部",
+        "publicNote": "超ときめき♡宣伝本部会員限定。毎日1回、最大12回。毎日0:00に切り替わります。期間中の新規入会者も対象。結果画面などの転載は禁止。\nアーティスト公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140432?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2027-01-01T05:13:50Z",
+      "modified": "2027-01-01T05:13:50Z",
+      "lastTiming": {
+        "start": "2027-01-12T23:59:00+09:00",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
+      "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-omikuji-2027-open\"]",
+      "uid": "public-v1-d225973bf9b409d3f761effc7fb547a981608e570287210402aa99bb57337a30@alert-pwa.zuzitokisen.github.io",
+      "event": {
+        "artistId": "tokisen",
+        "source": "curated-calendar",
+        "id": "tokisen-omikuji-2027-open",
+        "category": "benefit",
+        "title": "FC限定「ときめき♡おみくじ2027」開始",
+        "start": "2027-01-01",
+        "end": null,
+        "allDay": false,
+        "location": "超ときめき♡宣伝本部",
+        "publicNote": "超ときめき♡宣伝本部会員限定。毎日1回、最大12回。毎日0:00に切り替わります。期間中の新規入会者も対象。結果画面などの転載は禁止。1/12 23:59まで。初日の開始時刻は記載なし。\nアーティスト公式の個別告知で確認。",
+        "status": "confirmed",
+        "sourceUrls": [
+          "https://toki-sen.com/contents/1140432?tag=all"
+        ]
+      },
+      "sequence": 0,
+      "created": "2027-01-01T05:13:50Z",
+      "modified": "2027-01-01T05:13:50Z",
+      "lastTiming": {
+        "start": "2027-01-01",
+        "end": null,
+        "allDay": false
+      },
+      "memberships": [
+        "tokisen-all",
+        "tokisen-benefit"
+      ]
+    },
+    {
       "key": "[\"tokisen\",\"curated-calendar\",\"tokisen-onagawa-ukiuki-202703-ticket-open-20270119\"]",
       "uid": "public-v1-7891b7fe124061bd7069c04ccb2b0e41b2258786d673b77692c7b467aed5c626@alert-pwa.zuzitokisen.github.io",
       "event": {
@@ -41921,5 +42059,5 @@
       ]
     }
   ],
-  "integritySha256": "c1ab39a36370290e6d173179522f32b3e2876f5f7f189bd4ca26e7174f7c08e8"
+  "integritySha256": "b91c61227c12a6bf757b46e19ce4f8c57095669cb0addb9621db28fc07b85b19"
 }

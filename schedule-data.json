@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-2027-01-01T03:18:55Z",
-  "generatedAt": "2027-01-01T03:18:55Z",
+  "version": "official-2027-01-01T05:13:50Z",
+  "generatedAt": "2027-01-01T05:13:50Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -18954,6 +18954,62 @@
       "revision": 1,
       "present": true,
       "groupId": "tokisen-style-20270103"
+    },
+    {
+      "id": "tokisen-omikuji-2027-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "FC限定「ときめき♡おみくじ2027」開始",
+      "start": "2027-01-01",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "超ときめき♡宣伝本部",
+      "note": "超ときめき♡宣伝本部会員限定。毎日1回、最大12回。毎日0:00に切り替わります。期間中の新規入会者も対象。結果画面などの転載は禁止。1/12 23:59まで。初日の開始時刻は記載なし。",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1140432?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1140432?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T05:13:50Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-omikuji-2027"
+    },
+    {
+      "id": "tokisen-omikuji-2027-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "FC限定「ときめき♡おみくじ2027」終了",
+      "start": "2027-01-12T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "超ときめき♡宣伝本部",
+      "note": "超ときめき♡宣伝本部会員限定。毎日1回、最大12回。毎日0:00に切り替わります。期間中の新規入会者も対象。結果画面などの転載は禁止。",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1140432?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1140432?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T05:13:50Z",
+      "timings": [],
+      "deadline": "2027-01-12T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-omikuji-2027"
     }
   ],
   "notes": [

@@ -5188,6 +5188,46 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-8237e1f1147b349da0e5600d93eb25e5613f05bc4d313507638c4ad95f9ee
+ 605@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T051350Z
+CREATED:20270101T051350Z
+LAST-MODIFIED:20270101T051350Z
+SEQUENCE:0
+DTSTART:20270112T145900Z
+SUMMARY:FC限定「ときめき♡おみくじ2027」終了
+DESCRIPTION:超ときめき♡宣伝本部会員限定。毎日1回、最
+ 大12回。毎日0:00に切り替わります。期間中の新規入会
+ 者も対象。結果画面などの転載は禁止。\nアーティスト
+ 公式の個別告知で確認。\nhttps://toki-sen.com/contents/1140432?t
+ ag=all
+LOCATION:超ときめき♡宣伝本部
+URL:https://toki-sen.com/contents/1140432?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-d225973bf9b409d3f761effc7fb547a981608e570287210402aa99bb57337
+ a30@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T051350Z
+CREATED:20270101T051350Z
+LAST-MODIFIED:20270101T051350Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+SUMMARY:FC限定「ときめき♡おみくじ2027」開始（時刻未定
+ ）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n超ときめき♡宣伝本部会員限定。毎日1回、最大12回
+ 。毎日0:00に切り替わります。期間中の新規入会者も対
+ 象。結果画面などの転載は禁止。1/12 23:59まで。初日の
+ 開始時刻は記載なし。\nアーティスト公式の個別告知で
+ 確認。\nhttps://toki-sen.com/contents/1140432?tag=all
+LOCATION:超ときめき♡宣伝本部
+URL:https://toki-sen.com/contents/1140432?tag=all
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-7891b7fe124061bd7069c04ccb2b0e41b2258786d673b77692c7b467aed5c
  626@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261228T112201Z

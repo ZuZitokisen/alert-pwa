@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "official-2027-01-01T03:18:55Z",
-  "generatedAt": "2027-01-01T03:18:55Z",
+  "version": "official-2027-01-01T05:13:50Z",
+  "generatedAt": "2027-01-01T05:13:50Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -41723,8 +41723,8 @@
       "status": "confirmed",
       "category": "LIVE",
       "location": "東京 TACHIKAWA STAGE GARDEN",
-      "note": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・入金時期は未発表。 個別出演時刻・終演時刻未発表。",
-      "evidence": "ばってん少女隊公式スケジュールと最新チケット情報で確認。",
+      "note": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。Lコード93840。1階はスマホ申込・電子チケットのみ、2階はスマホ・PC申込で紙または電子。抽選結果は1/16 15:00頃。入金期限は公開案内に記載なし。 個別出演時刻・終演時刻未発表。",
+      "evidence": "公演と受付期間はグループ公式、席種別の申込方法と当落予定はローチケの両受付ページで確認。",
       "sourceUrl": "https://battengirls.com/contents/1143531",
       "sources": [
         {
@@ -41736,9 +41736,19 @@
           "url": "https://battengirls.com/contents/654889",
           "type": "artist_official",
           "checkedAt": "2026-12-28T13:21:17Z"
+        },
+        {
+          "url": "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=3",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
+        },
+        {
+          "url": "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=4",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
         }
       ],
-      "checkedAt": "2026-12-28T13:21:17Z",
+      "checkedAt": "2027-01-01T05:13:50Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -41756,8 +41766,8 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "ローソンチケット",
-      "note": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・入金時期は未発表。 受付1/1 12:00〜1/12 23:59。",
-      "evidence": "ばってん少女隊公式スケジュールと最新チケット情報で確認。",
+      "note": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。Lコード93840。1階はスマホ申込・電子チケットのみ、2階はスマホ・PC申込で紙または電子。抽選結果は1/16 15:00頃。入金期限は公開案内に記載なし。 受付1/1 12:00〜1/12 23:59。",
+      "evidence": "公演と受付期間はグループ公式、席種別の申込方法と当落予定はローチケの両受付ページで確認。",
       "sourceUrl": "https://battengirls.com/contents/1143531",
       "sources": [
         {
@@ -41769,9 +41779,19 @@
           "url": "https://battengirls.com/contents/654889",
           "type": "artist_official",
           "checkedAt": "2026-12-28T13:21:17Z"
+        },
+        {
+          "url": "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=3",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
+        },
+        {
+          "url": "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=4",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
         }
       ],
-      "checkedAt": "2026-12-28T13:21:17Z",
+      "checkedAt": "2027-01-01T05:13:50Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -41789,8 +41809,8 @@
       "status": "confirmed",
       "category": "REMIND",
       "location": "ローソンチケット",
-      "note": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。抽選結果・入金時期は未発表。 受付1/1 12:00〜1/12 23:59。",
-      "evidence": "ばってん少女隊公式スケジュールと最新チケット情報で確認。",
+      "note": "1階自由席6,600円（後日アップグレードあり）、2階自由席4,400円、整理番号付き。開場15:00／開演16:00。ローソンチケット https://l-tike.com/onefive/ 。Lコード93840。1階はスマホ申込・電子チケットのみ、2階はスマホ・PC申込で紙または電子。抽選結果は1/16 15:00頃。入金期限は公開案内に記載なし。 受付1/1 12:00〜1/12 23:59。",
+      "evidence": "公演と受付期間はグループ公式、席種別の申込方法と当落予定はローチケの両受付ページで確認。",
       "sourceUrl": "https://battengirls.com/contents/1143531",
       "sources": [
         {
@@ -41802,9 +41822,19 @@
           "url": "https://battengirls.com/contents/654889",
           "type": "artist_official",
           "checkedAt": "2026-12-28T13:21:17Z"
+        },
+        {
+          "url": "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=3",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
+        },
+        {
+          "url": "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=4",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
         }
       ],
-      "checkedAt": "2026-12-28T13:21:17Z",
+      "checkedAt": "2027-01-01T05:13:50Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -44836,6 +44866,132 @@
       "revision": 1,
       "present": true,
       "groupId": "batten-newyear-card-2027"
+    },
+    {
+      "id": "tokisen-omikuji-2027-open",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "FC限定「ときめき♡おみくじ2027」開始",
+      "start": "2027-01-01",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "超ときめき♡宣伝本部",
+      "note": "超ときめき♡宣伝本部会員限定。毎日1回、最大12回。毎日0:00に切り替わります。期間中の新規入会者も対象。結果画面などの転載は禁止。1/12 23:59まで。初日の開始時刻は記載なし。",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1140432?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1140432?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T05:13:50Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-omikuji-2027"
+    },
+    {
+      "id": "tokisen-omikuji-2027-close",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "FC限定「ときめき♡おみくじ2027」終了",
+      "start": "2027-01-12T23:59:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "REMIND",
+      "location": "超ときめき♡宣伝本部",
+      "note": "超ときめき♡宣伝本部会員限定。毎日1回、最大12回。毎日0:00に切り替わります。期間中の新規入会者も対象。結果画面などの転載は禁止。",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://toki-sen.com/contents/1140432?tag=all",
+      "sources": [
+        {
+          "url": "https://toki-sen.com/contents/1140432?tag=all",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T05:13:50Z",
+      "timings": [],
+      "deadline": "2027-01-12T23:59:00+09:00",
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-omikuji-2027"
+    },
+    {
+      "id": "batten-album-on-20270310",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "6thアルバム「◯N」（オン）発売",
+      "start": "2027-03-10",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "GOEN盤・GOON盤の2枚組。通常盤6,600円、豪華盤16,500円。イベント盤（Mカード）は各ディスク別売、各3,000円。発売時刻の記載なし。",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://battengirls.com/contents/1144367",
+      "sources": [
+        {
+          "url": "https://battengirls.com/contents/1144367",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T05:13:50Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true
+    },
+    {
+      "id": "batten-dash-bash-fes-20270223-lottery-result",
+      "source": "curated-calendar",
+      "artistId": "batten",
+      "title": "DASH BASH FES 2027 抽選結果発表（15:00頃）",
+      "start": "2027-01-16T15:00:00+09:00",
+      "end": null,
+      "allDay": false,
+      "status": "possible",
+      "category": "REMIND",
+      "location": "ローソンチケット",
+      "note": "2/23 立川公演。1/1 12:00〜1/12 23:59受付の1階・2階自由席ともに15:00頃を予定。Lコード93840。入金期限は未確認。",
+      "evidence": "ローチケの1階・2階の個別受付で発表予定を確認。",
+      "sourceUrl": "https://l-tike.com/onefive/",
+      "sources": [
+        {
+          "url": "https://l-tike.com/onefive/",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
+        },
+        {
+          "url": "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=3",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
+        },
+        {
+          "url": "https://l-tike.com/order/?gBaseVenueCd=32883&gCarrierCd=01&gEntryMthd=03&gLcode=93840&gPfKey=20261218000002365771&gPfName=%EF%BC%A4%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A2%EF%BC%A1%EF%BC%B3%EF%BC%A8%E3%80%80%EF%BC%A6%EF%BC%A5%EF%BC%B3%E3%80%80%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97&gScheduleNo=4",
+          "type": "seller_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
+        },
+        {
+          "url": "https://battengirls.com/contents/1143531",
+          "type": "artist_official",
+          "checkedAt": "2027-01-01T05:13:50Z"
+        }
+      ],
+      "checkedAt": "2027-01-01T05:13:50Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "batten-dash-bash-fes-20270223"
     }
   ],
   "notes": [
