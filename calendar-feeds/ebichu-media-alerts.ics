@@ -4,6 +4,25 @@ PRODID:-//Alert PWA//Public Calendar Subscription//JA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:私立恵比寿中学 / メディア（通知あり）
 BEGIN:VEVENT
+UID:public-v1-ff6db2525e933882bef5dff4f5a665c84293754b67900f2214d3322f162e0
+ 291@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270101T011346Z
+CREATED:20270101T011346Z
+LAST-MODIFIED:20270101T011346Z
+SEQUENCE:0
+DTSTART:20270101T140000Z
+DTEND:20270101T143000Z
+SUMMARY:ABSラジオ「私立恵比寿中学 放送部」（かも？）
+DESCRIPTION:秋田放送では1/1（金）23:00〜23:30。文化放送と
+ は別の放送枠。\nradikoのABSラジオ個別番組情報と当日の
+ 番組表で確認。\nhttps://radiko.jp/index/ABS/\nhttps://radiko.jp/mob
+ ile/events/14404000
+LOCATION:ABSラジオ（秋田）
+URL:https://radiko.jp/mobile/events/14404000
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-c3a65f1a4e83d7cc7de5a96909dba56a636e53a4755964ae42c630627ca1e
  a4d@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T011450Z
