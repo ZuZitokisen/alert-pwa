@@ -120,6 +120,46 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-1616ee39fa39c48b4f42ffdcc78f5891cc613f5d0560ea49e3192f42d3775
+ eb2@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270102T071852Z
+CREATED:20270102T071852Z
+LAST-MODIFIED:20270102T071852Z
+SEQUENCE:0
+DTSTART:20270102T133000Z
+DTEND:20270102T140000Z
+SUMMARY:晴れ ときどき 超ときめき♡宣伝部（かも？）
+DESCRIPTION:ぎふチャンの1月2日放送分。ラジオ日本の同日
+ 深夜25:00枠とは別の放送。\nぎふチャンの番組ページとr
+ adikoの個別番組表で確認。グループ公式で確認したのは
+ 別局の放送枠。\nhttps://radiko.jp/mobile/events/14356554\nhttps://w
+ ww.zf-web.com/radio/regular/tokisen/post.html
+LOCATION:ぎふチャンラジオ
+URL:https://radiko.jp/mobile/events/14356554
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:public-v1-f39013b31f1ed1e8c11a4afbe5c142fd5f397587cb04de1c7d23f3ed88875
+ 584@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270102T071852Z
+CREATED:20270102T071852Z
+LAST-MODIFIED:20270102T071852Z
+SEQUENCE:0
+DTSTART:20270102T123000Z
+DTEND:20270102T130000Z
+SUMMARY:晴れ ときどき 超ときめき宣伝部（かも？）
+DESCRIPTION:1月2日のKBS京都放送分。ぎふチャン22:30、ラジ
+ オ日本25:00の枠とは別。\nKBS京都の日別番組表とradiko個
+ 別枠で確認。グループ公式で確認できたのはラジオ日
+ 本の放送枠。\nhttps://radiko.jp/mobile/events/14405441\nhttps://www.
+ kbs-kyoto.co.jp/program/now_on_air/radio_day.htm?d=2027-01-02&w=1
+LOCATION:KBS京都ラジオ
+URL:https://radiko.jp/mobile/events/14405441
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-100bdc23abdb9389d29255d324203d9c10a042a9bd87f638ad3d4436f107f
  206@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261121T090720Z

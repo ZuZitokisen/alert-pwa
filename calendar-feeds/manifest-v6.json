@@ -2,13 +2,13 @@
   "schemaVersion": 6,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2027-01-01T11:15:23.405Z",
-  "dataGeneratedAt": "2027-01-01T11:15:23.405Z",
+  "dataVersion": "official-2027-01-02T07:18:52Z",
+  "dataGeneratedAt": "2027-01-02T07:18:52Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "0b1c2c0414d493d6d90a402bdacbf0a138cec277821b30ddc8098738a5e4222e",
+  "inputSha256": "b52e2a03848b5ba042b81bd51906e4696bf3f1021c12426b1e2957c02fffea07",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all.ics",
-      "count": 388,
+      "count": 390,
       "omittedUnknownDate": 10,
-      "sha256": "c5ab611fef0b844f057bad9ae6fccee602808e472f79bc317ab5b41364b03a23"
+      "sha256": "96711fa5c458bf50bb1e0d438a88c9d8b32e1293218c13b300cc3fcffae7502e"
     },
     {
       "id": "tokisen-live",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media.ics",
-      "count": 151,
+      "count": 153,
       "omittedUnknownDate": 2,
-      "sha256": "eafc9712a5588638a85865359c5cd9bca74d920ba17ec0f90cf88a6856f7c0bc"
+      "sha256": "cfb2daf81625aec313317ecaec97cfce28a43bb1db9428f8471495668301b75a"
     },
     {
       "id": "tokisen-other",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all.ics",
-      "count": 111,
+      "count": 117,
       "omittedUnknownDate": 0,
-      "sha256": "1cc532777cec92d83ad5ecd33a450d917244c269af47ef4b086d82ae1920117d"
+      "sha256": "3872db33cde0bc42587c1f50bae168792633aa69694be9ba8846057d2d55efe8"
     },
     {
       "id": "re-ge-live",
@@ -96,9 +96,9 @@
       "category": "media",
       "label": "RE-GE / メディア",
       "path": "calendar-feeds/re-ge-media.ics",
-      "count": 24,
+      "count": 30,
       "omittedUnknownDate": 0,
-      "sha256": "976db923482083cf69c8ce48a6668ce2e5f8c890dbc57915ae70c5edb2d64d52"
+      "sha256": "df2529cec3e6f5fcefaac0b9e55abbdd009b1502d7261bb8f97560cfd53d299c"
     },
     {
       "id": "re-ge-other",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all.ics",
-      "count": 76,
+      "count": 77,
       "omittedUnknownDate": 0,
-      "sha256": "59a56f21d75ef6cb067df61a01bfe347be575eb4f656df05bdb92c9a60d55092"
+      "sha256": "d4a332f27616aa64235d52c33548a0ebe9cede7b19f55cf1fca15bfa05a935e4"
     },
     {
       "id": "straightangeli-live",
@@ -126,9 +126,9 @@
       "category": "live",
       "label": "Straight Angeli / ライブ・イベント",
       "path": "calendar-feeds/straightangeli-live.ics",
-      "count": 25,
+      "count": 26,
       "omittedUnknownDate": 0,
-      "sha256": "dc6fdc0f3fda87c4ae687e3f89bdcdd8e102d618d21e94cb958c1953fc454e9e"
+      "sha256": "8daaa3ca0cc647eb73a13987286cb63fddd98b5533307ae9ef4cc5ff519f19ef"
     },
     {
       "id": "straightangeli-benefit",
@@ -268,7 +268,7 @@
       "path": "calendar-feeds/ebichu-all.ics",
       "count": 286,
       "omittedUnknownDate": 0,
-      "sha256": "23bc1fda11d1092beaf1aba52b256fbae1d837c4d537ba49df99eda3b95d7a04"
+      "sha256": "cc84239f5c44557aa98f9296ed6a15d23f5ece1156a8201cbe1e45e887402acb"
     },
     {
       "id": "ebichu-live",
@@ -298,7 +298,7 @@
       "path": "calendar-feeds/ebichu-media.ics",
       "count": 111,
       "omittedUnknownDate": 0,
-      "sha256": "11ffbb36457c9be477bc80e848db578a233518b7015679c07b772a63a8f33a48"
+      "sha256": "a05250ff9702d64303748738a01187fd6c60b1167d5fe8e1cdd70bd59546fafb"
     },
     {
       "id": "ebichu-other",
@@ -316,9 +316,9 @@
       "category": "all",
       "label": "ばってん少女隊 / 全予定",
       "path": "calendar-feeds/batten-all.ics",
-      "count": 177,
+      "count": 178,
       "omittedUnknownDate": 0,
-      "sha256": "db0c5594463a5ef0e10071b43abe2ecda4c03cabfc941738eebe2e85542b3c78"
+      "sha256": "ba29fd4ecf080da3be949f9072ca9eab32e86140687c939164b7a19b4cd9adda"
     },
     {
       "id": "batten-live",
@@ -326,9 +326,9 @@
       "category": "live",
       "label": "ばってん少女隊 / ライブ・イベント",
       "path": "calendar-feeds/batten-live.ics",
-      "count": 48,
+      "count": 49,
       "omittedUnknownDate": 0,
-      "sha256": "f10b4984e5d5940752fd61f9a348624d1d7f1143c7c0bcca993aa5c418f93244"
+      "sha256": "87069ffbb1c079372796cef4574682f90e5da90fd42cb4383d6c48224f734550"
     },
     {
       "id": "batten-benefit",

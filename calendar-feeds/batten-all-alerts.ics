@@ -3680,6 +3680,25 @@ DESCRIPTION:直筆サイン入り年賀状 抽選シリアル発行開始
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:public-v1-11cd4141b7968fee7874f852b37e85390eb733376736516d798fc08fccd35
+ ca7@alert-pwa.zuzitokisen.github.io
+DTSTAMP:20270102T071852Z
+CREATED:20270102T071852Z
+LAST-MODIFIED:20270102T071852Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270124
+SUMMARY:「○N」リリースイベント in 東京（時刻未定）
+DESCRIPTION:時刻未定。終日開催という意味ではありません
+ 。\n有明の屋上広場。開始時刻、参加方法などの詳細は
+ 後日発表。\nばってん少女隊公式で日付と会場、施設の
+ 案内でフロアを確認。\nhttps://battengirls.com/contents/1144545\n
+ https://tdp.tv-asahi.co.jp/organizer/dreamterrace/
+LOCATION:東京ドリームパーク 6階屋上 DREAM TERRACE
+URL:https://battengirls.com/contents/1144545
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:public-v1-5a05b8dba1fbf8e3e764e45b7c564dd10dfb45847287cc5a6161f10f3e399
  92b@alert-pwa.zuzitokisen.github.io
 DTSTAMP:20261228T112201Z
