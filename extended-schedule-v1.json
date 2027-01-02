@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T07:18:01Z",
+  "generatedAt": "2027-01-02T07:18:52Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -4067,9 +4067,9 @@
       "category": "REMIND",
       "status": "confirmed",
       "location": "WithLIVE",
-      "note": "先着枠予約、各イベント開始10分前まで。個別メンバーの枠時刻未発表。前日までの予約推奨。",
+      "note": "当選者のみ、シリアルコードで先着予約。全メンバー1/22 16:00開始、受付は開始10分前まで。公式は前日までの予約を案内。予約後の変更・取消不可。",
       "sourceUrl": "https://monaki.jp/news/detail/99337",
-      "checkedAt": "2026-12-11T03:21:19Z"
+      "checkedAt": "2027-01-02T07:18:52Z"
     },
     {
       "id": "monaki-gloryday-online-talk-event",
@@ -5650,8 +5650,8 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "AKB48劇場",
-      "note": "今回の一斉受付の対象外。応募受付は別途案内。出演者・配信の詳細は公式参照。",
-      "checkedAt": "2026-12-31T13:15:28Z",
+      "note": "1/8〜15公演の一斉受付対象外。13,500円、特典Tシャツ付き。通常受付は1/2 16:00開始予定。メンバー・OGの個人FC先行とは別。 https://www.akb48.co.jp/news/detailpage/503428597",
+      "checkedAt": "2027-01-02T07:18:52Z",
       "id": "akb48-theater-20270113-1400",
       "title": "AKB48劇場 13期生 15周年記念公演",
       "start": "2027-01-13T14:30:00+09:00",
@@ -5663,8 +5663,8 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "AKB48劇場",
-      "note": "今回の一斉受付の対象外。応募受付は別途案内。出演者・配信の詳細は公式参照。",
-      "checkedAt": "2026-12-31T13:15:28Z",
+      "note": "1/8〜15公演の一斉受付対象外。13,500円、特典Tシャツ付き。通常受付は1/2 16:00開始予定。メンバー・OGの個人FC先行とは別。 https://www.akb48.co.jp/news/detailpage/503428597",
+      "checkedAt": "2027-01-02T07:18:52Z",
       "id": "akb48-theater-20270113-1900",
       "title": "AKB48劇場 13期生 15周年記念公演",
       "start": "2027-01-13T19:00:00+09:00",
@@ -7632,6 +7632,84 @@
       "note": "1月1日付の紙面に写真とインタビューを掲載。",
       "sourceUrl": "https://monaki.jp/news/detail/101163",
       "checkedAt": "2027-01-01T07:18:01Z"
+    },
+    {
+      "id": "akb48-new-year-stage-20270101-archive",
+      "artistId": "akb48",
+      "title": "1/1 AKB48劇場 元日公演 アーカイブ配信開始",
+      "start": "2027-01-02T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "1/1 24時から30日間の限定配信。終了時刻は未発表。詳細・視聴 https://www.dmm.com/lod/akb48/-/detail/=/cid=akb48c27010101/",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506711564",
+      "checkedAt": "2027-01-02T07:18:52Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-fc-result",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 個人FC先行 当選発表・入金開始",
+      "start": "2026-12-30T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "14:30・19:00開演の両公演が対象。メンバー・OG個人FCとチケットセンターの両方からの申込が必要。受付は12/24正午終了。入金期限は1/4 23:59。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/503428597",
+      "checkedAt": "2027-01-02T07:18:52Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-fc-payment-close",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 個人FC先行 入金締切",
+      "start": "2027-01-04T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "14:30・19:00開演の両公演が対象。個人FC先行の当選者で入金が必要な場合の期限。通常受付とは別。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/503428597",
+      "checkedAt": "2027-01-02T07:18:52Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-regular-open",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 通常受付開始予定",
+      "start": "2027-01-02T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "14:30・19:00開演の両公演が対象。通常受付は1/2 16:00開始予定。受付詳細は開始時に改めて案内。個人FC先行とは別。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/503428597",
+      "checkedAt": "2027-01-02T07:18:52Z"
+    },
+    {
+      "id": "akb48-ito-tosochu-20270109",
+      "artistId": "akb48",
+      "title": "伊藤百花出演「逃走中 〜決別のハンターシティ〜」",
+      "start": "2027-01-09T21:00:00+09:00",
+      "end": "2027-01-09T23:10:00+09:00",
+      "category": "TV",
+      "status": "confirmed",
+      "location": "フジテレビ",
+      "note": "フジテレビの放送予定と出演者一覧でも確認。https://www.fujitv.co.jp/tosochu/next.html",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/502721154",
+      "checkedAt": "2027-01-02T07:18:52Z"
+    },
+    {
+      "id": "monaki-gloryday-online-talk-slot-close",
+      "artistId": "monaki",
+      "title": "愛と言う名のGloryDay 個別オンライントーク会 当選者トーク枠予約締切",
+      "start": "2027-01-22T15:50:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "WithLIVE",
+      "note": "当選者対象。全メンバー共通のイベント開始16:00の10分前が期限。公式は前日までの予約を案内。先着のため希望枠が早く埋まる場合あり。",
+      "sourceUrl": "https://monaki.jp/news/detail/99337",
+      "checkedAt": "2027-01-02T07:18:52Z"
     }
   ]
 }

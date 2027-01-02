@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "hourly-2027-01-01T11:15:23.405Z",
-  "generatedAt": "2027-01-01T11:15:23.405Z",
+  "version": "official-2027-01-02T07:18:52Z",
+  "generatedAt": "2027-01-02T07:18:52Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
@@ -24468,18 +24468,23 @@
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "",
-      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
-      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "location": "エミテラス所沢",
+      "note": "予約開始時刻、参加方法などの詳細は後日発表。",
+      "evidence": "Straight Angeli公式の日程とメジャー1st EPのお知らせで確認。",
       "sourceUrl": "https://straight-angeli.com/schedule/item-1434/",
       "sources": [
         {
           "url": "https://straight-angeli.com/schedule/item-1434/",
           "type": "artist_official",
           "checkedAt": "2027-01-01T11:15:23.405Z"
+        },
+        {
+          "url": "https://straight-angeli.com/news/item-1433/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
         }
       ],
-      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "checkedAt": "2027-01-02T07:18:52Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -24496,18 +24501,23 @@
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "",
-      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
-      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "location": "オンライン",
+      "note": "ライブはありません。予約開始時刻、参加方法などの詳細は後日発表。",
+      "evidence": "Straight Angeli公式の日程とメジャー1st EPのお知らせで確認。",
       "sourceUrl": "https://straight-angeli.com/schedule/item-1435/",
       "sources": [
         {
           "url": "https://straight-angeli.com/schedule/item-1435/",
           "type": "artist_official",
           "checkedAt": "2027-01-01T11:15:23.405Z"
+        },
+        {
+          "url": "https://straight-angeli.com/news/item-1433/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
         }
       ],
-      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "checkedAt": "2027-01-02T07:18:52Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -24524,18 +24534,28 @@
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "",
-      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
-      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "location": "TOWER MUSIC THEATER SHIBUYA",
+      "note": "渋谷区渋谷1-3-3 SOA TOWER B1F。タワーレコード渋谷店とは別会場。予約開始時刻、参加方法などの詳細は後日発表。",
+      "evidence": "Straight Angeli公式の日程とメジャー1st EPのお知らせで確認。",
       "sourceUrl": "https://straight-angeli.com/schedule/item-1436/",
       "sources": [
         {
           "url": "https://straight-angeli.com/schedule/item-1436/",
           "type": "artist_official",
           "checkedAt": "2027-01-01T11:15:23.405Z"
+        },
+        {
+          "url": "https://cdfront.tower.jp/article/news/2026/09/15/n101",
+          "type": "venue_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        },
+        {
+          "url": "https://straight-angeli.com/news/item-1433/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
         }
       ],
-      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "checkedAt": "2027-01-02T07:18:52Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -24552,18 +24572,23 @@
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "",
-      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
-      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "location": "ヴィレッジヴァンガードさっぽろ東急",
+      "note": "予約開始時刻、参加方法などの詳細は後日発表。",
+      "evidence": "Straight Angeli公式の日程とメジャー1st EPのお知らせで確認。",
       "sourceUrl": "https://straight-angeli.com/schedule/item-1437/",
       "sources": [
         {
           "url": "https://straight-angeli.com/schedule/item-1437/",
           "type": "artist_official",
           "checkedAt": "2027-01-01T11:15:23.405Z"
+        },
+        {
+          "url": "https://straight-angeli.com/news/item-1433/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
         }
       ],
-      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "checkedAt": "2027-01-02T07:18:52Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -24580,18 +24605,23 @@
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "",
-      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
-      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "location": "横浜ワールドポーターズ 屋上ROOF TOP WORLD・6FイベントホールB",
+      "note": "屋上と6階の2会場。予約開始時刻、参加方法などの詳細は後日発表。",
+      "evidence": "Straight Angeli公式の日程とメジャー1st EPのお知らせで確認。",
       "sourceUrl": "https://straight-angeli.com/schedule/item-1438/",
       "sources": [
         {
           "url": "https://straight-angeli.com/schedule/item-1438/",
           "type": "artist_official",
           "checkedAt": "2027-01-01T11:15:23.405Z"
+        },
+        {
+          "url": "https://straight-angeli.com/news/item-1433/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
         }
       ],
-      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "checkedAt": "2027-01-02T07:18:52Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -24608,18 +24638,23 @@
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "",
-      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
-      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "location": "オンライン",
+      "note": "ライブはありません。予約開始時刻、参加方法などの詳細は後日発表。",
+      "evidence": "Straight Angeli公式の日程とメジャー1st EPのお知らせで確認。",
       "sourceUrl": "https://straight-angeli.com/schedule/item-1439/",
       "sources": [
         {
           "url": "https://straight-angeli.com/schedule/item-1439/",
           "type": "artist_official",
           "checkedAt": "2027-01-01T11:15:23.405Z"
+        },
+        {
+          "url": "https://straight-angeli.com/news/item-1433/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
         }
       ],
-      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "checkedAt": "2027-01-02T07:18:52Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -24636,18 +24671,23 @@
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "",
-      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
-      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "location": "ららぽーとTOKYO-BAY",
+      "note": "予約開始時刻、参加方法などの詳細は後日発表。",
+      "evidence": "Straight Angeli公式の日程とメジャー1st EPのお知らせで確認。",
       "sourceUrl": "https://straight-angeli.com/schedule/item-1440/",
       "sources": [
         {
           "url": "https://straight-angeli.com/schedule/item-1440/",
           "type": "artist_official",
           "checkedAt": "2027-01-01T11:15:23.405Z"
+        },
+        {
+          "url": "https://straight-angeli.com/news/item-1433/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
         }
       ],
-      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "checkedAt": "2027-01-02T07:18:52Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
@@ -24664,23 +24704,383 @@
       "allDay": false,
       "status": "confirmed",
       "category": "EVENT",
-      "location": "",
-      "note": "本人公式スケジュールの日付を確認。開始・終了時刻と会場は自動抽出対象外。",
-      "evidence": "本人公式スケジュール詳細のイベント日付属性・見出し・カテゴリ。公開日を開催日として使用していません。",
+      "location": "テラスモール松戸",
+      "note": "予約開始時刻、参加方法などの詳細は後日発表。",
+      "evidence": "Straight Angeli公式の日程とメジャー1st EPのお知らせで確認。",
       "sourceUrl": "https://straight-angeli.com/schedule/item-1441/",
       "sources": [
         {
           "url": "https://straight-angeli.com/schedule/item-1441/",
           "type": "artist_official",
           "checkedAt": "2027-01-01T11:15:23.405Z"
+        },
+        {
+          "url": "https://straight-angeli.com/news/item-1433/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
         }
       ],
-      "checkedAt": "2027-01-01T11:15:23.405Z",
+      "checkedAt": "2027-01-02T07:18:52Z",
       "timings": [],
       "deadline": null,
       "revision": 1,
       "present": true,
       "groupId": "straightangeli-hourly-official-item-1441"
+    },
+    {
+      "id": "tokisen-haretoki-gifu-20270102",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "晴れ ときどき 超ときめき♡宣伝部",
+      "start": "2027-01-02T22:30:00+09:00",
+      "end": "2027-01-02T23:00:00+09:00",
+      "allDay": false,
+      "status": "possible",
+      "category": "RADIO",
+      "location": "ぎふチャンラジオ",
+      "note": "ぎふチャンの1月2日放送分。ラジオ日本の同日深夜25:00枠とは別の放送。",
+      "evidence": "ぎふチャンの番組ページとradikoの個別番組表で確認。グループ公式で確認したのは別局の放送枠。",
+      "sourceUrl": "https://radiko.jp/mobile/events/14356554",
+      "sources": [
+        {
+          "url": "https://radiko.jp/mobile/events/14356554",
+          "type": "broadcaster_listing",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        },
+        {
+          "url": "https://www.zf-web.com/radio/regular/tokisen/post.html",
+          "type": "broadcaster_listing",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        }
+      ],
+      "checkedAt": "2027-01-02T07:18:52Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-haretoki-gifu-20270102"
+    },
+    {
+      "id": "straightangeli-major-1st-ep-20270428",
+      "source": "curated-calendar",
+      "artistId": "straightangeli",
+      "title": "メジャー1st EP 発売",
+      "start": "2027-04-28",
+      "end": null,
+      "allDay": false,
+      "status": "confirmed",
+      "category": "EVENT",
+      "location": "",
+      "note": "UNIVERSAL MUSIC / A-Sketch Labより発売。タイトル、予約開始時刻などの詳細は後日発表。",
+      "evidence": "アーティスト公式の個別告知で確認。",
+      "sourceUrl": "https://straight-angeli.com/news/item-1433/",
+      "sources": [
+        {
+          "url": "https://straight-angeli.com/news/item-1433/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        }
+      ],
+      "checkedAt": "2027-01-02T07:18:52Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "straightangeli-major-1st-ep-20270428"
+    },
+    {
+      "id": "rege-regenic-FBCラジオ-2027-01-02",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "RE-GEnic radio",
+      "start": "2027-01-02T17:15:00+09:00",
+      "end": "2027-01-02T17:45:00+09:00",
+      "allDay": false,
+      "status": "possible",
+      "category": "RADIO",
+      "location": "FBCラジオ",
+      "note": "各回の出演メンバーは未確認。",
+      "evidence": "放送日時はradikoの個別番組表で確認。本人公式で当該枠は未確認。",
+      "sourceUrl": "https://radiko.jp/mobile/events/14404634",
+      "sources": [
+        {
+          "url": "https://radiko.jp/mobile/events/14404634",
+          "type": "broadcaster_listing",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        }
+      ],
+      "checkedAt": "2027-01-02T07:18:52Z",
+      "timings": [
+        {
+          "kind": "broadcast_start",
+          "label": "放送開始",
+          "at": "2027-01-02T17:15:00+09:00",
+          "status": "possible"
+        },
+        {
+          "kind": "broadcast_end",
+          "label": "放送終了",
+          "at": "2027-01-02T17:45:00+09:00",
+          "status": "possible"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-regenic-FBCラジオ-2027-01-02"
+    },
+    {
+      "id": "rege-regenic-IBCラジオ-2027-01-02",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "はじまれ未来！RE-GEnic radio",
+      "start": "2027-01-02T18:30:00+09:00",
+      "end": "2027-01-02T19:00:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "IBCラジオ",
+      "note": "各回の出演メンバーは未確認。",
+      "evidence": "RE-GE公式の放送局・曜日・時間とradikoの個別番組表が一致。",
+      "sourceUrl": "https://radiko.jp/mobile/events/14411236",
+      "sources": [
+        {
+          "url": "https://radiko.jp/mobile/events/14411236",
+          "type": "broadcaster_listing",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        },
+        {
+          "url": "https://re-ge.com/news/item-317/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        }
+      ],
+      "checkedAt": "2027-01-02T07:18:52Z",
+      "timings": [
+        {
+          "kind": "broadcast_start",
+          "label": "放送開始",
+          "at": "2027-01-02T18:30:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "broadcast_end",
+          "label": "放送終了",
+          "at": "2027-01-02T19:00:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-regenic-IBCラジオ-2027-01-02"
+    },
+    {
+      "id": "rege-regenic-NBCラジオ-2027-01-03",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "RE-GEnic radio",
+      "start": "2027-01-03T16:00:00+09:00",
+      "end": "2027-01-03T16:15:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "NBCラジオ",
+      "note": "各回の出演メンバーは未確認。",
+      "evidence": "RE-GE公式の放送局・曜日・時間とradikoの個別番組表が一致。",
+      "sourceUrl": "https://radiko.jp/mobile/events/14411171",
+      "sources": [
+        {
+          "url": "https://radiko.jp/mobile/events/14411171",
+          "type": "broadcaster_listing",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        },
+        {
+          "url": "https://re-ge.com/news/item-317/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        }
+      ],
+      "checkedAt": "2027-01-02T07:18:52Z",
+      "timings": [
+        {
+          "kind": "broadcast_start",
+          "label": "放送開始",
+          "at": "2027-01-03T16:00:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "broadcast_end",
+          "label": "放送終了",
+          "at": "2027-01-03T16:15:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-regenic-NBCラジオ-2027-01-03"
+    },
+    {
+      "id": "rege-regenic-OBSラジオ-2027-01-03",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "RE-GEnic radio",
+      "start": "2027-01-03T21:00:00+09:00",
+      "end": "2027-01-03T21:15:00+09:00",
+      "allDay": false,
+      "status": "possible",
+      "category": "RADIO",
+      "location": "OBSラジオ",
+      "note": "各回の出演メンバーは未確認。",
+      "evidence": "放送日時はradikoの個別番組表で確認。本人公式で当該枠は未確認。",
+      "sourceUrl": "https://radiko.jp/mobile/events/14408943",
+      "sources": [
+        {
+          "url": "https://radiko.jp/mobile/events/14408943",
+          "type": "broadcaster_listing",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        }
+      ],
+      "checkedAt": "2027-01-02T07:18:52Z",
+      "timings": [
+        {
+          "kind": "broadcast_start",
+          "label": "放送開始",
+          "at": "2027-01-03T21:00:00+09:00",
+          "status": "possible"
+        },
+        {
+          "kind": "broadcast_end",
+          "label": "放送終了",
+          "at": "2027-01-03T21:15:00+09:00",
+          "status": "possible"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-regenic-OBSラジオ-2027-01-03"
+    },
+    {
+      "id": "rege-regenic-KRY山口放送-2027-01-06",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "RE-GEnic radio",
+      "start": "2027-01-06T18:20:00+09:00",
+      "end": "2027-01-06T18:45:00+09:00",
+      "allDay": false,
+      "status": "possible",
+      "category": "RADIO",
+      "location": "KRY山口放送",
+      "note": "各回の出演メンバーは未確認。",
+      "evidence": "放送日時はradikoの個別番組表で確認。本人公式で当該枠は未確認。",
+      "sourceUrl": "https://radiko.jp/mobile/events/14441002",
+      "sources": [
+        {
+          "url": "https://radiko.jp/mobile/events/14441002",
+          "type": "broadcaster_listing",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        }
+      ],
+      "checkedAt": "2027-01-02T07:18:52Z",
+      "timings": [
+        {
+          "kind": "broadcast_start",
+          "label": "放送開始",
+          "at": "2027-01-06T18:20:00+09:00",
+          "status": "possible"
+        },
+        {
+          "kind": "broadcast_end",
+          "label": "放送終了",
+          "at": "2027-01-06T18:45:00+09:00",
+          "status": "possible"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-regenic-KRY山口放送-2027-01-06"
+    },
+    {
+      "id": "tokisen-haretoki-kbs-20270102",
+      "source": "curated-calendar",
+      "artistId": "tokisen",
+      "title": "晴れ ときどき 超ときめき宣伝部",
+      "start": "2027-01-02T21:30:00+09:00",
+      "end": "2027-01-02T22:00:00+09:00",
+      "allDay": false,
+      "status": "possible",
+      "category": "RADIO",
+      "location": "KBS京都ラジオ",
+      "note": "1月2日のKBS京都放送分。ぎふチャン22:30、ラジオ日本25:00の枠とは別。",
+      "evidence": "KBS京都の日別番組表とradiko個別枠で確認。グループ公式で確認できたのはラジオ日本の放送枠。",
+      "sourceUrl": "https://radiko.jp/mobile/events/14405441",
+      "sources": [
+        {
+          "url": "https://radiko.jp/mobile/events/14405441",
+          "type": "broadcaster_listing",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        },
+        {
+          "url": "https://www.kbs-kyoto.co.jp/program/now_on_air/radio_day.htm?d=2027-01-02&w=1",
+          "type": "broadcaster_listing",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        }
+      ],
+      "checkedAt": "2027-01-02T07:18:52Z",
+      "timings": [],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "tokisen-haretoki-kbs-20270102"
+    },
+    {
+      "id": "rege-regenic-JRT四国放送-2027-01-07",
+      "source": "curated-calendar",
+      "artistId": "re-ge",
+      "title": "はじまれ未来！RE-GEnic radio",
+      "start": "2027-01-07T16:40:00+09:00",
+      "end": "2027-01-07T16:50:00+09:00",
+      "allDay": false,
+      "status": "confirmed",
+      "category": "RADIO",
+      "location": "JRT四国放送",
+      "note": "四国放送の1月7日放送分。出演メンバーの個別発表は未確認。",
+      "evidence": "RE-GE公式の放送局・時間とradikoの1月7日個別番組表で確認。",
+      "sourceUrl": "https://radiko.jp/mobile/events/14429395",
+      "sources": [
+        {
+          "url": "https://radiko.jp/mobile/events/14429395",
+          "type": "broadcaster_listing",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        },
+        {
+          "url": "https://re-ge.com/news/item-317/",
+          "type": "artist_official",
+          "checkedAt": "2027-01-02T07:18:52Z"
+        }
+      ],
+      "checkedAt": "2027-01-02T07:18:52Z",
+      "timings": [
+        {
+          "kind": "broadcast_start",
+          "label": "放送開始",
+          "at": "2027-01-07T16:40:00+09:00",
+          "status": "confirmed"
+        },
+        {
+          "kind": "broadcast_end",
+          "label": "放送終了",
+          "at": "2027-01-07T16:50:00+09:00",
+          "status": "confirmed"
+        }
+      ],
+      "deadline": null,
+      "revision": 1,
+      "present": true,
+      "groupId": "rege-regenic-JRT四国放送-2027-01-07"
     }
   ],
   "notes": [
