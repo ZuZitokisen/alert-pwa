@@ -2,13 +2,13 @@
   "schemaVersion": 5,
   "production": true,
   "namespace": "alert-pwa.zuzitokisen.github.io",
-  "dataVersion": "hourly-2027-01-01T11:15:23.405Z",
-  "dataGeneratedAt": "2027-01-01T11:15:23.405Z",
+  "dataVersion": "official-2027-01-02T07:18:52Z",
+  "dataGeneratedAt": "2027-01-02T07:18:52Z",
   "coverage": {
     "from": "2026-11-11",
     "through": "2027-06-13"
   },
-  "inputSha256": "aee789e4cc762d194a196733053e8d074585ef74c9b7b73f7a9280553eb488c8",
+  "inputSha256": "0c9c3c2d138625d91982fe1d1257f4f789b8726e53080da9be55c75a565bcac5",
   "feeds": [
     {
       "id": "tokisen-all",
@@ -16,9 +16,9 @@
       "category": "all",
       "label": "超ときめき♡宣伝部 / 全予定",
       "path": "calendar-feeds/tokisen-all-alerts.ics",
-      "count": 388,
+      "count": 390,
       "omittedUnknownDate": 10,
-      "sha256": "7cc4464933225f3ce5671d67e651449b71a8b0970fc9ef7017ced70248aa9273"
+      "sha256": "c033244309acdef9a9a63117d466e5fb249d6ef1b28ee6f30c667a1944406901"
     },
     {
       "id": "tokisen-live",
@@ -46,9 +46,9 @@
       "category": "media",
       "label": "超ときめき♡宣伝部 / メディア",
       "path": "calendar-feeds/tokisen-media-alerts.ics",
-      "count": 151,
+      "count": 153,
       "omittedUnknownDate": 2,
-      "sha256": "3537d3baeb44ce2da66bc4c601085241e0c0d2ff4add829fd63e9c881f6e4a57"
+      "sha256": "48e719a06938431cfa26080d07783b9b32b233ae6468fb1c92d75a7808a643e5"
     },
     {
       "id": "tokisen-other",
@@ -66,9 +66,9 @@
       "category": "all",
       "label": "RE-GE / 全予定",
       "path": "calendar-feeds/re-ge-all-alerts.ics",
-      "count": 111,
+      "count": 117,
       "omittedUnknownDate": 0,
-      "sha256": "2f3c50044633f87c5194ec356f1b5314d4fdd28fa2edf2cf6b0b73052fa9bfde"
+      "sha256": "a6400bff486fa3782e341293f52ec20e5db4a966fa934b97c0c18f6d7cd01d86"
     },
     {
       "id": "re-ge-live",
@@ -96,9 +96,9 @@
       "category": "media",
       "label": "RE-GE / メディア",
       "path": "calendar-feeds/re-ge-media-alerts.ics",
-      "count": 24,
+      "count": 30,
       "omittedUnknownDate": 0,
-      "sha256": "2b99b59b82901815681b7e98bb24261a747602f6a33a59ec0fd5fd11063a6158"
+      "sha256": "5fac330f071578ce69c185218c7ae7539db9623138a8d68b8a32f90d5092c765"
     },
     {
       "id": "re-ge-other",
@@ -116,9 +116,9 @@
       "category": "all",
       "label": "Straight Angeli / 全予定",
       "path": "calendar-feeds/straightangeli-all-alerts.ics",
-      "count": 76,
+      "count": 77,
       "omittedUnknownDate": 0,
-      "sha256": "762eb7f96c71f9f27ca2e37efad238b31ae040d5fd1ef4b6ab49af45e335fdd7"
+      "sha256": "5ed0a7bb34c6b6794426b52145e0d0429ec14d63a305f9dcfbc9d63209611844"
     },
     {
       "id": "straightangeli-live",
@@ -126,9 +126,9 @@
       "category": "live",
       "label": "Straight Angeli / ライブ・イベント",
       "path": "calendar-feeds/straightangeli-live-alerts.ics",
-      "count": 25,
+      "count": 26,
       "omittedUnknownDate": 0,
-      "sha256": "c706b1d839f2f4db3c22579d28a8dbcfead6e80fa94f67683841c3a9a5893bde"
+      "sha256": "f223482b1538d3d84d720c80de33f5ce96bec10b0c498c96ca6fc1acd836ea4d"
     },
     {
       "id": "straightangeli-benefit",
@@ -268,7 +268,7 @@
       "path": "calendar-feeds/ebichu-all-alerts.ics",
       "count": 286,
       "omittedUnknownDate": 0,
-      "sha256": "a6b21336bd943a1113697d691c284fe1b707c30830154aeb0c5260d55d1e7e0d"
+      "sha256": "462fd9bacce93c3d3966e45ca5cb607ffc1718ffd01cc319acf490315585a3d9"
     },
     {
       "id": "ebichu-live",
@@ -298,7 +298,7 @@
       "path": "calendar-feeds/ebichu-media-alerts.ics",
       "count": 111,
       "omittedUnknownDate": 0,
-      "sha256": "b17113690e11d1dcc2c009df86eb84ff9424f674922cf636540e383a67a51c13"
+      "sha256": "00e18e9b8bae83d73446e284913bb93ed446284168861212286852440daae1b7"
     },
     {
       "id": "ebichu-other",

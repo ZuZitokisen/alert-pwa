@@ -6164,15 +6164,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:public-v1-606c23ebea30fc8265385a0f77827ebf5e20eb0f08dc38243bf0ba6c1a092
  348@alert-pwa.zuzitokisen.github.io
-DTSTAMP:20261231T131528Z
+DTSTAMP:20270102T071852Z
 CREATED:20261231T131528Z
-LAST-MODIFIED:20261231T131528Z
-SEQUENCE:0
+LAST-MODIFIED:20270102T071852Z
+SEQUENCE:1
 DTSTART:20270113T100000Z
+DTEND:20270113T110000Z
 SUMMARY:風見和香SPクッキング 生配信
-DESCRIPTION:終了時刻未発表。ライブ観覧の申込は別受付。
- https://natslive.jp/\nアーティスト公式の個別告知で確認。\
- nhttps://www.shiritsuebichu.jp/news/16358/
+DESCRIPTION:配信予定は19:00〜20:00。会場での観覧は別途抽
+ 選。視聴ページ：https://natslive.jp/episodes/18374\n私立恵比
+ 寿中学公式で出演と開始時刻、NATSLIVE第1回の番組ペー
+ ジで配信枠を確認。\nhttps://natslive.jp/episodes/18374\nhttps://w
+ ww.shiritsuebichu.jp/news/16358/
 LOCATION:NATSLIVE
 URL:https://www.shiritsuebichu.jp/news/16358/
 STATUS:CONFIRMED
