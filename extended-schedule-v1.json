@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-02T07:18:52Z",
+  "generatedAt": "2027-01-02T09:22:57Z",
   "events": [
     {
       "id": "akb48-theater-2026-12-01-1830",
@@ -5650,12 +5650,12 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "AKB48劇場",
-      "note": "1/8〜15公演の一斉受付対象外。13,500円、特典Tシャツ付き。通常受付は1/2 16:00開始予定。メンバー・OGの個人FC先行とは別。 https://www.akb48.co.jp/news/detailpage/503428597",
-      "checkedAt": "2027-01-02T07:18:52Z",
+      "note": "通常の劇場公演とは別受付。13,500円、特典Tシャツ（Lサイズのみ）は当日引換。顔写真付き本人確認書類が必要。DMMとVR SQUAREで生配信あり。メンバー・OG個人FC先行は別枠。",
+      "checkedAt": "2027-01-02T09:22:57Z",
       "id": "akb48-theater-20270113-1400",
       "title": "AKB48劇場 13期生 15周年記念公演",
       "start": "2027-01-13T14:30:00+09:00",
-      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/505964315"
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766"
     },
     {
       "artistId": "akb48",
@@ -5663,12 +5663,12 @@
       "category": "LIVE",
       "status": "confirmed",
       "location": "AKB48劇場",
-      "note": "1/8〜15公演の一斉受付対象外。13,500円、特典Tシャツ付き。通常受付は1/2 16:00開始予定。メンバー・OGの個人FC先行とは別。 https://www.akb48.co.jp/news/detailpage/503428597",
-      "checkedAt": "2027-01-02T07:18:52Z",
+      "note": "通常の劇場公演とは別受付。13,500円、特典Tシャツ（Lサイズのみ）は当日引換。顔写真付き本人確認書類が必要。DMMとVR SQUAREで生配信あり。メンバー・OG個人FC先行は別枠。",
+      "checkedAt": "2027-01-02T09:22:57Z",
       "id": "akb48-theater-20270113-1900",
       "title": "AKB48劇場 13期生 15周年記念公演",
       "start": "2027-01-13T19:00:00+09:00",
-      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/505964315"
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766"
     },
     {
       "artistId": "akb48",
@@ -7675,15 +7675,15 @@
     {
       "id": "akb48-theater-20270113-13gen-regular-open",
       "artistId": "akb48",
-      "title": "1/13 13期生15周年記念公演 通常受付開始予定",
+      "title": "1/13 13期生15周年記念公演 通常受付開始",
       "start": "2027-01-02T16:00:00+09:00",
       "end": null,
       "category": "REMIND",
       "status": "confirmed",
       "location": "AKB48チケットセンター",
-      "note": "14:30・19:00開演の両公演が対象。通常受付は1/2 16:00開始予定。受付詳細は開始時に改めて案内。個人FC先行とは別。",
-      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/503428597",
-      "checkedAt": "2027-01-02T07:18:52Z"
+      "note": "14:30・19:00の両公演。通常受付は1/2に開始を確認（16:00は事前の予定時刻）。柱の会・映像倉庫は1/6、一般は1/8、ロビー観覧は1/10の各16:00締切。個人FC先行とは別。開始予告：https://www.akb48.co.jp/news/detailpage/503428597",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766",
+      "checkedAt": "2027-01-02T09:22:57Z"
     },
     {
       "id": "akb48-ito-tosochu-20270109",
@@ -7710,6 +7710,188 @@
       "note": "当選者対象。全メンバー共通のイベント開始16:00の10分前が期限。公式は前日までの予約を案内。先着のため希望枠が早く埋まる場合あり。",
       "sourceUrl": "https://monaki.jp/news/detail/99337",
       "checkedAt": "2027-01-02T07:18:52Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-member-close",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 柱の会・映像倉庫会員枠 申込締切",
+      "start": "2027-01-06T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "14:30・19:00の両公演。13,500円。100発98中権利枠なし。申込は1/6 16:00まで。当選発表と入金は1/7 20:00から。支払いが必要な当選者の入金期限は1/8 20:00。個人FC先行とは別。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-member-result",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 柱の会・映像倉庫会員枠 当選発表・入金開始",
+      "start": "2027-01-07T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "14:30・19:00の両公演。13,500円。100発98中権利枠なし。申込は1/6 16:00まで。当選発表と入金は1/7 20:00から。支払いが必要な当選者の入金期限は1/8 20:00。個人FC先行とは別。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-member-pay",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 柱の会・映像倉庫会員枠 入金締切",
+      "start": "2027-01-08T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "14:30・19:00の両公演。13,500円。100発98中権利枠なし。申込は1/6 16:00まで。当選発表と入金は1/7 20:00から。支払いが必要な当選者の入金期限は1/8 20:00。個人FC先行とは別。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-general-close",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 一般枠 申込締切",
+      "start": "2027-01-08T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "14:30・19:00の両公演。13,500円。ファミリーカップル枠、女性小中学生枠は対象外。申込は1/8 16:00まで。当選発表と入金は1/9 20:00から。支払いが必要な当選者の入金期限は1/10 20:00。個人FC先行とは別。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-general-result",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 一般枠 当選発表・入金開始",
+      "start": "2027-01-09T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "14:30・19:00の両公演。13,500円。ファミリーカップル枠、女性小中学生枠は対象外。申込は1/8 16:00まで。当選発表と入金は1/9 20:00から。支払いが必要な当選者の入金期限は1/10 20:00。個人FC先行とは別。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-general-pay",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 一般枠 入金締切",
+      "start": "2027-01-10T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "14:30・19:00の両公演。13,500円。ファミリーカップル枠、女性小中学生枠は対象外。申込は1/8 16:00まで。当選発表と入金は1/9 20:00から。支払いが必要な当選者の入金期限は1/10 20:00。個人FC先行とは別。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-lobby-close",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 ロビー観覧 申込締切",
+      "start": "2027-01-10T16:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "14:30・19:00の両公演。お見送り参加権付きロビー観覧チケット5,300円。申込は1/10 16:00まで。当選発表と入金は1/11 20:00から。支払いが必要な当選者の入金期限は1/12 20:00。個人FC先行とは別。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-lobby-result",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 ロビー観覧 当選発表・入金開始",
+      "start": "2027-01-11T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "14:30・19:00の両公演。お見送り参加権付きロビー観覧チケット5,300円。申込は1/10 16:00まで。当選発表と入金は1/11 20:00から。支払いが必要な当選者の入金期限は1/12 20:00。個人FC先行とは別。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-lobby-pay",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 ロビー観覧 入金締切",
+      "start": "2027-01-12T20:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "AKB48チケットセンター",
+      "note": "14:30・19:00の両公演。お見送り参加権付きロビー観覧チケット5,300円。申込は1/10 16:00まで。当選発表と入金は1/11 20:00から。支払いが必要な当選者の入金期限は1/12 20:00。個人FC先行とは別。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "akb48-theater-20270113-13gen-archive",
+      "artistId": "akb48",
+      "title": "1/13 13期生15周年記念公演 DMMアーカイブ配信開始予定",
+      "start": "2027-01-14T00:00:00+09:00",
+      "end": null,
+      "category": "STREAM",
+      "status": "confirmed",
+      "location": "AKB48 LIVE!! ON DEMAND",
+      "note": "1/13公演分は当日24:00から30日間の配信予定。VR SQUAREのアーカイブ開始時刻は未確認。",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/506864766",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "juicejuice-central-20270404",
+      "artistId": "juicejuice",
+      "title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE",
+      "start": "2027-04-04T12:30:00+09:00",
+      "end": null,
+      "category": "LIVE",
+      "status": "confirmed",
+      "location": "横浜みなとみらい21エリア（全5会場）",
+      "note": "Juice=Juiceは4/4出演。11:00開場・リストバンド交換開始、12:30はイベント全体の開演。出演する会場・出演時刻は未確認。 https://central-fest.com/s/cnt2027/",
+      "sourceUrl": "https://helloproject.com/juicejuice/event/ddbabef9841132c9030f2400b8ab4719148c472b4524e2d4775de11958d01dc5/",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "juicejuice-central-20270404-open",
+      "artistId": "juicejuice",
+      "title": "4/4 CENTRAL 2027 オフィシャル先行抽選 受付開始",
+      "start": "2026-12-15T10:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "イープラス",
+      "note": "4/4単日券と2日通し券。先行抽選は12/15 10:00〜1/11 23:59。 https://central-fest.com/s/cnt2027/page/tickets",
+      "sourceUrl": "https://helloproject.com/juicejuice/event/ddbabef9841132c9030f2400b8ab4719148c472b4524e2d4775de11958d01dc5/",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "juicejuice-central-20270404-close",
+      "artistId": "juicejuice",
+      "title": "4/4 CENTRAL 2027 オフィシャル先行抽選 申込締切",
+      "start": "2027-01-11T23:59:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "イープラス",
+      "note": "4/4単日券と2日通し券。先行抽選は12/15 10:00〜1/11 23:59。 https://central-fest.com/s/cnt2027/page/tickets",
+      "sourceUrl": "https://helloproject.com/juicejuice/event/ddbabef9841132c9030f2400b8ab4719148c472b4524e2d4775de11958d01dc5/",
+      "checkedAt": "2027-01-02T09:22:57Z"
+    },
+    {
+      "id": "juicejuice-central-20270404-result",
+      "artistId": "juicejuice",
+      "title": "4/4 CENTRAL 2027 オフィシャル先行抽選 結果確認開始",
+      "start": "2027-01-14T13:00:00+09:00",
+      "end": null,
+      "category": "REMIND",
+      "status": "confirmed",
+      "location": "イープラス",
+      "note": "4/4単日券・通し券の結果確認期間は1/14 13:00〜1/15 18:00。結果確認終了は入金期限ではありません。カードは当選時決済、コンビニ・ATMは申込時に表示される個別期限まで。イープラスの各受付詳細で確認。 https://eplus.jp/sf/detail/4265910005-P0030010P021002?P1=0175 https://eplus.jp/sf/detail/4265910005-P0030010P021003?P6=001",
+      "sourceUrl": "https://helloproject.com/juicejuice/event/ddbabef9841132c9030f2400b8ab4719148c472b4524e2d4775de11958d01dc5/",
+      "checkedAt": "2027-01-02T09:22:57Z"
     }
   ]
 }
