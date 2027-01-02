@@ -56,7 +56,7 @@ function fixture({events=[],now='2026-11-12T03:00:00Z'}={}){
  const storage=data=>({getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,String(v)),removeItem:k=>data.delete(k)});
  class Clock extends Date{constructor(...args){super(...(args.length?args:[now]));}static now(){return new Date(now).getTime();}}
  const context={document,Date:Clock,Intl,URL,Blob,console,location:{hash:'#calendar'},navigator:{},localStorage:storage(saved),sessionStorage:storage(session),setTimeout:()=>1,setInterval:()=>1,clearTimeout(){},getComputedStyle:()=>({paddingRight:'0px'}),window:{scrollX:0,scrollY:0,innerWidth:390,scrollTo(){},addEventListener(){}},AlertCalendarSubscriptions:{ARTISTS:['tokisen','re-ge']}};
- vm.createContext(context);vm.runInContext(features,context);vm.runInContext(artistConfig,context);vm.runInContext(fs.readFileSync(new URL("./extended-artists.js",import.meta.url),"utf8"),context);
+ vm.createContext(context);vm.runInContext(features,context);vm.runInContext(fs.readFileSync(new URL("./venue-access.js",import.meta.url),"utf8"),context);vm.runInContext(artistConfig,context);vm.runInContext(fs.readFileSync(new URL("./extended-artists.js",import.meta.url),"utf8"),context);
  // Register actual UI handlers, but do not fetch production data or register a worker.
  const beforeStartup=source.slice(0,source.indexOf("window.addEventListener('hashchange',route);"));
  assert.ok(beforeStartup.length>source.length/2,'locate the app startup boundary');
@@ -319,8 +319,8 @@ test('News favorite toggles shared identity without opening change details',()=>
 test('News missing record retains previous facts and does not claim cancellation',()=>{
  const e=event('missing-news','2026-11-12'),f=fixture({events:[e]});f.context.news={kind:'unavailable',before:e,after:null,fields:[],revision:2,detected:'2026-11-12T04:00:00Z'};f.run('state.changes=[news];renderChanges()');const n=f.get('changes').querySelector('.event-card');assert.ok(n.classList.contains('missing'));assert.equal(n.classList.contains('cancelled'),false);assert.equal(n.querySelector('h3').textContent,e.title);assert.match(n.querySelector('.card-bottom-note').textContent,/中止とは判断していません/);assert.equal(f.context.news.before.present,true);n.querySelector('.card-open').click();assert.match(f.get('detail-content').textContent,/中止とは判断しません/);
 });
-test('v0.7.54 markup and worker asset versions match without touching push config',()=>{
- const sw=fs.readFileSync(new URL('./sw.js',import.meta.url),'utf8');assert.match(sw,/static-shell-v7-54/);for(const file of ['app.js','style.css','artist-config.js','schedule-store.js','calendar-subscriptions.js','pwa-update.js']){assert.ok(html.includes(file+'?v=0.7.54'));assert.ok(sw.includes(file+'?v=0.7.54'));}assert.ok(html.includes('v0.7.12'));assert.ok(html.includes('v0.7.9'));
+test('v0.7.55 markup and worker asset versions match without touching push config',()=>{
+ const sw=fs.readFileSync(new URL('./sw.js',import.meta.url),'utf8');assert.match(sw,/static-shell-v7-55/);for(const file of ['app.js','style.css','artist-config.js','schedule-store.js','calendar-subscriptions.js','pwa-update.js']){assert.ok(html.includes(file+'?v=0.7.55'));assert.ok(sw.includes(file+'?v=0.7.55'));}assert.ok(html.includes('v0.7.12'));assert.ok(html.includes('v0.7.9'));
 });
 
 test('News creation/missing captions avoid duplicates and time changes collapse',()=>{const e=event('compact-news','2026-11-12'),f=fixture({events:[e]});f.context.news={kind:'new',after:e,fields:['start','end','title'],revision:1,detected:'2026-11-12T04:00:00Z'};f.run('state.changes=[news];renderChanges()');assert.equal(f.get('changes').querySelector('.card-bottom-note').textContent,'New!');f.context.news.kind='updated';f.run('renderChanges()');assert.equal(f.get('changes').querySelector('.card-bottom-note').textContent,'更新 · 日時変更・タイトル変更');f.context.news.kind='unavailable';f.run('renderChanges()');assert.equal(f.get('changes').querySelector('.card-bottom-note').textContent,'中止とは判断していません');assert.equal((f.get('changes').textContent.match(/掲載消失/g)||[]).length,1);});
@@ -675,4 +675,62 @@ test('optional artists: default 7 groups, triple title gesture, separate selecti
  f.run("favorites.add(F.stableEventKey(matching().find(e=>e.title.includes('COUNTDOWN JAPAN'))));render()");assert.ok(f.get('favorites').textContent.includes('COUNTDOWN JAPAN'));
  tap();tap();tap();assert.equal(buttons().length,8);assert.equal(f.run('artist'),'tokisen');assert.equal(f.run('matching().length'),0);assert.equal(f.get('favorite-count').textContent,'0');assert.ok(!f.get('favorites').textContent.includes('COUNTDOWN JAPAN'));
  tap();tap();tap();assert.equal(buttons().length,12);assert.equal(f.run('artist'),'juicejuice');assert.equal(f.get('favorite-count').textContent,'1');assert.ok(f.get('favorites').textContent.includes('COUNTDOWN JAPAN'));assert.equal(f.run('artists.length'),7);
+});
+
+// FurinVenueAccess: integrated entry points and local-only map preferences.
+test('closest stations expand in the detail view; each provider uses the selected station',()=>{
+ const items=[event('有明会場','2026-11-12',{location:'有明セントラルタワーホール'})];
+ const f=fixture({events:items}),before=JSON.stringify(items),summary=f.get('agenda').querySelector('.card-stations');
+ assert.equal(summary.textContent,'最寄候補東京ビッグサイト駅／国際展示場駅');
+ assert.equal(summary.querySelector('button'),null);
+ f.get('agenda').querySelector('.card-open').click();
+ const panel=f.get('detail-content').querySelector('.detail-stations');
+ const open=panel.querySelector('.station-heading'),rows=panel.querySelectorAll('.station-stop');
+ assert.equal(open.getAttribute('aria-expanded'),'false');assert.equal(panel.querySelector('.station-options').hidden,true);
+ open.click();assert.equal(panel.querySelector('.station-options').hidden,false);
+ assert.equal(rows.length,2);assert.match(rows[0].textContent,/ゆりかもめ徒歩4分/);assert.match(rows[1].textContent,/りんかい線徒歩5分/);
+ rows[0].querySelector('button').click();rows[1].querySelector('button').click();
+ assert.equal(rows[0].querySelector('.station-choices').hidden,true);
+ assert.equal(rows[1].querySelector('.station-choices').hidden,false);
+ for(const row of rows){
+  const links=row.querySelectorAll('.station-provider');
+  assert.deepEqual(links.map(link=>new URL(link.href).hostname),['maps.apple.com','www.google.com']);
+  for(const a of links){
+   const u=new URL(a.href),q=u.searchParams;assert.equal(u.protocol,'https:');
+   assert.ok((q.get('source')||q.get('origin')).includes(row===rows[0]?'東京ビッグサイト駅':'国際展示場駅'));
+   assert.equal(q.get('destination'),'東京都江東区有明3-7-18');
+   assert.equal(q.get('travelmode')||q.get('mode'),'walking');
+  }
+ }
+ open.click();assert.equal(panel.querySelector('.station-options').hidden,true);
+ assert.equal(JSON.stringify(items),before);
+});
+test('station lookup keeps timing, variants, places and travel modes separate',()=>{
+ const f=fixture();
+ function lookup(location){
+  f.context.testItem=event('リリース＠エミテラス所沢','2027-01-30',{category:'EVENT',location,allDay:false});
+  return f.run('stationInfo(testItem,true)')[0];
+ }
+ assert.equal(lookup('エミテラス所沢').querySelectorAll('.station-stop').length,1);
+ assert.match(lookup('東京ドリームパーク ６階屋上 DREAM TERRACE').textContent,/徒歩約5分.*徒歩約9分/);
+ assert.match(lookup('サンライズビル大阪 ホールA').textContent,/本町駅.*1・3番出口.*徒歩4分.*堺筋本町駅.*17番出口.*徒歩4分/);
+ assert.match(lookup('大手町プレイス ホール&カンファレンス').textContent,/大手町駅.*A5出口.*徒歩1分.*東京駅.*丸の内北口.*徒歩約7分/);
+ assert.equal(new URL(lookup('城島高原パーク ウッドパワースタジアム（大分県別府市）').querySelector('.station-provider').href).searchParams.get('mode'),'transit');
+ for(const key of ['','場所未定','所沢','有明','東京ドリームパーク','サンライズビル東京 ホールA','サンライズビル大阪 ホールB'])assert.equal(lookup(key),undefined);
+});
+test('ambiguous, different, canceled, unconfirmed, online and reminder events do not get a station',()=>{
+  const f=fixture(),base={location:'有明セントラルタワーホール',category:'EVENT',status:'confirmed'};
+  const skip=[{location:'東京都内'},{location:'東京某所'},{location:''},{location:'有明セントラルタワーホール（仮）'},{location:'オンライン'},{location:'有明アリーナ'},{category:'STREAM'},{status:'cancelled'},{status:'possible'},{present:false},{category:'REMIND'}];
+  for(const obj of skip){
+    f.context.testItem=event('x','2026-11-12',{...base,...obj});
+    assert.equal(f.run('card(testItem)').querySelector('.card-stations'),null);
+    assert.equal(f.run('stationInfo(testItem,true).length'),0);
+  }
+});
+test('venue browser file is precached and loaded before rendering cards',()=>{
+ const js='./venue-access.js?v='+JSON.parse(fs.readFileSync(new URL('./app-release.json',import.meta.url))).version;
+ const sw=fs.readFileSync(new URL('./sw.js',import.meta.url),'utf8');
+ assert.ok(html.includes(js)&&html.indexOf(js)<html.indexOf('./app.js?v='));
+ assert.ok(html.includes('<script src="'+js+'" defer></script>'));
+ assert.ok(sw.includes(js));
 });
